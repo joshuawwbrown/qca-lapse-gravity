@@ -1,0 +1,6 @@
+l1_bands.py - 24.3 s
+l4_bounds.py - 0.0 s
+l3_wave.py - 5.5 s
+l2_stay.py S2 46.3 s
+l2_stay.py S 674.6 s (stopped by hand: weak-field scans at m = 0.05 too slow; no result kept)
+l2_stay.py S 277.9 s (rerun alone after the weak-field cut)

@@ -1,0 +1,61 @@
+== W0 the tick and the plain contact (ab, ba) at c1_pair's placement, th = 1e-3 ==
+   wilson  : |det U - 1| 1.7e-15;  smallest E outside |k| < pi/4: 1.1900;  max |E(k) - E(-k)| / th = 0.000;  mixed-sign weight of (ab + ba)/sqrt2: 0.20563, of (ab - ba)/sqrt2: 0.28320  (eigenvalues 2.056e-01, 2.832e-01)
+   twisted : |det U - 1| 1.9e-15;  smallest E outside |k| < pi/4: 1.1862;  max |E(k) - E(-k)| / th = 1.554;  mixed-sign weight of (ab + ba)/sqrt2: 0.20468, of (ab - ba)/sqrt2: 0.28271  (eigenvalues 2.047e-01, 2.827e-01)
+   none    : |det U - 1| 7.8e-16;  smallest E outside |k| < pi/4: 0.0043;  max |E(k) - E(-k)| / th = 0.000;  mixed-sign weight of (ab + ba)/sqrt2: 0.00001, of (ab - ba)/sqrt2: 0.00296  (eigenvalues 8.973e-06, 2.957e-03)
+   contact weight with either gadget in [0.19, 0.22] (critique 0.205): as registered
+   without gadget in [4e-06, 2e-05] (critique 9e-6): as registered
+
+== W1 every placement of the contact inside the tick (bond after factor j), th = 1e-3: weight of ab + ba / of ab - ba / smallest weight of ANY internal state at r = 0 ==
+   wilson: 1:Ri 0.125/0.288/0.113  2:La+ 0.283/0.130/0.130  3:Rr 0.213/0.130/0.130  4:La- 0.002/0.341/0.002  5:Ri 0.218/0.341/0.002  6:La- 0.341/0.219/0.219  7:Rr 0.269/0.219/0.219  8:La+ 0.205/0.283/0.120  9:C 0.206/0.283/0.120  10:Sx 0.002/0.486/0.002  11:C 0.003/0.486/0.002  12:Sx 0.201/0.288/0.113  13:C 0.201/0.288/0.113  14:C 0.200/0.288/0.113
+   twisted: 1:Ri 0.126/0.287/0.113  2:La+ 0.283/0.130/0.130  3:Rr 0.213/0.130/0.130  4:La- 0.002/0.341/0.002  5:Ri 0.218/0.341/0.002  6:La- 0.341/0.218/0.218  7:Rr 0.269/0.218/0.218  8:La+ 0.205/0.283/0.120  9:C 0.205/0.283/0.120  10:Sx 0.002/0.485/0.002  11:C 0.002/0.485/0.002  12:Sx 0.200/0.287/0.113  13:C 0.200/0.287/0.113  14:C 0.200/0.287/0.113
+   smallest sector weight over placements and gadgets: 0.0020 (>= 0.02): NOT as registered
+   smallest weight of any internal state at r = 0, any placement: 0.0019 (>= 0.02): NOT as registered
+   ADDED after the first run (results/f1_weights_firstrun.txt), because three placements came out near 0.002: is that a floor or does it fall with th?
+   wilson: weight of ab + ba at th = 0, 1e-4, 1e-3, 1e-2:  placement 4: 1.952e-03, 1.956e-03, 1.992e-03, 2.414e-03;  placement 10: 2.489e-03, 2.489e-03, 2.484e-03, 2.489e-03;  placement 11: 2.489e-03, 2.491e-03, 2.513e-03, 2.764e-03
+   twisted: weight of ab + ba at th = 0, 1e-4, 1e-3, 1e-2:  placement 4: 1.952e-03, 1.952e-03, 1.953e-03, 2.012e-03;  placement 10: 2.489e-03, 2.489e-03, 2.490e-03, 2.611e-03;  placement 11: 2.489e-03, 2.489e-03, 2.490e-03, 2.621e-03
+   -> a floor of about 2e-3 that does not fall with th: 100 times below c1_pair's placement, not zero.
+
+== W2 all local two-walker vectors on the window |r| <= n: smallest eigenvalue of the mixed-weight matrix / number of null vectors (eigenvalue < 1e-10) ==
+   wilson   th 0     : n=0: 1.2e-01/0  n=1: 2.9e-04/0  n=2: -9.4e-16/3  n=3: -1.0e-15/7  n=4: -1.0e-15/11  n=5: -1.3e-15/15  n=6: -1.3e-15/19  n=7: -1.5e-15/23  n=8: -1.4e-15/27
+   wilson   th 0.001 : n=0: 1.2e-01/0  n=1: 2.8e-04/0  n=2: -1.4e-16/2  n=3: -9.1e-16/6  n=4: -9.3e-16/10  n=5: -1.2e-15/14  n=6: -1.1e-15/18  n=7: -1.0e-15/22  n=8: -1.3e-15/26
+   twisted  th 0     : n=0: 1.2e-01/0  n=1: 2.9e-04/0  n=2: -1.2e-15/3  n=3: -1.2e-15/7  n=4: -1.3e-15/11  n=5: -1.4e-15/15  n=6: -1.3e-15/19  n=7: -1.3e-15/23  n=8: -1.5e-15/27
+   twisted  th 0.001 : n=0: 1.2e-01/0  n=1: 2.9e-04/0  n=2: 1.9e-08/0  n=3: 7.1e-11/1  n=4: 4.7e-14/3  n=5: -2.5e-18/6  n=6: -1.4e-15/10  n=7: -2.0e-15/14  n=8: -2.5e-15/18
+   at th = 0 the first window with an exact null vector: wilson: n = 2, twisted: n = 2 (registered: some n <= 16): as registered
+
+== W3 two candidate bond vectors built at th = 0 and used unchanged at th > 0 ==
+   S_n = Pi_same (ab + ba) cut to |r| <= n (the registered form);   Z_n = the contact ab + ba projected on the null space of the window |r| <= n
+   (Z_n was added after W2 showed that null vectors exist already at n = 2; it is the same idea with the cut made exactly instead of by truncation)
+   wilson   S_0  : weight at th = 0: +1.40e-01;  1e-4: 1.405e-01;  1e-3: 1.409e-01;  1e-2: 1.454e-01;  log-slope in th 0.01;  weight of the plain contact in it 0.950
+   wilson   S_4  : weight at th = 0: +1.95e-02;  1e-4: 1.953e-02;  1e-3: 1.960e-02;  1e-2: 2.065e-02;  log-slope in th 0.01;  weight of the plain contact in it 0.830
+   wilson   S_8  : weight at th = 0: +9.20e-04;  1e-4: 9.206e-04;  1e-3: 9.275e-04;  1e-2: 1.422e-03;  log-slope in th 0.08;  weight of the plain contact in it 0.797
+   wilson   S_12 : weight at th = 0: +1.57e-04;  1e-4: 1.566e-04;  1e-3: 1.613e-04;  1e-2: 6.553e-04;  log-slope in th 0.27;  weight of the plain contact in it 0.796
+   wilson   S_16 : weight at th = 0: +3.61e-05;  1e-4: 3.608e-05;  1e-3: 4.101e-05;  1e-2: 5.419e-04;  log-slope in th 0.54;  weight of the plain contact in it 0.795
+   wilson   S_24 : weight at th = 0: +1.30e-06;  1e-4: 1.354e-06;  1e-3: 6.480e-06;  1e-2: 5.090e-04;  log-slope in th 1.32;  weight of the plain contact in it 0.795
+   wilson   Z_2  : weight at th = 0: -5.96e-19;  1e-4: 6.111e-08;  1e-3: 6.099e-06;  1e-2: 5.987e-04;  log-slope in th 2.00;  weight of the plain contact in it 0.539
+   wilson   Z_3  : weight at th = 0: -3.86e-19;  1e-4: 8.275e-08;  1e-3: 8.250e-06;  1e-2: 8.021e-04;  log-slope in th 1.99;  weight of the plain contact in it 0.625
+   wilson   Z_4  : weight at th = 0: -1.83e-19;  1e-4: 3.610e-08;  1e-3: 3.601e-06;  1e-2: 3.521e-04;  log-slope in th 2.00;  weight of the plain contact in it 0.717
+   wilson   Z_6  : weight at th = 0: -9.08e-19;  1e-4: 4.846e-08;  1e-3: 4.835e-06;  1e-2: 4.732e-04;  log-slope in th 2.00;  weight of the plain contact in it 0.785
+   twisted  S_0  : weight at th = 0: +1.40e-01;  1e-4: 1.404e-01;  1e-3: 1.404e-01;  1e-2: 1.409e-01;  log-slope in th 0.00;  weight of the plain contact in it 0.950
+   twisted  S_4  : weight at th = 0: +1.95e-02;  1e-4: 1.952e-02;  1e-3: 1.952e-02;  1e-2: 1.992e-02;  log-slope in th 0.00;  weight of the plain contact in it 0.830
+   twisted  S_8  : weight at th = 0: +9.20e-04;  1e-4: 9.203e-04;  1e-3: 9.253e-04;  1e-2: 1.412e-03;  log-slope in th 0.08;  weight of the plain contact in it 0.797
+   twisted  S_12 : weight at th = 0: +1.57e-04;  1e-4: 1.566e-04;  1e-3: 1.617e-04;  1e-2: 6.601e-04;  log-slope in th 0.27;  weight of the plain contact in it 0.796
+   twisted  S_16 : weight at th = 0: +3.61e-05;  1e-4: 3.611e-05;  1e-3: 4.122e-05;  1e-2: 5.428e-04;  log-slope in th 0.54;  weight of the plain contact in it 0.795
+   twisted  S_24 : weight at th = 0: +1.30e-06;  1e-4: 1.357e-06;  1e-3: 6.475e-06;  1e-2: 5.081e-04;  log-slope in th 1.32;  weight of the plain contact in it 0.795
+   twisted  Z_2  : weight at th = 0: +4.47e-19;  1e-4: 4.690e-08;  1e-3: 4.682e-06;  1e-2: 4.608e-04;  log-slope in th 2.00;  weight of the plain contact in it 0.539
+   twisted  Z_3  : weight at th = 0: -3.00e-18;  1e-4: 7.817e-08;  1e-3: 7.796e-06;  1e-2: 7.605e-04;  log-slope in th 1.99;  weight of the plain contact in it 0.625
+   twisted  Z_4  : weight at th = 0: -1.43e-18;  1e-4: 3.478e-08;  1e-3: 3.472e-06;  1e-2: 3.416e-04;  log-slope in th 2.00;  weight of the plain contact in it 0.717
+   twisted  Z_6  : weight at th = 0: -1.63e-19;  1e-4: 4.887e-08;  1e-3: 4.879e-06;  1e-2: 4.801e-04;  log-slope in th 2.00;  weight of the plain contact in it 0.785
+   S_n at th = 0 falls by 10^x per 4 cells, x = 0.86, 1.33, 0.77, 0.64, 0.72, 0.86, 1.33, 0.77, 0.64, 0.72 (registered x >= 1 everywhere): NOT as registered
+   S_16: weight ~ th^p, p = 0.54 (wilson), 0.54 (twisted) (registered (1.5, 2.5) for the th = 0 rule): NOT as registered
+   Z_2: weight ~ th^p, p = 2.00 (wilson), 2.00 (twisted) (registered (1.5, 2.5) for the th = 0 rule): as registered   [Z_n: th = 0 value subtracted; post-registration candidate]
+
+== W4 the bond vector Z_2 (wilson; twisted differs only by phases of the aa, bb entries): amplitude on (aa, ab, ba, bb) at r = x1 - x2 = -2 .. 2 ==
+   r = -2:  -0.0000+0.0000i  -0.0006+0.0000i  -0.0561-0.0000i  -0.0000+0.0000i
+   r = -1:  -0.0000+0.1814i  +0.0064-0.0000i  +0.1737+0.0000i  -0.0000+0.1814i
+   r = +0:  +0.0000-0.3627i  +0.5189-0.0000i  +0.5189+0.0000i  +0.0000-0.3627i
+   r = +1:  -0.0000+0.1814i  +0.1737-0.0000i  +0.0064-0.0000i  -0.0000+0.1814i
+   r = +2:  +0.0000+0.0000i  -0.0561-0.0000i  -0.0006+0.0000i  +0.0000+0.0000i
+   null space of the window: 3 vectors; the plain contact has weight 0.539 in it.
+   Reading: the vector is entangled between the two walkers (not a product D(k1) a (x) D(k2) b), reaches 2 cells, and near p = 0 it is ab + ba.
+
+f1_weights: 4 of 8 registered comparisons as registered; not: M1 no placement of the contact reaches zero [mine]; M1 no state at r = 0 reaches zero [mine]; M2 truncated same-sign contact falls a decade per 4 cells [mine]; M3 mixed weight of S_16 falls as th^2 [mine]   (runtime 4 s)

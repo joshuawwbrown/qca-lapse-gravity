@@ -1,0 +1,14 @@
+item0 ppn_field_stress.py 124 s
+item0 ppn_field_stress.py 138 s
+item0 ppn_field_stress.py 133 s
+item1 photon_map.py 52 s
+item1 photon_map.py 51 s
+item2 binary_nearzone.py 50 s
+item3 shells.py 34 s
+item3 shells.py 39 s
+item3 shells.py 43 s
+item4 run_photon_tests.py aborted after 610 s (exact enumeration of blur kernel + kicks over 2 ticks was ~1e6 leaves per condition; test resized)
+item4 run_photon_tests.py 229 s (wall, 2 cores)
+item4 run_photon_tests.py 262 s (wall, 2 cores)
+item3 shells.py 32 s
+item1 photon_map.py 44 s

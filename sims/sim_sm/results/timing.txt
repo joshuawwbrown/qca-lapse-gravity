@@ -1,0 +1,5 @@
+t4_quantum.py 0.5 s
+t2_flow.py 24.3 s
+t5_core.py 1.4 s
+t1_kinematics.py 10.1 s
+t3_bounds.py 3.4 s

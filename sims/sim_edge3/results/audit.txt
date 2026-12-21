@@ -1,0 +1,54 @@
+== 0. formula ==
+   phase difference of the two branches: d(phi)/dt = m (Phi(x1) - Phi(x2)) / hbar, Phi = Newtonian potential of the record
+   record noise (regime G): white, S_rho = m0^2 / (4 (4 pi)^1.5 R0^3 lambda)   [kg^2 s / m^3, two-sided]
+   Gamma_noise = m^2 G^2 S_rho J / (2 hbar^2),  J = 4 pi dx h(dx/2R0) for a point mass
+               = G^2 m0^2 m^2 dx h / (16 sqrt(pi) hbar^2 R0^3 lambda);   h -> 1 (dx >> R0), h -> dx / (3 sqrt(pi) R0) (dx << R0)
+   visibility = exp(-Int (Gamma_noise + Gamma_back) dt),  Gamma_back = lambda (m/m0)^2 F,  F = 1 - exp(-dx^2/4R0^2) for a point mass
+   G^2 m0^2 / (16 sqrt(pi) hbar^2) = 3.8939e-08 m^2 / (kg^2 s^2)   [sim_edge2 thresholds: pi G^2 m0^2 / (2 (4 pi)^1.5 hbar^2) = 3.8939e-08]
+   LISA Pathfinder (sphere R = 28.50 mm, per-mass sigma^2 = 7.569e-31): S_rho <= 9.635e-13 kg^2 s/m^3, i.e. R0^3 lambda >= 1.606e-44 m^3/s
+   this is the lower edge of the window: max |log10 difference| from sim_edge item1_map G_lo = 3.55e-15
+   so anywhere in the window Gamma_noise <= 2.425e+36 x m^2 [kg^2] x dx [m] x h   per second
+   paper estimates (S_rho <= 9.6e-13, coefficient 2.4e+36) within x2: yes
+
+== 1. experiments that already saw coherence ==
+   surviving window (sim_edge item 1): R0 = 4.22e-09 .. 4.22e-05 m, area 40.3 square decades (Plan D window on this grid: 51.4)
+   exponent = Gamma x time; "allowed" = largest exponent compatible with what was seen
+   experiment                                         | m [kg]    dx [m]    time [s] | allowed | noise exponent at the window's lower edge: largest (at R0) | decades short | lower limit on R0^3 lambda [m^3/s] (LPF: 1.61e-44) | largest total exponent in the window (at R0, lambda)
+   25 kDa molecules (Fein 2019)                       | 4.15e-23  2.66e-07  7.0e-03  |       1 |  7.49e-18 (4.2e-09 m)                                 |   17.1        |  1.20e-61 (17.1 decades below LPF)              |  1.03e-09 (5.6e-06 m, 4.2e-13 /s)
+   170 kDa sodium clusters (Pedalino 2026)            | 2.82e-22  1.33e-07  1.0e-02  |       1 |  2.38e-16 (4.2e-09 m)                                 |   15.6        |  3.82e-60 (15.6 decades below LPF)              |  1.70e-08 (5.6e-06 m, 4.2e-13 /s)
+   Rb-87 fountain, 54 cm (Kovachy 2015)               | 1.44e-25  5.40e-01  2.1e+00  |    1.27 |  2.84e-14 (4.2e-09 m)                                 |   13.7        |  3.59e-58 (13.7 decades below LPF)              |  8.85e-09 (7.5e-06 m, 5.6e-13 /s)
+   Cs-133 lattice hold, 70 s (Panda 2024)             | 2.21e-25  1.90e-06  7.0e+01  |    3.51 |  1.56e-17 (4.2e-09 m)                                 |   17.4        |  7.17e-62 (17.4 decades below LPF)              |  1.47e-08 (5.6e-06 m, 4.2e-13 /s)
+   Rb-87 gravitational Aharonov-Bohm, 25 cm (Overstreet 2022) | 1.44e-25  2.50e-01  2.0e+00  | 0.00845 |  1.26e-14 (4.2e-09 m)                                 |   11.8        |  2.40e-56 (11.8 decades below LPF)              |  8.51e-09 (7.5e-06 m, 5.6e-13 /s)
+   perfect-crystal neutron interferometer             | 1.67e-27  5.00e-02  1.0e-04  |       1 |  3.40e-23 (4.2e-09 m)                                 |   22.5        |  5.46e-67 (22.5 decades below LPF)              |  5.72e-17 (7.5e-06 m, 5.6e-13 /s)
+   16 ug acoustic cat state (Bild 2023)               | 1.62e-08  2.10e-18  1.0e-05  |       1 |  1.81e-16 (4.2e-09 m)                                 |   15.7        |  2.91e-60 (15.7 decades below LPF)              |  1.31e-08 (7.5e-06 m, 5.6e-13 /s)
+   closest to binding through the new channel: Rb-87 gravitational Aharonov-Bohm, 25 cm (Overstreet 2022): exponent 1.26e-14 against 0.00845 allowed, 11.8 decades short.   Paper estimate (Kovachy, 3e-14) within x2: NO
+   (the paper estimate named Kovachy: its exponent is 2.84e-14, estimate 3e-14, ratio 0.95; measured against what each run allows, the phase-resolved Overstreet row is closer because its allowance is 0.00845, not ~1)
+   notes: (a) in a fountain every atom of the cloud sees the same potential difference, so this noise moves the fringe phase from
+          shot to shot rather than lowering single-shot contrast; counting it against contrast (Kovachy, Panda) over-states the limit.
+          The phase-resolved row (Overstreet) is the direct probe.  (b) 16 ug row: rigid-sphere over-estimate.
+
+== 2. regime-G window with the dephasing channel added ==
+   area before: 40.3 square decades;  after adding gravity-noise dephasing of every experiment in section 1: 40.3;  after noise + back-action together: 40.3
+   pre-registered expectation (area stays 40.3, nothing removed by the new channel): holds
+   VERDICT: the window is NOT closed by this channel.  The same record noise is already capped by LISA Pathfinder (lower edge);
+            matter-wave experiments done so far are 11.8 decades or more weaker than that cap.
+
+== 3. sim_edge2 item D reproduced by this code path; what a positive result would do ==
+   BMV mass, R0 = 4.217e-05 m: noise x lambda = 8.7783e-27 (item D: 8.7783e-27, ratio - 1 = -1.1e-11); back-action / lambda = 3.6258e+25 (item D: 3.6258e+25)
+   smallest loss in the window: 0.9419 at R0 = 4.22e-05 m, lambda = 1.8e-26 /s (item D: 0.9419); largest |difference| from item D's loss map over the whole window: 1.2e-12  -> REPRODUCED
+   R0 [m]     smallest rate at any lambda [1/s]   loss after 2.5 s   optimum lambda [1/s]   (inside the window?)
+   1.00e-08     1.47e+03                          1.0000             1.32e-18              yes
+   1.00e-07     1.33e+03                          1.0000             1.46e-21              yes
+   1.00e-06          335                          1.0000             5.76e-24              yes
+   1.00e-05         11.3                          1.0000             1.57e-25              yes
+   4.22e-05         1.13                          0.9404             1.56e-26              yes
+   at the window's nominal upper end R0 = 52 um (the grid stops at 42 um): smallest rate 0.786 /s, loss 0.860   <- the headline 0.942 depends on where the R0 edge is put (rate ~ R0^-1.5)
+   if coherence (exponent <= 1) were SEEN for gravity-entanglement mass 1e-14 kg (Bose 2017, proposal): window left = 0.0 of 40.3 square decades (noise channel alone would leave 21.8, back-action alone 4.1; smallest possible exponent over the window 2.82)
+   if coherence (exponent <= 1) were SEEN for MAQRO-class 1e10 amu, 100 nm, 100 s (proposal): window left = 22.8 of 40.3 square decades (noise channel alone would leave 40.3, back-action alone 22.8; smallest possible exponent over the window 1.89e-10)
+   BMV mass beyond the R0 edge used for the window (NOT inside the window; shown because the edge is a proxy):
+     R0 = 5.2e-05 m: smallest rate 0.786 /s, loss after 2.5 s 0.860
+     R0 = 1.0e-04 m: smallest rate 0.214 /s, loss after 2.5 s 0.414
+     R0 = 3.0e-04 m: smallest rate 0.0113 /s, loss after 2.5 s 0.028
+     R0 = 1.7e-03 m: smallest rate 6.55e-05 /s, loss after 2.5 s 0.000
+
+runtime 1 s

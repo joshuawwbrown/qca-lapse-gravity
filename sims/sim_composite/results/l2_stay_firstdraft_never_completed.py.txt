@@ -1,0 +1,138 @@
+"""L4: world S, the mover-preserving stay-amplitude hop (go/wait flag, go amplitude f; see l_pair.py).
+Two bonds on opposite movers: 'tick' (same cell, phase phi f^n per tick) and 'cross' (phase phi f^n per crossing).
+Writes results/l2.txt, l2.json."""
+import math
+import time
+
+import numpy as np
+
+import l_pair as P
+import l_thresholds as TH
+from l_common import Report
+
+R = Report('l2')
+say = R.say
+MS = list(TH.MASSES) + [TH.MASS_EXTRA]
+VARIANTS = (('tick', 2), ('tick', 1), ('tick', 0), ('cross', 0), ('cross', 1))
+CANDIDATE = {'tick': 2, 'cross': 0}
+
+
+def pair(m, rule, n, phi, U, guess=None, L=None, window=(0.05, 1 - 1e-9), choose=None):
+    L, f = L or TH.BOX[m], math.exp(-U)
+    p = P.Pair(lambda K, ff, ph: P.W_stay(m, ff, K, ph*ff**n, rule, L), 1, P.score_stay(L, f), f, phi, m, 2*m*f, guess=guess, window=window,
+               choose=choose or P.choose_shallow(L, f), scan=dict(ng=24, k=3, tol=1e-9, maxiter=300), kfollow=2)
+    if not p.found:
+        return None
+    b, fr = p.band(TH.DL), P.free_band(m, f, 'S', TH.DL)
+    kap = math.sqrt(max(1e-30, (m*f)**2 - (b['E']/2)**2))/f**2
+    b.update(world='S', rule=rule, n=n, m=m, phi=phi, U=U, f=f, L=L, beta=1 - b['E']/(2*m*f), lorentz=b['inertia']*f**4/b['E'], w_over_E=b['weight']/b['E'],
+             a=b['weight']*b['Epp'], a_free=fr['a'], R=b['weight']*b['Epp']/fr['a'], box_lengths=L*kap, tail=P.tail_stay(p.v0, L), ss=P.ss_share(p.v0, L, f),
+             min_overlap=p.min_overlap, score=p.score0, scanned=p.scanned)
+    return b
+
+
+f0 = math.exp(-TH.U_OFF)
+say(f"== L4 world S: go/wait flag per mover, go amplitude f (speed f^2), mover label kept;  U_off = {TH.U_OFF} ==")
+say("   free walker:  " + ';  '.join(f"m {m}: a/g = {P.free_band(m, f0, 'S', TH.DL)['a']:.5f}, / f0^4 = {P.free_band(m, f0, 'S', TH.DL)['a']/f0**4:.5f}" for m in MS))
+for m, lim in TH.L4_FREE.items():
+    v = abs(P.free_band(m, f0, 'S', TH.DL)['a']/f0**4 - 1)
+    say(f"      |a_free / (g f0^4) - 1| at m = {m}: {v:.2e} (<= {lim:g}): {R.check(f'L4 free walker falls at f0^4, m {m}', v <= lim, 'mine')}")
+rows, guess = [], {}
+for rule in ('tick', 'cross'):
+    for phi in TH.PHI['S-' + rule]:
+        say(f"\n   bond '{rule}', phi {phi}:")
+        for m in MS:
+            t0 = time.time()
+            line = f"      m {m:5.3f}:"
+            for rl, n in VARIANTS:
+                if rl != rule or (m == TH.MASS_EXTRA and n != CANDIDATE[rule]):
+                    continue
+                g = guess.get((rule, phi, n), guess.get((rule, phi)))
+                b = pair(m, rule, n, phi, TH.U_OFF, g)
+                if b is None:
+                    line += f"  n={n}: no bound state"
+                    continue
+                guess[(rule, phi, n)], guess[(rule, phi)] = b['E']/2, b['E']
+                rows.append(b)
+                line += f"  n={n}: R = {b['R']:.5f} (beta {b['beta']:.4f}, s {b['s']:.4f}, weight/E {b['w_over_E']:.4f}, inertia f0^4/E {b['lorentz']:.4f}; lengths {b['box_lengths']:.1f}, ss {b['ss']:.4f}, overlap {b['min_overlap']:.4f})"
+            for k in [k for k in guess if len(k) == 2]:
+                guess[k] = guess[k]/2
+            say(line + f"   [{time.time() - t0:.0f} s]")
+get = lambda rule, phi, n, m, U=TH.U_OFF: next((b for b in rows if b['rule'] == rule and b['phi'] == phi and b['n'] == n and b['m'] == m and b['U'] == U), None)
+
+say(f"\n   weaker field, U_off = {TH.L4_WEAK_U}:")
+for rule in ('tick', 'cross'):
+    for phi in TH.PHI['S-' + rule]:
+        line = f"      bond '{rule}', phi {phi}, n = {CANDIDATE[rule]}:"
+        for m in (0.1, 0.05):
+            b0 = get(rule, phi, CANDIDATE[rule], m)
+            b = pair(m, rule, CANDIDATE[rule], phi, TH.L4_WEAK_U, b0['E']*math.exp(TH.U_OFF - TH.L4_WEAK_U) if b0 else None)
+            if b is None:
+                line += f"  m {m}: no bound state"
+                continue
+            rows.append(b)
+            line += f"  m {m}: R = {b['R']:.5f} (beta {b['beta']:.4f}, s {b['s']:.4f}, inertia f^4/E {b['lorentz']:.4f}, lengths {b['box_lengths']:.1f}, ss {b['ss']:.4f})"
+        say(line)
+R.data['rows'] = rows
+
+say("\n== registered comparisons ==")
+nstar = {}
+for rule, lim, who in (('cross', TH.L4_CROSS_R0, 'mine'), ('tick', TH.L4_TICK_R2, 'plan')):
+    nc = CANDIDATE[rule]
+    passes = []
+    for phi in TH.PHI['S-' + rule]:
+        rr = [get(rule, phi, nc, m) for m in MS]
+        if any(r is None for r in rr):
+            say(f"   '{rule}' phi {phi}: bound state missing at some m: {R.check(f'L4 {rule} n = {nc} universal, phi {phi}', False, who)}")
+            passes.append(False)
+            continue
+        d = [abs(r['R'] - 1) for r in rr]
+        lo = [abs(r['lorentz'] - 1) for r in rr]
+        ok = all(abs(get(rule, phi, nc, m)['R'] - 1) <= v for m, v in lim.items())
+        dec = all(d[i + 1] < d[i] for i in range(len(d) - 1))
+        passes.append(ok and dec)
+        say(f"   '{rule}' phi {phi}, n = {nc}: |R - 1| = {', '.join(f'{x:.2e}' for x in d)} over m = {MS} (limits {lim}): {R.check(f'L4 {rule} n = {nc} universal, phi {phi}', ok, who)}; "
+            f"decreasing: {R.check(f'L4 {rule} n = {nc} residual decreases with m, phi {phi}', dec, who)}; local exponents {', '.join(f'{math.log(d[i]/d[i + 1])/math.log(2):.2f}' for i in range(len(d) - 1))}")
+        okl = lo[MS.index(0.1)] <= TH.L4_LORENTZ_M01
+        say(f"      |inertia f0^4 / E - 1| = {', '.join(f'{x:.2e}' for x in lo)} (<= {TH.L4_LORENTZ_M01} at m = 0.1): {R.check(f'L4 {rule} Lorentz check at m = 0.1, phi {phi}', okl, 'mine')}; "
+            f"decreasing: {R.check(f'L4 {rule} Lorentz residual decreases with m, phi {phi}', all(lo[i + 1] < lo[i] for i in range(len(lo) - 1)), 'mine')}")
+        for m in TH.MASSES:
+            if rule == 'tick':
+                r0, r1, r2 = (get(rule, phi, n, m) for n in (0, 1, 2))
+                nstar[(phi, m)] = 2 + (r2['R'] - 1)/((r0['R'] - r2['R'])/2)
+            else:
+                r0, r1 = get(rule, phi, 0, m), get(rule, phi, 1, m)
+                nstar[('cross', phi, m)] = (r0['R'] - 1)/(r0['R'] - r1['R'])
+    R.data[f'{rule}_passes'] = bool(all(passes))
+for phi in TH.PHI['S-cross']:
+    dv = [abs(get('cross', phi, 1, m)['R'] - (1 - get('cross', phi, 1, m)['s'])) for m in TH.MASSES]
+    say(f"   'cross' phi {phi}, n = 1: |R - (1 - s)| = {', '.join(f'{x:.4f}' for x in dv)} (<= {TH.L4_CROSS_R1_TOL}): {R.check(f'L4 cross n = 1: R = 1 - s, phi {phi}', max(dv) <= TH.L4_CROSS_R1_TOL, 'mine')}")
+for phi in TH.PHI['S-tick']:
+    v1 = [(get('tick', phi, 1, m)['R'] - get('tick', phi, 2, m)['R'])/get('tick', phi, 1, m)['s'] for m in TH.MASSES]
+    v0 = [(get('tick', phi, 0, m)['R'] - get('tick', phi, 2, m)['R'])/(2*get('tick', phi, 0, m)['s']) for m in TH.MASSES]
+    ok = max(abs(x - 1) for x in v1 + v0) <= TH.L4_TICK_SLOPES
+    say(f"   'tick' phi {phi}: (R_1 - R_2)/s = {', '.join(f'{x:.3f}' for x in v1)}; (R_0 - R_2)/(2 s) = {', '.join(f'{x:.3f}' for x in v0)} (1 within {TH.L4_TICK_SLOPES}): {R.check(f'L4 tick slopes in n, phi {phi}', ok, 'mine')}")
+p1, p2 = TH.PHI['S-tick']
+say(f"   'tick': power that would give R = 1: phi {p1}: {', '.join(f'{nstar[(p1, m)]:.3f}' for m in TH.MASSES)}; phi {p2}: {', '.join(f'{nstar[(p2, m)]:.3f}' for m in TH.MASSES)} over m = {list(TH.MASSES)}; "
+    f"split at m = 0.05: {abs(nstar[(p1, 0.05)] - nstar[(p2, 0.05)]):.3f} (>= {TH.L4_TICK_NSTAR_SPLIT}): {R.check('L4 tick: best power depends on binding strength', abs(nstar[(p1, 0.05)] - nstar[(p2, 0.05)]) >= TH.L4_TICK_NSTAR_SPLIT, 'mine')}")
+say(f"   'tick' n = 2 passes the plan's criterion at both phi: {R.data['tick_passes']}  (mine: expected to fail: {R.check('L4 mine: tick n = 2 fails beyond Born level', not R.data['tick_passes'], 'mine')})")
+q1, q2, CR = *TH.PHI['S-cross'], 'cross'
+say(f"   'cross': power that would give R = 1: phi {q1}: {', '.join(f'{nstar[(CR, q1, m)]:+.4f}' for m in TH.MASSES)}; phi {q2}: {', '.join(f'{nstar[(CR, q2, m)]:+.4f}' for m in TH.MASSES)}")
+for rule, phis in (('cross', TH.PHI['S-cross']), ('tick', TH.PHI['S-tick'])):
+    nc = CANDIDATE[rule]
+    for phi in phis:
+        for m in (0.1, 0.05):
+            bw, b0 = get(rule, phi, nc, m, TH.L4_WEAK_U), get(rule, phi, nc, m)
+            if bw is None or b0 is None:
+                say(f"   weak field '{rule}' phi {phi} m {m}: bound state missing")
+                continue
+            if rule == 'cross':
+                say(f"   weak field 'cross' phi {phi} m {m}: |R - 1| = {abs(bw['R'] - 1):.2e} (<= {TH.L4_WEAK_CROSS}): {R.check(f'L4 weak field cross universal, phi {phi} m {m}', abs(bw['R'] - 1) <= TH.L4_WEAK_CROSS, 'mine')}   (at U_off {TH.U_OFF}: {abs(b0['R'] - 1):.2e})")
+            else:
+                say(f"   weak field 'tick' phi {phi} m {m}: R = {bw['R']:.5f} against {b0['R']:.5f} at U_off {TH.U_OFF}: shift {abs(bw['R'] - b0['R']):.4f} (>= {TH.L4_WEAK_TICK_SHIFT}): {R.check(f'L4 weak field tick: R depends on field strength, phi {phi} m {m}', abs(bw['R'] - b0['R']) >= TH.L4_WEAK_TICK_SHIFT, 'mine')}")
+bl = min(b['box_lengths'] for b in rows)
+say(f"   box: smallest half-width in decay lengths {bl:.1f} (>= {TH.BOX_MIN_LENGTHS}): {R.check('L4 box >= 7 decay lengths', bl >= TH.BOX_MIN_LENGTHS)};  smallest share with both flags in the low band {min(b['ss'] for b in rows):.4f}; "
+    f"smallest overlap while following {min(b['min_overlap'] for b in rows):.4f}; largest tail {max(b['tail'] for b in rows):.0e}; largest |E(K) - E(-K)| {max(b['sym'] for b in rows):.0e}")
+R.data['nstar'] = [dict(key=str(k), nstar=v) for k, v in nstar.items()]
+R.data['fixes_world_A'] = dict(cross=R.data['cross_passes'], tick=R.data['tick_passes'])
+R.close()

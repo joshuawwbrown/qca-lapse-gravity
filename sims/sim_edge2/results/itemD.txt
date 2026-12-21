@@ -1,0 +1,22 @@
+== D1. two superposed masses, exact record-averaged state (engine: every record enumerated) ==
+   lattice: A at x = 2 / 7, B at x = 11 / 16 (cells of 50 um); 3 ticks; burn floor b = 0.3, signal s = 0.05; clock coupling g = 0.02
+   variant                                   | records | negativity   min eigenvalue of partial transpose | engine vs reference max|d rho| | visibility of B (burns only -> with clock coupling)
+   record-coupled, mass feels its own record |    4096 | 0.00e+00     +1.386e-03                         | 1.75e-15                      | 0.991474 -> 0.925721   PASS
+   record-coupled, own record left out       |    4096 | 0.00e+00     +2.389e-05                         | 2.36e-15                      | 0.991474 -> 0.990384   PASS
+   record-coupled, own record, g = 0.1       |    4096 | 0.00e+00     +1.770e-01                         | 8.33e-16                      | 0.991474 -> 0.159426
+   direct coupling (ablation, no burns)       |       1 | 0.0782 (pre-registered 0.0779)  phases RL +0.439, LR -0.126 rad (pre-registered +0.44, -0.13): as predicted: entangles
+
+== D2. one mass of the proposal: visibility after 2.5 s over the surviving regime-G window ==
+   m = 1e-14 kg (radius 0.88 um at 3500 kg/m^3), superposition 250 um, 2.5 s; entangling phase rate of the proposal: 0.18 rad/s
+   blur length R0 [m] | surviving lambda [1/s]   | loss at lower edge, upper edge | smallest loss inside (at lambda)       | best possible at any lambda: rate [1/s], loss | own record left out: smallest loss inside
+    1.0e-08           | 1.8e-20 .. 1.3e-18   | 1.0000, 1.0000                 | 1.0000 (1.8e-20)                   |  1.47e+03, 1.0000                         | 1.0000
+    1.0e-07           | 1.8e-23 .. 1.3e-16   | 1.0000, 1.0000                 | 1.0000 (1.8e-23)                   |  1.33e+03, 1.0000                         | 1.0000
+    1.0e-06           | 1.8e-26 .. 1.3e-14   | 1.0000, 1.0000                 | 1.0000 (1.8e-26)                   |       335, 1.0000                         | 1.0000
+    1.0e-05           | 1.8e-29 .. 3.2e-13   | 1.0000, 1.0000                 | 1.0000 (1.8e-25)                   |      11.3, 1.0000                         | 1.0000
+    4.2e-05           | 2.4e-31 .. 1.8e-14   | 1.0000, 1.0000                 | 0.9419 (1.8e-26)                   |      1.13, 0.9404                         | 0.8995
+   HEADLINE: smallest visibility loss anywhere in the surviving window: 0.942 (visibility 0.058) at R0 = 4.2e-05 m, lambda = 1.8e-26 /s; with the own record left out: 0.900 (visibility 0.100) at R0 = 4.2e-05 m, lambda = 1.3e-26 /s
+   share of the window with loss below the critic's 0.03: 0.000; with loss above 0.9: 1.000; largest loss 1.0000
+   pre-registered expectation (smallest loss >= 0.9): holds with the own record; does NOT hold without.  Critic's 'below 0.03 everywhere': does NOT hold
+   at that R0 the rate is at least 1.13 /s whatever lambda is; it scales as m^2, so half visibility after 2.5 s needs m <= 5.0e-15 kg (entangling phase then 0.108 rad)
+
+runtime 7 s

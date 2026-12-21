@@ -1,0 +1,91 @@
+== F1-0 code checks ==
+   wilson   contact th 0.05 Phi 0.6: beta 1.62549e-03 against the critique's 1.6255e-03 (-4.9e-06)
+   wilson   contact th 0.0001 Phi 0.6: beta 1.17746e-07 against the critique's 1.1775e-07 (-3.4e-05)
+   twisted  contact th 0.05 Phi 0.6: beta 1.84873e-03 against the critique's 1.8487e-03 (+1.5e-05)
+   twisted  contact th 0.0001 Phi 1.2: beta 1.12615e-07 against the critique's 1.1262e-07 (-4.4e-05)
+   exact condition reproduces the critique's binding fractions: as registered
+   contact, wilson, Phi 0.6, th 1e-3: (R - 1)/beta = -2.756 = -1.873 (weight) -0.884 (inertia)   (critique -2.76 +- 0.15): as registered
+   sim_composite's tick, Phi 0.6: E_b/2m = 0.959572, 0.957722, 0.956605, 0.955991 against stored 0.959572, 0.957722, 0.956605, 0.955991: as registered
+      its R at m = 0.2, 0.1, 0.05, 0.025: 1.00571, 1.00410, 1.00242, 1.00131   (sim_composite l1.txt: 1.00569, 1.00406, 1.00238, 1.00129, from ring second differences)
+   Z_2 bond, th 0.05: exact condition against a sparse ring of 3072 with the same real-space bond vector: beta differs by at most 3.6e-11 (<= 2e-06): as registered
+   quadrature, wilson Z_2 th 1e-4 beta 0.002: (R - 1)/beta -1.68586e-04 (4000 nodes), -1.68588e-04 (8000);  (I - 1)/beta +1.569e-06, +1.568e-06
+   quadrature, twisted Z_2 th 1e-4 beta 0.002: (R - 1)/beta -4.04507e-05 (4000 nodes), -4.04507e-05 (8000);  (I - 1)/beta +2.076e-04, +2.076e-04
+
+== F1-1 (R - 1)/beta on lines of fixed binding fraction beta; columns th = 0.1, 0.05, 0.025, 0.0125, 0.00625, 0.003125, 0.001, 0.0003, 0.0001 ==
+   bonds: contact = (ab, ba) at c1_pair's placement;  contact@10 = the same between the two shifts;  S_n = same-sign contact cut at |r| <= n;
+   Z_n = contact projected on the exact null space of the window |r| <= n (built at th = 0);  Z_2@10 = Z_2 built for placement 10;
+   Zth_2 = Z_2 rebuilt at every th;  pos = contact projected on the positive band;  Sth = same-sign projection at every (th, K)
+   -- wilson gadget --
+   contact    beta 0.002: -9.77e-01 -1.05e+00 -1.71e+00 -3.17e+00 -6.14e+00 -1.20e+01 -3.57e+01 -1.02e+02 -2.25e+02   log-slope th <= 0.00625: -0.88 (weight part -0.91);  Phi 6.279 at th 1e-4
+   contact    beta 0.01 : -1.82e+00 -2.19e+00 -3.67e+00 -6.73e+00 -1.24e+01 -2.21e+01 -4.79e+01 -7.67e+01 -9.13e+01   log-slope th <= 0.00625: -0.49 (weight part -0.56);  Phi 6.279 at th 1e-4
+   Z_2        beta 0.002: -3.03e-01 -9.55e-02 -4.20e-02 -2.06e-02 -1.04e-02 -5.21e-03 -1.68e-03 -5.05e-04 -1.69e-04   log-slope th <= 0.00625: +1.00 (weight part +0.99);  Phi 0.596 at th 1e-4
+   Z_2        beta 0.01 : -3.44e-01 -8.28e-02 -3.50e-02 -1.80e-02 -9.45e-03 -4.89e-03 -1.61e-03 -4.86e-04 -1.62e-04   log-slope th <= 0.00625: +0.98 (weight part +0.99);  Phi 1.209 at th 1e-4
+   Z_4        beta 0.002: -2.66e-01 -8.44e-02 -3.52e-02 -1.65e-02 -8.05e-03 -3.99e-03 -1.27e-03 -3.81e-04 -1.27e-04   log-slope th <= 0.00625: +1.00 (weight part +0.98);  Phi 0.236 at th 1e-4
+   Z_4        beta 0.01 : -2.73e-01 -6.14e-02 -2.12e-02 -9.38e-03 -4.56e-03 -2.27e-03 -7.29e-04 -2.19e-04 -7.31e-05   log-slope th <= 0.00625: +1.00 (weight part +0.98);  Phi 0.521 at th 1e-4
+   S_16       beta 0.002: -4.37e-01 -1.55e-01 -6.88e-02 -3.33e-02 -1.70e-02 -9.53e-03 -6.91e-03 -1.49e-02 -4.24e-02   log-slope th <= 0.00625: -0.24 (weight part -0.46);  Phi 0.404 at th 1e-4
+   S_16       beta 0.01 : -6.13e-01 -2.10e-01 -9.39e-02 -4.65e-02 -2.45e-02 -1.47e-02 -1.34e-02 -3.30e-02 -9.55e-02   log-slope th <= 0.00625: -0.35 (weight part -0.40);  Phi 0.881 at th 1e-4
+   contact@10 beta 0.002: -6.86e-01 -2.67e-01 -1.34e-01 -8.88e-02 -9.03e-02 -1.37e-01 -3.86e-01 -1.27e+00 -3.78e+00   log-slope th <= 0.00625: -0.92 (weight part -0.96);  Phi 5.459 at th 1e-4
+   contact@10 beta 0.01 : -1.16e+00 -4.57e-01 -2.40e-01 -1.71e-01 -1.89e-01 -3.01e-01 -8.63e-01 -2.80e+00 -7.95e+00   log-slope th <= 0.00625: -0.92 (weight part -0.94);  Phi 5.849 at th 1e-4
+   Z_2@10     beta 0.002: -6.95e-01 -2.64e-01 -1.21e-01 -5.89e-02 -2.92e-02 -1.46e-02 -4.66e-03 -1.40e-03 -4.66e-04   log-slope th <= 0.00625: +1.00 (weight part +0.99);  Phi 0.502 at th 1e-4
+   Z_2@10     beta 0.01 : -1.18e+00 -4.50e-01 -2.09e-01 -1.03e-01 -5.15e-02 -2.58e-02 -8.26e-03 -2.48e-03 -8.27e-04   log-slope th <= 0.00625: +1.00 (weight part +0.99);  Phi 1.046 at th 1e-4
+   S_8        beta 0.002: -4.60e-01 -1.72e-01 -8.20e-02 -4.74e-02 -3.74e-02 -4.49e-02 -1.09e-01 -3.47e-01 -1.03e+00   log-slope th <= 0.00625: -0.83 (weight part -0.94);  Phi 0.683 at th 1e-4
+   Zth_2      beta 0.002: -2.50e-01 -1.78e-01 -1.04e-01 -5.64e-02 -2.94e-02 -1.50e-02 -4.88e-03 -1.47e-03 -4.91e-04   log-slope th <= 0.00625: +0.99 (weight part +1.00);  Phi 0.596 at th 1e-4
+   pos        beta 0.002: -1.17e+00 -5.39e-01 -2.63e-01 -1.38e-01 -7.93e-02 -5.09e-02 -3.18e-02 -2.56e-02 -2.38e-02   log-slope th <= 0.00625: +0.28 (weight part -0.14);  Phi 0.180 at th 1e-4
+   Sth        beta 0.002: -1.53e+00 -7.40e-01 -4.11e-01 -2.63e-01 -1.93e-01 -1.59e-01 -1.37e-01 -1.29e-01 -1.27e-01   log-slope th <= 0.00625: +0.10 (weight part +1.00);  Phi 0.398 at th 1e-4
+   -- twisted gadget --
+   contact    beta 0.002: -9.38e-01 -8.96e-01 -1.62e+00 -3.23e+00 -6.61e+00 -1.39e+01 -5.06e+01 -2.30e+02 +nan   log-slope th <= 0.00625: -1.17 (weight part -0.95);  Phi nan at th 1e-4
+   contact    beta 0.01 : -1.93e+00 -1.98e+00 -3.62e+00 -7.14e+00 -1.41e+01 -2.71e+01 -6.22e+01 -8.80e+01 -9.43e+01   log-slope th <= 0.00625: -0.46 (weight part -0.55);  Phi 6.279 at th 1e-4
+   Z_2        beta 0.002: -4.63e-01 -6.67e-02 -1.93e-02 -7.13e-03 -3.02e-03 -1.38e-03 -4.15e-04 -1.22e-04 -4.05e-05   log-slope th <= 0.00625: +1.04 (weight part +1.00);  Phi 0.596 at th 1e-4
+   Z_2        beta 0.01 : -1.01e+00 -1.52e-01 -4.35e-02 -1.58e-02 -6.59e-03 -2.99e-03 -8.94e-04 -2.62e-04 -8.67e-05   log-slope th <= 0.00625: +1.04 (weight part +1.00);  Phi 1.209 at th 1e-4
+   Z_4        beta 0.002: -2.64e-01 -1.46e-02 +2.13e-03 +2.78e-03 +1.76e-03 +9.68e-04 +3.28e-04 +1.00e-04 +3.35e-05   log-slope th <= 0.00625: +0.96 (weight part +1.01);  Phi 0.236 at th 1e-4
+   Z_4        beta 0.01 : -4.80e-01 -1.29e-02 +9.58e-03 +7.45e-03 +4.27e-03 +2.26e-03 +7.46e-04 +2.26e-04 +7.56e-05   log-slope th <= 0.00625: +0.98 (weight part +1.01);  Phi 0.521 at th 1e-4
+   S_16       beta 0.002: -5.16e-01 -9.84e-02 -3.59e-02 -1.58e-02 -7.88e-03 -4.84e-03 -5.27e-03 -1.42e-02 -4.16e-02   log-slope th <= 0.00625: -0.44 (weight part -0.34);  Phi 0.404 at th 1e-4
+   S_16       beta 0.01 : -9.77e-01 -1.87e-01 -7.16e-02 -3.28e-02 -1.69e-02 -1.05e-02 -1.18e-02 -3.19e-02 -9.38e-02   log-slope th <= 0.00625: -0.45 (weight part -0.34);  Phi 0.882 at th 1e-4
+   contact@10 beta 0.002: -7.69e-01 -1.97e-01 -9.51e-02 -6.77e-02 -7.86e-02 -1.30e-01 -3.82e-01 -1.28e+00 -4.00e+00   log-slope th <= 0.00625: -0.96 (weight part -0.95);  Phi 5.489 at th 1e-4
+   contact@10 beta 0.01 : -1.53e+00 -4.08e-01 -2.04e-01 -1.50e-01 -1.76e-01 -2.93e-01 -8.63e-01 -2.90e+00 -8.89e+00   log-slope th <= 0.00625: -0.96 (weight part -0.93);  Phi 5.858 at th 1e-4
+   Z_2@10     beta 0.002: -7.89e-01 -1.95e-01 -8.21e-02 -3.86e-02 -1.88e-02 -9.30e-03 -2.96e-03 -8.85e-04 -2.95e-04   log-slope th <= 0.00625: +1.00 (weight part +1.00);  Phi 0.502 at th 1e-4
+   Z_2@10     beta 0.01 : -1.58e+00 -4.01e-01 -1.75e-01 -8.39e-02 -4.13e-02 -2.05e-02 -6.55e-03 -1.96e-03 -6.54e-04   log-slope th <= 0.00625: +1.00 (weight part +1.00);  Phi 1.046 at th 1e-4
+   S_8        beta 0.002: -4.87e-01 -9.28e-02 -3.76e-02 -2.39e-02 -2.51e-02 -3.85e-02 -1.07e-01 -3.47e-01 -1.04e+00   log-slope th <= 0.00625: -0.91 (weight part -0.90);  Phi 0.687 at th 1e-4
+   pos        beta 0.002: -1.07e+00 -4.05e-01 -1.76e-01 -9.00e-02 -5.42e-02 -3.80e-02 -2.76e-02 -2.43e-02 -2.33e-02   log-slope th <= 0.00625: +0.20 (weight part -0.04);  Phi 0.180 at th 1e-4
+   Sth        beta 0.002: -1.78e+00 -6.45e-01 -3.36e-01 -2.20e-01 -1.70e-01 -1.48e-01 -1.33e-01 -1.28e-01 -1.27e-01   log-slope th <= 0.00625: +0.07 (weight part +1.02);  Phi 0.398 at th 1e-4
+   -- control: sim_composite's tick, contact --
+   contact    beta 0.002: +5.20e-03 +7.63e-03 +5.07e-03 +2.85e-03 +1.51e-03 +7.73e-04 +2.52e-04 +7.58e-05 +2.54e-05   log-slope: +0.99
+   contact    beta 0.01 : +3.62e-02 +2.33e-02 +1.30e-02 +6.83e-03 +3.50e-03 +1.77e-03 +5.71e-04 +1.72e-04 +5.73e-05   log-slope: +0.99
+
+== F1-2 registered comparisons ==
+   P1  a bond form with zero mixed-sign weight under a gadget: Z_2 at th = 0 has weight -6e-19 (wilson), 4e-19 (twisted); at th > 0 it is 6.1 th^2, 4.7 th^2: as registered
+       no placement of the plain contact does it (floor 2e-3 at placements 4, 10, 11; 0.2 at c1_pair's), and no truncation S_n (9e-4 at n = 8, 4e-5 at n = 16).
+   M4  S_16 (registered form): log-slopes of |(R - 1)/beta| -0.24, -0.35, -0.44, -0.45 (registered (0.8, 1.3)): NOT as registered
+   M4  Z_2 (post-registration form of the same idea): log-slopes of |(R - 1)/beta| +1.00, +0.98, +1.04, +1.04 (registered (0.8, 1.3)): as registered
+   M4  Z_4 (post-registration): log-slopes of |(R - 1)/beta| +1.00, +1.00, +0.96, +0.98 (registered (0.8, 1.3)): as registered
+       S_16 turns up again below th ~ 3e-3: its th-independent weight 3.6e-5 acts like the contact's 0.2, only later.  A bond must be an exact null vector.
+       wilson   Z_2     beta 0.002: |(R-1)/beta| = 1.69 th^1.00 at th = 1e-4;  extrapolated to th_N: 3.8e-20 (Planck tick, th_N 1.92e-20),  3.4e-12 (cell 8e-28 m, th_N 1.90e-12)
+       wilson   Z_2     beta 0.01 : |(R-1)/beta| = 1.62 th^0.98 at th = 1e-4;  extrapolated to th_N: 5.6e-20 (Planck tick, th_N 1.92e-20),  4.1e-12 (cell 8e-28 m, th_N 1.90e-12)
+       wilson   Z_4     beta 0.002: |(R-1)/beta| = 1.27 th^1.00 at th = 1e-4;  extrapolated to th_N: 2.2e-20 (Planck tick, th_N 1.92e-20),  2.3e-12 (cell 8e-28 m, th_N 1.90e-12)
+       wilson   Z_4     beta 0.01 : |(R-1)/beta| = 0.73 th^1.00 at th = 1e-4;  extrapolated to th_N: 1.5e-20 (Planck tick, th_N 1.92e-20),  1.4e-12 (cell 8e-28 m, th_N 1.90e-12)
+       wilson   Z_2@10  beta 0.002: |(R-1)/beta| = 4.66 th^1.00 at th = 1e-4;  extrapolated to th_N: 8.7e-20 (Planck tick, th_N 1.92e-20),  8.7e-12 (cell 8e-28 m, th_N 1.90e-12)
+       wilson   Z_2@10  beta 0.01 : |(R-1)/beta| = 8.27 th^1.00 at th = 1e-4;  extrapolated to th_N: 1.6e-19 (Planck tick, th_N 1.92e-20),  1.6e-11 (cell 8e-28 m, th_N 1.90e-12)
+       twisted  Z_2     beta 0.002: |(R-1)/beta| = 0.40 th^1.04 at th = 1e-4;  extrapolated to th_N: 1.9e-21 (Planck tick, th_N 1.92e-20),  3.8e-13 (cell 8e-28 m, th_N 1.90e-12)
+       twisted  Z_2     beta 0.01 : |(R-1)/beta| = 0.87 th^1.04 at th = 1e-4;  extrapolated to th_N: 3.4e-21 (Planck tick, th_N 1.92e-20),  7.6e-13 (cell 8e-28 m, th_N 1.90e-12)
+       twisted  Z_4     beta 0.002: |(R-1)/beta| = 0.34 th^0.96 at th = 1e-4;  extrapolated to th_N: 2.5e-20 (Planck tick, th_N 1.92e-20),  1.2e-12 (cell 8e-28 m, th_N 1.90e-12)
+       twisted  Z_4     beta 0.01 : |(R-1)/beta| = 0.76 th^0.98 at th = 1e-4;  extrapolated to th_N: 3.3e-20 (Planck tick, th_N 1.92e-20),  2.1e-12 (cell 8e-28 m, th_N 1.90e-12)
+       twisted  Z_2@10  beta 0.002: |(R-1)/beta| = 2.95 th^1.00 at th = 1e-4;  extrapolated to th_N: 4.8e-20 (Planck tick, th_N 1.92e-20),  5.2e-12 (cell 8e-28 m, th_N 1.90e-12)
+       twisted  Z_2@10  beta 0.01 : |(R-1)/beta| = 6.54 th^1.00 at th = 1e-4;  extrapolated to th_N: 1.2e-19 (Planck tick, th_N 1.92e-20),  1.2e-11 (cell 8e-28 m, th_N 1.90e-12)
+   P2  Z_2: smallest log-slope 0.98;  needed 0.58 (Planck tick): as registered;   needed 0.96 (cell bound): as registered
+       at th_N against 3.1e-12: Planck tick, largest 5.6e-20: as registered;   cell bound, 3.8e-13 to 4.1e-12: NOT as registered
+       (th_N at the cell bound: 1.90e-12 with cell = c tick / 2, c = 2 cells per tick; prereg_f1.py carried c1_band.txt's 9.51e-13, which is tick = cell / c.
+        With that value the range would be 1.9e-13 to 2.1e-12.)
+   M4  my registered guess at the cell bound, within a factor 30 of 3.1e-12: ratios 0.12 to 1.31: as registered
+   M5  plain contact with gadgets, th <= 1e-2: smallest |(R - 1)/beta| = 6.14 (>= 1.0), growing as th falls: as registered
+       contact between the two shifts (weight 2.5e-3): best 0.068 near th = 0.0125, then 3.8 / 4.0 at th = 1e-4: it also fails, later.
+   M6  positive-band bond: log-slope of the weight part -0.14, -0.04 (< 0.2); (R - 1)/beta -> -0.024, -0.023 at th = 1e-4: as registered
+       same-sign projection at every K (Sth): weight part falls as th^1.00 but the inertia part stays at -0.127, -0.127: zero mixed weight must hold at K = 0 only; forcing it at every K breaks the pair's inertia.
+   M7  K-odd term v_odd = dE_b/dK(0): wilson, every bond: at most 4.5e-15 (<= 1e-07): as registered;
+       twisted, plain contact beta 0.002: -3.5e-04, -3.1e-04, -5.7e-04, -1.1e-03, -2.2e-03, -4.4e-03, -1.3e-02, -4.5e-02, +nan (grows as th falls);  twisted Z_2: |v_odd|/beta at most 0.702 (<= 0.5), = 3.21 th at th = 1e-4: NOT as registered
+   M8  control tick: log-slopes +0.99, +0.99 (registered (0.7, 1.1); sim_composite m^0.9): as registered
+       control: |(R-1)/beta| = 0.25 th, 0.57 th at th = 1e-4: the gapped walk with Z_2 (1.69 th wilson, 0.40 th twisted) is within a factor ~3 of the ungapped walk.
+
+   Scope: 1D, two walkers, one bond family, binding fractions 0.2 % and 1 %.  The extrapolation over 8 (cell bound) to 16 (Planck tick) decades in th assumes
+   the th^1 law continues; it is exact arithmetic on the band only down to th = 1e-4.  'If nuclei behaved like the 1D toy' applies to every eta number here.
+
+f1_pair: 15 of 18 registered comparisons as registered; not: M4 S_16: (R-1)/beta falls as th^1 [mine]; P2 below 3.1e-12 at the cell bound [plan]; M7 twisted K-odd term small with Z_2 [mine]   (runtime 0 s)

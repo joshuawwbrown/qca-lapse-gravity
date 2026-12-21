@@ -1,0 +1,211 @@
+{
+ "t90": {
+  "coinc_packets": 0.5,
+  "coinc_boson": 0.0,
+  "stat_vs_engine": 0.0,
+  "bosonburn_vs_burn": 0.0,
+  "ok": true
+ },
+ "t91": {
+  "0.5": {
+   "dist": {
+    "DN+DN": 0.5,
+    "DE+DE": 0.5
+   },
+   "maxdiff": 1.1102230246251565e-16,
+   "perm_check": 1.1102230246251565e-16,
+   "norm_dev": 4.440892098500626e-16,
+   "ok": true
+  },
+  "0.6": {
+   "dist": {
+    "DN+DN": 0.48000000000000004,
+    "DE+DN": 0.04000000000000002,
+    "DE+DE": 0.48000000000000004
+   },
+   "maxdiff": 5.551115123125783e-17,
+   "perm_check": 1.1102230246251565e-16,
+   "norm_dev": 2.220446049250313e-16,
+   "ok": true
+  },
+  "0.8": {
+   "dist": {
+    "DN+DN": 0.31999999999999995,
+    "DE+DN": 0.36000000000000004,
+    "DE+DE": 0.31999999999999995
+   },
+   "maxdiff": 2.220446049250313e-16,
+   "perm_check": 1.1102230246251565e-16,
+   "norm_dev": 2.220446049250313e-16,
+   "ok": true
+  }
+ },
+ "t92": {
+  "p111": 0.33333333333333337,
+  "p300": [
+   0.22222222222222227,
+   0.22222222222222215,
+   0.22222222222222215
+  ],
+  "p210": 0,
+  "maxdiff": 2.220446049250313e-16,
+  "perm_check": 5.551115123125783e-17,
+  "ok": true,
+  "two_in": {
+   "dist": {
+    "PW+PW": 0.2222222222222222,
+    "PN+PW": 0.11111111111111109,
+    "PN+PN": 0.22222222222222224,
+    "PE+PW": 0.11111111111111104,
+    "PE+PN": 0.11111111111111116,
+    "PE+PE": 0.22222222222222227
+   },
+   "maxdiff": 6.938893903907228e-17,
+   "ok": true
+  }
+ },
+ "t93": {
+  "pair at a splitter, T = 0.5": {
+   "dist": {
+    "DE+DN": 1.0
+   },
+   "maxdiff": 2.220446049250313e-16,
+   "det_check": 2.220446049250313e-16,
+   "joint": 0.0,
+   "antisym": 0.0,
+   "ok": true
+  },
+  "pair at a splitter, T = 0.6": {
+   "dist": {
+    "DE+DN": 1.0
+   },
+   "maxdiff": 2.220446049250313e-16,
+   "det_check": 6.661338147750939e-16,
+   "joint": 0.0,
+   "antisym": 0.0,
+   "ok": true
+  },
+  "three at the tritter": {
+   "dist": {
+    "PE+PN+PW": 1.0
+   },
+   "maxdiff": 6.661338147750939e-16,
+   "det_check": 2.220446049250313e-16,
+   "joint": 0.0,
+   "antisym": 1.1102230246251565e-16,
+   "ok": true
+  },
+  "two into tritter inputs 0, 1": {
+   "dist": {
+    "PN+PW": 0.33333333333333326,
+    "PE+PW": 0.33333333333333337,
+    "PE+PN": 0.3333333333333332
+   },
+   "maxdiff": 1.6653345369377348e-16,
+   "det_check": 1.1102230246251565e-16,
+   "joint": 0.0,
+   "antisym": 1.1102230246251565e-16,
+   "ok": true
+  }
+ },
+ "t94": {
+  "0.5": {
+   "nohit": 0.6000000000000001,
+   "coinc": 0.8,
+   "coinc_noburn": 1.0,
+   "maxdiff": 3.3306690738754696e-16,
+   "coinc_dist": 0.9000000000000001,
+   "maxdiff_dist": 5.551115123125783e-16,
+   "ok": true
+  },
+  "0.6": {
+   "nohit": 0.6016,
+   "coinc": 0.768,
+   "coinc_noburn": 0.9599999999999999,
+   "maxdiff": 5.551115123125783e-17,
+   "coinc_dist": 0.8839999999999999,
+   "maxdiff_dist": 3.3306690738754696e-16,
+   "ok": true
+  },
+  "round_D_engine": "AssertionError \"massive packets must be non-bosonic\""
+ },
+ "t95": {
+  "delete_0.5": {
+   "dist": {
+    "INCONSISTENT": 1.0
+   },
+   "surviving_norm2": 0,
+   "as_predicted": true
+  },
+  "delete_0.6": {
+   "dist": {
+    "DE+DN": 1.0
+   },
+   "surviving_norm2": 0.04000000000000003,
+   "as_predicted": true
+  },
+  "hold_w1_HOM T = 0.5": {
+   "maxdiff": 1.1102230246251565e-16,
+   "norm_dev": 4.440892098500626e-16,
+   "as_predicted": true
+  },
+  "hold_w1_HOM T = 0.6": {
+   "maxdiff": 5.551115123125783e-17,
+   "norm_dev": 2.220446049250313e-16,
+   "as_predicted": true
+  },
+  "hold_w1_tritter, three in": {
+   "maxdiff": 1.6653345369377348e-16,
+   "norm_dev": 4.440892098500626e-16,
+   "as_predicted": true
+  },
+  "w2_T0.5": {
+   "off_maxdiff": 2.220446049250313e-16,
+   "off_ticks_maxdiff": 1.1102230246251565e-16,
+   "off_norm_dev": 4.440892098500626e-16,
+   "hold_maxdiff": 2.220446049250313e-16,
+   "hold_norm_dev": 0.7071067811865483,
+   "hold_coinc": 0.0,
+   "ref_coinc": 0.0,
+   "ok_off": true,
+   "hold_fails": true
+  },
+  "w2_T0.6": {
+   "off_maxdiff": 1.6653345369377348e-16,
+   "off_ticks_maxdiff": 8.326672684688674e-17,
+   "off_norm_dev": 2.220446049250313e-16,
+   "hold_maxdiff": 0.01617377670171257,
+   "hold_norm_dev": 0.6788225099390859,
+   "hold_coinc": 0.02382622329828743,
+   "ref_coinc": 0.04,
+   "ok_off": true,
+   "hold_fails": true
+  },
+  "w2_delete_0.6": 0.07692307692307696,
+  "w3_T0.5": {
+   "off_maxdiff": 1.1102230246251565e-16,
+   "off_ticks_maxdiff": 2.0816681711721685e-17,
+   "off_norm_dev": 6.661338147750939e-16,
+   "hold_maxdiff": 1.1102230246251565e-16,
+   "hold_norm_dev": 0.6285393610547099,
+   "hold_coinc": 0.0,
+   "ref_coinc": 8.811662349224752e-35,
+   "ok_off": true,
+   "hold_fails": true
+  },
+  "w3_T0.6": {
+   "off_maxdiff": 5.551115123125783e-17,
+   "off_ticks_maxdiff": 2.7755575615628914e-17,
+   "off_norm_dev": 2.220446049250313e-16,
+   "hold_maxdiff": 0.015052977911047555,
+   "hold_norm_dev": 0.6033977866125206,
+   "hold_coinc": 0.024947022088952452,
+   "ref_coinc": 0.04000000000000001,
+   "ok_off": true,
+   "hold_fails": true
+  },
+  "w3_delete_0.6": 0.05882352941176472
+ },
+ "pass": true,
+ "runtime_s": 4.084327459335327
+}

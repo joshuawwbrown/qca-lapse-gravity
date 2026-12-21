@@ -1,0 +1,75 @@
+{
+ "R": {
+  "coin": 1.0040557848640903,
+  "mesh": 1.0040557848640903
+ },
+ "wave1d": {
+  "shapiro": 2.0041665427674316,
+  "lag_wave": -0.6771670970497325,
+  "lag_ray": -0.6683221709172358
+ },
+ "rays": {
+  "mesh": {
+   "bend": 4.001254622480037,
+   "peri": 1.0007624244898616,
+   "p": 4997.358880831679,
+   "e": 0.19936613139956233,
+   "orbits": 3
+  },
+  "clock_only": {
+   "bend": 2.000313172107254,
+   "peri": 0.3334333588547389,
+   "p": 5000.400170731378,
+   "e": 0.20009604097538994,
+   "orbits": 3
+  }
+ },
+ "checks": [
+  {
+   "label": "M1 R coin world = stored",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "M1 R mesh = R coin (identity)",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "M1 Shapiro 2.00",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "M1 massive lag = ray",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "M1 redshift",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "M1 bending 4.00",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "M1 perihelion 1.00",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "M1 clock-only bending 2.00",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "M1 clock-only perihelion 1/3",
+   "as_registered": true,
+   "registered_by": "mine"
+  }
+ ],
+ "runtime_s": 0.716792106628418
+}

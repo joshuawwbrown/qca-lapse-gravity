@@ -1,0 +1,7 @@
+B_c0.05_q0.1_th0_S-cos-8: L_tr 0.00410, valleys G 9.99e-01, Y 1.07e-05, X 1.43e-07, M 1.10e-10, H_fwd 2.88e-06, H_back 8.94e-07, 76 s
+A_c0.1_q0.4_th0_S-cos-8: L_tr 0.01332, valleys G 9.92e-01, Y 8.54e-04, X 2.27e-06, M 2.58e-08, H_fwd 1.18e-03, H_back 4.36e-06, 10 s
+A_c0.1_q0.4_th0_S-cos-128: L_tr 0.00081, valleys G 9.99e-01, Y 4.32e-04, X 4.43e-09, M 5.23e-11, H_fwd 3.59e-11, H_back 6.14e-12, 10 s
+A_c0.1_q0.4_th0_S-gauss-128: L_tr 0.00167, valleys G 9.99e-01, Y 4.87e-04, X 4.34e-09, M 4.84e-11, H_fwd 5.87e-11, H_back 1.44e-11, 12 s
+A_c0.1_q0.2_th0_S-cos-8: L_tr 0.00974, valleys G 9.94e-01, Y 1.63e-04, X 1.77e-07, M 4.46e-10, H_fwd 7.02e-05, H_back 4.67e-06, 10 s
+A_c0.1_q0.8_th0_S-cos-32: L_tr 0.04524, valleys G 8.89e-02, Y 2.80e-04, X 3.34e-09, M 4.53e-11, H_fwd 1.62e-03, H_back 3.50e-11, 10 s
+A_c0.1_q0.23_th0.2_S-cos-32: L_tr 0.00648, valleys G 9.97e-01, Y 2.10e-04, X 3.50e-09, M 3.88e-11, H_fwd 3.58e-09, H_back 2.90e-10, 18 s

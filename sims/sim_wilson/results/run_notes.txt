@@ -1,0 +1,12 @@
+Plan W run notes (all times UTC, 2026-12-15)
+- w_scan.py / w_scan2.py (free-walk band only) were run BEFORE the pre-registration to choose the gadget and rho = 0.3; stated in w_prereg.py.
+- Scattering runs: 142 of 142 finished, no failures, no code change after the first run.
+- w_1d.py was run three times. Run 1 (results/reg1d_firstrun_stdout.log): (a) the anisotropy check compared th = 0 against a 1e-9 tolerance
+  (finite-difference noise 5e-8; the registered th = 0 window is 1e-5 and is checked separately) -> now applied to th > 0 only, as registered;
+  (b) free-fall curvature step 2e-3 not converged at m = 0.003 -> 0.08 m; (c) composite: the bound-state search window (0, threshold) picked a
+  particle-antiparticle state at E = 0 -> window (threshold/2, threshold). Run 2 (results/reg1d_secondrun_stdout.log): derivative steps in f and K
+  moved the level by more than the binding energy and the eigen-solver jumped to continuum states -> steps 2e-5 and 0.001, ring 3072. Run 3 is reg1d.txt.
+  No registered window was changed.
+- w_report.py first compared the three D controls (th = 0.0125) with stored D runs at th = 0.1 (no partner) -> excluded from the W5 comparison.
+- The composite check at rho = 0 in THIS tick (two x shifts, massless H valleys) does not give a clean bound state (weight 9e-4 at the far side
+  of the ring, R = 0.36): not comparable with sim_composite, which used a one-hop tick without H valleys. Not investigated further.

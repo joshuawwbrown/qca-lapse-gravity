@@ -1,0 +1,26 @@
+== L6 Eotvos-style difference: eta_sim = R(phi 0.9) - R(phi 0.6), slope = eta_sim / (difference of binding fractions) ==
+   MICROSCOPE eta(Ti, Pt) = (-1.5e-15 +- 2.3e-15 +- 1.5e-15), arXiv:2209.15487 (as given in the plan; not looked up again);  combined 1 sigma 2.75e-15;
+   Ti-Pt difference of nuclear binding fractions 0.00085 (recalled, from the plan)  ->  allowed violation per unit binding fraction ~ 3.2e-12
+   world coin n = 0:  m 0.2: eta +0.01515, slope +0.334  m 0.1: eta +0.01035, slope +0.209  m 0.05: eta +0.00608, slope +0.117  m 0.025: eta +0.00330, slope +0.062
+   world coin n = 1:  m 0.2: eta -0.07488, slope -1.712  m 0.1: eta -0.09220, slope -1.935  m 0.05: eta -0.10417, slope -2.082  m 0.025: eta -0.11124, slope -2.166
+   world coin n = 2:  m 0.2: eta -0.15818, slope -3.747  m 0.1: eta -0.18656, slope -4.063  m 0.05: eta -0.20528, slope -4.262  m 0.025: eta -0.21613, slope -4.373
+   world A    n = 0:  m 0.2: eta +0.14347, slope +2.811  m 0.1: eta +0.10430, slope +1.943  m 0.05: eta -0.00888, slope -0.163  m 0.025: eta -0.10777, slope -1.995
+   world A    n = 1:  m 0.2: eta +0.03650, slope +0.742  m 0.1: eta -0.01020, slope -0.197  m 0.05: eta -0.12145, slope -2.313  m 0.025: eta -0.21672, slope -4.170
+   world A    n = 2:  m 0.2: eta -0.06202, slope -1.310  m 0.1: eta -0.11536, slope -2.318  m 0.05: eta -0.22452, slope -4.444  m 0.025: eta -0.31616, slope -6.323
+
+== registered comparisons ==
+   coin n = 0: |eta_sim| at m = 0.05: 6.08e-03 (<= 0.003): NOT as registered; decreasing with m (1.52e-02, 1.03e-02, 6.08e-03, 3.30e-03): as registered; local exponents 0.55, 0.77, 0.88
+   coin n = 1: slope = -1.712, -1.935, -2.082, -2.166 (registered -2.0 within 25%): as registered
+   coin n = 2: slope = -3.747, -4.063, -4.262, -4.373 (registered -4.0 within 25%): as registered
+
+== what it means (written after the runs) ==
+   coin world, bond slowed by f^1: slope -2.17 -> eta(Ti, Pt) ~ -1.8e-03, 6.7e+11 x the MICROSCOPE 1 sigma
+   coin world, bond slowed by f^2: slope -4.37 -> eta(Ti, Pt) ~ -3.7e-03, 1.4e+12 x the MICROSCOPE 1 sigma
+   coin world, bond not slowed (n = 0): slope +0.0618 at m = 0.025, falling as m^0.92 (last halving): a lattice residual, not a rule violation.
+   If the residual keeps that power and nuclear binding behaved like this 1D contact bond, |slope| <= 3.2e-12 needs m <= 1.7e-13 per tick,
+   i.e. a tick no longer than 1.7e-13 of a nucleon's Compton period (cell <~ 4e-29 m).  A Planck-size cell (m ~ 8e-20) would give slope ~ 5e-18.
+   world A, n = 0: slope -2.00 at m = 0.025 (+2.81, +1.94, -0.16, -2.00 over m = [0.2, 0.1, 0.05, 0.025]) -> eta(Ti, Pt) ~ -1.7e-03
+   world A, n = 1: slope -4.17 at m = 0.025 (+0.74, -0.20, -2.31, -4.17 over m = [0.2, 0.1, 0.05, 0.025]) -> eta(Ti, Pt) ~ -3.5e-03
+   world A, n = 2: slope -6.32 at m = 0.025 (-1.31, -2.32, -4.44, -6.32 over m = [0.2, 0.1, 0.05, 0.025]) -> eta(Ti, Pt) ~ -5.4e-03
+
+l4: 3 of 4 registered comparisons as registered; not: L6 universal rule: eta small at m = 0.05 [mine]   (runtime 0 s)

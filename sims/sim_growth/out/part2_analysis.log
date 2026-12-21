@@ -1,0 +1,63 @@
+
+transport, rule copy, split rate 1e-3 per cell per tick (mean over seeds; seeds per wavelength: [3, 3, 24, 3, 24, 3, 3]; A = growth factor)
+  wavelength | k A/k0 at A=e, e^2 (sd over seeds) | line width at e^2 | scattered share at A=e, e^2 | predicted (copy) | scattered in 2nd e-fold | backward share at e^2
+           8 | 0.9886 (0.0049), 0.9663 (0.0049) | 0.2489 | 0.2724, 0.3427 | 0.2929, 0.3796 | 0.0703 | 0.00e+00
+          16 | 0.9972 (0.0112), 0.9904 (0.0115) | 0.2056 | 0.1470, 0.1938 | 0.1546, 0.2083 | 0.0469 | 0.00e+00
+          32 | 0.9999 (0.0077), 0.9973 (0.0088) | 0.1530 | 0.0734, 0.0999 | 0.0786, 0.1071 | 0.0265 | 0.00e+00
+          64 | 1.0020 (0.0118), 1.0032 (0.0149) | 0.1125 | 0.0375, 0.0503 | 0.0394, 0.0539 | 0.0129 | 0.00e+00
+         128 | 1.0013 (0.0086), 1.0011 (0.0096) | 0.0802 | 0.0187, 0.0252 | 0.0197, 0.0270 | 0.0065 | 0.00e+00
+         256 | 1.0023 (0.0127), 1.0031 (0.0159) | 0.0585 | 0.0094, 0.0125 | 0.0099, 0.0135 | 0.0031 | 0.00e+00
+         512 | 1.0005 (0.0056), 1.0001 (0.0074) | 0.0400 | 0.0047, 0.0062 | 0.0049, 0.0068 | 0.0015 | 0.00e+00
+  power law for wavelengths >= 32 cells: scattered share ~ wavelength^-0.99 at A = e, ^-1.00 at A = e^2
+
+transport, rule lin, split rate 1e-3 per cell per tick (mean over seeds; seeds per wavelength: [3, 3, 3, 3, 3, 3, 3]; A = growth factor)
+  wavelength | k A/k0 at A=e, e^2 (sd over seeds) | line width at e^2 | scattered share at A=e, e^2 | predicted (copy) | scattered in 2nd e-fold | backward share at e^2
+           8 | 0.9882 (0.0058), 0.9653 (0.0057) | 0.2475 | 0.2314, 0.2977 | 0.2929, 0.3796 | 0.0663 | 0.00e+00
+          16 | 0.9964 (0.0113), 0.9896 (0.0117) | 0.2054 | 0.1321, 0.1764 | 0.1546, 0.2083 | 0.0443 | 0.00e+00
+          32 | 1.0025 (0.0105), 1.0000 (0.0137) | 0.1546 | 0.0693, 0.0954 | 0.0785, 0.1070 | 0.0261 | 0.00e+00
+          64 | 1.0020 (0.0118), 1.0031 (0.0149) | 0.1126 | 0.0362, 0.0488 | 0.0394, 0.0539 | 0.0126 | 0.00e+00
+         128 | 1.0021 (0.0122), 1.0031 (0.0153) | 0.0803 | 0.0195, 0.0241 | 0.0197, 0.0270 | 0.0046 | 0.00e+00
+         256 | 1.0023 (0.0127), 1.0031 (0.0159) | 0.0585 | 0.0093, 0.0124 | 0.0099, 0.0135 | 0.0031 | 0.00e+00
+         512 | 1.0005 (0.0056), 1.0001 (0.0074) | 0.0400 | 0.0047, 0.0062 | 0.0049, 0.0068 | 0.0015 | 0.00e+00
+  power law for wavelengths >= 32 cells: scattered share ~ wavelength^-0.98 at A = e, ^-0.99 at A = e^2
+
+transport, rule share, split rate 1e-3 per cell per tick (mean over seeds; seeds per wavelength: [3, 3, 3, 3, 3, 3, 3]; A = growth factor)
+  wavelength | k A/k0 at A=e, e^2 (sd over seeds) | line width at e^2 | scattered share at A=e, e^2 | predicted (copy) | scattered in 2nd e-fold | backward share at e^2
+           8 | 1.0497 (0.0059), 1.0384 (0.0054) | 0.2436 | 0.3875, 0.5457 | 0.2929, 0.3796 | 0.1582 | 0.00e+00
+          16 | 1.0369 (0.0110), 1.0386 (0.0101) | 0.2004 | 0.2744, 0.4264 | 0.1546, 0.2083 | 0.1520 | 0.00e+00
+          32 | 1.0237 (0.0124), 1.0280 (0.0141) | 0.1523 | 0.2136, 0.3554 | 0.0785, 0.1070 | 0.1418 | 0.00e+00
+          64 | 1.0142 (0.0118), 1.0176 (0.0141) | 0.1124 | 0.1853, 0.3219 | 0.0394, 0.0539 | 0.1366 | 0.00e+00
+         128 | 1.0078 (0.0121), 1.0106 (0.0144) | 0.0795 | 0.1738, 0.3069 | 0.0197, 0.0270 | 0.1331 | 0.00e+00
+         256 | 1.0056 (0.0123), 1.0072 (0.0154) | 0.0586 | 0.1633, 0.2952 | 0.0099, 0.0135 | 0.1319 | 0.00e+00
+         512 | 1.0019 (0.0055), 1.0021 (0.0071) | 0.0407 | 0.1617, 0.2945 | 0.0049, 0.0068 | 0.1328 | 0.00e+00
+  power law for wavelengths >= 32 cells: scattered share ~ wavelength^-0.10 at A = e, ^-0.07 at A = e^2
+
+schrod, rule copy, split rate 1e-3 per cell per tick (mean over seeds; seeds per wavelength: [2, 2, 2, 2]; A = growth factor)
+  wavelength | k A/k0 at A=e, e^2 (sd over seeds) | line width at e^2 | scattered share at A=e, e^2 | predicted (copy) | scattered in 2nd e-fold | backward share at e^2
+           8 | 0.9886 (0.0064), 0.9676 (0.0035) | 0.2433 | 0.2998, 0.3845 | 0.2925, 0.3795 | 0.0847 | 1.13e-01
+          32 | 0.9929 (0.0022), 0.9873 (0.0006) | 0.1500 | 0.0771, 0.1065 | 0.0784, 0.1070 | 0.0294 | 2.62e-02
+         128 | 0.9925 (0.0007), 0.9908 (0.0016) | 0.0833 | 0.0201, 0.0297 | 0.0197, 0.0270 | 0.0096 | 6.81e-03
+         512 | 0.9967 (0.0019), 0.9956 (0.0051) | 0.0447 | 0.0051, 0.0067 | 0.0049, 0.0067 | 0.0016 | 1.77e-03
+  power law for wavelengths >= 32 cells: scattered share ~ wavelength^-0.98 at A = e, ^-1.00 at A = e^2
+
+dependence on the split rate (wavelength 32 cells, rule copy), at A = e^2:
+  transport rate 1e-02: k A/k0 1.0002, scattered share 0.1001, backward share 0.00e+00
+  transport rate 1e-03: k A/k0 0.9973, scattered share 0.0999, backward share 0.00e+00
+  transport rate 3e-04: k A/k0 0.9934, scattered share 0.1019, backward share 0.00e+00
+  schrod    rate 1e-02: k A/k0 1.0097, scattered share 0.1091, backward share 2.69e-02
+  schrod    rate 1e-03: k A/k0 0.9873, scattered share 0.1065, backward share 2.62e-02
+  schrod    rate 3e-04: k A/k0 0.9945, scattered share 0.1077, backward share 2.79e-02
+  schrod, rule share (amplitude / sqrt 2 to each half): scattered share 0.3620, k A/k0 1.0138
+
+second-order wave equation (field and its previous value both copied): growth of the total norm, sum of u^2
+  wavelength  16 c2 1.0 rule copy rate 1e-03 seed 1: norm x 3.31e+07 at A = 2.70, x 6.27e+13 at A = 7.34 (a perfectly stretched wave: x A); coherent part x 2.89e+10; scattered 1.000, backward 0.499
+  wavelength  16 c2 1.0 rule copy rate 1e-03 seed 2: norm x 6.5e+07 at A = 2.70, x 9.57e+13 at A = 7.35 (a perfectly stretched wave: x A); coherent part x 1.38e+10; scattered 1.000, backward 0.500
+  wavelength  16 c2 0.5 rule copy rate 1e-03 seed 1: norm x 2.89e+03 at A = 2.70, x 1.45e+04 at A = 7.34 (a perfectly stretched wave: x A); coherent part x 49.6; scattered 0.997, backward 0.490
+  wavelength  16 c2 0.5 rule copy rate 1e-03 seed 2: norm x 234 at A = 2.70, x 6.7e+03 at A = 7.35 (a perfectly stretched wave: x A); coherent part x 47.2; scattered 0.993, backward 0.541
+  wavelength 256 c2 1.0 rule copy rate 1e-03 seed 1: norm x 1.64e+05 at A = 2.70, x 1.21e+11 at A = 7.34 (a perfectly stretched wave: x A); coherent part x 1.87e+09; scattered 0.985, backward 0.499
+  wavelength 256 c2 1.0 rule copy rate 1e-03 seed 2: norm x 1.89e+05 at A = 2.70, x 2.36e+11 at A = 7.35 (a perfectly stretched wave: x A); coherent part x 1.05e+09; scattered 0.996, backward 0.500
+  wavelength 256 c2 0.5 rule copy rate 1e-03 seed 1: norm x 9.72 at A = 2.70, x 135 at A = 7.34 (a perfectly stretched wave: x A); coherent part x 54.6; scattered 0.594, backward 0.289
+  wavelength 256 c2 0.5 rule copy rate 1e-03 seed 2: norm x 9.94 at A = 2.70, x 226 at A = 7.35 (a perfectly stretched wave: x A); coherent part x 55.1; scattered 0.756, backward 0.387
+  wavelength  64 c2 1.0 rule lin  rate 1e-03 seed 1: norm x 4.18e+03 at A = 2.70, x 1.75e+09 at A = 7.34 (a perfectly stretched wave: x A); coherent part x 2.12e+05; scattered 1.000, backward 0.500
+
+plot: part2_wave_on_chain.png

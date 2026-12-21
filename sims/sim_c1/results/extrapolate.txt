@@ -1,0 +1,71 @@
+== inputs ==
+   LVK_O3_FLAT        5.8e-09    [looked up] Omega_gw <= 5.8e-9 (95%), flat spectrum, 99% of sensitivity in 20-76.6 Hz; LIGO-Virgo-KAGRA O3 isotropic search, Abbott et al., Phys. Rev. D 104, 022004 (2021) https://arxiv.org/abs/2101.12130
+   LVK_O3_A23         3.4e-09    [looked up] same paper: Omega_gw(25 Hz) <= 3.4e-9 for spectral index 2/3 (20-90.6 Hz) https://arxiv.org/abs/2101.12130
+   LVK_O3_A3          3.9e-10    [looked up] same paper: Omega_gw(25 Hz) <= 3.9e-10 for spectral index 3 (20-291.6 Hz); the f^3 case is the one that matches a white source https://arxiv.org/abs/2101.12130
+   NG15_A             2.4e-15    [looked up] NANOGrav 15 yr: characteristic strain 2.4 (+0.7 -0.6) e-15 at 1/yr for an f^(-2/3) spectrum (median, 90% interval); Agazie et al., ApJL 951, L8 (2023) https://arxiv.org/abs/2306.16213
+   H0                 67.4       [looked up] km/s/Mpc, Planck 2018 (as quoted in arXiv:2409.17846 next to the Omega_gw - h_c relation) https://arxiv.org/pdf/2409.17846
+   T_AGE              4.35e+17   [recalled] s, 13.8 Gyr 
+   U_CMB              4.2e-14    [recalled] J/m^3, CMB energy density 
+   GW_F_SEEN          300        [recalled] Hz: compact-binary signals are observed with the expected amplitude (to ~10%) up to at least a few hundred Hz 
+   PSR_PDOT_FRAC      0.002      [recalled] Hulse-Taylor pulsar: orbital decay agrees with the quadrupole formula to ~0.2% 
+   PSR_PB             27907      [recalled] s, Hulse-Taylor orbital period 
+   PSR_PBDOT          2.4e-12    [recalled] s/s, magnitude of its orbital period derivative 
+   LPF_R              0.0285     [copied] m, radius of the equal-volume sphere used for the LISA Pathfinder test mass (sim_edge3 audit) /home/claude/sim_edge3/results/audit.txt
+   LPF_EDGE           1.606e-44  [copied] m^3/s, lower edge R0^3 lambda of the regime-G window from LISA Pathfinder /home/claude/sim_edge3/results/audit.txt
+   BMV_NOISE_X_LAM    8.7783e-27 [copied] 1/s^2: gravity-noise dephasing rate x lambda, 1e-14 kg, 250 um, R0 = 4.217e-5 m /home/claude/sim_edge3/results/audit.txt
+   BMV_BACK_OVER_LAM  3.6258e+25 [copied] back-action rate / lambda for the same mass /home/claude/sim_edge3/results/audit.txt
+   critical density 8.533e-27 kg/m^3 = 7.670e-10 J/m^3 (from H0);  box factor for source (i): 0.9866
+   NANOGrav: Omega_gw(1/yr) = 2 pi^2 f^2 h_c^2 / (3 H0^2) = 7.98e-09
+
+== 1. the numbers to verify ==
+   R0 = 4.2e-05 m, lambda = 1.8e-26 /s: u/critical after 13.8 Gyr = 7.41e+28 (critic 7.5e+28);  Omega(25 Hz) = 1.78e-03 (critic ~0.002);  Omega(1/yr) = 3.6e-30
+   Omega(25 Hz) = 2.378e-42 / (R0^3 lambda [m^3/s]);  below the O3 limit needs R0^3 lambda > 6.10e-33 (f^3 limit 3.9e-10) or > 4.10e-34 (flat limit 5.8e-9);  critic: ~1e-32
+   critic's recalled LIGO limit 1e-09: published values are 5.8e-9 (flat) and 3.9e-10 (f^3) at 25 Hz
+   window rows (sim_edge/results/item1.txt 4b):  R0 [m]  lambda [1/s]  | u/critical (i) | Omega(25 Hz) (i) | Omega(1/yr) (i)
+      1.0e-08  1.8e-20  |  4.07e+44  |  1.32e+02  |  2.7e-25
+      1.0e-08  1.3e-18  |  5.64e+42  |  1.83e+00  |  3.7e-27
+      1.0e-07  1.8e-23  |  4.07e+41  |  1.32e+02  |  2.7e-25
+      1.0e-07  1.3e-16  |  5.64e+34  |  1.83e-05  |  3.7e-32
+      1.0e-06  1.8e-26  |  4.07e+38  |  1.32e+02  |  2.7e-25
+      1.0e-06  1.3e-14  |  5.64e+26  |  1.83e-10  |  3.7e-37
+      1.0e-05  1.8e-29  |  4.07e+35  |  1.32e+02  |  2.7e-25
+      1.0e-05  3.2e-13  |  2.29e+19  |  7.43e-15  |  1.5e-41
+      4.2e-05  2.4e-31  |  5.56e+33  |  1.34e+02  |  2.7e-25
+      4.2e-05  1.8e-14  |  7.41e+16  |  1.78e-15  |  3.6e-42
+   smallest / largest u/critical on these rows: 7.4e+16 / 4.1e+44  (reviewer: 7.5e+16 / 4.0e+44)
+
+== 2. the whole regime-G window (stored map, 53 x 225 grid) ==
+   window area 40.3 square decades;  u/critical over it: 7.33e+16 .. 5.49e+45
+   source (i), total-energy criterion (u/critical < 1e-06): 0.0 square decades left (even with the limit at 1: 0.0)
+   source (i), detector band: Omega(25 Hz) over the window 1.8e-15 .. 1.3e+02;  below 3.9e-10 (f^3 limit): 6.3 square decades;  below 5.8e-9 (flat limit): 8.7
+   pulsar timing: Omega(1/yr) over the window <= 2.7e-25 against 8.0e-09 seen: no constraint (f^3 spectrum)
+
+== 3. four sources (l = R0, S_M = S R0^4 so that the conserved records have the old noise at k ~ 1/R0) ==
+   critic point: R0 = 4.20e-05 m, lambda = 1.80e-26 /s
+      (i) T00-only:         u/critical 7.41e+28 (both energy forms);  Omega(25 Hz) 1.8e-03 (scalar-polarised)
+      (ii) white M_ij:      tensor u/critical 1.07e+30 (GR-like form), positive-sum 5.68e+30;  Omega_tensor(25 Hz) 1.6e-45 (f^7)
+      (iii) breathing:      tensor 0 (measured < 1e-10), GR-like form 0 (time-step error only), positive-sum 2.96e+30;  Omega_tensor(25 Hz) = 0
+   best corner of the map: R0 = 4.22e-05 m, lambda = 1.78e-14 /s
+      (i) T00-only:         u/critical 7.33e+16 (both energy forms);  Omega(25 Hz) 1.8e-15 (scalar-polarised)
+      (ii) white M_ij:      tensor u/critical 1.06e+18 (GR-like form), positive-sum 5.61e+18;  Omega_tensor(25 Hz) 1.6e-57 (f^7)
+      (iii) breathing:      tensor 0 (measured < 1e-10), GR-like form 0 (time-step error only), positive-sum 2.92e+18;  Omega_tensor(25 Hz) = 0
+
+== 4. repair (a): time-averaged record ==
+   box: rate falls as the n_k ratio (tau 2.0: 1.000+-0.016; tau 4.0: 1.008+-0.021; tau 8.0: 0.958+-0.039).  For a running mean or a leaky sum the fall is only (R0 / c tau)^2; a Gaussian or sharp cut gives (R0 / c tau)^3.
+   upper limit on tau: binaries are seen at 300 Hz with the expected amplitude to ~10% [recalled] -> tau < 2.6e-04 s (leaky sum; similar for the others)
+   ESTIMATE, not simulated: a causal average also delays every mass's field by ~tau; attraction toward the delayed position gives dP/dt / P = 1.5 Omega^2 tau for equal masses (Laplace's argument; coefficient checked in c1_lag_check.py).  Hulse-Taylor agreement at 0.2% [recalled] would then need tau < 2e-12 s unless the cells extrapolate.
+   needed tau [s]:   point                          | total energy < 1e-6 critical: gaussian  sharp  boxcar  leaky | (POST-HOC, limit 1e-2: gaussian) | Omega(25 Hz) < 3.9e-10: gaussian  boxcar  leaky
+      critic point                 (4.2e-05, 1.8e-26) | 5.9e-02  5.4e-02  7.7e+04  5.4e+04 | 2.7e-03 | 2.5e-02  2.7e+01  1.4e+01
+      best corner of the map       (4.2e-05, 1.8e-14) | 5.9e-06  5.4e-06  7.7e-02  5.4e-02 | 2.7e-07 | 0.0e+00  0.0e+00  0.0e+00
+      upper edge, R0 = 4.2e-5      (4.2e-05, 1.8e-14) | 5.9e-06  5.4e-06  7.7e-02  5.4e-02 | 2.7e-07 | 0.0e+00  0.0e+00  0.0e+00
+   gaussian kernel: window area with some allowed tau (needed <= 2.6e-04 s): 5.7 of 40.3 square decades;  smallest needed tau anywhere 5.9e-06 s
+   boxcar kernel: window area with some allowed tau (needed <= 2.6e-04 s): 0.0 of 40.3 square decades;  smallest needed tau anywhere 7.7e-02 s
+   if the delay estimate applies (tau < 2e-12 s): 0.0 square decades (gaussian kernel)
+
+== 5. repair (b): conserved breathing record, cost (point-mass integrals, l = R0; window NOT recomputed) ==
+   the record noise is S (k R0)^4 exp(-k^2 R0^2) instead of S exp(-k^2 R0^2): quiet at long wavelengths, same at 1/R0
+   R0 = 1.0e-08 m: LISA Pathfinder force noise x 9.14e-20 (the lower edge R0^3 lambda >= 1.61e-44 would drop by that factor);  back-action x 4.43e+04 at dx = 250 um, x 9.57e+07 at dx = 0.54 m, x 1.3333 for dx << R0
+   R0 = 1.0e-06 m: LISA Pathfinder force noise x 9.14e-14 (the lower edge R0^3 lambda >= 1.61e-44 would drop by that factor);  back-action x 439 at dx = 250 um, x 9.57e+05 at dx = 0.54 m, x 1.3333 for dx << R0
+   R0 = 4.2e-05 m: LISA Pathfinder force noise x 6.77e-09 (the lower edge R0^3 lambda >= 1.61e-44 would drop by that factor);  back-action x 7.15 at dx = 250 um, x 2.28e+04 at dx = 0.54 m, x 1.3333 for dx << R0
+   headline prediction (1e-14 kg, 250 um, 2.5 s, R0 = 4.2e-5 m): back-action x 7.11, gravity-noise dephasing x 0.141;  smallest total rate over lambda 1.128 /s -> 1.13 /s, i.e. loss after 2.5 s 0.940 -> 0.94 (optimum lambda 2.2e-27 /s)
+   asymptote check: back-action factor -> sqrt(pi) dx / R0 = 10.5 for dx >> R0, 4/3 for dx << R0

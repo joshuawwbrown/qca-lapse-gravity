@@ -1,0 +1,332 @@
+== S1 splice smoothness: 151 core scans (of 151 registered) and 61 sector runs (of 61); stepping + analysis 38.3 core-minutes ==
+   pre-registration written 2026-12-15T15:35:18Z, runs started 2026-12-15T15:35:47Z
+   largest |norm - 1| over all runs 4.9e-13
+
+== 0. code regression against sim_tenflow (old rules, old readings) ==
+   core scan reflect  q 0.400: sigma_tot 0.992207 (stored 0.992207)
+   core scan reflect  q 0.025: sigma_tot 0.998992 (stored 0.998992)
+   core scan W16r     q 0.400: sigma_tot 0.035197 (stored 0.035197)
+   core scan W16r     q 0.100: sigma_tot 0.021141 (stored 0.021141)
+   core scan W16r     q 0.025: sigma_tot 0.005742 (stored 0.005742)
+   sector W16r, old core positions, q 0.4: heading 0.098680 (stored 0.098680), L_tr 0.004905 (stored 0.004905), kappa_tr 0.0460 (sim_tenflow 0.046)
+   identical to the stored numbers: as registered
+
+== 1. rest state and locality of the rules ==
+   share of an input slot's probability that lands more than d cells away (parent coordinates); mean over the block's input slots / worst slot
+   rule          rest residual  |  d > 1          d > 2          d > 4          d > 8          | reach: cells beyond which every slot sends < 1e-6
+   reflect       1.6e-16        |  unit hops only
+   W16r          2.9e-15        |  2.5e-02/1.1e-01  3.9e-03/2.4e-02  9.0e-05/4.2e-04  8.8e-06/1.6e-05  | 12
+   S-lin-4       1.1e-15        |  2.5e-02/7.0e-02  1.6e-03/3.4e-03  0.0e+00/0.0e+00  0.0e+00/0.0e+00  | 3
+   S-lin-8       2.2e-15        |  4.2e-02/1.1e-01  6.9e-03/2.3e-02  8.9e-05/3.5e-04  0.0e+00/0.0e+00  | 6
+   S-lin-16      7.2e-15        |  4.9e-02/1.4e-01  1.2e-02/5.0e-02  9.2e-04/5.0e-03  5.1e-07/3.2e-06  | 9
+   S-lin-32      1.4e-14        |  5.1e-02/1.6e-01  1.4e-02/7.0e-02  2.4e-03/1.7e-02  4.4e-05/3.8e-04  | 13
+   S-lin-64      1.1e-15        |  5.1e-02/1.8e-01  1.5e-02/8.2e-02  3.5e-03/2.9e-02  3.1e-04/3.5e-03  | 18
+   S-lin-128     8.6e-14        |  5.1e-02/1.8e-01  1.5e-02/9.1e-02  3.9e-03/3.9e-02  6.9e-04/9.8e-03  | 25
+   S-cos-4       1.4e-15        |  1.2e-02/4.2e-02  1.4e-04/3.1e-04  0.0e+00/0.0e+00  0.0e+00/0.0e+00  | 3
+   S-cos-8       3.2e-15        |  1.9e-02/7.4e-02  1.4e-03/5.5e-03  8.1e-07/3.2e-06  0.0e+00/0.0e+00  | 5
+   S-cos-16      1.9e-15        |  2.4e-02/1.1e-01  3.9e-03/2.4e-02  6.6e-05/4.6e-04  5.1e-11/3.9e-10  | 7
+   S-cos-32      2.8e-14        |  2.6e-02/1.4e-01  6.1e-03/5.0e-02  5.0e-04/5.2e-03  4.0e-07/4.7e-06  | 9
+   S-cos-64      1.0e-15        |  2.7e-02/1.6e-01  7.2e-03/7.0e-02  1.2e-03/1.7e-02  2.4e-05/3.9e-04  | 13
+   S-cos-128     1.0e-15        |  2.7e-02/1.8e-01  7.6e-03/8.2e-02  1.8e-03/2.9e-02  1.6e-04/3.5e-03  | 18
+   S-gauss-4     8.5e-16        |  9.1e-03/3.2e-02  5.2e-07/1.2e-06  0.0e+00/0.0e+00  0.0e+00/0.0e+00  | 3
+   S-gauss-8     4.8e-15        |  7.5e-03/4.4e-02  1.2e-04/4.5e-04  4.8e-11/1.9e-10  0.0e+00/0.0e+00  | 4
+   S-gauss-16    2.7e-15        |  1.0e-02/7.4e-02  8.1e-04/5.9e-03  6.7e-07/5.2e-06  2.6e-19/2.0e-18  | 5
+   S-gauss-32    1.6e-14        |  1.3e-02/1.1e-01  2.0e-03/2.4e-02  3.7e-05/5.0e-04  5.7e-11/8.2e-10  | 7
+   S-gauss-64    1.4e-14        |  1.4e-02/1.4e-01  3.1e-03/5.0e-02  2.6e-04/5.3e-03  2.3e-07/5.2e-06  | 9
+   S-gauss-128   1.3e-15        |  1.4e-02/1.6e-01  3.7e-03/7.0e-02  6.2e-04/1.7e-02  1.2e-05/4.0e-04  | 13
+   S-gauss-12    5.2e-15        |  8.9e-03/6.0e-02  4.4e-04/2.5e-03  3.9e-08/2.3e-07  2.4e-26/1.4e-25  | 4
+   S-gauss-20    5.8e-15        |  1.1e-02/8.6e-02  1.2e-03/1.0e-02  3.4e-06/3.2e-05  1.0e-15/1.0e-14  | 5
+   S-gauss-24    4.6e-15        |  1.2e-02/9.5e-02  1.5e-03/1.5e-02  9.8e-06/1.1e-04  1.6e-13/1.8e-12  | 6
+   S-cos-12      5.7e-15        |  2.2e-02/9.4e-02  2.8e-03/1.5e-02  1.6e-05/9.2e-05  4.2e-14/2.5e-13  | 6
+   S-cos-24      4.1e-15        |  2.6e-02/1.3e-01  5.3e-03/3.9e-02  2.6e-04/2.3e-03  2.3e-08/2.3e-07  | 8
+   H6 rest state exact for every S rule: largest residual 8.6e-14 (<= 1e-12): as registered
+   share moving more than one cell: mean 0.008 .. 0.051, worst slot 0.032 .. 0.183; it does not shrink with L.
+   reach of lin   at L = 4 .. 128: [3, 6, 9, 13, 18, 25]; log-slope in L over 16 .. 128: +0.49  (sqrt(L) would be +0.5)
+   reach of cos   at L = 4 .. 128: [3, 5, 7, 9, 13, 18]; log-slope in L over 16 .. 128: +0.46  (sqrt(L) would be +0.5)
+   reach of gauss at L = 4 .. 128: [3, 4, 5, 7, 9, 13]; log-slope in L over 16 .. 128: +0.45  (sqrt(L) would be +0.5)
+   (sim_tenflow's 1.6 % for the 16-column splice was the mean share sent to a child that is not one of the two nearest; the same matrix here: mean 0.025, worst slot 0.112 beyond one cell, counting all four blocks of the rule.)
+
+== 2. core scan (one start, wave along the columns): inter-valley cross-section sigma_inter, cells per start ==
+   rule          D (algebra)  | sigma_inter at q = 0.4, 0.2, 0.1, 0.05, 0.025, 0.0125   | sigma_inter / D at q = 0.05
+   reflect       nan     | 8.03e-01  9.02e-01  9.51e-01  9.75e-01  9.88e-01     -    
+   W16r          6.61e-04     | 2.13e-04  1.19e-04  3.78e-05  1.69e-05  1.18e-05     -       | 0.026
+   S-lin-4       3.70e-02     | 1.14e-02  3.36e-03  1.90e-03  1.53e-03     -         -       | 0.041
+   S-lin-8       1.05e-02     | 4.90e-03  1.24e-03  4.85e-04  3.15e-04  2.62e-04     -       | 0.030
+   S-lin-16      2.90e-03     | 9.64e-04  5.47e-04  1.67e-04  6.87e-05     -         -       | 0.024
+   S-lin-32      8.67e-04     | 2.72e-04  1.13e-04  6.77e-05  2.19e-05  9.32e-06  6.29e-06   | 0.025
+   S-lin-64      2.99e-04     | 7.01e-05  3.07e-05  1.41e-05  8.50e-06     -         -       | 0.028
+   S-lin-128     7.38e-05     | 1.77e-05  7.83e-06  3.78e-06  1.76e-06  1.07e-06     -       | 0.024
+   S-cos-4       9.77e-02     | 3.74e-02  2.08e-02  1.44e-02  1.09e-02     -         -       | 0.112
+   S-cos-8       1.27e-03     | 1.10e-03  1.32e-04  4.04e-05  1.74e-05  9.97e-06     -       | 0.014
+   S-cos-16      6.96e-06     | 5.50e-06  1.94e-06  4.17e-07  1.27e-07  5.63e-08  3.33e-08   | 0.018
+   S-cos-32      1.11e-07     | 8.15e-08  1.88e-08  1.05e-08  2.89e-09  9.15e-10     -       | 0.026
+   S-cos-64      2.54e-09     | 1.25e-09  3.14e-10  1.24e-10  7.63e-11  2.28e-11     -       | 0.030
+   S-cos-128     3.98e-11     | 1.94e-11  4.96e-12  2.08e-12  9.28e-13     -         -       | 0.023
+   S-gauss-4     2.65e-01     | 8.20e-02  5.51e-02  4.16e-02  3.34e-02     -         -       | 0.126
+   S-gauss-8     8.04e-02     | 3.18e-02  1.72e-02  1.18e-02  8.92e-03     -         -       | 0.111
+   S-gauss-16    5.72e-04     | 1.16e-03  2.12e-04  9.64e-05  6.21e-05  4.47e-05     -       | 0.109
+   S-gauss-32    1.01e-08     | 1.79e-07  3.63e-09  1.09e-09  6.29e-10  4.23e-10     -       | 0.062
+   S-gauss-64    5.54e-14     | 6.82e-14  5.94e-15  2.59e-15  1.63e-15  4.94e-16     -       | 0.029
+   S-gauss-128   1.55e-14     | 3.69e-15  1.65e-15  7.97e-16  3.68e-16     -         -       | 0.024
+   S-gauss-12    9.00e-03     | 7.06e-03  2.36e-03  1.36e-03  9.56e-04     -         -       | 0.106
+   S-gauss-20    3.61e-05     | 1.46e-04  1.47e-05  5.23e-06  3.01e-06     -         -       | 0.083
+   S-gauss-24    2.26e-06     | 1.54e-05  9.30e-07  2.75e-07  1.47e-07  9.62e-08     -       | 0.065
+   S-cos-12      4.67e-05     | 5.71e-05  8.68e-06  2.14e-06  8.19e-07     -         -       | 0.018
+   S-cos-24      5.76e-07     | 5.50e-07  1.47e-07  4.91e-08  1.30e-08  4.72e-09     -       | 0.023
+   H1 at q = 0.4: sigma_inter / D over 20 S rules above 1e-09: geometric mean 0.790, min 0.234, max 17.674 (largest factor from the mean 22.38)
+        lin  : sigma_inter / D at L = 4 .. : 0.307, 0.468, 0.333, 0.314, 0.234, 0.239
+        cos  : sigma_inter / D at L = 4 .. : 0.383, 0.865, 0.790, 0.736, 0.493
+        gauss: sigma_inter / D at L = 4 .. : 0.309, 0.396, 2.035, 17.674
+   H1 at q = 0.1: sigma_inter / D over 19 S rules above 1e-09: geometric mean 0.083, min 0.032, max 0.169 (largest factor from the mean 2.61)
+        lin  : sigma_inter / D at L = 4 .. : 0.051, 0.046, 0.058, 0.078, 0.047, 0.051
+        cos  : sigma_inter / D at L = 4 .. : 0.148, 0.032, 0.060, 0.095
+        gauss: sigma_inter / D at L = 4 .. : 0.157, 0.147, 0.169, 0.108
+   H1 at q = 0.05: sigma_inter / D over 18 S rules above 1e-09: geometric mean 0.041, min 0.014, max 0.126 (largest factor from the mean 3.04): NOT as registered
+        lin  : sigma_inter / D at L = 4 .. : 0.041, 0.030, 0.024, 0.025, 0.028, 0.024
+        cos  : sigma_inter / D at L = 4 .. : 0.112, 0.014, 0.018, 0.026
+        gauss: sigma_inter / D at L = 4 .. : 0.126, 0.111, 0.109
+   lin: log-slope of sigma_inter in L (4 .. 128, q = 0.05) -1.89  (registered (-2.5, -1.5); D itself: -1.77): as registered
+   cos: log-slope of sigma_inter in L (8 .. 32, q = 0.05) -6.28  (registered (-8.0, -5.0); D itself: -6.74): as registered
+   gauss: sigma_inter(32) / sigma_inter(16) at q = 0.05: 1.01e-05  (registered < 0.001; D ratio 1.8e-05): as registered
+        gauss, sigma_inter at L = 8, 12, 16, 20, 24, 32, 64, 128 (q = 0.05): 8.92e-03, 9.56e-04, 6.21e-05, 3.01e-06, 1.47e-07, 6.29e-10, 1.63e-15, 3.68e-16
+   q-dependence (H2): log-slope of sigma_inter from q = 0.1 to the lowest q run, rules above the floor at both ends
+        reflect -0.03 (to 0.025; last halving -0.02);  W16r +0.84 (to 0.025; last halving +0.52);  S-lin-4 +0.31 (to 0.05; last halving +0.31);  S-lin-8 +0.44 (to 0.025; last halving +0.26);  S-lin-16 +1.28 (to 0.05; last halving +1.28);  S-lin-32 +1.14 (to 0.0125; last halving +0.57);  S-lin-64 +0.73 (to 0.05; last halving +0.73);  S-lin-128 +0.91 (to 0.025; last halving +0.73);  S-cos-4 +0.40 (to 0.05; last halving +0.40);  S-cos-8 +1.01 (to 0.025; last halving +0.80);  S-cos-16 +1.21 (to 0.0125; last halving +0.76);  S-gauss-4 +0.31 (to 0.05; last halving +0.31);  S-gauss-8 +0.41 (to 0.05; last halving +0.41);  S-gauss-16 +0.55 (to 0.025; last halving +0.47);  S-gauss-12 +0.51 (to 0.05; last halving +0.51);  S-gauss-20 +0.80 (to 0.05; last halving +0.80);  S-gauss-24 +0.76 (to 0.025; last halving +0.61);  S-cos-12 +1.38 (to 0.05; last halving +1.38);  S-cos-24 +1.69 (to 0.025; last halving +1.46)
+   S rules: 9 of 17 slopes inside (0.7, 1.5); 0 below 0.3 (a q-independent floor); median +0.76, range +0.31 .. +1.69: NOT as registered
+   reflect: slope -0.027 (registered: stays at 1 cell): as registered
+
+== 3. core scan: intra-valley cross-section (Gamma box, tapered 2D reading), cells per start ==
+   rule          S1 (algebra) | sigma_gamma at q = 0.4, 0.2, 0.1, 0.05, 0.025, 0.0125   | transport-weighted at the lowest q | sigma_tot at q = 0.4
+   reflect          -         | 1.64e-01  7.90e-02  4.00e-02  2.01e-02  1.01e-02     -       | 4.88e-03 | 9.92e-01
+   W16r          3.38e-02     | 3.40e-02  2.99e-02  1.88e-02  9.96e-03  5.06e-03     -       | 5.02e-03 | 3.52e-02
+   S-lin-4       1.11e-01     | 7.86e-02  3.98e-02  2.02e-02  1.02e-02     -         -       | 1.00e-02 | 1.01e-01
+   S-lin-8       5.88e-02     | 5.66e-02  3.62e-02  1.98e-02  1.01e-02  5.07e-03     -       | 5.04e-03 | 6.66e-02
+   S-lin-16      3.03e-02     | 2.61e-02  2.63e-02  1.81e-02  9.88e-03     -         -       | 9.75e-03 | 2.75e-02
+   S-lin-32      1.54e-02     | 1.15e-02  1.12e-02  1.32e-02  9.08e-03  4.94e-03  2.52e-03   | 2.51e-03 | 1.19e-02
+   S-lin-64      7.75e-03     | 5.79e-03  5.74e-03  5.65e-03  6.64e-03     -         -       | 6.58e-03 | 5.92e-03
+   S-lin-128     3.89e-03     | 2.91e-03  2.90e-03  2.88e-03  2.84e-03  3.33e-03     -       | 3.31e-03 | 2.94e-03
+   S-cos-4       1.50e-01     | 8.37e-02  4.06e-02  2.04e-02  1.02e-02     -         -       | 9.93e-03 | 1.34e-01
+   S-cos-8       8.42e-02     | 7.27e-02  3.89e-02  2.01e-02  1.01e-02  5.08e-03     -       | 5.05e-03 | 8.36e-02
+   S-cos-16      4.45e-02     | 4.71e-02  3.40e-02  1.94e-02  1.01e-02  5.07e-03  2.54e-03   | 2.53e-03 | 5.03e-02
+   S-cos-32      2.28e-02     | 2.03e-02  2.18e-02  1.71e-02  9.72e-03  5.03e-03     -       | 4.99e-03 | 2.04e-02
+   S-cos-64      1.16e-02     | 9.76e-03  1.03e-02  1.10e-02  8.55e-03  4.86e-03     -       | 4.83e-03 | 9.78e-03
+   S-cos-128     5.82e-03     | 4.86e-03  4.91e-03  5.17e-03  5.53e-03     -         -       | 5.48e-03 | 4.87e-03
+   S-gauss-4     1.96e-01     | 8.64e-02  4.11e-02  2.05e-02  1.02e-02     -         -       | 9.71e-03 | 1.82e-01
+   S-gauss-8     1.42e-01     | 8.29e-02  4.05e-02  2.04e-02  1.02e-02     -         -       | 9.94e-03 | 1.28e-01
+   S-gauss-16    7.96e-02     | 7.03e-02  3.85e-02  2.01e-02  1.01e-02  5.08e-03     -       | 5.04e-03 | 8.06e-02
+   S-gauss-32    4.19e-02     | 4.38e-02  3.28e-02  1.92e-02  1.00e-02  5.07e-03     -       | 5.03e-03 | 4.65e-02
+   S-gauss-64    2.15e-02     | 2.07e-02  2.20e-02  1.65e-02  9.63e-03  5.01e-03     -       | 4.98e-03 | 2.09e-02
+   S-gauss-128   1.09e-02     | 1.00e-02  1.05e-02  1.11e-02  8.27e-03     -         -       | 8.18e-03 | 1.00e-02
+   S-gauss-12    1.02e-01     | 7.71e-02  3.96e-02  2.02e-02  1.02e-02     -         -       | 1.00e-02 | 9.53e-02
+   S-gauss-20    6.50e-02     | 6.32e-02  3.73e-02  1.99e-02  1.01e-02     -         -       | 9.98e-03 | 7.04e-02
+   S-gauss-24    5.49e-02     | 5.62e-02  3.59e-02  1.97e-02  1.01e-02  5.07e-03     -       | 5.04e-03 | 6.15e-02
+   S-cos-12      5.82e-02     | 5.95e-02  3.67e-02  1.98e-02  1.01e-02     -         -       | 9.97e-03 | 6.56e-02
+   S-cos-24      3.02e-02     | 2.96e-02  2.78e-02  1.84e-02  9.91e-03  5.05e-03     -       | 5.02e-03 | 3.02e-02
+   H3 point-like regime (q L <= 0.4): log-slope of sigma_gamma between q = 0.05 and 0.025: S-lin-8 +0.99, S-cos-8 +1.00, S-cos-16 +0.99, S-gauss-16 +1.00  (registered (0.7, 1.3)): as registered
+      sigma_gamma at q = 0.025: 5.07e-03, 5.08e-03, 5.07e-03, 5.08e-03; largest / smallest 1.00 (registered <= 2): as registered;  sigma_gamma / q = 0.203, 0.203, 0.203, 0.203
+      q = 0.0125: S-cos-16: sigma_gamma 2.54e-03, slope from 0.025 +1.00, sigma_gamma / q 0.203;  S-lin-32: sigma_gamma 2.52e-03, slope from 0.025 +0.97, sigma_gamma / q 0.202
+   H3 wide regime (q = 0.4, L = 64, 128): sigma_tot / S1 = S-lin-64 0.76, S-lin-128 0.76, S-cos-64 0.85, S-cos-128 0.84, S-gauss-64 0.97, S-gauss-128 0.92  (registered (0.6, 1.5)): as registered
+
+== 4. sector runs (47 starts, wave across the columns, sigma 36): loss per radian of bend ==
+   kappa_tr: transport loss (the bound applies to it); inter: power outside the Gamma box; intra: transport loss inside the Gamma box; sector: still among the starts at the end
+   rule          q     heading/c  kappa_tr   inter      intra      sector    | S1 (algebra)  kappa_tr/S1 | D(q) (algebra)  inter/D
+   reflect       0.40   0.9882    1.25e+00   6.27e-01   1.02e-01   3.63e-01 
+   W16r          0.40   0.9906    6.24e-02   7.38e-03   4.77e-02   6.75e-03 | 3.38e-02        1.84      | 1.79e-04        41.165
+   S-lin-4       0.40   0.9902    1.69e-01   3.47e-02   6.94e-02   3.70e-02 | 1.11e-01        1.52      | 4.25e-02        0.815
+   S-lin-8       0.40   0.9903    9.26e-02   1.03e-02   6.24e-02   1.71e-02 | 5.88e-02        1.57      | 1.14e-02        0.902
+   S-lin-16      0.40   0.9905    6.32e-02   8.09e-03   4.85e-02   5.93e-03 | 3.03e-02        2.09      | 3.15e-03        2.571
+   S-lin-32      0.40   0.9913    2.31e-02   5.63e-03   1.86e-02   1.52e-03 | 1.54e-02        1.50      | 9.16e-04        6.146
+   S-lin-64      0.40   0.9922    9.10e-03   4.68e-03   7.69e-03   3.97e-04 | 7.75e-03        1.17      | 2.96e-04        15.833
+   S-lin-128     0.40   0.9932    2.19e-03   4.16e-03   1.84e-03   1.20e-04 | 3.89e-03        0.56      | 7.36e-05        56.489
+   S-cos-4       0.40   0.9901    2.64e-01   7.88e-02   6.97e-02   6.96e-02 | 1.50e-01        1.76      | 1.37e-01        0.576
+   S-cos-8       0.40   0.9902    1.31e-01   2.06e-02   6.73e-02   2.71e-02 | 8.42e-02        1.55      | 2.55e-03        8.095
+   S-cos-16      0.40   0.9904    8.11e-02   8.17e-03   5.93e-02   1.18e-02 | 4.45e-02        1.82      | 1.07e-05        764.627
+   S-cos-32      0.40   0.9907    5.10e-02   6.91e-03   4.08e-02   3.64e-03 | 2.28e-02        2.23      | 1.23e-07        56159.577
+   S-cos-64      0.40   0.9916    1.44e-02   4.99e-03   1.24e-02   3.68e-04 | 1.16e-02        1.25      | 2.55e-09        1953521.493
+   S-cos-128     0.40   0.9925    4.48e-03   4.36e-03   4.11e-03   2.57e-06 | 5.82e-03        0.77      | 4.01e-11        108708071.689
+   S-gauss-4     0.40   0.9899    3.56e-01   1.28e-01   6.88e-02   1.01e-01 | 1.96e-01        1.82      | 3.22e-01        0.396
+   S-gauss-8     0.40   0.9901    2.48e-01   7.15e-02   6.96e-02   6.45e-02 | 1.42e-01        1.75      | 1.15e-01        0.622
+   S-gauss-16    0.40   0.9902    1.25e-01   1.91e-02   6.65e-02   2.57e-02 | 7.96e-02        1.57      | 3.10e-03        6.178
+   S-gauss-32    0.40   0.9905    7.84e-02   8.16e-03   5.77e-02   1.08e-02 | 4.19e-02        1.87      | 4.12e-06        1977.462
+   S-gauss-64    0.40   0.9908    4.67e-02   6.69e-03   3.75e-02   3.23e-03 | 2.15e-02        2.17      | 7.80e-12        857099768.130
+   S-gauss-128   0.40   0.9917    1.32e-02   4.91e-03   1.14e-02   3.13e-04 | 1.09e-02        1.21      | 1.55e-14        317570086185.230
+   S-gauss-12    0.40   0.9902    1.67e-01   3.48e-02   6.86e-02   3.78e-02 | 1.02e-01        1.63      | 2.05e-02        1.697
+   S-gauss-20    0.40   0.9903    1.03e-01   1.24e-02   6.43e-02   1.96e-02 | 6.50e-02        1.59      | 5.16e-04        24.097
+   S-gauss-24    0.40   0.9903    9.13e-02   9.67e-03   6.21e-02   1.58e-02 | 5.49e-02        1.66      | 9.93e-05        97.390
+   reading floor of 'inter' (the undislocated run's own power outside the Gamma box, per 0.1 rad): 5.6e-07
+   old core positions (columns 380 .. 700), q 0.4:
+   W16r          0.40   0.9868    4.60e-02   6.15e-03   2.15e-02   1.58e-02 | 3.38e-02        1.36      | 1.79e-04        34.279
+   S-cos-16      0.40   0.9870    6.17e-02   6.34e-03   2.38e-02   2.81e-02 | 4.45e-02        1.39      | 1.07e-05        593.273
+   H4 kappa_tr / S1 at q = 0.4, L >= 16: min 0.56, max 2.23 (registered within a factor 2 of 1): NOT as registered
+      lin  : log-slope of kappa_tr in L over 16 .. 128: -1.59  (1/L would be -1);  over 4 .. 128: -1.22
+      cos  : log-slope of kappa_tr in L over 16 .. 128: -1.44  (1/L would be -1);  over 4 .. 128: -1.13
+      gauss: log-slope of kappa_tr in L over 16 .. 128: -1.05  (1/L would be -1);  over 4 .. 128: -0.90
+   H4 kappa_inter / D(q = 0.4) over 21 S rules above 3e-06: geometric mean 379.291, min 0.396, max 317570086185.230: NOT as registered
+
+   kappa against q (sigma 36 for q >= 0.2; sigma 72, c = 0.05 for q = 0.1):
+   rule          q     heading/c  kappa_tr   inter      intra      sector
+   S-cos-128     0.80   0.9970    2.22e-01  -1.49e-01   2.01e-04   1.56e-01
+   S-cos-128     0.40   0.9925    4.48e-03   4.36e-03   4.11e-03   2.57e-06
+   S-cos-128     0.20   0.9826    5.23e-03   1.09e-03   5.89e-03   4.97e-05
+   S-cos-128     0.10   0.9888    1.19e-02   1.76e-04   1.20e-02   1.41e-04   (sigma 72)
+   S-cos-16      0.80   0.9969    5.70e-01  -3.87e-01   2.58e-04   4.15e-01
+   S-cos-16      0.40   0.9904    8.11e-02   8.17e-03   5.93e-02   1.18e-02
+   S-cos-16      0.20   0.9838    6.61e-02   1.64e-03   4.53e-02   1.84e-02
+   S-cos-32      0.80   0.9969    4.54e-01  -2.97e-01   2.44e-04   3.19e-01
+   S-cos-32      0.40   0.9907    5.10e-02   6.91e-03   4.08e-02   3.64e-03
+   S-cos-32      0.20   0.9836    4.83e-02   1.57e-03   3.98e-02   6.74e-03
+   S-cos-32      0.10   0.9890    2.96e-02   2.09e-04   2.12e-02   8.24e-03   (sigma 72)
+   S-gauss-128   0.80   0.9969    3.25e-01  -2.12e-01   2.25e-04   2.25e-01
+   S-gauss-128   0.40   0.9917    1.32e-02   4.91e-03   1.14e-02   3.13e-04
+   S-gauss-128   0.20   0.9833    2.49e-02   1.34e-03   2.35e-02   8.42e-04
+   S-gauss-128   0.10   0.9889    2.02e-02   1.99e-04   1.79e-02   2.27e-03   (sigma 72)
+   S-gauss-32    0.80   0.9969    5.58e-01  -3.78e-01   2.57e-04   4.06e-01
+   S-gauss-32    0.40   0.9905    7.84e-02   8.16e-03   5.77e-02   1.08e-02
+   S-gauss-32    0.20   0.9838    6.43e-02   1.63e-03   4.48e-02   1.72e-02
+   S-lin-128     0.80   0.9970    1.75e-01  -1.26e-01   1.74e-04   1.27e-01
+   S-lin-128     0.40   0.9932    2.19e-03   4.16e-03   1.84e-03   1.20e-04
+   S-lin-128     0.20   0.9820    3.19e-03   1.06e-03   3.87e-03   1.62e-04
+   S-lin-32      0.40   0.9913    2.31e-02   5.63e-03   1.86e-02   1.52e-03
+   S-lin-32      0.20   0.9834    3.46e-02   1.54e-03   3.18e-02   1.61e-03
+   S-cos-128: kappa_tr at q = 0.8, 0.4, 0.2, 0.1: 2.22e-01, 4.48e-03, 5.23e-03, 1.19e-02;  log-slopes per halving of q: +5.63, -0.22, -1.19
+   S-gauss-128: kappa_tr at q = 0.8, 0.4, 0.2, 0.1: 3.25e-01, 1.32e-02, 2.49e-02, 2.02e-02;  log-slopes per halving of q: +4.62, -0.92, +0.31
+   S-cos-32: kappa_tr at q = 0.8, 0.4, 0.2, 0.1: 4.54e-01, 5.10e-02, 4.83e-02, 2.96e-02;  log-slopes per halving of q: +3.15, +0.08, +0.71
+
+== 5. massive packets ==
+   core scan, coin angle th (rest energy 4 th per tick): sigma_inter and sigma_gamma, cells per start
+   rule          th    q       v/c     sigma_inter  x v/c      / D        | sigma_gamma  | massless sigma_inter at the same q or nearest
+   reflect       0.2   0.2300  0.454    3.07e-01     1.39e-01      -      |  5.34e-02    | 9.02e-01 (q 0.2)
+   reflect       0.2   0.1150  0.250    1.80e-01     4.50e-02      -      |  2.43e-02    | 9.51e-01 (q 0.1)
+   reflect       0.2   0.0575  0.128    9.37e-02     1.20e-02      -      |  1.17e-02    | 9.75e-01 (q 0.05)
+   reflect       0.1   0.1150  0.488    3.70e-01     1.80e-01      -      |  2.74e-02    | 9.51e-01 (q 0.1)
+   reflect       0.1   0.0575  0.270    2.26e-01     6.09e-02      -      |  1.24e-02    | 9.75e-01 (q 0.05)
+   S-cos-8       0.2   0.2300  0.454    4.93e-04     2.24e-04      0.389  |  4.40e-02    | 1.32e-04 (q 0.2)
+   S-cos-8       0.2   0.1150  0.250    1.77e-04     4.43e-05      0.140  |  2.29e-02    | 4.04e-05 (q 0.1)
+   S-cos-8       0.2   0.0575  0.128    6.17e-05     7.93e-06      0.049  |  1.15e-02    | 1.74e-05 (q 0.05)
+   S-cos-8       0.1   0.1150  0.488    4.77e-05     2.33e-05      0.038  |  2.31e-02    | 4.04e-05 (q 0.1)
+   S-cos-8       0.1   0.0575  0.270    2.11e-05     5.69e-06      0.017  |  1.16e-02    | 1.74e-05 (q 0.05)
+   S-cos-16      0.2   0.2300  0.454    1.58e-06     7.20e-07      0.228  |  3.68e-02    | 1.94e-06 (q 0.2)
+   S-cos-16      0.2   0.1150  0.250    7.37e-07     1.84e-07      0.106  |  2.18e-02    | 4.17e-07 (q 0.1)
+   S-cos-16      0.2   0.0575  0.128    3.66e-07     4.70e-08      0.053  |  1.14e-02    | 1.27e-07 (q 0.05)
+   S-cos-16      0.1   0.1150  0.488    7.33e-07     3.58e-07      0.105  |  2.20e-02    | 4.17e-07 (q 0.1)
+   S-cos-16      0.1   0.0575  0.270    3.19e-07     8.60e-08      0.046  |  1.14e-02    | 1.27e-07 (q 0.05)
+   S-cos-32      0.2   0.2300  0.454    3.18e-08     1.44e-08      0.287  |  2.13e-02    | 1.88e-08 (q 0.2)
+   S-cos-32      0.2   0.1150  0.250    9.20e-09     2.30e-09      0.083  |  1.84e-02    | 1.05e-08 (q 0.1)
+   S-cos-32      0.2   0.0575  0.128    4.58e-09     5.88e-10      0.041  |  1.09e-02    | 2.89e-09 (q 0.05)
+   S-cos-32      0.1   0.1150  0.488    5.17e-09     2.52e-09      0.047  |  1.86e-02    | 1.05e-08 (q 0.1)
+   S-cos-32      0.1   0.0575  0.270    2.52e-09     6.80e-10      0.023  |  1.09e-02    | 2.89e-09 (q 0.05)
+   S-gauss-16    0.2   0.2300  0.454    5.03e-04     2.28e-04      0.880  |  4.34e-02    | 2.12e-04 (q 0.2)
+   S-gauss-16    0.2   0.1150  0.250    1.93e-04     4.83e-05      0.338  |  2.28e-02    | 9.64e-05 (q 0.1)
+   S-gauss-16    0.2   0.0575  0.128    6.92e-05     8.89e-06      0.121  |  1.15e-02    | 6.21e-05 (q 0.05)
+   S-gauss-16    0.1   0.1150  0.488    7.16e-05     3.49e-05      0.125  |  2.30e-02    | 9.64e-05 (q 0.1)
+   S-gauss-16    0.1   0.0575  0.270    3.42e-05     9.24e-06      0.060  |  1.16e-02    | 6.21e-05 (q 0.05)
+   S-gauss-32    0.2   0.2300  0.454    5.82e-08     2.64e-08      5.751  |  3.52e-02    | 3.63e-09 (q 0.2)
+   S-gauss-32    0.2   0.1150  0.250    1.16e-08     2.89e-09      1.144  |  2.16e-02    | 1.09e-09 (q 0.1)
+   S-gauss-32    0.2   0.0575  0.128    4.00e-09     5.14e-10      0.396  |  1.13e-02    | 6.29e-10 (q 0.05)
+   S-gauss-32    0.1   0.1150  0.488    1.10e-09     5.38e-10      0.109  |  2.17e-02    | 1.09e-09 (q 0.1)
+   S-gauss-32    0.1   0.0575  0.270    4.43e-10     1.20e-10      0.044  |  1.14e-02    | 6.29e-10 (q 0.05)
+   S-lin-32      0.2   0.2300  0.454    1.04e-04     4.72e-05      0.120  |  1.09e-02    | 1.13e-04 (q 0.2)
+   S-lin-32      0.2   0.1150  0.250    4.42e-05     1.11e-05      0.051  |  1.32e-02    | 6.77e-05 (q 0.1)
+   S-lin-32      0.2   0.0575  0.128    1.85e-05     2.38e-06      0.021  |  9.93e-03    | 2.19e-05 (q 0.05)
+   S-lin-32      0.1   0.1150  0.488    3.89e-05     1.90e-05      0.045  |  1.34e-02    | 6.77e-05 (q 0.1)
+   S-lin-32      0.1   0.0575  0.270    1.63e-05     4.39e-06      0.019  |  9.97e-03    | 2.19e-05 (q 0.05)
+   H7 sigma_inter x v independent of q (th = 0.2, q = 0.23 -> 0.0575): largest / smallest per rule: S-cos-8 28.24, S-cos-16 15.31, S-cos-32 24.56, S-gauss-16 25.70, S-gauss-32 51.39, S-lin-32 19.87  (registered <= 2): NOT as registered
+      log-slope of sigma_inter in q over that range: S-cos-8 +1.50, S-cos-16 +1.06, S-cos-32 +1.40, S-gauss-16 +1.43, S-gauss-32 +1.93, S-lin-32 +1.24
+   H7 mass dependence at equal v/c: sigma_inter(th 0.2) / sigma_inter(th 0.1): S-cos-8 10.32, 8.41, S-cos-16 2.16, 2.31, S-cos-32 6.15, 3.65, S-gauss-16 7.02, 5.65, S-gauss-32 52.79, 26.09, S-lin-32 2.68, 2.72  (registered (1.4, 2.8)): NOT as registered
+      th 0.2, q 0.23: sigma_inter / D geometric mean 0.499, min 0.120, max 5.751
+      th 0.2, q 0.115: sigma_inter / D geometric mean 0.170, min 0.051, max 1.144
+      th 0.2, q 0.0575: sigma_inter / D geometric mean 0.069, min 0.021, max 0.396
+      th 0.1, q 0.115: sigma_inter / D geometric mean 0.070, min 0.038, max 0.125
+      th 0.1, q 0.0575: sigma_inter / D geometric mean 0.029, min 0.017, max 0.060
+   H7 same Fourier-tail L-dependence (sigma_inter / D within a factor 3 across rules at each th, q): NOT as registered
+   sector runs, coin angle 0.2 (v = 0.45 c at q = 0.23):
+   rule          q     heading/c  kappa_tr   inter      intra      sector    | kappa_tr of the massless wave at q = 0.4, ratio
+   reflect       0.46   0.9965    6.99e-01   3.29e-01   6.10e-02   2.08e-01 | 1.25e+00  0.56
+   S-cos-8       0.46   0.9957    1.05e-01   2.11e-02   3.63e-02   3.99e-02 | 1.31e-01  0.81
+   S-cos-32      0.46   0.9935    3.73e-02   8.97e-03   2.93e-02   4.54e-03 | 5.10e-02  0.73
+   S-cos-128     0.46   0.9937    1.27e-02   6.96e-03   1.22e-02   9.78e-07 | 4.48e-03  2.83
+   S-gauss-32    0.46   0.9956    5.94e-02   1.02e-02   3.31e-02   1.93e-02 | 7.84e-02  0.76
+   reflect       0.23   0.9927    4.41e-01   3.04e-01   3.94e-02   6.86e-02 | 1.25e+00  0.35
+   S-cos-8       0.23   0.9945    6.56e-02   3.08e-03   4.94e-02   9.89e-03 | 1.31e-01  0.50
+   S-cos-32      0.23   0.9951    4.96e-02   2.11e-03   4.29e-02   2.79e-03 | 5.10e-02  0.97
+   S-cos-128     0.23   0.9967    7.01e-03   1.44e-03   6.48e-03   6.63e-05 | 4.48e-03  1.56
+   S-gauss-32    0.23   0.9947    5.84e-02   2.19e-03   4.73e-02   6.80e-03 | 7.84e-02  0.75
+   H7 sector: kappa_tr(massive) within a factor 2.5 of the massless value for every rule: NOT as registered
+
+== 6. the bound kappa < 2.3e-6 at simulated wavelengths ==
+   smallest kappa_tr in any sector run: 2.19e-03 (S-lin-128, q 0.4, coin angle 0);  smallest total cross-section in any core scan: 2.86e-03 (S-lin-32, q 0.0125)
+   H5 bound met for the total loss at a simulated q: False (registered: not met): as registered
+   inter-valley part alone at q = 0.025: S-cos-32 9.15e-10, S-cos-64 2.28e-11, S-gauss-32 4.23e-10, S-gauss-64 4.94e-16  (registered: all below 2.3e-06): as registered
+   S rules with sigma_inter below 2.3e-6 at some simulated q: S-cos-12, S-cos-16, S-cos-24, S-cos-32, S-cos-64, S-cos-128, S-gauss-24, S-gauss-32, S-gauss-64, S-gauss-128, S-lin-128
+
+====================================================================================================
+POST-HOC (designed after the registered runs above were seen; nothing below was registered)
+====================================================================================================
+Why: in the sector runs the power outside the Gamma box does not follow the row-direction Fourier tail D (H4 failed by many decades for smooth
+profiles).  The same runs were repeated with the tapered spectrum split by valley.  Y = (0, pi): reached without any roughness along the row,
+because the splice is ONE ROW thick; H = (+-pi/2, +-pi/2) and X = (pi, 0), M = (pi, pi): need a Fourier component of the row profile at K_x = pi/2 or pi.
+At q = 0.8 the wave itself lies outside the Gamma box (pi/4 = 0.785), so the registered inter / intra split is not meaningful there (negative 'inter').
+
+== P1. sector runs, valley-resolved: loss per radian of bend ==
+   rule          q     kappa_tr   | Y (0,pi)   H (pi/2,..)  X + M      | D(q) (algebra)   H / D
+   S-cos-8       0.40   1.31e-01  |  8.62e-03   1.20e-02     2.32e-05  | 2.55e-03             4.70
+   S-cos-32      0.40   5.10e-02  |  6.91e-03   2.90e-07     4.41e-08  | 1.23e-07             2.36
+   S-cos-128     0.40   4.48e-03  |  4.36e-03   4.24e-10     4.52e-08  | 4.01e-11            10.58
+   S-gauss-32    0.40   7.84e-02  |  8.05e-03   1.11e-04     5.16e-08  | 4.12e-06            27.00
+   S-gauss-128   0.40   1.32e-02  |  4.91e-03   7.37e-10     4.43e-08  | 1.55e-14         47669.33
+   S-lin-128     0.40   2.19e-03  |  4.14e-03   1.20e-05     2.48e-06  | 7.36e-05             0.16
+   S-cos-8       0.20   7.69e-02  |  1.66e-03   7.61e-04     1.80e-06  | 1.44e-03             0.53
+   S-cos-32      0.20   4.83e-02  |  1.58e-03   1.71e-08     2.37e-08  | 1.14e-07             0.15
+   S-cos-8       0.10   3.54e-02  |  2.16e-04   7.63e-05     2.89e-06  | (D at q 0.1 not tabulated)
+   S-cos-32      0.10   2.96e-02  |  2.13e-04   4.90e-09     2.97e-08  | (D at q 0.1 not tabulated)
+   S-cos-32      0.23   4.96e-02  |  2.11e-03   3.89e-08     3.56e-08  | (massive, coin angle 0.2)
+   undislocated mesh, q 0.4 (reading floor, per 0.1 rad): Y 1.4e-10, H 3.5e-14, X + M 5.9e-08
+   S-cos-8: valley Y at q = 0.4, 0.2, 0.1: 8.62e-03, 1.66e-03, 2.16e-04;  log-slopes per halving of q: +2.38, +2.94
+   S-cos-32: valley Y at q = 0.4, 0.2, 0.1: 6.91e-03, 1.58e-03, 2.13e-04;  log-slopes per halving of q: +2.13, +2.89
+   valley Y against L (raised cosine, q = 0.4; L = 8, 32, 128): 8.62e-03, 6.91e-03, 4.36e-03;  log-slope in L -0.25: the row length does not remove it.
+
+== P2. bending geometry in the long-wave regime (q L down to 0.8): S-cos-8 ==
+   kappa_tr at q = 0.4, 0.2, 0.1 (the last with sigma 72): 1.308e-01, 7.691e-02, 3.537e-02;  kappa_tr / q = 0.327, 0.385, 0.354;  log-slopes per halving +0.77, +1.12
+   other rules with q L <= 3.2 at q = 0.2: S-cos-8 7.691e-02, S-cos-16 6.607e-02, S-gauss-16 7.660e-02  (the same within 16 %: profile and L stop mattering)
+   wide splices at the same q are BELOW this, and rise towards it as q falls: S-cos-128 kappa_tr = 4.48e-03, 5.23e-03, 1.19e-02 at q = 0.4, 0.2, 0.1 (q L = 51, 26, 13).
+
+== P3. q-dependence of the inter-valley part in the core scan, halving by halving ==
+   S-lin-32    sigma_inter at q = 0.1, 0.05, 0.025, 0.0125: 6.77e-05, 2.19e-05, 9.32e-06, 6.29e-06;  slopes +1.63, +1.23, +0.57;  last value / D = 0.0073
+   S-cos-16    sigma_inter at q = 0.1, 0.05, 0.025, 0.0125: 4.17e-07, 1.27e-07, 5.63e-08, 3.33e-08;  slopes +1.72, +1.17, +0.76;  last value / D = 0.0048
+   S-lin-8     sigma_inter at q = 0.1, 0.05, 0.025: 4.85e-04, 3.15e-04, 2.62e-04;  slopes +0.62, +0.26;  last value / D = 0.0251
+   S-gauss-16  sigma_inter at q = 0.1, 0.05, 0.025: 9.64e-05, 6.21e-05, 4.47e-05;  slopes +0.63, +0.47;  last value / D = 0.0783
+   S-cos-32    sigma_inter at q = 0.1, 0.05, 0.025: 1.05e-08, 2.89e-09, 9.15e-10;  slopes +1.86, +1.66;  last value / D = 0.0083
+   S-lin-128   sigma_inter at q = 0.1, 0.05, 0.025: 3.78e-06, 1.76e-06, 1.07e-06;  slopes +1.10, +0.73;  last value / D = 0.0144
+   The fall slows with every halving (it is not a clean power law): a q-independent floor of order 0.003 - 0.03 x D is not excluded.  'reflect' has such a floor at 1 cell.
+
+== what the runs say (written after them) ==
+1. Inter-valley conversion along the row follows the Fourier tail of the splice at the valley separation: sigma_inter / D stays within a factor 3.04
+   of its mean (0.041 at q = 0.05; registered limit 3) while D changes by 13 decades; lin falls like L^-1.89, cos like L^-6.28, gauss faster than any power (8.9e-03 at L = 8 to 1.6e-15 at L = 64).
+2. It is NOT the whole inter-valley loss in the bending geometry: a one-row splice also feeds the valley at (0, pi), about 4.4e-03 - 8.6e-03 per radian at q = 0.4
+   whatever the row length; that part falls with wavelength like q^2.4 .. q^2.9.
+3. Intra-valley loss is what remains.  Long waves (q L <~ 1) see every rest-exact splice as the same point defect: 0.203 q cells per start for a wave along
+   the columns (same for all profiles and L, massless and massive, exponent 1.00 down to q = 0.0125), about 0.35 q per radian across the columns (S-cos-8, one rule,
+   three q, last slope +1.1).  Wide splices (q L >> 1) lose LESS than that (about the single-pass value S1 = 0.50/L .. 1.39/L), so at fixed q the loss falls only like L^-1 .. L^-1.6.
+   Massive packets, core scan, S-cos-8: sigma_gamma / q = 0.191 (th 0.2, q 0.23), 0.199 (th 0.2, q 0.115), 0.201 (th 0.2, q 0.0575), 0.201 (th 0.1, q 0.115), 0.201 (th 0.1, q 0.0575): the same law in the de Broglie wavenumber.
+
+== extrapolation (arithmetic on the fitted laws; NOT measurements) ==
+   by length alone at q = 0.4, lin  : kappa_tr(128) = 2.19e-03, slope -1.59 -> L = 9.6e+03 columns for 2.3e-6; reach of that rule (sqrt(L) law) about 216 cells: not a local rule.
+   by length alone at q = 0.4, cos  : kappa_tr(128) = 4.48e-03, slope -1.44 -> L = 2.5e+04 columns for 2.3e-6; reach of that rule (sqrt(L) law) about 252 cells: not a local rule.
+   by length alone at q = 0.4, gauss: kappa_tr(128) = 1.32e-02, slope -1.05 -> L = 4.9e+05 columns for 2.3e-6; reach of that rule (sqrt(L) law) about 807 cells: not a local rule.
+   by wavelength at fixed short L: 0.203 q < 2.3e-6 for q < 1.1e-05 (wavelength > 5.6e+05 cells);  0.35 q < 2.3e-6 for q < 6.5e-06 (wavelength > 9.7e+05 cells).
+   The longest wave simulated has q = 0.0125 (500 cells): the bound lies 3.3 decades of q beyond it.
+   Planck-size cells (1.616e-35 m): wave, q in radians per cell, loss per radian if the linear law held all the way (columns law .. bending law):
+      sunlight, 500 nm                                                     q = 2.0e-28   kappa = 4.1e-29 .. 7.2e-29   (26 decades below the simulated range)
+      thermal infrared, 10 um                                              q = 1.0e-29   kappa = 2.1e-30 .. 3.6e-30   (27 decades below the simulated range)
+      nucleon at the Earth orbital speed 29.8 km/s (de Broglie 1.33e-11 m) q = 7.6e-24   kappa = 1.6e-24 .. 2.7e-24   (21 decades below the simulated range)
+      nucleon inside a nucleus (Fermi momentum 250 MeV/c, 5.0e-15 m)       q = 2.0e-20   kappa = 4.2e-21 .. 7.2e-21   (18 decades below the simulated range)
+      nucleon Compton wavelength 1.32e-15 m                                q = 7.7e-20   kappa = 1.6e-20 .. 2.7e-20   (17 decades below the simulated range)
+   So: no splice length that is plausible as a local rule reaches 2.3e-6 at the simulated wavelengths; a short smooth splice reaches it only through the
+   wavelength law, which would put Planck-cell physics 14 - 24 decades inside the bound - an extrapolation over 17 - 27 decades of q from 1.5 decades of data.
+   inter-valley part (wave along the columns), each rule at the longest wave it was run at (q 0.05, 0.025 or 0.0125), cos  : L 8: 1.0e-05, L 12: 8.2e-07, L 16: 3.3e-08, L 24: 4.7e-09, L 32: 9.1e-10  -> below 2.3e-6 from L = 12
+   inter-valley part (wave along the columns), each rule at the longest wave it was run at (q 0.05, 0.025 or 0.0125), gauss: L 16: 4.5e-05, L 20: 3.0e-06, L 24: 9.6e-08, L 32: 4.2e-10  -> below 2.3e-6 from L = 24
+   inter-valley part (wave along the columns), each rule at the longest wave it was run at (q 0.05, 0.025 or 0.0125), lin  : L 32: 6.3e-06, L 64: 8.5e-06, L 128: 1.1e-06  -> below 2.3e-6 from L = 128
+   The shortest rules that do that: S-cos-12 (share of probability moving more than 1 / 2 / 4 cells, worst slot: 9.4e-02 / 1.5e-02 / 9.2e-05, reach 6 cells), S-cos-16 (1.1e-01 / 2.4e-02 / 4.6e-04, reach 7), S-gauss-24 (9.5e-02 / 1.5e-02 / 1.1e-04, reach 6).
+   Caveats: 2D walk, one-row splices only (a splice also smooth along the columns was not built); the bending-geometry long-wave law rests on one rule and q L >= 0.8;
+   the inter-valley fall with q slows down (P3); kappa_tr counts what is still among the starts at the end as lost; sim_tenflow's 1.04e19 W per unit kappa was not rechecked here.
+
+s1: 11 of 19 registered comparisons as registered; not: H1 sigma_inter / D constant within a factor 3 (q = 0.05) [caller]; H2 sigma_inter falls like q for every S rule (slope 0.7 .. 1.5) [mine]; H4 kappa_tr = single-pass S1 within a factor 2 (q = 0.4, L >= 16) [mine]; H4 kappa_inter / D constant within a factor 3 (sector, q = 0.4) [caller]; H7 massive: sigma_inter grows like 1/v [mine]; H7 massive: sigma_inter doubles with the mass [mine]; H7 massive: sigma_inter / D constant within a factor 3 [mine]; H7 sector: massive kappa_tr within a factor 2.5 of massless [mine]   (runtime 4 s)

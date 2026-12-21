@@ -1,0 +1,4 @@
+b_thresholds.py written 2026-12-21T07:13:12Z (before any run of b1..b5)
+a559a7cced395b0134afcc3f459f21ad  b_thresholds.py
+b_thresholds.py amended (TWO U0 list, R0_SPLIT added) 2026-12-21T07:19:03Z, before any run of b2..b5
+fbb51e56059e678ac738ad016cbdd30a  b_thresholds.py

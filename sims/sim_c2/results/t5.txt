@@ -1,0 +1,20 @@
+== T5a (exploratory) light packet meets a slab of slow cells with sharp edges in vacuum (k0 = 0.15, sigma = 150): share turned back ==
+   rule A, f_slab = 0.999 (1 - f^4 = 0.0040): 1 cells: 3.994e-03, 2 cells: 3.597e-04, 4 cells: 1.311e-03, 64 cells: 3.192e-04, 1000 cells: 1.111e-03
+   rule A, f_slab = 0.99 (1 - f^4 = 0.0394): 1 cells: 3.940e-02, 2 cells: 3.802e-03, 4 cells: 1.369e-02, 64 cells: 6.861e-03, 1000 cells: 1.073e-02
+   rule A, f_slab = 0.9 (1 - f^4 = 0.3439): 1 cells: 3.439e-01, 2 cells: 6.663e-02, 4 cells: 1.986e-01, 64 cells: 1.766e-01, 1000 cells: 1.080e-01
+   rule B, f_slab = 0.9, 64 cells: 1.1e-15
+   rule A, f_slab = 0.9, 1000 cells, edges blurred over 40 cells: 2.1e-09
+
+== T5b (exploratory) white cell-to-cell noise in f, rms s, on a uniform background: light lost from the forward packet over 3000 steps; matter (m = 0.1, at rest) 1 - overlap^2 with the noise-free run ==
+   A, t0 = 1, f0 = 0.999    s = 1e-05: light lost 3.250e-04; matter 1 - overlap^2 = 6.576e-03; rms d(chi) = 3.16e-04; share of cells clipped at f <= max 0.000
+   A, t0 = 1, f0 = 0.999    s = 2e-05: light lost 5.783e-04; matter 1 - overlap^2 = 1.095e-02; rms d(chi) = 6.32e-04; share of cells clipped at f <= max 0.000
+   A, t0 = 1, f0 = 0.999    s = 1e-04: light lost 2.702e-02; matter 1 - overlap^2 = 2.092e-01; rms d(chi) = 3.16e-03; share of cells clipped at f <= max 0.000
+   A, t0 = 1, f0 = 0.99999  s = 1e-05: light lost 2.294e-02; matter 1 - overlap^2 = 1.755e-01; rms d(chi) = 3.16e-03; share of cells clipped at f <= max 0.162
+   A, t0 = 1, f0 = 0.99999  s = 2e-05: light lost 4.855e-02; matter 1 - overlap^2 = 1.593e-01; rms d(chi) = 6.32e-03; share of cells clipped at f <= max 0.306
+   A, t0 = 1, f0 = 0.99999  s = 1e-04: light lost 1.824e-01; matter 1 - overlap^2 = 9.291e-01; rms d(chi) = 3.16e-02; share of cells clipped at f <= max 0.461
+   A, t0 = 0.8, f0 = 0.999  s = 1e-05: light lost 2.302e-06; matter 1 - overlap^2 = 2.339e-06; rms d(chi) = 2.65e-05; share of cells clipped at f <= max 0.000
+   A, t0 = 0.8, f0 = 0.999  s = 2e-05: light lost 7.115e-06; matter 1 - overlap^2 = 1.308e-04; rms d(chi) = 5.31e-05; share of cells clipped at f <= max 0.000
+   A, t0 = 0.8, f0 = 0.999  s = 1e-04: light lost 2.383e-04; matter 1 - overlap^2 = 1.126e-03; rms d(chi) = 2.65e-04; share of cells clipped at f <= max 0.000
+   B, f0 = 0.999            s = 1e-05: light lost 0.000e+00; matter 1 - overlap^2 = 1.022e-08; rms d(chi) = 0.00e+00; share of cells clipped at f <= max 0.000
+   B, f0 = 0.999            s = 2e-05: light lost 0.000e+00; matter 1 - overlap^2 = 1.956e-08; rms d(chi) = 0.00e+00; share of cells clipped at f <= max 0.000
+   B, f0 = 0.999            s = 1e-04: light lost 0.000e+00; matter 1 - overlap^2 = 7.752e-07; rms d(chi) = 0.00e+00; share of cells clipped at f <= max 0.000

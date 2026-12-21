@@ -1,0 +1,131 @@
+{
+ "rows": [
+  {
+   "key": "round_clock_atom",
+   "label": "rounded: clock redshift, atom-level angle (plan V2)",
+   "b_planck": 159.30847422586052,
+   "slope": 1.0,
+   "b_max_tick": 133.74763241613033,
+   "note": "Sr transition angle resolved to 7.6e-21: sawtooth error of the clock frequency against height"
+  },
+  {
+   "key": "round_clock_electron",
+   "label": "rounded: clock redshift, electron angle (model: angles live on constituents)",
+   "b_planck": 141.17344980322707,
+   "slope": 1.0,
+   "b_max_tick": 115.61260799349688,
+   "note": "transition frequency scales with the electron angle; fractional sawtooth eps/(2 theta_e) against height"
+  },
+  {
+   "key": "round_cliff",
+   "label": "rounded: no cliff across a 1 cm body at 710 km (MICROSCOPE mass), nucleon angle",
+   "b_planck": 123.4682296943706,
+   "slope": 1.0,
+   "b_max_tick": 97.90738788464041,
+   "note": "below this a body sits between steps: no weight, then a kick at each step"
+  },
+  {
+   "key": "round_electron_nonzero",
+   "label": "rounded: electron angle at least one quantum (else it rounds to massless)",
+   "b_planck": 74.33895922914868,
+   "slope": 1.0,
+   "b_max_tick": 48.77811741941849,
+   "note": "floor"
+  },
+  {
+   "key": "carry_coherence",
+   "label": "carry: overlap loss 0.163 eps^2 per tick below 1 in a 70 s interferometer hold",
+   "b_planck": 73.62521050355777,
+   "slope": 0.5,
+   "b_max_tick": 60.84478959869267,
+   "note": "spontaneous loss of fringe contrast, same for every species (rate set by eps and the tick, not by mass)"
+  },
+  {
+   "key": "carry_heat",
+   "label": "carry: heating 0.349 eps^2 hbar/tick per tick per nucleon below 47 TW for the Earth",
+   "b_planck": 149.45866141117384,
+   "slope": 1.0,
+   "b_max_tick": 123.89781960144364,
+   "note": "each lost quantum lands at |k| > pi/4, energy of order hbar/tick: anomalous heat in all matter"
+  }
+ ],
+ "ticks": [
+  1.0,
+  100.0,
+  10000.0,
+  1000000.0,
+  49497139.260577835
+ ],
+ "tick_max_over_tP": 49497139.260577835,
+ "U_bits_clock": 66.83449057407839,
+ "U_bits_nucleon": 201.67440579608532,
+ "loss_coef": 0.16344993122969753,
+ "heat_coef": 0.34894617806411043,
+ "noise_bits_if_K1": 178.97074008411212,
+ "dephase_seconds_times_2powb": 2.1904307352682016e+29,
+ "signatures": [
+  {
+   "regime": "rounded, tread taller than the body",
+   "looks_like": "objects weigh nothing between treads and are kicked at each one; fall erratic (fall/exact - 1 from -1.0 to +3.5 in the runs)",
+   "bound": "any balance; needs b > 123.5 - log2(tick/t_P)"
+  },
+  {
+   "regime": "rounded, tread taller than an atom",
+   "looks_like": "clock rate against height is a staircase: zero redshift between two clocks on one tread, sawtooth eps/(2 theta)",
+   "bound": "mm-scale optical clocks: b > 141.2 (electron angle) to 159.3 (atom-level) - log2(tick/t_P)"
+  },
+  {
+   "regime": "rounded, tread below a cell",
+   "looks_like": "frozen random potential, rms eps/sqrt(12) per cell and tick; composition-dependent fall of order 10 eps in the toy",
+   "bound": "no clean bound (see above)"
+  },
+  {
+   "regime": "carry, cells out of step",
+   "looks_like": "every particle loses overlap at 0.16 eps^2 per tick into |k| > pi/4 (97%): contrast loss and heat 0.35 eps^2 hbar/tick per tick",
+   "bound": "Earth heat: b > 149.5 - log2(tick/t_P); 70 s hold: b > 73.6 - 0.5 log2(tick/t_P)"
+  },
+  {
+   "regime": "carry, cells in step",
+   "looks_like": "nothing: loss below 0.04 eps^2 in total",
+   "bound": "none"
+  },
+  {
+   "regime": "U register too coarse",
+   "looks_like": "the same redshift staircase for every clock and particle (universal, no composition dependence)",
+   "bound": "66.8 bits from clocks; 201.7 bits if single nucleons must register without carry"
+  }
+ ],
+ "checks": [
+  {
+   "label": "bits: clock redshift, rounded rule",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "bits: MICROSCOPE staircase",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "bits: carry loss against 70 s coherence",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "bits: carry loss against the Earth heat",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "bits: U register against clocks",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "bits: one nucleon at the Earth radius",
+   "as_registered": true,
+   "registered_by": "plan"
+  }
+ ],
+ "runtime_s": 0.003630399703979492
+}

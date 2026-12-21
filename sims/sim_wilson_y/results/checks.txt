@@ -1,0 +1,36 @@
+== Y1 free band, placement B, rho_x = rho_y = 0.3 (240 x 240 k points) ==
+   th 0.0      rho_y -0.0: E(0) - 4 th +0.0e+00; smallest |E| outside the G box 0.0000 at k = (+0.000, -3.142); c over 8 directions 2.000000 .. 2.000000 (spread 2.8e-07); E(X) 1.2000  E(Y) 0.0000  E(M) 1.2000  E(H) 0.5724
+   th 0.0      rho_y 0.3: E(0) - 4 th +0.0e+00; smallest |E| outside the G box 0.6209 at k = (-2.487, +0.550); c over 8 directions 2.000000 .. 2.000000 (spread 1.9e-07); E(X) 1.2000  E(Y) 1.2000  E(M) 2.4000  E(H) 1.1141
+   th 0.003125 rho_y -0.0: E(0) - 4 th +1.4e-14; smallest |E| outside the G box 0.0125 at k = (+0.000, -3.142); c over 8 directions 1.999977 .. 2.001741 (spread 8.8e-04); E(X) 1.2125  E(Y) 0.0125  E(M) 1.2125  E(H) 0.5724
+   th 0.003125 rho_y 0.3: E(0) - 4 th +1.4e-14; smallest |E| outside the G box 0.6242 at k = (+2.487, -0.576); c over 8 directions 2.001741 .. 2.001741 (spread 1.9e-07); E(X) 1.2125  E(Y) 1.2125  E(M) 2.4125  E(H) 1.1141
+   th 0.0125   rho_y -0.0: E(0) - 4 th -7.4e-15; smallest |E| outside the G box 0.0500 at k = (+0.000, -3.142); c over 8 directions 1.999635 .. 2.006682 (spread 3.5e-03); E(X) 1.2500  E(Y) 0.0500  E(M) 1.2500  E(H) 0.5724
+   th 0.0125   rho_y 0.3: E(0) - 4 th -7.4e-15; smallest |E| outside the G box 0.6337 at k = (-0.576, -2.461); c over 8 directions 2.006682 .. 2.006682 (spread 1.8e-07); E(X) 1.2500  E(Y) 1.2500  E(M) 2.4500  E(H) 1.1141
+   th 0.05     rho_y -0.0: E(0) - 4 th -5.6e-16; smallest |E| outside the G box 0.2000 at k = (+0.000, -3.142); c over 8 directions 1.994141 .. 2.022258 (spread 1.4e-02); E(X) 1.4000  E(Y) 0.2000  E(M) 1.4000  E(H) 0.5724
+   th 0.05     rho_y 0.3: E(0) - 4 th -5.6e-16; smallest |E| outside the G box 0.6678 at k = (-0.602, -2.435); c over 8 directions 2.022258 .. 2.022258 (spread 1.8e-07); E(X) 1.4000  E(Y) 1.4000  E(M) 2.6000  E(H) 1.1141
+   th 0.1      rho_y -0.0: E(0) - 4 th -6.7e-16; smallest |E| outside the G box 0.4000 at k = (+0.000, -3.142); c over 8 directions 1.976252 .. 2.032592 (spread 2.9e-02); E(X) 1.6000  E(Y) 0.4000  E(M) 1.6000  E(H) 0.5724
+   th 0.1      rho_y 0.3: E(0) - 4 th -6.7e-16; smallest |E| outside the G box 0.7054 at k = (+0.654, +2.409); c over 8 directions 2.032592 .. 2.032592 (spread 1.8e-07); E(X) 1.6000  E(Y) 1.6000  E(M) 2.8000  E(H) 1.1141
+   rest energy: as registered;  gap >= 0.5 (th <= 0.05): as registered;  E(Y) >= 1.0: as registered;  isotropy 1e-6: as registered
+
+== Y2 seam matrices H ==
+   S-cos-12: nearest-neighbour solve residual 1.3e-15 (largest angle 0.0231 rad); before the fix |H0 1 - 1| = 0.079; |H - H^T| 0.0e+00  |H^2 - 1| 2.2e-15  |H 1 - 1| 2.0e-15;  largest |H - H0| 0.056;  eigenvalues +1: 13, -1: 12
+   S-cos-16: nearest-neighbour solve residual 2.2e-15 (largest angle 0.0178 rad); before the fix |H0 1 - 1| = 0.060; |H - H^T| 0.0e+00  |H^2 - 1| 3.1e-15  |H 1 - 1| 2.7e-15;  largest |H - H0| 0.042;  eigenvalues +1: 17, -1: 16
+   as registered
+
+== Y3a sparse stepper at rho = (0, 0) against the C stepper (random state, 64 rows x 64 / 65 columns, one start, 5 ticks) ==
+   S-cos-12: largest difference 2.5e-15
+   S-cos-16: largest difference 2.4e-15
+   as registered
+
+== Y3b bulk of a mesh without a start (32 rows x 16 columns) against the Bloch tick of y_gadget.py ==
+   largest difference in the inner 16 rows: 1.6e-14: as registered
+
+== Y3c rest state and norm, rho = (0.3, 0.3), 64 rows x 64 / 65 columns, one start, 50 ticks ==
+   S-cos-12 th 0.0125: rest state: largest deviation from exp(-4 i th t) 6.4e-15;  random state |norm^2 ratio - 1| 4.4e-15;  largest element of U^+ U - 1 (one tick, whole mesh) 1.3e-15
+   S-cos-12 th 0.1: rest state: largest deviation from exp(-4 i th t) 9.7e-15;  random state |norm^2 ratio - 1| 1.2e-14;  largest element of U^+ U - 1 (one tick, whole mesh) 1.3e-15
+   S-cos-12 th 0.2: rest state: largest deviation from exp(-4 i th t) 1.4e-14;  random state |norm^2 ratio - 1| 3.0e-14;  largest element of U^+ U - 1 (one tick, whole mesh) 1.1e-15
+   S-cos-16 th 0.0125: rest state: largest deviation from exp(-4 i th t) 6.6e-15;  random state |norm^2 ratio - 1| 4.9e-15;  largest element of U^+ U - 1 (one tick, whole mesh) 1.8e-15
+   S-cos-16 th 0.1: rest state: largest deviation from exp(-4 i th t) 1.0e-14;  random state |norm^2 ratio - 1| 1.3e-14;  largest element of U^+ U - 1 (one tick, whole mesh) 2.0e-15
+   S-cos-16 th 0.2: rest state: largest deviation from exp(-4 i th t) 1.3e-14;  random state |norm^2 ratio - 1| 3.0e-14;  largest element of U^+ U - 1 (one tick, whole mesh) 1.4e-15
+   rest <= 1e-12: as registered;  norm <= 1e-12: as registered
+
+runtime 31 s

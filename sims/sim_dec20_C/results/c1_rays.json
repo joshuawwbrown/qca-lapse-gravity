@@ -1,0 +1,45 @@
+{
+ "bend": 4.001254622480037,
+ "peri": {
+  "0.0": {
+   "peri": 1.0007624244898616,
+   "p": 4997.358880831679,
+   "e": 0.19936613139956233,
+   "orbits": 3
+  },
+  "0.015": {
+   "peri": 1.0056822983673528,
+   "p": 5072.342976292539,
+   "e": 0.21736231431017022,
+   "orbits": 3
+  },
+  "0.03": {
+   "peri": 1.0104586589294715,
+   "p": 5147.326312997827,
+   "e": 0.23535831511944805,
+   "orbits": 3
+  }
+ },
+ "slope": [
+  0.3279915918327436,
+  0.3232078146536625
+ ],
+ "checks": [
+  {
+   "label": "R bending unchanged",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "R perihelion at eps = 0",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "R perihelion shift = eps / 3",
+   "as_registered": true,
+   "registered_by": "mine"
+  }
+ ],
+ "runtime_s": 0.0703420639038086
+}

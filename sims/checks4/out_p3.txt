@@ -1,0 +1,43 @@
+far-field tidal tensor: share of its mean square in each polarisation class (window: source fully on, before wall echoes)
+probe (cells)      r    reading |   plus   cross | breathing  longit.  vector | not transverse-traceless
+(60, 0, 0)    60.0      H    | 0.3435 0.6378 |  0.0000   0.0005  0.0182 |   1.87e-02
+(60, 0, 0)    60.0      S    | 0.0000 0.0000 |  0.3418   0.6563  0.0019 |   1.00e+00
+(60, 0, 0)    60.0      Q    | 0.0975 0.1727 |  0.0800   0.1600  0.4897 |   7.30e-01
+( 0, 0,60)    60.0      H    | 0.5509 0.4441 |  0.0000   0.0001  0.0049 |   4.97e-03
+( 0, 0,60)    60.0      S    | 0.0001 0.0000 |  0.3286   0.6595  0.0119 |   1.00e+00
+( 0, 0,60)    60.0      Q    | 0.3835 0.3206 |  0.0159   0.0317  0.2483 |   2.96e-01
+(42,42, 0)    59.4      H    | 0.1138 0.8579 |  0.0000   0.0000  0.0283 |   2.83e-02
+(42,42, 0)    59.4      S    | 0.0000 0.0000 |  0.3340   0.6501  0.0159 |   1.00e+00
+(42,42, 0)    59.4      Q    | 0.0335 0.2475 |  0.0625   0.1250  0.5314 |   7.19e-01
+(35,35,35)    60.6      H    | 0.3352 0.6606 |  0.0000   0.0000  0.0041 |   4.12e-03
+(35,35,35)    60.6      S    | 0.0000 0.0000 |  0.3398   0.6579  0.0022 |   1.00e+00
+(35,35,35)    60.6      Q    | 0.2398 0.4784 |  0.0294   0.0587  0.1937 |   2.82e-01
+(20,40,40)    60.0      H    | 0.3051 0.6918 |  0.0000   0.0000  0.0030 |   3.05e-03
+(20,40,40)    60.0      S    | 0.0000 0.0000 |  0.3422   0.6550  0.0027 |   1.00e+00
+(20,40,40)    60.0      Q    | 0.2407 0.5619 |  0.0088   0.0177  0.1709 |   1.97e-01
+(36,48, 0)    60.0      H    | 0.0821 0.8896 |  0.0000   0.0000  0.0282 |   2.82e-02
+(36,48, 0)    60.0      S    | 0.0000 0.0001 |  0.3309   0.6357  0.0334 |   1.00e+00
+(36,48, 0)    60.0      Q    | 0.0231 0.2486 |  0.0627   0.1254  0.5403 |   7.28e-01
+
+ten tallies: non-TT share against distance (near-field terms fall as 1/(k r)^2; k = 0.3 per cell)
+   direction (30,0,0): r = 30.0: 6.83e-02;  r = 60.0: 1.87e-02;  ratio 3.64  ((r2/r1)^2 = 4.00)
+   direction (0,0,30): r = 30.0: 1.81e-02;  r = 60.0: 4.97e-03;  ratio 3.65  ((r2/r1)^2 = 4.00)
+   direction (21,21,0): r = 29.7: 1.05e-01;  r = 59.4: 2.83e-02;  ratio 3.70  ((r2/r1)^2 = 4.00)
+   direction (17,17,17): r = 29.4: 1.70e-02;  r = 60.6: 4.12e-03;  ratio 4.12  ((r2/r1)^2 = 4.24)
+   direction (10,20,20): r = 30.0: 1.17e-02;  r = 60.0: 3.05e-03;  ratio 3.85  ((r2/r1)^2 = 4.00)
+   direction (18,24,0): r = 30.0: 1.07e-01;  r = 60.0: 2.82e-02;  ratio 3.77  ((r2/r1)^2 = 4.00)
+
+ten tallies: TT amplitude against the quadrupole formula  E_TT = (1/2) om^2 x (4/r) x om^2 M_TT x (sum of G) x exp(-k^2 W^2/2),  and phase speed
+   direction (30,0,0): amplitude/formula at r = 60.0: plus 0.964, cross 0.997;  phase speed between r = 30.0 and 60.0: 1.0102 c
+   direction (0,0,30): amplitude/formula at r = 60.0: plus 1.001, cross 0.970;  phase speed between r = 30.0 and 60.0: 1.0099 c
+   direction (21,21,0): amplitude/formula at r = 59.4: plus 0.980, cross 1.010;  phase speed between r = 29.7 and 59.4: 1.0121 c
+   direction (17,17,17): amplitude/formula at r = 60.6: plus 1.002, cross 0.991;  phase speed between r = 29.4 and 60.6: 1.0108 c
+   direction (10,20,20): amplitude/formula at r = 60.0: plus 1.004, cross 0.984;  phase speed between r = 30.0 and 60.0: 1.0097 c
+   direction (18,24,0): amplitude/formula at r = 60.0: plus 0.984, cross 0.994;  phase speed between r = 30.0 and 60.0: 1.0104 c
+   (the measured ~1% excess is of the size of near-field phase terms ~1/kr; not checked separately.)  Exact lattice dispersion of the wave rule at this frequency: phase speed 0.9972 c along an axis, 0.9997 c along a body diagonal
+   speed defect ~ (k x cell)^2/24 = 3.7e-03 here;  for Planck-size cells and a 100 Hz wave: 5e-83  (GW170817 bound on |v/c - 1|: ~1e-15)
+
+wave-zone algebra, random conserved sources (6 stress components): number of independent tidal patterns reaching a detector:
+   ten tallies: 2 (largest trace or longitudinal part in 2000 random sources: 3.6e-15);  scalar tally alone: 1 (breathing + longitudinal, no plus/cross);  free traceless shape tensor: 5
+
+plot: p3_polarisations.png

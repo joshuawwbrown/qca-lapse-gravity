@@ -1,0 +1,28 @@
+== 3.1 battery size in steady state (cell ticks when its battery holds one unit; inflow r = 1/pi units per oververse step) ==
+   capacity       1: tick rate / inflow - 1 = -2.1e-01;  largest |ticks - inflow x time| = 273240.226 ticks
+   capacity      10: tick rate / inflow - 1 = -4.3e-07;  largest |ticks - inflow x time| = 1.000 ticks
+   capacity     100: tick rate / inflow - 1 = -4.3e-07;  largest |ticks - inflow x time| = 1.000 ticks
+   capacity   10000: tick rate / inflow - 1 = -4.3e-07;  largest |ticks - inflow x time| = 1.000 ticks
+   rate = inflow to 1e-06 for every capacity (registered): NOT as registered;  timing error <= 1 tick for every capacity (registered): NOT as registered
+   POST-HOC row (not registered): the same cells started with a FULL battery run ahead of their inflow by 9.7 ticks (capacity 10), 99.7 ticks (capacity 100), 9999.7 ticks (capacity 10000): a battery is timing slack, one tick per unit
+   noisy inflow (Poisson, 0.3 per step), capacity      1: rate / inflow = 0.8637;  variance of tick count per step / inflow variance = 0.656
+   noisy inflow (Poisson, 0.3 per step), capacity      3: rate / inflow = 0.9976;  variance of tick count per step / inflow variance = 1.027
+   noisy inflow (Poisson, 0.3 per step), capacity     10: rate / inflow = 1.0000;  variance of tick count per step / inflow variance = 1.048
+   noisy inflow (Poisson, 0.3 per step), capacity   1000: rate / inflow = 1.0000;  variance of tick count per step / inflow variance = 1.048
+   capacity >= 10: the tick-count noise is the inflow noise, within 15% (registered; 400 trials): as registered
+   -> no clock experiment calibrates the battery: in steady state its size drops out of the rate, and it does not reduce the long-run timing noise of a noisy supply.
+
+== 3.2 what can be bounded ==
+   tick-timing noise D (variance of a packet's elapsed time per second, independent packets):
+      JILA mm clock: D < (4.4e-18)^2 x N/2 = 4.84e-31 s  (plan 4.8e-31): as registered   [instability 4.4e-18/sqrt(tau) and N = 5e4 atoms per half are recalled, not re-checked; the abstract gives 7.6e-21]
+      70 s caesium hold: fringe exponent omega_C^2 D t <= 5, omega_C = 1.881e+26 /s: D < 2.02e-54 s  (plan 2.0e-54): as registered   [hold time and criterion stored/recalled]
+      the caesium bound is 2.4e+23 times the stronger.  In Planck ticks: D / t_P < 3.7e-11; random 0/1 funding at Earth's surface would give 3.75e-53 s = 19 x the bound
+   battery as timing slack (3.1): two regions may not drift apart by more than 7.6e-21 x 92 h = 2.52e-15 s = 4.7e+28 Planck ticks -> capacity < 5e+28 units if unsynchronised
+      (an upper bound only, and a weak one; the lower bound is one operation's cost)   [92 h recalled]
+   cell size: LHAASO quadratic limit E_QG,2 > 6.9e11 GeV with the stored lattice coefficient beta <= 0.129: a < 7.96e-28 m  (plan 8.0e-28): as registered
+      largest photon energy a cell can carry (half a rotation per hop): hc/2a > 7.79e+20 eV = 6.4e-08 E_Pl
+   supply rate, if a hop must wait until a/lambda units have arrived (delay proportional to energy, v = c (1 - E/E_QG,1)): R > 10 E_Pl a / (h c) = 1.592 units per tick for Planck cells  (plan 1.6): as registered
+      for the largest allowed cell (8.0e-28 m) the same condition is 7.8e+07 units per tick.  If instead hops wait only above a threshold, LHAASO needs the threshold
+      above its highest photon (~13 TeV, recalled): R > 1.7e-16 units per Planck tick -- far weaker.  Both assume the design's 'hop waits for T'.
+
+t3: 5 of 7 registered comparisons as registered; not: 3.1 battery drops out (rate); 3.1 battery drops out (timing)   (runtime 3 s)

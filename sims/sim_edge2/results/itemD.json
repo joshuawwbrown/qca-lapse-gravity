@@ -1,0 +1,137 @@
+{
+ "exact": {
+  "record-coupled, mass feels its own record": {
+   "records": 4096,
+   "negativity": 0.0,
+   "min_pt_eig": 0.0013859186079817776,
+   "max_drho": 1.7487438956267697e-15,
+   "vis_B_burns_only": 0.9914739264071089,
+   "vis_B": 0.9257211963656606,
+   "vis_B_ref": 0.9257211963656659,
+   "trace": 1.0000000000000024,
+   "ok": true
+  },
+  "record-coupled, own record left out": {
+   "records": 4096,
+   "negativity": 0.0,
+   "min_pt_eig": 2.3891673211323336e-05,
+   "max_drho": 2.359227337879242e-15,
+   "vis_B_burns_only": 0.9914739264071089,
+   "vis_B": 0.99038398783477,
+   "vis_B_ref": 0.9903839878347764,
+   "trace": 1.0000000000000027,
+   "ok": true
+  },
+  "record-coupled, g = 0.1": {
+   "negativity": 0.0,
+   "min_pt_eig": 0.17701422200985867,
+   "max_drho": 8.326672735607498e-16,
+   "vis_B": 0.15942579085089958
+  },
+  "direct coupling (ablation)": {
+   "dphi_RL": 0.4394767895147187,
+   "dphi_LR": -0.12556479700420542,
+   "negativity": 0.07815617479511416,
+   "phases_ok": true,
+   "negativity_ok": true,
+   "purity": 0.9999999999999999
+  }
+ },
+ "table": [
+  {
+   "R0": 1e-08,
+   "lam_lo": 1.7782794100389228e-20,
+   "lam_hi": 1.3335214321633241e-18,
+   "loss_lo": 1.0,
+   "loss_hi": 1.0,
+   "loss_min": 1.0,
+   "lam_at_min": 1.7782794100389228e-20,
+   "rate_min_any_lambda": 1467.1420557514384,
+   "loss_min_any_lambda": 1.0,
+   "loss_min_noown": 1.0,
+   "backaction_per_lambda": 5.548020060935192e+20,
+   "noise_times_lambda": 9.69943235655732e-16
+  },
+  {
+   "R0": 1e-07,
+   "lam_lo": 1.7782794100389228e-23,
+   "lam_hi": 1.3335214321633241e-16,
+   "loss_lo": 1.0,
+   "loss_hi": 1.0,
+   "loss_min": 1.0,
+   "lam_at_min": 1.7782794100389228e-23,
+   "rate_min_any_lambda": 1332.469102105716,
+   "loss_min_any_lambda": 1.0,
+   "loss_min_noown": 1.0,
+   "backaction_per_lambda": 4.576726230328695e+23,
+   "noise_times_lambda": 9.698383837670035e-19
+  },
+  {
+   "R0": 1e-06,
+   "lam_lo": 1.778279410038923e-26,
+   "lam_hi": 1.333521432163324e-14,
+   "loss_lo": 1.0,
+   "loss_hi": 1.0,
+   "loss_min": 1.0,
+   "lam_at_min": 1.778279410038923e-26,
+   "rate_min_any_lambda": 334.80620227094295,
+   "loss_min_any_lambda": 1.0,
+   "loss_min_noown": 1.0,
+   "backaction_per_lambda": 2.906872925465824e+25,
+   "noise_times_lambda": 9.640530903249615e-22
+  },
+  {
+   "R0": 1e-05,
+   "lam_lo": 1.7782794100389227e-29,
+   "lam_hi": 3.162277660168379e-13,
+   "loss_lo": 1.0,
+   "loss_hi": 1.0,
+   "loss_min": 0.9999999999996125,
+   "lam_at_min": 1.7782794100389227e-25,
+   "rate_min_any_lambda": 11.340955634681452,
+   "loss_min_any_lambda": 0.9999999999995139,
+   "loss_min_noown": 0.9999999999983312,
+   "backaction_per_lambda": 3.6183716949902086e+25,
+   "noise_times_lambda": 8.886405650771666e-25
+  },
+  {
+   "R0": 4.216965034285822e-05,
+   "lam_lo": 2.371373705661655e-31,
+   "lam_hi": 1.7782794100389227e-14,
+   "loss_lo": 1.0,
+   "loss_hi": 1.0,
+   "loss_min": 0.9419242897869358,
+   "lam_at_min": 1.778279410038923e-26,
+   "rate_min_any_lambda": 1.1283281626446084,
+   "loss_min_any_lambda": 0.9404429383466327,
+   "loss_min_noown": 0.899509851612637,
+   "backaction_per_lambda": 3.625760113420338e+25,
+   "noise_times_lambda": 8.778327873268787e-27
+  }
+ ],
+ "headline": {
+  "own_record": {
+   "loss": 0.9419242897869358,
+   "visibility": 0.058075710213064236,
+   "R0": 4.216965034285822e-05,
+   "lam": 1.778279410038923e-26,
+   "share_of_window_below_critic": 0.0,
+   "share_of_window_above_0p9": 1.0,
+   "largest_loss": 1.0
+  },
+  "own_record_left_out": {
+   "loss": 0.899509851612637,
+   "visibility": 0.10049014838736303,
+   "R0": 4.216965034285822e-05,
+   "lam": 1.333521432163324e-26,
+   "share_of_window_below_critic": 0.0,
+   "share_of_window_above_0p9": 0.9996125532739248,
+   "largest_loss": 1.0
+  },
+  "expectation_holds": true,
+  "critic_holds": false,
+  "mass_for_half_visibility": 4.95706954808886e-15,
+  "sphere_radius": 8.802670561939338e-07
+ },
+ "runtime_s": 6.936594009399414
+}

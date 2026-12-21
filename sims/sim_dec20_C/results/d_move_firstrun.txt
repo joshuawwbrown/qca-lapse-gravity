@@ -1,0 +1,74 @@
+== D0 code checks (mesh 64 rows x 64 / 65 columns, S-cos-12, th 0.05) ==
+   rho 0.3: U(0) - U_A 2.5e-17; U(1) - U_B 1.2e-16; norm at s = 0.3, 0.7 4.4e-16; rest states stationary 9.4e-17; window sum - 1 8.9e-16; local blocks unitary / normal to 4.2e-15; largest block 76 slots: Lp 4, Lm 4, Sx 6, Gdn 51, Gup 51, Sy 76
+   rho 0.0: U(0) - U_A 1.8e-17; U(1) - U_B 1.1e-16; norm at s = 0.3, 0.7 6.7e-16; rest states stationary 9.3e-17; window sum - 1 4.4e-16; local blocks unitary / normal to 4.2e-15; largest block 76 slots: Sx 6, Sy 76
+   all <= 1e-11: as registered
+
+== D1 one move (A -> B over T ticks), both gadgets; all per density (x cells) ==
+   T      excited (1 - rest overlap)   high |E| > 0.55   neg -0.55 < E < 0   in-band (0 < E < 0.55, not rest)   h = <|E|> - 4 th   |k_x| >= pi/4   |norm - 1|
+   1      0.999758                     9.947e-01         1.210e-03           3.865e-03                          +1.351e+00         7.654e-01         7e-15   (1 s)
+   4      0.999758                     9.941e-01         2.505e-03           3.117e-03                          +1.485e+00         6.392e-01         2e-16   (1 s)
+   16     0.999758                     9.894e-01         8.016e-03           2.329e-03                          +1.227e+00         6.818e-01         6e-15   (1 s)
+   64     0.999758                     9.602e-01         3.859e-02           9.370e-04                          +7.972e-01         6.009e-01         3e-14   (1 s)
+   256    0.999758                     8.549e-01         1.446e-01           1.882e-04                          +5.443e-01         4.204e-01         1e-13   (1 s)
+   1024   0.999758                     5.777e-01         4.221e-01           1.761e-05                          +3.686e-01         1.786e-01         4e-13   (2 s)
+
+== D2 closed cycle (A -> B over T, B -> A over T), both gadgets; all per density (x cells) ==
+   T      excited (1 - rest overlap)   high |E| > 0.55   neg -0.55 < E < 0   in-band (0 < E < 0.55, not rest)   h = <|E|> - 4 th   |k_x| >= pi/4   left in the cell   |norm - 1|
+   1      1.959823                     9.947e-01         1.101e-03           9.641e-01                          +1.388e+00         7.807e-01       9.6e-01         4e-15   (1 s)
+   4      1.979910                     9.885e-01         2.590e-03           9.888e-01                          +1.504e+00         6.433e-01       9.9e-01         3e-15   (1 s)
+   16     1.999964                     9.894e-01         7.969e-03           1.003e+00                          +1.225e+00         6.819e-01       1.0e+00         1e-14   (1 s)
+   64     2.079603                     9.590e-01         3.754e-02           1.083e+00                          +7.953e-01         6.000e-01       1.1e+00         5e-14   (1 s)
+   256    1.872697                     8.492e-01         1.458e-01           8.777e-01                          +5.403e-01         4.019e-01       8.8e-01         2e-13   (1 s)
+   1024   1.617537                     5.585e-01         3.956e-01           6.634e-01                          +3.497e-01         1.909e-01       6.6e-01         9e-13   (2 s)
+
+== D1 one move (A -> B over T ticks), no gadgets (control); all per density (x cells) ==
+   T      excited (1 - rest overlap)   high |E| > 0.55   neg -0.55 < E < 0   in-band (0 < E < 0.55, not rest)   h = <|E|> - 4 th   |k_x| >= pi/4   |norm - 1|
+   1      0.999758                     9.286e-01         2.575e-02           4.543e-02                          +1.375e+00         7.658e-01         7e-15   (0 s)
+   4      0.999758                     9.649e-01         1.906e-02           1.583e-02                          +1.484e+00         6.796e-01         2e-15   (0 s)
+   16     0.999758                     9.455e-01         4.459e-02           9.683e-03                          +1.019e+00         6.139e-01         5e-15   (0 s)
+   64     0.999758                     8.097e-01         1.834e-01           6.716e-03                          +5.927e-01         6.359e-01         2e-14   (0 s)
+   256    0.999758                     4.347e-01         5.574e-01           7.648e-03                          +3.213e-01         6.971e-01         8e-14   (0 s)
+   1024   0.999758                     3.821e-02         9.474e-01           1.412e-02                          +1.429e-01         8.011e-01         3e-13   (0 s)
+
+== D2 closed cycle (A -> B over T, B -> A over T), no gadgets (control); all per density (x cells) ==
+   T      excited (1 - rest overlap)   high |E| > 0.55   neg -0.55 < E < 0   in-band (0 < E < 0.55, not rest)   h = <|E|> - 4 th   |k_x| >= pi/4   left in the cell   |norm - 1|
+   1      2.004731                     9.353e-01         3.201e-02           1.037e+00                          +1.414e+00         7.917e-01       1.0e+00         4e-15   (0 s)
+   4      2.191374                     9.546e-01         1.757e-02           1.219e+00                          +1.477e+00         6.840e-01       1.2e+00         1e-14   (0 s)
+   16     1.997341                     9.448e-01         4.510e-02           1.007e+00                          +1.018e+00         6.262e-01       1.0e+00         1e-14   (0 s)
+   64     1.954004                     8.078e-01         1.840e-01           9.622e-01                          +5.915e-01         6.360e-01       9.5e-01         4e-14   (0 s)
+   256    1.962586                     4.239e-01         5.480e-01           9.907e-01                          +3.117e-01         6.802e-01       9.8e-01         2e-13   (0 s)
+   1024   2.554022                     3.499e-02         8.639e-01           1.655e+00                          +1.292e-01         7.482e-01       1.6e+00         6e-13   (1 s)
+
+== registered comparisons ==
+   sudden, both gadgets: total excitation x cells = 0.999757811 (identity cells / (cells + 1) = 0.999757811): as registered
+   sudden: h = 1.351 (in (0.1, 3.0); 1D ungapped M4b 1.4685): as registered;   high share 0.995 (>= 0.5): as registered
+   ramp, both gadgets: high share at T = 64: 9.60e-01 (<= 0.001): NOT as registered;   log-slope 64 -> 1024: -0.18 (<= -3.5): NOT as registered
+   neg share at T = 64: 3.86e-02 (<= 0.001): NOT as registered
+   x-doubler share (|k_x| >= pi/4) at T = 64: both gadgets 6.01e-01, ungapped 6.36e-01, ratio 9.45e-01 (<= 0.1): NOT as registered
+   h x T for T >= 64: 51.019, 139.350, 377.436 (<= 3.0); smallest h +3.7e-01: NOT as registered
+   cycle: left in the removed cell at T >= 64: 1.1e+00 (<= 1e-06): NOT as registered
+   cycle / one move, high share, T = 16, 64: 1.00, 1.00 (in (0.5, 4.0)): as registered
+
+== D3 scaling runs (both gadgets, one move) ==
+   th 0.1, T 64      : excited 0.99976, high 9.793e-01, neg 1.931e-02, in-band 1.159e-03, h +5.904e-01, |k_x| >= pi/4 6.563e-01
+   th 0.025, T 64    : excited 0.99976, high 9.614e-01, neg 3.893e-02, in-band -5.707e-04, h +9.075e-01, |k_x| >= pi/4 5.813e-01
+   th 0.05, T 128    : excited 0.99976, high 9.235e-01, neg 7.583e-02, in-band 4.656e-04, h +6.614e-01, |k_x| >= pi/4 5.258e-01
+   th 0.0125, T 64   : excited 0.99976, high 9.638e-01, neg 2.497e+01, in-band -2.494e+01, h +1.296e+00, |k_x| >= pi/4 5.728e-01
+   th 0.0125, T 256  : excited 0.99976, high 8.618e-01, neg 2.508e+01, in-band -2.494e+01, h +1.031e+00, |k_x| >= pi/4 3.946e-01
+   96 x 96, T 64     : excited 0.99989, high 9.621e-01, neg 3.672e-02, in-band 1.055e-03, h +7.968e-01, |k_x| >= pi/4 6.005e-01
+   S-cos-16, T 1     : excited 0.99976, high 9.947e-01, neg 1.208e-03, in-band 3.827e-03, h +1.349e+00, |k_x| >= pi/4 7.635e-01
+   S-cos-16, T 64    : excited 0.99976, high 9.604e-01, neg 3.838e-02, in-band 9.322e-04, h +7.889e-01, |k_x| >= pi/4 6.110e-01
+   high share between th = 0.1 and 0.025 at T = 64: factor 1.02 (< 3.0): as registered
+   neg share at (th 0.1, T 64) 1.93e-02 against (th 0.05, T 128) 7.58e-02: factor 3.93 (< 3.0): NOT as registered
+   96 x 96 against 64 x 64 at T = 64: high 9.621e-01 / 9.602e-01, neg 3.672e-02 / 3.859e-02: largest difference 4.8% (<= 10%): as registered
+
+== D4 against the ungapped 1D insertion (sim_tenflow M4b, m = 0.1, stored) and the Earth-heating arithmetic ==
+   sudden: h 1.351 (M4b 1.4685); neg 0.001 (M4b 0.4992); high-energy share 0.995 (M4b: no gap, not defined)
+   T 64   : neg 3.9e-02 (M4b 4.7e-06);  high 9.6e-01;  h +7.97e-01 (M4b -1.12e-03, a moving-packet effect of either sign)
+   T 256  : neg 1.4e-01 (M4b 1.3e-08);  high 8.5e-01;  h +5.44e-01 (M4b -1.07e-03, a moving-packet effect of either sign)
+   T 1024 : neg 4.2e-01 (M4b 2.0e-11);  high 5.8e-01;  h +3.69e-01 (M4b -2.00e-04, a moving-packet effect of either sign)
+   irreversible share (high + neg) ~ T^0.00 between 64 and 1024;  energy per unit of it: of order the gap (0.6 per tick) for 'high', 8 th for 'neg'.
+   the in-band term h ~ 377.44 / T needs T > 2e+33 ticks; available: one insertion per cell every ~4e+59 ticks (m4.txt).
+   Not covered: nucleon-scale coin angles (the neg share is governed by th x T; see D3), a packet in motion, more than one start, 3D.
+
+d_move: 7 of 14 registered comparisons as registered; not: D high share at T 64 [mine]; D high share falls as T^-3.5 or faster [mine]; D neg share at T 64 [mine]; D the gap protects on a moving mesh [mine]; D in-band work ~ 1/T [mine]; D cycle leaves the cell empty [mine]; D neg share depends on th x T [mine]   (runtime 30 s)

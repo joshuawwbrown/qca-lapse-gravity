@@ -1,0 +1,14 @@
+metric                 light ring r (isotropic)   shadow radius b_c   orbital freq. at ring   Lyapunov rate   ISCO r   ISCO freq. M*Omega   binding energy at ISCO
+model (exponential)        2.0000                 5.4366              0.18394             0.18394       5.2361      0.06333             0.0548
+GR (Schwarzschild)         1.8660                 5.1962              0.19245             0.19245       4.9495      0.06804             0.0572
+
+model / GR:  shadow size 1.0463  (2e / 3 sqrt 3 = 1.0463);  light-ring frequency (ringdown pitch, eikonal estimate) 0.9558;  ringdown damping rate 0.9558;  ISCO frequency 0.9308;  accretion efficiency 0.0548 vs 0.0572
+   (ringdown numbers are geodesic estimates for a non-rotating body; the model has no strong-field wave equation yet)
+
+no horizon, but an effective one: coordinate light speed is c e^{-2m/r}
+   10 solar masses: inward light from the ring reaches only r = 0.0345 m = m/29.0 in 13.8 Gyr; light from there is redshifted by e^(m/r) = 3.8e+12
+   Sgr A* (4.3e6 solar masses): inward light from the ring reaches only r = 0.0450 m = m/22.2 in 13.8 Gyr; light from there is redshifted by e^(m/r) = 4.4e+09
+   -> for every practical purpose a black object with nothing coming back out, but with a slightly larger light ring.
+
+measured so far: EHT, Sgr A* shadow, fractional deviation from the Schwarzschild size delta = -0.08 +0.09/-0.09 (VLTI mass) or -0.04 +0.09/-0.10 (Keck mass); model: +0.046
+plot: p6_shadow.png

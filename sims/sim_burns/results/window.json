@@ -1,0 +1,1163 @@
+{
+ "inputs": [
+  {
+   "name": "LPF_ASD",
+   "value": 1.74e-15,
+   "unit": "m/s^2/rtHz",
+   "what": "LISA Pathfinder differential acceleration noise above 2 mHz, (1.74 +- 0.05) fm/s^2/rtHz",
+   "status": "looked up",
+   "source": "https://www.doi.org/10.1103/PHYSREVLETT.120.061101"
+  },
+  {
+   "name": "LPF_M",
+   "value": 1.928,
+   "unit": "kg",
+   "what": "LISA Pathfinder test mass",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/1606.03637v2"
+  },
+  {
+   "name": "LPF_RHO",
+   "value": 19881.0,
+   "unit": "kg/m^3",
+   "what": "LISA Pathfinder test-mass density",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/1606.03637v2"
+  },
+  {
+   "name": "HELOU_LAMBDA",
+   "value": 2.96e-08,
+   "unit": "1/s",
+   "what": "published CSL bound from LPF at r_C = 100 nm for S_a = 2.7e-29 m^2 s^-4/Hz (5.2 fm/s^2/rtHz)",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/1606.03637v2"
+  },
+  {
+   "name": "XRAY_LAMBDA",
+   "value": 5.2e-13,
+   "unit": "1/s",
+   "what": "CSL bound from underground Ge X-ray emission at r_C = 1e-7 m (95%); signal scales as lambda/r_C^2; paper: strongest bound for r_C <= 1e-6 m",
+   "status": "looked up",
+   "source": "https://link.springer.com/article/10.1140/epjc/s10052-021-09556-0"
+  },
+  {
+   "name": "COLD_LAMBDA_OVER_RC2",
+   "value": 5000000.0,
+   "unit": "1/(m^2 s)",
+   "what": "CSL bound from Rb-87 cloud at 50 pK (Kovachy 2015 data), lambda/r_C^2 < 5e6 (95%)",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/1605.01891"
+  },
+  {
+   "name": "KDTL_N",
+   "value": 25000.0,
+   "unit": "nucleons",
+   "what": "heaviest molecules interfered, > 25 kDa",
+   "status": "looked up",
+   "source": "https://ui.adsabs.harvard.edu/abs/2019NatPh..15.1242F"
+  },
+  {
+   "name": "KDTL_TAU",
+   "value": 0.007,
+   "unit": "s",
+   "what": "their coherence time 7-10 ms (lower value used)",
+   "status": "looked up",
+   "source": "https://arndt.univie.ac.at/research/quantum-foundations/matter-wave-mass-record/"
+  },
+  {
+   "name": "KDTL_DX",
+   "value": 2.66e-07,
+   "unit": "m",
+   "what": "grating period = delocalisation scale",
+   "status": "looked up",
+   "source": "https://arndt.univie.ac.at/research/quantum-foundations/matter-wave-mass-record/"
+  },
+  {
+   "name": "ISL_MIN",
+   "value": 5.2e-05,
+   "unit": "m",
+   "what": "shortest separation at which Newton 1/r^2 is verified (Yukawa of gravitational strength excluded for ranges > 38.6 um)",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/2002.11761"
+  },
+  {
+   "name": "CAT_M",
+   "value": 1.62e-08,
+   "unit": "kg",
+   "what": "mechanical cat state effective mass",
+   "status": "looked up",
+   "source": "https://www.arxiv.org/abs/2211.00449"
+  },
+  {
+   "name": "CAT_DX",
+   "value": 2e-18,
+   "unit": "m",
+   "what": "delocalisation of that cat state",
+   "status": "recalled",
+   "source": ""
+  },
+  {
+   "name": "LPF_SEP",
+   "value": 0.376,
+   "unit": "m",
+   "what": "LISA Pathfinder test-mass separation",
+   "status": "recalled",
+   "source": ""
+  },
+  {
+   "name": "AI_TAU",
+   "value": 1.0,
+   "unit": "s",
+   "what": "Rb-87 fountain interferometer, 54 cm separation held ~1 s (Kovachy et al. 2015)",
+   "status": "recalled",
+   "source": ""
+  },
+  {
+   "name": "RB_A",
+   "value": 87.0,
+   "unit": "nucleons",
+   "what": "Rb-87",
+   "status": "recalled",
+   "source": ""
+  },
+  {
+   "name": "GE_RHO",
+   "value": 5323.0,
+   "unit": "kg/m^3",
+   "what": "germanium density",
+   "status": "recalled",
+   "source": ""
+  },
+  {
+   "name": "BMV_M",
+   "value": 1e-14,
+   "unit": "kg",
+   "what": "proposed gravity-entanglement test mass (Bose et al. 2017), 250 um, 2.5 s",
+   "status": "recalled",
+   "source": ""
+  },
+  {
+   "name": "MAQRO_N",
+   "value": 10000000000.0,
+   "unit": "nucleons",
+   "what": "proposed space nanoparticle interferometer (MAQRO-class), ~100 s",
+   "status": "recalled",
+   "source": ""
+  }
+ ],
+ "tradeoff": {
+  "rows": [
+   {
+    "b": 0.001,
+    "s": 1e-06,
+    "gamma": 1.2506266423076904e-10,
+    "sbar": 999498999.5000001,
+    "product": 0.1250000077734581,
+    "product_discrete": 0.12500000780472378
+   },
+   {
+    "b": 0.001,
+    "s": 1e-05,
+    "gamma": 1.2450400563617549e-08,
+    "sbar": 10039899.499999998,
+    "product": 0.12500077039346352,
+    "product_discrete": 0.12500077350606367
+   },
+   {
+    "b": 0.001,
+    "s": 0.0001,
+    "gamma": 1.1924038546420103e-06,
+    "sbar": 104889.50000000001,
+    "product": 0.12507064411147317,
+    "product_discrete": 0.1250709422124368
+   },
+   {
+    "b": 0.001,
+    "s": 0.0005,
+    "gamma": 2.5286737427140386e-05,
+    "sbar": 4993.500000000001,
+    "product": 0.12626932334242555,
+    "product_discrete": 0.12627564502678232
+   },
+   {
+    "b": 0.001,
+    "s": 0.001,
+    "gamma": 8.591531603149543e-05,
+    "sbar": 1497.5000000000002,
+    "product": 0.12865818575716442,
+    "product_discrete": 0.1286796645861723
+   },
+   {
+    "b": 0.01,
+    "s": 1e-05,
+    "gamma": 1.2620017175434926e-09,
+    "sbar": 99048999.49999999,
+    "product": 0.1250000074899645,
+    "product_discrete": 0.12500000780546494
+   },
+   {
+    "b": 0.01,
+    "s": 0.0001,
+    "gamma": 1.2564157703828796e-07,
+    "sbar": 994899.5,
+    "product": 0.12500074217460416,
+    "product_discrete": 0.12500077358499842
+   },
+   {
+    "b": 0.01,
+    "s": 0.001,
+    "gamma": 1.2037917189471414e-05,
+    "sbar": 10389.5,
+    "product": 0.12506794064001325,
+    "product_discrete": 0.12507095011931063
+   },
+   {
+    "b": 0.01,
+    "s": 0.005,
+    "gamma": 0.0002557485489891056,
+    "sbar": 493.5,
+    "product": 0.12621190892612363,
+    "product_discrete": 0.1262758460633709
+   },
+   {
+    "b": 0.01,
+    "s": 0.01,
+    "gamma": 0.0008709339662552612,
+    "sbar": 147.49999999999997,
+    "product": 0.128462760022651,
+    "product_discrete": 0.12868049351421482
+   },
+   {
+    "b": 0.1,
+    "s": 0.0001,
+    "gamma": 1.3882720054621511e-08,
+    "sbar": 9003999.500000002,
+    "product": 0.1250000044304521,
+    "product_discrete": 0.1250000079011321
+   },
+   {
+    "b": 0.1,
+    "s": 0.001,
+    "gamma": 1.3827558501118156e-06,
+    "sbar": 90399.50000000001,
+    "product": 0.1250004374721831,
+    "product_discrete": 0.12500078316114563
+   },
+   {
+    "b": 0.1,
+    "s": 0.010000000000000002,
+    "gamma": 0.0001330906285717915,
+    "sbar": 939.4999999999997,
+    "product": 0.12503864554319807,
+    "product_discrete": 0.12507191820034103
+   },
+   {
+    "b": 0.1,
+    "s": 0.05,
+    "gamma": 0.0028868916988170827,
+    "sbar": 43.5,
+    "product": 0.1255797888985431,
+    "product_discrete": 0.12630151182324736
+   },
+   {
+    "b": 0.1,
+    "s": 0.1,
+    "gamma": 0.010101353658759723,
+    "sbar": 12.5,
+    "product": 0.12626692073449652,
+    "product_discrete": 0.12879225914918646
+   },
+   {
+    "b": 0.3,
+    "s": 0.0003,
+    "gamma": 5.355613651641506e-08,
+    "sbar": 2333999.5000000005,
+    "product": 0.12499999585124452,
+    "product_discrete": 0.12500000924027865
+   },
+   {
+    "b": 0.3,
+    "s": 0.003,
+    "gamma": 5.341976628752757e-06,
+    "sbar": 23399.5,
+    "product": 0.12499958212450013,
+    "product_discrete": 0.1250009176186573
+   },
+   {
+    "b": 0.3,
+    "s": 0.03,
+    "gamma": 0.0005217348983824284,
+    "sbar": 239.49999999999997,
+    "product": 0.12495550816259159,
+    "product_discrete": 0.1250859418871872
+   },
+   {
+    "b": 0.3,
+    "s": 0.15,
+    "gamma": 0.012166569743136258,
+    "sbar": 10.166666666666664,
+    "product": 0.12369345905521859,
+    "product_discrete": 0.12673510149100264
+   },
+   {
+    "b": 0.3,
+    "s": 0.3,
+    "gamma": 0.047705704936877605,
+    "sbar": 2.5,
+    "product": 0.119264262342194,
+    "product_discrete": 0.13119068857641342
+   },
+   {
+    "b": 0.5,
+    "s": 0.0005,
+    "gamma": 1.2500004687500327e-07,
+    "sbar": 999999.5,
+    "product": 0.12499998437497983,
+    "product_discrete": 0.12500001562499155
+   },
+   {
+    "b": 0.5,
+    "s": 0.005,
+    "gamma": 1.2500468776043142e-05,
+    "sbar": 9999.5,
+    "product": 0.1249984375260434,
+    "product_discrete": 0.12500156264323742
+   },
+   {
+    "b": 0.5,
+    "s": 0.05,
+    "gamma": 0.0012547137138050482,
+    "sbar": 99.49999999999999,
+    "product": 0.12484401452360228,
+    "product_discrete": 0.12515769295205353
+   },
+   {
+    "b": 0.5,
+    "s": 0.25,
+    "gamma": 0.03466823209753695,
+    "sbar": 3.5,
+    "product": 0.12133881234137933,
+    "product_discrete": 0.13000587036576355
+   },
+   {
+    "b": 0.0,
+    "s": 0.01,
+    "gamma": 0.005025167926750721,
+    "sbar": 49.5,
+    "product": 0.24874581237416069,
+    "product_discrete": 0.25000210435584835
+   },
+   {
+    "b": 0.0,
+    "s": 0.1,
+    "gamma": 0.052680257828913155,
+    "sbar": 4.5,
+    "product": 0.23706116023010917,
+    "product_discrete": 0.2502312246873375
+   },
+   {
+    "b": 0.0,
+    "s": 0.5,
+    "gamma": 0.34657359027997264,
+    "sbar": 0.5,
+    "product": 0.17328679513998632,
+    "product_discrete": 0.25993019270997947
+   }
+  ],
+  "never_below_prereg": false,
+  "discrete_posthoc": true,
+  "continuum_ok": true,
+  "poisson_products": [
+   [
+    0.25,
+    0.5
+   ],
+   [
+    0.1286796564403575,
+    0.17157287525381
+   ],
+   [
+    0.1250007735052768,
+    0.12562266790082544
+   ],
+   [
+    0.12500000007806394,
+    0.12500624976558347
+   ]
+  ],
+  "mc_gamma": 0.03133333409721366,
+  "mc_expected": 0.03125
+ },
+ "lpf": {
+  "L": 0.04594337917352708,
+  "R": 0.0285009978238748,
+  "sig2_tm": 7.569000000000001e-31,
+  "convention_ratio": 1.0037119390823839,
+  "convention_ok": true,
+  "quadrature_ratio": 1.0000791804309583,
+  "quadrature_ok": true,
+  "mc_ratio": 0.9946738491682986,
+  "mc_ok": true
+ },
+ "window_P": [
+  {
+   "R0": 1e-10,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 2.970268552770427e-16,
+   "hi_by": "bulk X-ray",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.700000000000001e-12,
+    "bulk X-ray": 2.970268552770427e-16
+   },
+   "decades": -4.2838738273930925
+  },
+  {
+   "R0": 1.778279410038923e-10,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 5.281967409677763e-15,
+   "hi_by": "bulk X-ray",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 2.7511815643464902e-11,
+    "bulk X-ray": 5.281967409677763e-15
+   },
+   "decades": -3.0338738273930925
+  },
+  {
+   "R0": 3.1622776601683795e-10,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 9.39281388912659e-14,
+   "hi_by": "bulk X-ray",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.700000000000002e-11,
+    "bulk X-ray": 9.39281388912659e-14
+   },
+   "decades": -1.7838738273930927
+  },
+  {
+   "R0": 5.623413251903491e-10,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 1.6703047541361428e-12,
+   "hi_by": "bulk X-ray",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 2.75118156434649e-10,
+    "bulk X-ray": 1.6703047541361428e-12
+   },
+   "decades": -0.5338738273930927
+  },
+  {
+   "R0": 1e-09,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 2.970268552770428e-11,
+   "hi_by": "bulk X-ray",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.700000000000002e-10,
+    "bulk X-ray": 2.970268552770428e-11
+   },
+   "decades": 0.7161261726069073
+  },
+  {
+   "R0": 1.7782794100389228e-09,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 5.281967409677761e-10,
+   "hi_by": "bulk X-ray",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 2.75118156434649e-09,
+    "bulk X-ray": 5.281967409677761e-10
+   },
+   "decades": 1.966126172606907
+  },
+  {
+   "R0": 3.1622776601683795e-09,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 8.700000000000002e-09,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.700000000000002e-09,
+    "bulk X-ray": 9.392813889126587e-09
+   },
+   "decades": 3.1828497079912688
+  },
+  {
+   "R0": 5.623413251903491e-09,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 2.75118156434649e-08,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 2.75118156434649e-08,
+    "bulk X-ray": 1.670304754136143e-07
+   },
+   "decades": 3.6828497079912688
+  },
+  {
+   "R0": 1e-08,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 8.700000000000001e-08,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714285714,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.700000000000001e-08,
+    "bulk X-ray": 2.9702685527704286e-06
+   },
+   "decades": 4.182849707991269
+  },
+  {
+   "R0": 1.7782794100389228e-08,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 2.75118156434649e-07,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.005714285714289791,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 2.75118156434649e-07,
+    "bulk X-ray": 5.281967409677762e-05
+   },
+   "decades": 4.682849707991269
+  },
+  {
+   "R0": 3.162277660168379e-08,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 8.699999999999999e-07,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.005715109675983801,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.699999999999999e-07,
+    "bulk X-ray": 0.0009392813889126582
+   },
+   "decades": 5.182849707991269
+  },
+  {
+   "R0": 5.6234132519034905e-08,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 2.7511815643464895e-06,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.006085503245425626,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 2.7511815643464895e-06,
+    "bulk X-ray": 0.01670304754136142
+   },
+   "decades": 5.682849707991268
+  },
+  {
+   "R0": 1e-07,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 8.7e-06,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.009733754083549265,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.7e-06,
+    "bulk X-ray": 0.2970268552770427
+   },
+   "decades": 6.182849707991269
+  },
+  {
+   "R0": 1.7782794100389227e-07,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 2.7511815643464896e-05,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.023421109030604556,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 2.7511815643464896e-05,
+    "bulk X-ray": 5.281967409677759
+   },
+   "decades": 6.682849707991269
+  },
+  {
+   "R0": 3.162277660168379e-07,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 8.7e-05,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.06750760627859534,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.7e-05,
+    "bulk X-ray": 93.92813889126586
+   },
+   "decades": 7.182849707991269
+  },
+  {
+   "R0": 5.62341325190349e-07,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.00027511815643464896,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.2071800101067376,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 0.00027511815643464896,
+    "bulk X-ray": 1670.3047541361416
+   },
+   "decades": 7.682849707991268
+  },
+  {
+   "R0": 1e-06,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.00087,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.6489448769656814,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 0.00087,
+    "bulk X-ray": 29702.685527704274
+   },
+   "decades": 8.182849707991268
+  },
+  {
+   "R0": 1.778279410038923e-06,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.011494252873563218,
+   "hi_by": "atom fountain 54 cm [recalled]",
+   "all_hi": {
+    "KDTL coherence": 2.045953964341078,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218
+   },
+   "decades": 9.303811202754032
+  },
+  {
+   "R0": 3.162277660168379e-06,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.011494252873563218,
+   "hi_by": "atom fountain 54 cm [recalled]",
+   "all_hi": {
+    "KDTL coherence": 6.463692788497341,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218
+   },
+   "decades": 9.303811202754032
+  },
+  {
+   "R0": 5.623413251903491e-06,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.011494252873563218,
+   "hi_by": "atom fountain 54 cm [recalled]",
+   "all_hi": {
+    "KDTL coherence": 20.433812172423316,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218
+   },
+   "decades": 9.303811202754032
+  },
+  {
+   "R0": 1e-05,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.011494252873563218,
+   "hi_by": "atom fountain 54 cm [recalled]",
+   "all_hi": {
+    "KDTL coherence": 64.6112094297026,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218
+   },
+   "decades": 9.303811202754032
+  },
+  {
+   "R0": 1.778279410038923e-05,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.011494252873563218,
+   "hi_by": "atom fountain 54 cm [recalled]",
+   "all_hi": {
+    "KDTL coherence": 204.31240612039056,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218
+   },
+   "decades": 9.303811202754032
+  },
+  {
+   "R0": 3.1622776601683795e-05,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.011494252873563218,
+   "hi_by": "atom fountain 54 cm [recalled]",
+   "all_hi": {
+    "KDTL coherence": 646.086379592022,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218
+   },
+   "decades": 9.303811202754032
+  },
+  {
+   "R0": 5.623413251903491e-05,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.011494252873563218,
+   "hi_by": "atom fountain 54 cm [recalled]",
+   "all_hi": {
+    "KDTL coherence": 2043.09834674999,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218
+   },
+   "decades": 9.303811202754032
+  },
+  {
+   "R0": 0.0001,
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 0.011494252873563218,
+   "hi_by": "atom fountain 54 cm [recalled]",
+   "all_hi": {
+    "KDTL coherence": 6460.838081542133,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218
+   },
+   "decades": 9.303811202754032
+  }
+ ],
+ "window_G": [
+  {
+   "R0": 1e-10,
+   "lo": 1.6060041466327004e-14,
+   "hi": 5.2e-19,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 0.0033265389310750157,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5e-14,
+    "X-ray": 5.2e-19
+   },
+   "decades": -4.489743318638732
+  },
+  {
+   "R0": 1.778279410038923e-10,
+   "lo": 2.8559241063940625e-15,
+   "hi": 1.6443843832875576e-18,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 0.0010519439747418923,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 1.5811388300841898e-13,
+    "X-ray": 1.6443843832875576e-18
+   },
+   "decades": -3.2397433186387317
+  },
+  {
+   "R0": 3.1622776601683795e-10,
+   "lo": 5.078631035034371e-16,
+   "hi": 5.2000000000000016e-18,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 0.00033265389310750156,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5e-13,
+    "X-ray": 5.2000000000000016e-18
+   },
+   "decades": -1.9897433186387317
+  },
+  {
+   "R0": 5.623413251903491e-10,
+   "lo": 9.031225000786286e-17,
+   "hi": 1.6443843832875573e-17,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 0.00010519439747418923,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 1.5811388300841897e-12,
+    "X-ray": 1.6443843832875573e-17
+   },
+   "decades": -0.7397433186387319
+  },
+  {
+   "R0": 1e-09,
+   "lo": 1.6060041466327e-17,
+   "hi": 5.2e-17,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 3.326538931075015e-05,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5.0000000000000005e-12,
+    "X-ray": 5.2e-17
+   },
+   "decades": 0.5102566813612682
+  },
+  {
+   "R0": 1.7782794100389228e-09,
+   "lo": 2.8559241063940622e-18,
+   "hi": 1.6443843832875575e-16,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418921e-05,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 1.5811388300841897e-11,
+    "X-ray": 1.6443843832875575e-16
+   },
+   "decades": 1.7602566813612683
+  },
+  {
+   "R0": 3.1622776601683795e-09,
+   "lo": 5.078631035034371e-19,
+   "hi": 5.200000000000002e-16,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 3.326538931075016e-06,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5.000000000000001e-11,
+    "X-ray": 5.200000000000002e-16
+   },
+   "decades": 3.0102566813612683
+  },
+  {
+   "R0": 5.623413251903491e-09,
+   "lo": 9.031225000786283e-20,
+   "hi": 1.6443843832875576e-15,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418921e-06,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 1.5811388300841898e-10,
+    "X-ray": 1.6443843832875576e-15
+   },
+   "decades": 4.260256681361268
+  },
+  {
+   "R0": 1e-08,
+   "lo": 1.6060041466327003e-20,
+   "hi": 5.200000000000001e-15,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 3.326538931075015e-07,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5e-10,
+    "X-ray": 5.200000000000001e-15
+   },
+   "decades": 5.510256681361268
+  },
+  {
+   "R0": 1.7782794100389228e-08,
+   "lo": 2.855924106394062e-21,
+   "hi": 1.6443843832875576e-14,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418922e-07,
+    "KDTL coherence": 2.2857142857142858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 1.5811388300841898e-09,
+    "X-ray": 1.6443843832875576e-14
+   },
+   "decades": 6.760256681361268
+  },
+  {
+   "R0": 3.162277660168379e-08,
+   "lo": 5.078631035034373e-22,
+   "hi": 5.2000000000000006e-14,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 3.326538931075016e-08,
+    "KDTL coherence": 2.2857143332244858e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5e-09,
+    "X-ray": 5.2000000000000006e-14
+   },
+   "decades": 8.010256681361268
+  },
+  {
+   "R0": 5.6234132519034905e-08,
+   "lo": 9.031225000786287e-23,
+   "hi": 1.6443843832875572e-13,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418924e-08,
+    "KDTL coherence": 2.2942512790391795e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 1.5811388300841896e-08,
+    "X-ray": 1.6443843832875572e-13
+   },
+   "decades": 9.260256681361268
+  },
+  {
+   "R0": 1e-07,
+   "lo": 1.6060041466327006e-23,
+   "hi": 5.2e-13,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 3.326538931075016e-09,
+    "KDTL coherence": 2.755600554970578e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5e-08,
+    "X-ray": 5.2e-13
+   },
+   "decades": 10.510256681361268
+  },
+  {
+   "R0": 1.7782794100389227e-07,
+   "lo": 2.855924106394063e-24,
+   "hi": 1.644384383287557e-12,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418926e-09,
+    "KDTL coherence": 5.335044257477737e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 1.5811388300841896e-07,
+    "X-ray": 1.644384383287557e-12
+   },
+   "decades": 11.760256681361268
+  },
+  {
+   "R0": 3.162277660168379e-07,
+   "lo": 5.078631035034373e-25,
+   "hi": 5.200000000000001e-12,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 3.3265389310750166e-10,
+    "KDTL coherence": 1.4098203367104215e-06,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5e-07,
+    "X-ray": 5.200000000000001e-12
+   },
+   "decades": 13.010256681361268
+  },
+  {
+   "R0": 5.62341325190349e-07,
+   "lo": 9.031225000786288e-26,
+   "hi": 1.644384383287557e-11,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418926e-10,
+    "KDTL coherence": 4.201542114754466e-06,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 1.5811388300841894e-06,
+    "X-ray": 1.644384383287557e-11
+   },
+   "decades": 14.260256681361268
+  },
+  {
+   "R0": 1e-06,
+   "lo": 1.606004146632701e-26,
+   "hi": 3.326538931075016e-11,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 3.326538931075016e-11,
+    "KDTL coherence": 1.3036293094809258e-05,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 4.9999999999999996e-06,
+    "X-ray": 5.2e-11
+   },
+   "decades": 15.316245948163616
+  },
+  {
+   "R0": 1.778279410038923e-06,
+   "lo": 2.8559241063940617e-27,
+   "hi": 1.0519439747418921e-11,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418921e-11,
+    "KDTL coherence": 4.0976302054669426e-05,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163
+   },
+   "decades": 15.566245948163616
+  },
+  {
+   "R0": 3.162277660168379e-06,
+   "lo": 5.078631035034372e-28,
+   "hi": 3.326538931075016e-12,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 3.326538931075016e-12,
+    "KDTL coherence": 0.00012933102389708751,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163
+   },
+   "decades": 15.816245948163616
+  },
+  {
+   "R0": 5.623413251903491e-06,
+   "lo": 9.031225000786283e-29,
+   "hi": 1.0519439747418921e-12,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418921e-12,
+    "KDTL coherence": 0.0004087333942966574,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163
+   },
+   "decades": 16.066245948163616
+  },
+  {
+   "R0": 1e-05,
+   "lo": 1.6060041466327e-29,
+   "hi": 3.3265389310750147e-13,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 3.3265389310750147e-13,
+    "KDTL coherence": 0.0012922813339781118,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163
+   },
+   "decades": 16.316245948163616
+  },
+  {
+   "R0": 1.778279410038923e-05,
+   "lo": 2.8559241063940618e-30,
+   "hi": 1.051943974741892e-13,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 1.051943974741892e-13,
+    "KDTL coherence": 0.004086305266057649,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163
+   },
+   "decades": 16.566245948163616
+  },
+  {
+   "R0": 3.1622776601683795e-05,
+   "lo": 5.07863103503437e-31,
+   "hi": 3.3265389310750155e-14,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 3.3265389310750155e-14,
+    "KDTL coherence": 0.012921784734986492,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163
+   },
+   "decades": 16.816245948163616
+  },
+  {
+   "R0": 5.623413251903491e-05,
+   "lo": 9.031225000786285e-32,
+   "hi": 1.0519439747418925e-14,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 1.0519439747418925e-14,
+    "KDTL coherence": 0.040862024078925106,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163
+   },
+   "decades": 17.066245948163616
+  },
+  {
+   "R0": 0.0001,
+   "lo": 1.6060041466327e-32,
+   "hi": 3.3265389310750155e-15,
+   "hi_by": "LPF back-action",
+   "all_hi": {
+    "LPF back-action": 3.3265389310750155e-15,
+    "KDTL coherence": 0.12921681877460403,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163
+   },
+   "decades": 17.316245948163616
+  }
+ ],
+ "R0_open_P": 7.190759529244604e-10,
+ "R0_open_G": 7.905851704587429e-10,
+ "at_1e-7": {
+  "P": {
+   "lo": 5.710439630472092e-12,
+   "lo_other_mass_only": 9.426021568915454e-16,
+   "hi": 8.7e-06,
+   "hi_by": "cold-atom heating",
+   "all_hi": {
+    "KDTL coherence": 0.009733754083549265,
+    "atom fountain 54 cm [recalled]": 0.011494252873563218,
+    "cold-atom heating": 8.7e-06,
+    "bulk X-ray": 0.2970268552770427
+   },
+   "asd_lo_fm": 0.0014096925166164032,
+   "asd_hi_fm": 1.74
+  },
+  "G": {
+   "lo": 1.6060041466327006e-23,
+   "hi": 5.2e-13,
+   "hi_by": "X-ray",
+   "all_hi": {
+    "LPF back-action": 3.326538931075016e-09,
+    "KDTL coherence": 2.755600554970578e-07,
+    "atom fountain 54 cm [recalled]": 0.0001321178491214163,
+    "cold-atom heating": 5e-08,
+    "X-ray": 5.2e-13
+   },
+   "asd_lo_fm": 9.66987605753953e-06,
+   "asd_hi_fm": 1.74
+  }
+ },
+ "experiments": [
+  {
+   "name": "25 kDa molecules, 7 ms (done)",
+   "N": 25000.0,
+   "tau": 0.007,
+   "Ntau": 175.0,
+   "V_max": 0.999999999000673,
+   "floor_needed_fm": 5.500511093901209e-05,
+   "closes": false
+  },
+  {
+   "name": "1e7 amu nanoparticle, 1 s",
+   "N": 10000000.0,
+   "tau": 1.0,
+   "Ntau": 10000000.0,
+   "V_max": 0.9999428972341203,
+   "floor_needed_fm": 0.013148736450783896,
+   "closes": false
+  },
+  {
+   "name": "1e9 amu nanoparticle, 10 s",
+   "N": 1000000000.0,
+   "tau": 10.0,
+   "Ntau": 10000000000.0,
+   "V_max": 0.9444954623834121,
+   "floor_needed_fm": 0.4157995553775558,
+   "closes": false
+  },
+  {
+   "name": "MAQRO-class 1e10 amu, 100 s [recalled]",
+   "N": 10000000000.0,
+   "tau": 100.0,
+   "Ntau": 1000000000000.0,
+   "V_max": 0.0033112165131865,
+   "floor_needed_fm": 4.1579955537755575,
+   "closes": true
+  },
+  {
+   "name": "gravity-entanglement mass 1e-14 kg, 2.5 s [recalled]",
+   "N": 6022282445046.673,
+   "tau": 2.5,
+   "Ntau": 15055706112616.682,
+   "V_max": 4.5884059838351676e-38,
+   "floor_needed_fm": 16.13372258017808,
+   "closes": true
+  }
+ ],
+ "Ntau_close": 175117865647.99533,
+ "asd_coeff_fm": 4.157995553775558e-06,
+ "checks": {
+  "tradeoff_never_below_prereg": false,
+  "tradeoff_discrete_posthoc": true,
+  "tradeoff_continuum": true,
+  "convention": true,
+  "quadrature": true,
+  "shot_noise_mc": true
+ }
+}

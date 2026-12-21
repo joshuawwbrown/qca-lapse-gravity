@@ -1,0 +1,2 @@
+start: 20000 cells, 135175 tets, mean degree 15.518
+after start relaxation: 135175 tets, mean degree 15.518, flips 2->3 0, 3->2 0

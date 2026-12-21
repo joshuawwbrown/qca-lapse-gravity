@@ -1,0 +1,10 @@
+Plan WY run notes (all times UTC, 2026-12-15)
+- y_scan.py (free-walk band only, no seam) was run BEFORE the pre-registration to choose placement B and rho_y = 0.3; stated in y_prereg.py.
+- y_checks.py: one run, no change after the first output.  Cosmetic: the rows of the x-gadget-only tick print 'rho_y -0.0'.
+- Packet runs: main_S-cos-12_xy was run first alone (timing test, same command line), then run_packets.sh (11 runs, two at a time).
+  After that complete set (kept in results/runs_first/) y_runs.py got ONE extra reading (box64: 64-row taper; post hoc, labelled so in
+  wy1.txt) and all 12 runs were repeated; left, |k_x| > pi/4, near and every registered box value are identical to the first set.
+  No registered window was changed.  The pre-registration's sentence for rival (ii) is incomplete (no window): reported as a read-out.
+- Not done: frequency-domain sigma tables with the y gadget, the 1D regressions W7, time-dependent meshes.
+- y_bound.py (post hoc, exploratory): dense eigenphases on a 40 x 40/41 mesh; see results/bound.txt if present.
+- y_bound2.py (post hoc): follow-up of y_bound.py, weight of all states below the rest energy near the seam rows; results/bound2_*.txt.

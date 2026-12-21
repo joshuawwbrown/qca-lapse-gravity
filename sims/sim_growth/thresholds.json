@@ -1,0 +1,44 @@
+{
+ "_note": "Pass/fail thresholds for Part 1, written before any simulation was run (see file mtime vs out/). Estimator definitions are part of the threshold.",
+ "sizes": {
+  "N0": 20000,
+  "N_final_target": 1280000,
+  "snapshots": "every doubling of N (N0 * 2^j)"
+ },
+ "T1_hop_growth": {
+  "estimator": "R_j = mean over landmark pairs (34 tetrads x 6 pairs = 204 pairs) of d_j/d_0, hop distance on the cell graph",
+  "pass": "|R_j / (N_j/N0)^(1/3) - 1| <= 0.10 at every snapshot j >= 1"
+ },
+ "T2_hausdorff": {
+  "estimator": "V(r) = mean number of cells within r hops of 48 random centres; d_H = ln(V(rmax)/V(r1))/ln(rmax/r1), rmax = largest r with V <= 0.25 N, r1 = ceil(rmax/2)",
+  "pass_abs": "2.8 <= d_H <= 3.2 at every snapshot (the plan's criterion)",
+  "pass_rel": "|d_H - d_H(fresh static graph of the same family at the same N)| <= 0.2 at the snapshots where a fresh control exists (N0, 8 N0, final); reported separately because the estimator is biased low at small radius"
+ },
+ "T2_spectral": {
+  "estimator": "P(t) = mean return probability of the lazy random walk (stochastic trace, Rademacher probes); d_s = -2 ln(P(64)/P(16))/ln(4)",
+  "pass": "|d_s(rule) - d_s(static control: the rule's own start graph, no growth, same t window)| <= 0.2 at start, middle (8 N0) and final snapshot"
+ },
+ "T3_stationary": {
+  "estimator": "degree distribution of the cell graph (and edge valence for the triangulation) at each snapshot",
+  "pass": "sd of degree at the final snapshot within 10% of the sd one doubling earlier AND max degree at final <= 1.5 x max degree two doublings earlier"
+ },
+ "T4_isotropy": {
+  "estimator": "per tetrad: g_p = d_final/d_0 for its six pairs; a = rms over the six of (g_p/mean(g) - 1)",
+  "pass": "median over the 34 tetrads of a <= 0.10 at the final snapshot (control values show the integer-rounding floor)"
+ },
+ "T5_long_links": {
+  "estimator": "20000 random edges; D1 = hop detour with the edge deleted; D2 = detour with the edge and all common neighbours of its endpoints deleted (D1 is always 2 in a triangulation, so D2 is the informative one there). Search capped at depth 10 / 200000 visited cells; not reached = long",
+  "pass": "fraction of edges whose detour exceeds (99.9th percentile of the start-state detour + 1 hop) is <= 1% at every snapshot, for both D1 and D2",
+  "amendment_before_any_growth_run": "Found on the static start graphs only (no growth run measured yet): when one end of the edge has no neighbour outside the ring, D2 is undefined (a cell enclosed by its neighbours, e.g. a newborn cell inside a tetrahedron). Such edges are counted separately as 'enclosed' and are not long links."
+ },
+ "verdict": "a rule 'keeps the network 3D, uniform and isotropic' only if T1, T2 (abs or rel, both shown), T2_spectral, T3, T4 and T5 all pass",
+ "density_fluctuations": "reported, no threshold: (i) sd/mean over landmark pairs of d_final/d_0; (ii) sd/mean of ball volume across centres at the radius where mean V first exceeds 1000; (iii) sd/mean of the growth factor of 200 initial regions (lineage counts) vs the branching-process value; (iv) kNN scaffold only: excess count variance in 8^3 boxes",
+ "seeds": {
+  "points": 1,
+  "pachner": 11,
+  "edge_split": 12,
+  "knn_scaffold": 13,
+  "measure": 7,
+  "fresh_controls": 101
+ }
+}

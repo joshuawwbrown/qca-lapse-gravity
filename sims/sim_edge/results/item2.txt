@@ -1,0 +1,43 @@
+== near zone: lattice field, lumps moved by the lattice force, half an orbit ==
+   thin lumps: d = 32 cells, W = 1.92 (W/d = 0.060), box 160^3; lattice force x d^2/m^2 = 1.00165 (two Gaussians in the continuum: 1.00000); |F1 + F2|/F = 1.0e-14; one field solve 0.4 s
+   fat lumps : d = 32 cells, W = 4.8 (W/d = 0.150), box 160^3; lattice force x d^2/m^2 = 1.00127 (two Gaussians in the continuum: 0.99994); |F1 + F2|/F = 1.0e-13; one field solve 0.4 s
+   wall time so far 48 s
+
+   thin lumps (W/d = 0.06): orbit radius stays within 1.0000 .. 1.0034 d; after half an orbit separation +3.4e-03, angle error -9.1e-03 rad; centre-of-mass drift 3.1e-14 cells; lattice (4 theta) part of the field stress / main part 7.1e-04
+   2-omega tensor part, ratios to (1/2) d2I/dt2:  matter momentum flux alone 0.4999;  box integral of t_ij / force moment sum x_(i F_j) = 0.9788  (rigid lumps: 1 - 6 W^2/d^2 = 0.9784);  inner 60% of the box / whole box = 1.0056
+      plan V2: + field stress   : Int S_ij / (1/2) d2I/dt2 = 0.9894;  conservation residual 0.0108
+      matter only               : Int S_ij / (1/2) d2I/dt2 = 0.4999;  conservation residual 0.5001
+      wrong sign                : Int S_ij / (1/2) d2I/dt2 = 0.0107;  conservation residual 0.9897
+
+   fat lumps (W/d = 0.15): orbit radius stays within 1.0000 .. 1.0032 d; after half an orbit separation +3.2e-03, angle error -8.1e-03 rad; centre-of-mass drift 1.1e-13 cells; lattice (4 theta) part of the field stress / main part 4.7e-04
+   2-omega tensor part, ratios to (1/2) d2I/dt2:  matter momentum flux alone 0.4999;  box integral of t_ij / force moment sum x_(i F_j) = 0.8658  (rigid lumps: 1 - 6 W^2/d^2 = 0.8650);  inner 60% of the box / whole box = 1.0064
+      plan V2: + field stress   : Int S_ij / (1/2) d2I/dt2 = 0.9329;  conservation residual 0.0672
+      matter only               : Int S_ij / (1/2) d2I/dt2 = 0.4999;  conservation residual 0.5001
+      wrong sign                : Int S_ij / (1/2) d2I/dt2 = 0.0669;  conservation residual 0.9332
+
+== far field: retarded integral, three speeds, extrapolated to v^2 -> 0 ==
+   case                                    direction         | amplitude / quadrupole formula at v = 0.05, 0.10, 0.20 -> v=0 | non-tensor share at the same v -> v=0 | constraint ratio -> v=0
+   plan V2: + field stress, thin lumps     face-on (0,0,1)   | 0.9887 0.9906 0.9984 -> 0.9880                         | 0.0000 0.0000 0.0000 -> +0.0000       | 0.0005 0.0005 0.0005 -> +0.0005
+   plan V2: + field stress, thin lumps     edge-on (1,0,0)   | 0.9874 0.9798 0.9683 -> 0.9903                         | 0.0015 0.0026 0.0115 -> +0.0012       | 0.0096 0.0125 0.0247 -> +0.0087
+   plan V2: + field stress, thin lumps     oblique (1,1,1)   | 0.9863 0.9832 0.9796 -> 0.9875                         | 0.0003 0.0004 0.0016 -> +0.0002       | 0.0075 0.0093 0.0171 -> +0.0069
+   matter only                             face-on (0,0,1)   | 0.5006 0.5025 0.5103 -> 0.5000                         | -0.0000 0.0000 0.0000 -> -0.0000       | 0.0000 0.0000 0.0000 -> +0.0000
+   matter only                             edge-on (1,0,0)   | 0.4982 0.4940 0.4940 -> 0.4999                         | 0.8758 0.8777 0.8791 -> +0.8750       | 0.7080 0.7101 0.7134 -> +0.7071
+   matter only                             oblique (1,1,1)   | 0.4996 0.4989 0.5040 -> 0.5000                         | 0.6117 0.6131 0.6120 -> +0.6111       | 0.5778 0.5791 0.5822 -> +0.5774
+   wrong sign                              face-on (0,0,1)   | 0.0130 0.0149 0.0225 -> 0.0124                         | 0.0090 0.0069 0.0030 -> +0.0097       | 0.0395 0.0345 0.0226 -> +0.0414
+   wrong sign                              edge-on (1,0,0)   | 0.0097 0.0194 0.0755 -> 0.0068                         | 1.0000 0.9999 0.9991 -> +1.0000       | 53.4736 38.4782 14.2751 -> +59.2672
+   wrong sign                              oblique (1,1,1)   | 0.0142 0.0210 0.0596 -> 0.0122                         | 0.9999 0.9997 0.9977 -> +0.9999       | 43.9718 34.5814 15.3993 -> +47.5104
+   + field stress, fat rigid lumps         face-on (0,0,1)   | 0.9324 0.9343 0.9421 -> 0.9318                         | 0.0000 0.0000 0.0000 -> +0.0000       | 0.0004 0.0004 0.0004 -> +0.0004
+   + field stress, fat rigid lumps         edge-on (1,0,0)   | 0.9313 0.9241 0.9137 -> 0.9341                         | 0.0376 0.0419 0.0602 -> +0.0363       | 0.0526 0.0554 0.0666 -> +0.0517
+   + field stress, fat rigid lumps         oblique (1,1,1)   | 0.9303 0.9275 0.9249 -> 0.9314                         | 0.0085 0.0092 0.0126 -> +0.0082       | 0.0427 0.0445 0.0520 -> +0.0420
+   control, exact point-mass interaction stress (checks7): amplitude ratio face-on (0,0,1): 1.0005 1.0024 1.0102 -> 0.9999; edge-on (1,0,0): 0.9969 0.9892 0.9771 -> 0.9999; oblique (1,1,1): 0.9987 0.9956 0.9920 -> 0.9999
+
+== verdicts against thresholds.py ==
+   PASS criterion, plan V2 rule: far-field amplitude within 3% (v^2 -> 0), all directions  : 0.0125 (limit 0.03) -> PASS
+   PASS criterion, plan V2 rule: non-tensor share under 3% (v^2 -> 0), all directions      : 0.0012 (limit 0.03) -> PASS
+   PASS criterion, plan V2 rule: near-zone conservation residual                           : 0.0108 (limit 0.02) -> PASS
+   PASS criterion, plan V2 rule: far-field constraint ratio (v^2 -> 0)                     : 0.0087 (limit 0.03) -> PASS
+   ablation, matter only : amplitude 0.5000 (pre-registered 0.5 +- 0.02), edge-on non-tensor share 0.875 (> 0.5) -> as predicted
+   ablation, wrong sign  : largest amplitude 0.0124 (pre-registered < 0.05) -> as predicted
+   ablation, fat rigid lumps (W/d = 0.15): amplitude 0.9318 (pre-registered 0.9325 +- 0.01) -> as predicted
+
+runtime 50 s

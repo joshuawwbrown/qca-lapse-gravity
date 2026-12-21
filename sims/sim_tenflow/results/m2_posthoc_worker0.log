@@ -1,0 +1,13 @@
+GEO2_c0.05_q0.1_th0_golden_Y: T 852, head +0.04926, in far 0.9982, lobe 0.9961, L_tr 0.00551, 68 s
+GEO2_c0.05_q0.2_th0_golden_Y: T 852, head +0.04970, in far 0.9966, lobe 0.9853, L_tr 0.00696, 71 s
+GEO_c0.1_q0.23_th0.2_golden_W16r: T 951, head +0.09949, in far 0.9979, lobe 0.9912, L_tr 0.00571, 16 s
+GEO_c0.1_q0.46_th0.2_golden_W16r: T 622, head +0.09891, in far 0.9982, lobe 0.9661, L_tr 0.00633, 8 s
+GEO_c0.1_q0.8_th0_golden_W16: T 432, head +0.09971, in far 0.9560, lobe 0.9254, L_tr 0.05014, 7 s
+GEO_c0.1_q0.8_th0_golden_W32r: T 432, head +0.09971, in far 0.9672, lobe 0.9372, L_tr 0.03789, 5 s
+GEO_c0.1_q0.4_th0_golden_W16: T 432, head +0.09869, in far 0.9981, lobe 0.9673, L_tr 0.00526, 7 s
+GEO_c0.1_q0.4_th0_golden_W32r: T 432, head +0.09867, in far 0.9995, lobe 0.9699, L_tr 0.00355, 8 s
+GEO_c0.1_q0.2_th0_golden_W16: T 432, head +0.09785, in far 0.9983, lobe 0.9953, L_tr 0.00489, 7 s
+GEO_c0.1_q0.2_th0_golden_W32r: T 432, head +0.09781, in far 0.9991, lobe 0.9966, L_tr 0.00384, 10 s
+GEO_c0.1_q0.1_th0_golden_W16: T 432, head +0.06510, in far 0.9991, lobe 0.9968, L_tr 0.01358, 7 s
+GEO_c0.1_q0.1_th0_golden_W32r: T 432, head +0.06512, in far 0.9989, lobe 0.9967, L_tr 0.01376, 10 s
+GEO_c0.1_q0.4_th0_golden_T96: T 432, head +0.10037, in far 0.9983, lobe 0.9949, L_tr 0.00606, 8 s

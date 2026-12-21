@@ -1,0 +1,11 @@
+== C1-R rays, f = exp(-GM/r), H = sqrt(m^2 f^2 + f^4 k^2 (1 + eps f)) ==
+   light (m = 0, eps = 0: the tick's light cone is unchanged at k -> 0): bending x b / GM = 4.0013 (stored 4.0013 within 0.001): as registered
+   massive, eps = 0     : perihelion advance / (6 pi GM / p) = 1.00076 over 3 orbits (p = 4997 GM, e = 0.199)
+   massive, eps = 0.015 : perihelion advance / (6 pi GM / p) = 1.00568 over 3 orbits (p = 5072 GM, e = 0.217)
+   massive, eps = 0.03  : perihelion advance / (6 pi GM / p) = 1.01046 over 3 orbits (p = 5147 GM, e = 0.235)
+   eps = 0: 1.0008 (stored 1.0008 within 0.0005): as registered
+   shift per eps: +0.3280, +0.3232 (registered 0.333 +- 0.15): as registered
+   scale: eps = 0.557 th; a nucleon at the Planck tick has th = 1.9e-20, so the shift of the perihelion ratio is ~3e-21; at the cell bound 8e-28 m ~2e-13.
+   Shapiro delay of light: geometry of the graded mesh (cell count), measured in c1_walk (1D mesh) with the gadget on.
+
+c1_rays: 3 of 3 registered comparisons as registered; not: none   (runtime 0 s)

@@ -1,0 +1,11 @@
+unit test, C = +0.5: max |finite-difference dL/dx, dL/dv - coded F, p| = 1.2e-11
+unit test, C = -3.5: max |finite-difference dL/dx, dL/dv - coded F, p| = 1.1e-11
+
+T3. Nordtvedt test: equal-mass circular binary (self-gravity |Omega|/M c^2 = m/2d) released at rest 1000 units from a unit mass
+     m/2d        plane of binary     accel(model)/accel(GR) - 1     eta = -(that)/(m/2d)     GR: binary / single body - 1
+     2.0e-03     containing g         -1.53643e-02                 7.682               -2.77e-05
+     2.0e-03     normal to g          -1.53571e-02                 7.679               -5.65e-05
+     1.0e-03     containing g         -7.78778e-03                 7.788               -9.87e-06
+     5.0e-04     containing g         -3.92688e-03                 7.854               -3.32e-06
+     PPN formula: eta = 4 beta - gamma - 3 - alpha1 + (2/3) alpha2 = 8 for the model (0 for GR)
+     Earth-Moon: difference of free-fall accelerations toward the Sun = eta x (4.64e-10 - 1.9e-11) = 3.6e-09;  lunar-orbit polarisation ~ 13.1 m x eta = 105 m  (self-energies and 13.1 m from memory)

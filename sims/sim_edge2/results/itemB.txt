@@ -1,0 +1,43 @@
+== B1. scalar / light rule: is the k^2 term one isotropic form? (unit cell [0,1)^3; c in box units per tick) ==
+   graph, level                       | cells | speed^2        | isotropy                                                                 | check
+   vertex graph, level 3              |     8 | c^2 = 0.1428571429 | spread of the k^2 coefficient 0.0e+00, off-diagonal 0.0e+00 (needed <= 1e-10): PASS | direct eigenvalue at |k| = 1e-3 agrees to 2.3e-08
+                                        next order, omega^2 = c^2 k^2 [1 - beta (c k tick)^2]: beta = [100] +0.1018, [110] +0.1200, [111] +0.1261, [210] +0.1135, [321] +0.1200
+   dual graph, level 3                |    48 | c^2 = 0.0138888889 | spread of the k^2 coefficient 2.5e-16, off-diagonal 9.8e-18 (needed <= 1e-10): PASS | direct eigenvalue at |k| = 1e-3 agrees to 6.4e-07
+                                        next order, omega^2 = c^2 k^2 [1 - beta (c k tick)^2]: beta = [100] +0.0833, [110] +0.2083, [111] +0.2500, [210] +0.1634, [321] +0.2083
+   vertex graph, level 4              |    16 | c^2 = 0.0892857143 | spread of the k^2 coefficient 0.0e+00, off-diagonal 0.0e+00 (needed <= 1e-10): PASS | direct eigenvalue at |k| = 1e-3 agrees to 5.1e-08
+                                        next order, omega^2 = c^2 k^2 [1 - beta (c k tick)^2]: beta = [100] +0.1166, [110] +0.1259, [111] +0.1290, [210] +0.1225, [321] +0.1259
+   dual graph, level 4                |    96 | c^2 = 0.0086805556 | spread of the k^2 coefficient 2.0e-16, off-diagonal 1.1e-17 (needed <= 1e-10): PASS | direct eigenvalue at |k| = 1e-3 agrees to 7.6e-07
+                                        next order, omega^2 = c^2 k^2 [1 - beta (c k tick)^2]: beta = [100] +0.4333, [110] +0.1893, [111] +0.1080, [210] +0.2772, [321] +0.1893
+   vertex graph, level 5              |    40 | c^2 = 0.0474137931 | spread of the k^2 coefficient 0.0e+00, off-diagonal 0.0e+00 (needed <= 1e-10): PASS | direct eigenvalue at |k| = 1e-3 agrees to 1.4e-07
+                                        next order, omega^2 = c^2 k^2 [1 - beta (c k tick)^2]: beta = [100] +0.1084, [110] +0.1084, [111] +0.1084, [210] +0.1084, [321] +0.1084
+   dual graph, level 5                |   192 | c^2 = 0.0052083333 | spread of the k^2 coefficient 0.0e+00, off-diagonal 2.5e-17 (needed <= 1e-10): PASS | direct eigenvalue at |k| = 1e-3 agrees to 3.0e-06
+                                        next order, omega^2 = c^2 k^2 [1 - beta (c k tick)^2]: beta = [100] +0.4169, [110] +0.2918, [111] +0.2503, [210] +0.3368, [321] +0.2917
+   speed steps between levels (vertex graph 3->4, 4->5; dual graph 3->4, 4->5): 1.2649, 1.3723; 1.2649, 1.2910   [wave-front runs of sim_timeslice, levels 15->16, 16->17: vertex 1.2656, 1.3686; dual 1.2655, 1.2917]
+   matter (scalar rule + mass term) and the frame rule for the ten tallies use the same matrix: same c^2 and same beta, by construction
+
+== B2. bound on the cell size from the next-order term (LHAASO GRB 221009A, quadratic limits) ==
+   vertex graph: beta between +0.1018 and +0.1290 over directions and levels (slower at high energy); group speed v = c [1 - 1.5 beta (E tick/hbar)^2] -> c x tick <= 7.96e-28 m  (2.86e-28 m / sqrt(beta))
+   dual graph: beta between +0.0833 and +0.4333 over directions and levels (slower at high energy); group speed v = c [1 - 1.5 beta (E tick/hbar)^2] -> c x tick <= 4.34e-28 m  (2.86e-28 m / sqrt(beta))
+   beta depends on direction: at this order the speed of light differs between crystal directions by (spread of beta) x (E tick/hbar)^2 / 2
+
+== B3. link tally as one number per link, combinatorial Hodge rule with unit weights ==
+   level 3: 56 links, 96 triangles per unit cell; massless branches at k = 0: 3 (constant fields are zero modes to 0e+00)
+      speed^2 of the three branches: [100]: 0.09375, 0.09375, 1.00000; [110]: 0.09375, 0.09375, 1.00000; [111]: 0.09375, 0.09375, 1.00000
+      tensor: T_xxxx = 1.00000 (along the motion), T_xxyy = 0.09375 (across), T_xyxy = 0.45312;  spread over directions and polarisations 2.289 (needed <= 1e-10): FAIL;  direct eigenvalues at |k| = 1e-3 agree to 5.8e-08
+      with the grad-div part weighted by 0.09375: one speed^2 = 0.09375 for all branches and directions (spread 1.0e-15); scalar rule on the same mesh: 0.14286 -> overall factor 1.5238 still needed
+   level 4: 112 links, 192 triangles per unit cell; massless branches at k = 0: 3 (constant fields are zero modes to 0e+00)
+      speed^2 of the three branches: [100]: 0.06000, 0.06000, 0.62500; [110]: 0.06000, 0.06000, 0.62500; [111]: 0.06000, 0.06000, 0.62500
+      tensor: T_xxxx = 0.62500 (along the motion), T_xxyy = 0.06000 (across), T_xyxy = -0.28250;  spread over directions and polarisations 2.275 (needed <= 1e-10): FAIL;  direct eigenvalues at |k| = 1e-3 agree to 2.7e-08
+      with the grad-div part weighted by 0.09600: one speed^2 = 0.06000 for all branches and directions (spread 3.4e-15); scalar rule on the same mesh: 0.08929 -> overall factor 1.4881 still needed
+   level 5: 232 links, 384 triangles per unit cell; massless branches at k = 0: 3 (constant fields are zero modes to 0e+00)
+      speed^2 of the three branches: [100]: 0.04545, 0.04545, 0.27500; [110]: 0.04545, 0.04545, 0.27500; [111]: 0.04545, 0.04545, 0.27500
+      tensor: T_xxxx = 0.27500 (along the motion), T_xxyy = 0.04545 (across), T_xyxy = 0.11477;  spread over directions and polarisations 1.882 (needed <= 1e-10): FAIL;  direct eigenvalues at |k| = 1e-3 agree to 4.3e-08
+      with the grad-div part weighted by 0.16529: one speed^2 = 0.04545 for all branches and directions (spread 6.3e-15); scalar rule on the same mesh: 0.04741 -> overall factor 1.0431 still needed
+   pre-registered expectation (fails: speed depends on direction or polarisation at any cell size): as predicted
+
+== B4. shape tally as one number per link, moved over links that share a cell ==
+   level 3: 56 link values per unit cell; branches with omega -> 0 at k = 0: 1 (six are needed for a symmetric tensor); next branch has cos(omega) = 0.4979 (omega = 1.050 per tick)
+   pre-registered expectation (fewer than 6 massless branches): as predicted: FAILS
+
+   summary: scalar vg: PASS (as expected); scalar dg: PASS (as expected); frame: PASS (as expected); link unit weights: FAIL (as expected); shape line graph: FAIL (as expected)
+runtime 2 s

@@ -1,0 +1,3 @@
+E/2mf 0.95212  flags: low-low 0.497  partner-partner 0.499  mixed 0.004
+E/2mf 0.95511  flags: low-low 0.001  partner-partner 0.001  mixed 0.997
+E/2mf 0.95680  flags: low-low 0.959  partner-partner 0.041  mixed 0.000

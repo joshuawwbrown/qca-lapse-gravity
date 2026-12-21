@@ -1,0 +1,352 @@
+{
+ "A": {
+  "beta": "a/4 - b/4 + 1",
+  "gamma": "1",
+  "zeta2": "a - b + kappa + 1",
+  "variants": {
+   "matter only (checks4 ten tallies)": {
+    "kappa": -1,
+    "a": 0,
+    "b": 0,
+    "beta": 1.0,
+    "gamma": 1.0,
+    "zeta2": 0.0,
+    "alpha1_links_on": 0.0,
+    "alpha1_links_off": -8.0,
+    "perihelion_factor": 1.0,
+    "nordtvedt_eta_links_on": 0.0,
+    "matches_prereg": true,
+    "energy_conserved": false
+   },
+   "shape stress only, plus sign (plan Test 1 fix)": {
+    "kappa": -1,
+    "a": 0,
+    "b": 1,
+    "beta": 0.75,
+    "gamma": 1.0,
+    "zeta2": -1.0,
+    "alpha1_links_on": 0.0,
+    "alpha1_links_off": -8.0,
+    "perihelion_factor": 1.0833333333333333,
+    "nordtvedt_eta_links_on": -0.6666666666666667,
+    "matches_prereg": true,
+    "energy_conserved": false
+   },
+   "shape stress only, wrong sign": {
+    "kappa": -1,
+    "a": 0,
+    "b": -1,
+    "beta": 1.25,
+    "gamma": 1.0,
+    "zeta2": 1.0,
+    "alpha1_links_on": 0.0,
+    "alpha1_links_off": -8.0,
+    "perihelion_factor": 0.9166666666666666,
+    "nordtvedt_eta_links_on": 0.6666666666666667,
+    "matches_prereg": true,
+    "energy_conserved": false
+   },
+   "full scalar-field stress-energy (a = b = +1)": {
+    "kappa": -1,
+    "a": 1,
+    "b": 1,
+    "beta": 1.0,
+    "gamma": 1.0,
+    "zeta2": 0.0,
+    "alpha1_links_on": 0.0,
+    "alpha1_links_off": -8.0,
+    "perihelion_factor": 1.0,
+    "nordtvedt_eta_links_on": 0.0,
+    "matches_prereg": true,
+    "energy_conserved": true
+   },
+   "Newtonian field energy -|grad phi|^2/8pi, kappa=0": {
+    "kappa": 0,
+    "a": -1,
+    "b": 1,
+    "beta": 0.5,
+    "gamma": 1.0,
+    "zeta2": -1.0,
+    "alpha1_links_on": 0.0,
+    "alpha1_links_off": -8.0,
+    "perihelion_factor": 1.1666666666666667,
+    "nordtvedt_eta_links_on": -1.6666666666666667,
+    "matches_prereg": true,
+    "energy_conserved": true
+   }
+  }
+ },
+ "B": {
+  "matter only (checks4 ten tallies)": {
+   "Meff": 0.9976027175688726,
+   "beta_fit": 0.9999999967578368,
+   "gamma_fit": 1.0000000000002267,
+   "perihelion_ratio": 0.9998626551447791,
+   "perihelion_pred": 1.0,
+   "beta_ok": true,
+   "gamma_ok": true,
+   "perihelion_ok": true
+  },
+  "shape stress only, plus sign (plan Test 1 fix)": {
+   "Meff": 0.9964040763534541,
+   "beta_fit": 0.7481922946218851,
+   "gamma_fit": 1.0016039559906302,
+   "perihelion_ratio": 1.0849096258933524,
+   "perihelion_pred": 1.0833333333333333,
+   "beta_ok": true,
+   "gamma_ok": true,
+   "perihelion_ok": true
+  },
+  "shape stress only, wrong sign": {
+   "Meff": 0.9988013587843527,
+   "beta_fit": 1.250600392463482,
+   "gamma_fit": 0.9983998937594984,
+   "perihelion_ratio": 0.9152239202884883,
+   "perihelion_pred": 0.9166666666666666,
+   "beta_ok": true,
+   "gamma_ok": true,
+   "perihelion_ok": true
+  },
+  "full scalar-field stress-energy (a = b = +1)": {
+   "Meff": 0.9976027175688726,
+   "beta_fit": 0.9999999967578368,
+   "gamma_fit": 1.0016020288028478,
+   "perihelion_ratio": 1.0008964173494466,
+   "perihelion_pred": 1.0,
+   "beta_ok": true,
+   "gamma_ok": true,
+   "perihelion_ok": true
+  },
+  "Newtonian field energy -|grad phi|^2/8pi, kappa=0": {
+   "Meff": 0.9976027175690427,
+   "beta_fit": 0.49759407423054614,
+   "gamma_fit": 1.0016020288029803,
+   "perihelion_ratio": 1.1685209019893033,
+   "perihelion_pred": 1.1666666666666667,
+   "beta_ok": true,
+   "gamma_ok": true,
+   "perihelion_ok": true
+  }
+ },
+ "C_validation": {
+  "GR / model + link tallies (C = -7/2)": {
+   "rel_err_of_1PN_part": 0.007401827378926884,
+   "size_1PN_over_newton": 0.02778958229937497
+  },
+  "scalar T layer only (C = +1/2)": {
+   "rel_err_of_1PN_part": 0.0005612126953029767,
+   "size_1PN_over_newton": 0.013195831142256286
+  }
+ },
+ "C_validation_scaling": {
+  "rows": [
+   [
+    1.0,
+    0.007401827378926884,
+    0.0005612126953029767
+   ],
+   [
+    4.0,
+    0.0018774961271454086,
+    0.0001423767128298696
+   ],
+   [
+    16.0,
+    0.00047109198942012627,
+    3.573559399296585e-05
+   ],
+   [
+    64.0,
+    0.00011787905306879411,
+    8.951922489891278e-06
+   ]
+  ],
+  "slopes": [
+   -0.9956117926553819,
+   -0.9952449196741929
+  ]
+ },
+ "C_periastron": {
+  "matter only (checks4 ten tallies)": [
+   {
+    "m2_over_m1": 1e-07,
+    "nu": 9.999998000000298e-08,
+    "advance_ratio": 0.9945626382351022,
+    "minus_base": 0.0,
+    "formula_minus_1": 0.0,
+    "ok": true,
+    "cm_drift": 1.5459033144822231e-10
+   },
+   {
+    "m2_over_m1": 0.25,
+    "nu": 0.16,
+    "advance_ratio": 0.9944275971055776,
+    "minus_base": 0.0,
+    "formula_minus_1": 0.0,
+    "ok": true,
+    "cm_drift": 0.00018427685804730528
+   },
+   {
+    "m2_over_m1": 1.0,
+    "nu": 0.25,
+    "advance_ratio": 0.9922665299067269,
+    "minus_base": 0.0,
+    "formula_minus_1": 0.0,
+    "ok": true,
+    "cm_drift": 0.0
+   }
+  ],
+  "shape stress only, plus sign (plan Test 1 fix)": [
+   {
+    "m2_over_m1": 1e-07,
+    "nu": 9.999998000000298e-08,
+    "advance_ratio": 1.0784163284575907,
+    "minus_base": 0.08385369022248865,
+    "formula_minus_1": 0.08333330000000666,
+    "ok": true,
+    "cm_drift": 2.744529384038004e-09
+   },
+   {
+    "m2_over_m1": 0.25,
+    "nu": 0.16,
+    "advance_ratio": 1.0246534961581568,
+    "minus_base": 0.03022589905257916,
+    "formula_minus_1": 0.029999999999999992,
+    "ok": true,
+    "cm_drift": 0.003287934507419306
+   },
+   {
+    "m2_over_m1": 1.0,
+    "nu": 0.25,
+    "advance_ratio": 0.9922665299072436,
+    "minus_base": 5.167076126260938e-13,
+    "formula_minus_1": 0.0,
+    "ok": true,
+    "cm_drift": 0.0
+   }
+  ],
+  "shape stress only, wrong sign": [
+   {
+    "m2_over_m1": 1e-07,
+    "nu": 9.999998000000298e-08,
+    "advance_ratio": 0.9107469005309938,
+    "minus_base": -0.08381573770410827,
+    "formula_minus_1": -0.08333330000000666,
+    "ok": true,
+    "cm_drift": 2.801825021972553e-09
+   },
+   {
+    "m2_over_m1": 0.25,
+    "nu": 0.16,
+    "advance_ratio": 0.9642078670005841,
+    "minus_base": -0.030219730104993483,
+    "formula_minus_1": -0.029999999999999992,
+    "ok": true,
+    "cm_drift": 0.003367233968226036
+   },
+   {
+    "m2_over_m1": 1.0,
+    "nu": 0.25,
+    "advance_ratio": 0.9922665299074729,
+    "minus_base": 7.459946831002103e-13,
+    "formula_minus_1": 0.0,
+    "ok": true,
+    "cm_drift": 0.0
+   }
+  ],
+  "full scalar-field stress-energy (a = b = +1)": [
+   {
+    "m2_over_m1": 1e-07,
+    "nu": 9.999998000000298e-08,
+    "advance_ratio": 0.9945626382351022,
+    "minus_base": 0.0,
+    "formula_minus_1": 0.0,
+    "ok": true,
+    "cm_drift": 1.5459033144822231e-10
+   },
+   {
+    "m2_over_m1": 0.25,
+    "nu": 0.16,
+    "advance_ratio": 0.9944275971055776,
+    "minus_base": 0.0,
+    "formula_minus_1": 0.0,
+    "ok": true,
+    "cm_drift": 0.00018427685804730528
+   },
+   {
+    "m2_over_m1": 1.0,
+    "nu": 0.25,
+    "advance_ratio": 0.9922665299067269,
+    "minus_base": 0.0,
+    "formula_minus_1": 0.0,
+    "ok": true,
+    "cm_drift": 0.0
+   }
+  ],
+  "Newtonian field energy -|grad phi|^2/8pi, kappa=0": [
+   {
+    "m2_over_m1": 1e-07,
+    "nu": 9.999998000000298e-08,
+    "advance_ratio": 1.1623080338426799,
+    "minus_base": 0.16774539560757773,
+    "formula_minus_1": 0.16666663333334,
+    "ok": true,
+    "cm_drift": 2.7400603454901735e-09
+   },
+   {
+    "m2_over_m1": 0.25,
+    "nu": 0.16,
+    "advance_ratio": 1.1087973929918553,
+    "minus_base": 0.11436979588627767,
+    "formula_minus_1": 0.11333333333333331,
+    "ok": true,
+    "cm_drift": 0.003281273356365475
+   },
+   {
+    "m2_over_m1": 1.0,
+    "nu": 0.25,
+    "advance_ratio": 1.0769950547236906,
+    "minus_base": 0.08472852481696362,
+    "formula_minus_1": 0.08333333333333333,
+    "ok": true,
+    "cm_drift": 0.0
+   }
+  ]
+ },
+ "C_nordtvedt": {
+  "matter only (checks4 ten tallies)": {
+   "ratio_minus_1": 1.759987938232399e-05,
+   "eta_measured": -0.01759987938232399,
+   "eta_ppn": 0.0,
+   "eta_plane_normal": -0.008792109115418612,
+   "eta_pred_plane_containing": 0.0,
+   "eta_pred_plane_normal": 0.0,
+   "eta_isotropic_average": -0.014663955960022198
+  },
+  "shape stress only, plus sign (plan Test 1 fix)": {
+   "ratio_minus_1": 0.0005000996556066006,
+   "eta_measured": -0.5000996556066006,
+   "eta_ppn": -0.6666666666666667,
+   "eta_plane_normal": -0.9795116431869921,
+   "eta_pred_plane_containing": -0.5,
+   "eta_pred_plane_normal": -1.0,
+   "eta_isotropic_average": -0.6599036514667311
+  },
+  "shape stress only, wrong sign": {
+   "ratio_minus_1": -0.0004653802414864572,
+   "eta_measured": 0.4653802414864572,
+   "eta_ppn": 0.6666666666666667
+  },
+  "full scalar-field stress-energy (a = b = +1)": {
+   "ratio_minus_1": 1.759987938232399e-05,
+   "eta_measured": -0.01759987938232399,
+   "eta_ppn": 0.0
+  },
+  "Newtonian field energy -|grad phi|^2/8pi, kappa=0": {
+   "ratio_minus_1": 0.0014796966004042567,
+   "eta_measured": -1.4796966004042567,
+   "eta_ppn": -1.6666666666666667
+  }
+ },
+ "runtime_s": 132.98061680793762
+}

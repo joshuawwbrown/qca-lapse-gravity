@@ -1,0 +1,5 @@
+k4_composite.py 61.4 s
+k1_walk.py 70.8 s
+k2_radial.py 0.2 s
+k3_rays.py 0.7 s
+k5_branch.py 3.7 s

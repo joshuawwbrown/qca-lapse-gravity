@@ -1,0 +1,19 @@
+== contingency: the 1e-14 kg / 250 um / 2.5 s mass at R0 = 42.2 um (best point of the window) ==
+   rule as it stands: smallest exponent at any lambda 2.821 -> loss 0.940; a visible fringe (loss <= 0.5) needs the noise term cut to
+   0.0604 of its value (back-action and lambda re-optimised)
+   (a) clock reads a time-averaged record: needs an averaging time of 19.9 s (7.9 x the run).  Averaging shorter than the run does nothing
+       (factor at Ts = 0.01 s: 0.9960; 0.1 s: 0.9600; 1 s: 0.6328).  Monte Carlo of the factor: Ts = 2.5 s: 0.3700 +- 0.0026 (formula 0.3679); Ts = 19.9 s: 0.0603 +- 0.0004 (formula 0.0604)
+       cost: gravity would answer a moved source only after ~20 s.  No signalling is reopened (same record, later).
+       e.g. a source mass modulated at 12.7 mHz (Westphal et al. 2021, 90 mg gold spheres; frequency via arXiv:2611.38148) would show 0.53 of its
+       Newtonian signal; that measurement agreed with Newton at the ~10% level (recalled, not looked up).
+       the LISA Pathfinder noise power at 2 mHz would drop by x0.941, so the window's lower edge barely moves.
+   (b) record gravity coarse-grained over a length Ls: needs Ls = 1.15 mm (4.6 x the superposition size; factor at Ls = 52 um: 0.797).
+       cost: the mean field is smoothed by the same kernel, and Newton's 1/r^2 is verified down to 52 um (looked up in Plan D).  No signalling reopened.
+   (c) scale-dependent burn rate, best possible spectrum: exponent 1.484 -> loss 0.773 (from 0.940).
+       This is the floor for ANY rule in which gravity follows a record and the amplitude table is updated; Plan D's inequality
+       Gamma x sigma^2 >= 1/8 is already saturated by the floor-dominated rule (sim_burns window.txt: 0.1250; here check B2, two cells: 0.2398 at b = 0.3 falling to 0.2488 = 2 x 0.1244 at b = 0.001),
+       so going lower means gravity carrying more which-branch information than the update accounts for: signalling reopens.
+   (d) separate burn rates for light and matter: the best lambda for this mass, 1.56e-26 /s, already lies inside the window
+       (2.4e-31 .. 1.8e-14 /s with the photon limits, .. 1.8e-14 without).  Smallest exponent: 2.846 with the photon limits,
+       2.846 without, 2.821 with no limit at all: lifting the photon limits changes nothing.  A second record for light would ADD its noise.
+   (e) mass does not feel its own record (sim_edge2 item D): loss 0.900 instead of 0.942.

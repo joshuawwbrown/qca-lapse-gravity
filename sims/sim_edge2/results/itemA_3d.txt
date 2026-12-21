@@ -1,0 +1,16 @@
+== A6. rule (a) in 3D: Kuhn torus, labelled bisection levels 9 -> 15 (cells = vertices, links = edges) ==
+   meshes: L9: 13824 cells, 96768 links, 82944 tetrahedra, L10: 27648 cells, 193536 links, 165888 tetrahedra, L11: 69120 cells, 400896 links, 331776 tetrahedra, L12: 110592 cells, 774144 links, 663552 tetrahedra, L13: 221184 cells, 1548288 links, 1327104 tetrahedra, L14: 552960 cells, 3207168 links, 2654208 tetrahedra, L15: 884736 cells, 6193152 links, 5308416 tetrahedra   (10 s)
+   static solution at level 9: 0 s
+   static solution at level 12: 0 s
+   static solution at level 15: 8 s
+   run                                              | level | tally read / static | current / static | rms (j + tally difference) / rms j | scatter of the tally about the fit
+   (a) relaxation, 100 ticks per level              |    12 |   0.8534            |   0.9111         | 3.170e-01                         | 1.148e-01
+   (a) relaxation, 100 ticks per level              |    15 |   0.9975            |   1.0071         | 2.087e-01                         | 2.897e-02
+   (a) relaxation, 400 ticks per level              |    12 |   0.9970            |   1.0024         | 1.131e-02                         | 8.884e-03
+   (a) relaxation, 400 ticks per level              |    15 |   1.0006            |   0.9995         | 6.141e-03                         | 1.800e-03
+   no relaxation (ablation), 100 ticks per level    |    12 |   1.9986            |   1.0215         | 1.000e+00                         | 8.300e-02
+   no relaxation (ablation), 100 ticks per level    |    15 |   3.9803            |   1.0399         | 1.220e+00                         | 1.768e-01
+   (a), slow rate, level 15: tally/static 1.0006 (needed within 0.03), mismatch 6.14e-03 (needed <= 0.01): PASS
+   (a), fast rate, level 15: tally/static 0.9975; departure from 1 fast/slow = 2.55e-03 / 5.83e-04
+   ablation: tally/static 3.980 (pre-registered 4.0 +- 0.6): as predicted: FAILS;  mismatch 1.22
+runtime 67 s

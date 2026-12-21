@@ -1,0 +1,90 @@
+== Page & Geilker 1981 (one sanity row): gravity followed the outcome of a quantum random choice that had been detected and acted on ==
+   fails: R1b only (a mean that is never conditioned keeps pulling towards both outcomes).  Every other rule passes: the outcome was posted (a detector
+   resolved it) long before the masses were moved, so the realised configuration is the only live one.  It says nothing about unresolved superpositions.
+
+== B table ==
+
+R0  burn record (rule 22 today; Kafri-Taylor-Milburn / Tilloy-Diosi class, Oppenheim-type stochastic classical gravity is the same family)
+   signals?                                  : no (5e-16)
+   split experiments (180 / 90 / three-way)  : one noisy spot per run near the realised branch, weights w_j; no entanglement; source visibility = record overlap (0.311 in the toy)
+   entangles two masses (GIE)?               : NO (negativity 0e+00)
+   existing data                             : P-G pass; clusters pass inside the REVIEW window (R0 4.2e-9..4.2e-5 m, not re-derived here); collapse bounds cut that window; clocks pass. Open: conflict C1 (its noise drives undamped waves)
+   storage / T cost                          : one field + one classical record; no versions; pays with noise in gravity and matter
+   earlier rules replaced                    : none (current rule)
+
+R1a  mean field, conditioned on board postings
+   signals?                                  : YES: 3.9e-04 probe-only (second order in U0), 4.7e-03 once Bob also reads the place (first order)
+   split experiments (180 / 90 / three-way)  : one spot at the weighted mean kick (180: none; 90: K/sqrt2 diagonal; 3-way: 0.4 K) until a posting, then the realised branch; no entanglement
+   entangles two masses (GIE)?               : no (0e+00)
+   existing data                             : P-G pass; excluded by signalling
+   storage / T cost                          : one field
+   earlier rules replaced                    : rule 22
+
+R1b  mean field, never conditioned
+   signals?                                  : no (1e-16)
+   split experiments (180 / 90 / three-way)  : one spot at the weighted mean kick, always; no entanglement; at 180 degrees indistinguishable from 'no gravity'
+   entangles two masses (GIE)?               : no (0e+00)
+   existing data                             : P-G FAIL
+   storage / T cost                          : one field; but the board keeps no unconditioned table to take the mean from (rule 19)
+   earlier rules replaced                    : rules 19, 22
+
+R2  one T version per branch (quantum T)
+   signals?                                  : no (1e-16)
+   split experiments (180 / 90 / three-way)  : superposition of the kicks: spots at K n_j with weights w_j when resolved, entangled with the source (1.00 / 1.57 bits for 90 / 3-way); same mean as mean field. 1D walk at U0 0.01: kick +-0.0607 (1.70 spreads), 2.03 bits, source visibility 0.32, momentum conserved to 2e-17
+   entangles two masses (GIE)?               : YES (toy negativity 0.309; Bose et al. numbers 0.078)
+   existing data                             : P-G pass; clusters pass (no collapse); no spontaneous radiation; clocks pass
+   storage / T cost                          : versions differ only inside c t and only by the split thing's own field (QGEM: at most 7.4e-36 in U); count doubles per split like the board table (C7); T bill not doubled (rule 20)
+   earlier rules replaced                    : rule 22 (reverses the 'no gravity-mediated entanglement' headline; regime-G noise and conflict C1 go away)
+
+R3  R2 + resolution when the versions cost too much (Diosi-Penrose shape, rate E_G / hbar kappa)
+   signals?                                  : no (9e-17)
+   split experiments (180 / 90 / three-way)  : as R2 until resolution, then one spot per run (weights w_j); entanglement decays faster than exp(-lambda T)
+   entangles two masses (GIE)?               : only if kappa > 189 (R0 below the size of the masses); toy: 0.087 at lambda T = 1
+   existing data                             : P-G pass; record cluster needs kappa > 1.8e-13; Gran Sasso: R0 > 5.4e-11 m at kappa = 1 (kappa > 0.16 at R0 = 1e-10 m, my scaling); clocks pass
+   storage / T cost                          : versions live hbar kappa / E_G (13 ms x kappa for a QGEM mass, 6.8e+10 s x kappa for the record cluster); resolution kicks (heat, radiation)
+   earlier rules replaced                    : rule 22 (replaced by a collapse rule of the same shape but without a gravity record)
+
+R4  classical T from a hidden place drawn at the split
+   signals?                                  : YES: at least 0.207 (summed over two recombination angles, place read with many probes; any completion); 4.7e-03 with one weak probe
+   split experiments (180 / 90 / three-way)  : one spot per run at the hidden branch; no entanglement; breaks the visibility / which-path bound (V^2 + D^2 - 1 = 3.1e-03)
+   entangles two masses (GIE)?               : no (4e-17)
+   existing data                             : P-G pass; excluded by signalling
+   storage / T cost                          : one field + one hidden bit per split
+   earlier rules replaced                    : rule 22, and rule 17 (outcomes fixed before resolution)
+
+R5a  T from the last resolved place; jumps everywhere on a posting
+   signals?                                  : YES: 6.8e-03 (first order in U0)
+   split experiments (180 / 90 / three-way)  : no kick from any branch; a kick towards the pre-split place O, the same in every run; then a jump
+   entangles two masses (GIE)?               : no (0e+00)
+   existing data                             : P-G pass; excluded by signalling
+   storage / T cost                          : one field
+   earlier rules replaced                    : rule 22
+
+R5b  same, the jump spreads from the posting at c
+   signals?                                  : no outside the light cone (1e-16); 7.1e-03 inside it (an ordinary message)
+   split experiments (180 / 90 / three-way)  : as R5a; the field points at O, where no mass is, until news of a resolution arrives
+   entangles two masses (GIE)?               : no
+   existing data                             : P-G pass (everything there was resolved); needs a rule for when ordinary matter counts as resolved, i.e. it needs R0 or R3 as well
+   storage / T cost                          : one field
+   earlier rules replaced                    : rule 22
+
+R6a  R2 with T at fixed precision eps: versions equal within eps are one version holding the mean (updated at c from postings)
+   signals?                                  : no (1e-16); YES at second order (3.9e-05) if the merged mean followed postings instantly
+   split experiments (180 / 90 / three-way)  : R2 where the branch fields differ by more than eps at the test mass, mean field (R1b) where they differ by less
+   entangles two masses (GIE)?               : only if eps < 7.4e-36 in U (117 bits); none at clock precision 7.6e-21; toy: negativity falls from 0.309 to 0 as eps passes the version difference
+   existing data                             : P-G pass if the merged mean follows postings at c; clusters pass; clocks need eps < 7.6e-21; needs carry or small sources stop adding (one nucleon at the Earth's radius: 2.0e-61)
+   storage / T cost                          : bounded: a second version only inside r_eps = sqrt(G M dx / c^2 eps): none for any laboratory object at eps = 7.6e-21, 3126 km for a 1e20 kg planetoid split by 1 m
+   earlier rules replaced                    : rule 22 for sources above eps
+
+R6b  R6 with a sampled branch + board entry as the merged value
+   signals?                                  : no (1e-16)
+   split experiments (180 / 90 / three-way)  : one spot per run; the source is resolved at the first merge
+   entangles two masses (GIE)?               : no (7e-18)
+   existing data                             : FAILS interferometry: visibility 0e+00 for every superposition (far cells always agree within eps)
+   storage / T cost                          : one field
+   earlier rules replaced                    : -
+
+== mass / energy superpositions (one row for all rules; b3_cost section 6) ==
+   clock atom: branches differ by 2.2e-11 of the mass, field difference 2.4e-63 at 1 m; no rule is distinguished or excluded; gravity is measured to ACT per mass branch (redshift).
+
+b5_table: 0 of 0 registered comparisons as registered; not: none   (runtime 0 s)

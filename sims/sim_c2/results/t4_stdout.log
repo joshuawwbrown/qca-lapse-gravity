@@ -1,0 +1,14 @@
+== T4 Bell pair, slow region of rule A on Alice's side (sim_quantum Engine, unmodified): Bob's P(+) ==
+   no slow region               | P(+) at 0, 22.5, 45 deg: 0.500000000000, 0.500000000000, 0.500000000000 | P(-): 0.500000000000, 0.500000000000, 0.500000000000 | outcomes seen: ['+', '-']
+   f_slow = 0.9 (chi = 0.6266)  | P(+) at 0, 22.5, 45 deg: 0.500000000000, 0.500000000000, 0.500000000000 | P(-): 0.500000000000, 0.500000000000, 0.500000000000 | outcomes seen: ['+', '-']
+   f_slow = 0.5 (chi = 1.3181)  | P(+) at 0, 22.5, 45 deg: 0.500000000000, 0.500000000000, 0.500000000000 | P(-): 0.500000000000, 0.500000000000, 0.500000000000 | outcomes seen: ['+', '-']
+   Bob's largest shift 1.1e-16 (needed <= 1e-09): PASS
+
+== T4 one photon in two time bins through the slow region: norm^2 of the table, and the share turned back ==
+   f_slow = 0.9, in phase : largest |norm^2 - 1| over 15 ticks 2.2e-16 (needed <= 1e-12): PASS; share moving back East at the end 0.5839
+   f_slow = 0.9, antiphase: largest |norm^2 - 1| over 15 ticks 2.2e-16 (needed <= 1e-12): PASS; share moving back East at the end 0.5839
+   f_slow = 0.5, in phase : largest |norm^2 - 1| over 15 ticks 4.4e-16 (needed <= 1e-12): PASS; share moving back East at the end 0.9704
+   f_slow = 0.5, antiphase: largest |norm^2 - 1| over 15 ticks 4.4e-16 (needed <= 1e-12): PASS; share moving back East at the end 0.9704
+   (the share turned back is the reflection off the sharp edges of a 4-cell region: see the report)
+
+T4 overall: PASS

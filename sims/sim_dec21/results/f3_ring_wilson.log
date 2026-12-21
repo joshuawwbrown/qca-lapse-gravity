@@ -1,0 +1,8 @@
+   wilson mode 0 (q = 0) done, 3 s
+   wilson mode 1 (q = 0.0003835) done, 7 s
+   wilson mode 4 (q = 0.001534) done, 10 s
+   wilson mode 16 (q = 0.006136) done, 13 s
+   wilson mode 64 (q = 0.02454) done, 16 s
+   wilson mode 256 (q = 0.09817) done, 20 s
+   wilson mode 1024 (q = 0.3927) done, 23 s
+   wilson coin-angle scan done, 27 s

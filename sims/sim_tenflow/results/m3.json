@@ -1,0 +1,15 @@
+{
+ "checks": [
+  {
+   "label": "M3 trace reversal, static mass",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "M3 trace reversal, moving mass",
+   "as_registered": true,
+   "registered_by": "plan"
+  }
+ ],
+ "runtime_s": 0.0019445419311523438
+}

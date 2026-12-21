@@ -1,0 +1,261 @@
+{
+ "regime_P": [
+  {
+   "case": "Plan D lower edge, own-burn noise",
+   "rate": 5.710439630472092e-12,
+   "E_obs_eV": 1000.0,
+   "kicks": 5.672766194453552,
+   "never_kicked": 0.003438340989387504,
+   "deflection_arcsec": [
+    407.0223421673952,
+    4.070223421673952
+   ],
+   "rms_blur_arcsec": [
+    318.4725999152212,
+    3.1847259991522123
+   ]
+  },
+  {
+   "case": "Plan D lower edge, own-burn noise",
+   "rate": 5.710439630472092e-12,
+   "E_obs_eV": 2000.0,
+   "kicks": 11.345532388907104,
+   "never_kicked": 1.182218875930224e-05,
+   "deflection_arcsec": [
+    203.5111710836976,
+    2.035111710836976
+   ],
+   "rms_blur_arcsec": [
+    225.19413502216324,
+    2.2519413502216326
+   ]
+  },
+  {
+   "case": "Plan D lower edge, own-burn noise",
+   "rate": 5.710439630472092e-12,
+   "E_obs_eV": 5000.0,
+   "kicks": 28.36383097226776,
+   "never_kicked": 4.805567956851489e-13,
+   "deflection_arcsec": [
+    81.40446843347905,
+    0.8140446843347906
+   ],
+   "rms_blur_arcsec": [
+    142.42527647630573,
+    1.4242527647630574
+   ]
+  },
+  {
+   "case": "Plan D lower edge, other mass only",
+   "rate": 9.426021568915454e-16,
+   "E_obs_eV": 1000.0,
+   "kicks": 0.0009363835354987027,
+   "never_kicked": 0.999064054734757,
+   "deflection_arcsec": [
+    407.0223421673952,
+    4.070223421673952
+   ],
+   "rms_blur_arcsec": [
+    4.091678627706833,
+    0.04091678627706833
+   ]
+  },
+  {
+   "case": "Plan D lower edge, other mass only",
+   "rate": 9.426021568915454e-16,
+   "E_obs_eV": 2000.0,
+   "kicks": 0.0018727670709974054,
+   "never_kicked": 0.9981289854630536,
+   "deflection_arcsec": [
+    203.5111710836976,
+    2.035111710836976
+   ],
+   "rms_blur_arcsec": [
+    2.8932537040875683,
+    0.028932537040875686
+   ]
+  },
+  {
+   "case": "Plan D lower edge, other mass only",
+   "rate": 9.426021568915454e-16,
+   "E_obs_eV": 5000.0,
+   "kicks": 0.004681917677493513,
+   "never_kicked": 0.9953290254141967,
+   "deflection_arcsec": [
+    81.40446843347905,
+    0.8140446843347906
+   ],
+   "rms_blur_arcsec": [
+    1.8298543107271068,
+    0.01829854310727107
+   ]
+  },
+  {
+   "case": "largest s1 left after item 1 (wider edge), R0 = 1e-7 m",
+   "rate": 1.8e-15,
+   "E_obs_eV": 1000.0,
+   "kicks": 0.0017881248749270528,
+   "never_kicked": 0.998213472867894,
+   "deflection_arcsec": [
+    407.0223421673952,
+    4.070223421673952
+   ],
+   "rms_blur_arcsec": [
+    5.654231081359857,
+    0.05654231081359857
+   ]
+  },
+  {
+   "case": "largest s1 left after item 1 (wider edge), R0 = 1e-7 m",
+   "rate": 1.8e-15,
+   "E_obs_eV": 2000.0,
+   "kicks": 0.0035762497498541056,
+   "never_kicked": 0.9964301374149818,
+   "deflection_arcsec": [
+    203.5111710836976,
+    2.035111710836976
+   ],
+   "rms_blur_arcsec": [
+    3.9981451400253,
+    0.039981451400253
+   ]
+  },
+  {
+   "case": "largest s1 left after item 1 (wider edge), R0 = 1e-7 m",
+   "rate": 1.8e-15,
+   "E_obs_eV": 5000.0,
+   "kicks": 0.008940624374635263,
+   "never_kicked": 0.9910992241621086,
+   "deflection_arcsec": [
+    81.40446843347905,
+    0.8140446843347906
+   ],
+   "rms_blur_arcsec": [
+    2.528649011682557,
+    0.02528649011682557
+   ]
+  }
+ ],
+ "regime_G": [
+  {
+   "case": "largest lambda left after item 1 at R0 = 1e-7 m",
+   "rate": 1.3335214321633241e-16,
+   "E_obs_eV": 1000.0,
+   "kicks": 4.3662462240328124e-10,
+   "never_kicked": 0.9999999995633754,
+   "deflection_arcsec": [
+    407.0223421673952,
+    4.070223421673952
+   ],
+   "rms_blur_arcsec": [
+    0.0018676566381107475,
+    1.8676566381107476e-05
+   ]
+  },
+  {
+   "case": "largest lambda left after item 1 at R0 = 1e-7 m",
+   "rate": 1.3335214321633241e-16,
+   "E_obs_eV": 2000.0,
+   "kicks": 1.746498489613125e-09,
+   "never_kicked": 0.9999999982535015,
+   "deflection_arcsec": [
+    203.5111710836976,
+    2.035111710836976
+   ],
+   "rms_blur_arcsec": [
+    0.0018676566381107475,
+    1.8676566381107476e-05
+   ]
+  },
+  {
+   "case": "largest lambda left after item 1 at R0 = 1e-7 m",
+   "rate": 1.3335214321633241e-16,
+   "E_obs_eV": 5000.0,
+   "kicks": 1.091561556008203e-08,
+   "never_kicked": 0.9999999890843845,
+   "deflection_arcsec": [
+    81.40446843347905,
+    0.8140446843347906
+   ],
+   "rms_blur_arcsec": [
+    0.0018676566381107475,
+    1.867656638110748e-05
+   ]
+  },
+  {
+   "case": "Plan D upper edge at R0 = 1e-7 m (bulk X-ray)",
+   "rate": 5.200000000000003e-13,
+   "E_obs_eV": 1000.0,
+   "kicks": 1.7025958351593924e-06,
+   "never_kicked": 0.9999982974056143,
+   "deflection_arcsec": [
+    407.0223421673952,
+    4.070223421673952
+   ],
+   "rms_blur_arcsec": [
+    0.11662689343876229,
+    0.0011662689343876229
+   ]
+  },
+  {
+   "case": "Plan D upper edge at R0 = 1e-7 m (bulk X-ray)",
+   "rate": 5.200000000000003e-13,
+   "E_obs_eV": 2000.0,
+   "kicks": 6.8103833406375695e-06,
+   "never_kicked": 0.99999318963985,
+   "deflection_arcsec": [
+    203.5111710836976,
+    2.035111710836976
+   ],
+   "rms_blur_arcsec": [
+    0.11662689343876229,
+    0.0011662689343876229
+   ]
+  },
+  {
+   "case": "Plan D upper edge at R0 = 1e-7 m (bulk X-ray)",
+   "rate": 5.200000000000003e-13,
+   "E_obs_eV": 5000.0,
+   "kicks": 4.256489587898481e-05,
+   "never_kicked": 0.9999574360099933,
+   "deflection_arcsec": [
+    81.40446843347905,
+    0.8140446843347906
+   ],
+   "rms_blur_arcsec": [
+    0.11662689343876233,
+    0.0011662689343876233
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "variant": "no photon burns (rule so far)",
+   "gravity": "FAIL: pull of light on a static body 0.0 x dust (needs 2)",
+   "nosignal": "pass (nothing to read)",
+   "observation": "pass (no kicks)",
+   "all_three": false
+  },
+  {
+   "variant": "mean-share sourcing",
+   "gravity": "pass: 2.000 x dust",
+   "nosignal": "FAIL: Bob's reading shifts, total variation 1.00 (limit 1e-9)",
+   "observation": "pass (no kicks)",
+   "all_three": false
+  },
+  {
+   "variant": "burns in proportion to energy, informative at the regime-P rate",
+   "gravity": "pass: 2.000 x dust; parallel beams 0.0",
+   "nosignal": "pass: shift 7e-16",
+   "observation": "FAIL inside the Plan D window: 0.0 of 30.5 square decades left (1.2 of 50.7 with the weaker lower edge)",
+   "all_three": false
+  },
+  {
+   "variant": "burns in proportion to energy, informative at the regime-G rate",
+   "gravity": "pass (floor run: 1.00 +- 0.02 of the prediction)",
+   "nosignal": "pass: shift 1e-16",
+   "observation": "pass in 40.3 of 51.4 square decades",
+   "all_three": true
+  }
+ ]
+}

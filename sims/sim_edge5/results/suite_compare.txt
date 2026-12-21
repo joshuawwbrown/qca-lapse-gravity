@@ -1,0 +1,7 @@
+sim_quantum run_tests.py: rows 83 -> 83; verdicts differing: 0; rows with any differing printed value: 0; runtime 1199 s -> 1126 s
+sim_burns run_burn_tests.py: printed rows 38 -> 38; identical (test, verdict, value, threshold, note): 38   [stored burn_tests.json was overwritten by this rerun; log-to-log comparison]
+sim_burns B3b (sim_quantum suite on BurnEngine): rows 83 -> 83; verdicts differing: 0; rows with any differing printed value: 0; runtime 695 s -> 722 s
+sim_quantum run_tests.py: last line of the rerun log: 82/83 rows as required.  runtime 1126s
+sim_burns run_burn_tests.py: last line of the rerun log: 38/38 rows as required.  runtime 609s
+sim_burns B3b: last line of the rerun log: 82/83 rows as required.  runtime 722s
+sim_quantum run_cost.py: entries differing other than wall times: 0; wall-time entries differing: 105

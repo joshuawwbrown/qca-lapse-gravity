@@ -1,0 +1,28 @@
+== C1. zero-parameter numbers (c3 = 0) against the pre-registered values ==
+   shadow    : +4.63%  (pre-registered +4.6%): as registered
+   ring_freq : -4.42%  (pre-registered -4.4%): as registered
+   damping   : -4.42%  (pre-registered -4.4%): as registered
+   isco      : -6.92%  (pre-registered -6.9%): as registered
+   light ring at r = 2.0000, innermost stable orbit at r = 5.2361 (isotropic-type radius, units of GM/c^2)
+   shadow against EHT Sgr A*: +1.4 sigma (VLTI prior, -0.08 +0.09 -0.09), +1.0 sigma (Keck prior, -0.04 +0.09 -0.10)
+
+== C2. l = 2 quasinormal modes (time evolution + matrix-pencil fit; spread over four fit windows in brackets) ==
+   Schwarzschild, axial gravitational  : 0.37374 -0.08896i  (+-1.6e-04)   reference 0.37367 -0.08896i   |difference|/|omega| = 1.8e-04 (needed <= 0.005): PASS
+   Schwarzschild, scalar               : 0.48373 -0.09661i  (+-3.2e-04)   reference 0.48364 -0.09677i   |difference|/|omega| = 3.6e-04 (needed <= 0.005): PASS
+   model, operator A (metric wave operator)  : 0.46422 -0.09212i  (+-3.2e-04)   against the Schwarzschild scalar mode: frequency -4.03%, damping -4.65%  (eikonal -4.4%; within 2 points: yes)
+                                               against the gravitational mode 0.37367 - 0.08896i that a ringdown measures: frequency +24.2%, damping +3.6%
+   model, operator B (transport form)        : 0.47424 -0.09036i  (+-3.7e-04)   against the Schwarzschild scalar mode: frequency -1.96%, damping -6.48%  (eikonal -4.4%; within 2 points: NO)
+                                               against the gravitational mode 0.37367 - 0.08896i that a ringdown measures: frequency +26.9%, damping +1.6%
+
+== C3. what each data set allows for c3 (f = exp(-U + c3 U^3); beta stays 1) ==
+   scan: c3 from -0.6 to 0.197; above that the light ring is gone (no shadow edge, no ringdown of this kind)
+   EHT shadow, VLTI, 2 sigma             : c3 in [-0.248, 0.197] (upper end = light ring gone)
+   EHT shadow, Keck, 2 sigma             : c3 in [-0.489, 0.197] (upper end = light ring gone)
+   GW250114 frequency, pSEOBNR, 90%      : c3 in [0.146, 0.197] (upper end = light ring gone)
+   GW250114 damping time, pSEOBNR, 90%   : c3 in [-0.600, 0.061] (lower end = scan edge)
+   GW250114 frequency, pyRing, 90%       : c3 in [-0.554, 0.197] (upper end = light ring gone)
+   GW250114 damping time, pyRing, 90%    : c3 in [-0.600, 0.080] (lower end = scan edge)
+   all three at once (EHT VLTI + pSEOBNR frequency + pSEOBNR damping time): EMPTY;  with the looser pyRing intervals: c3 in [-0.248, 0.080]
+   c3 = 0: ring frequency -4.4% -> OUTSIDE pSEOBNR [+0%, +4%], inside pyRing;  damping time +4.6% -> inside pSEOBNR, inside pyRing;  shadow within 2 sigma (VLTI): yes
+
+runtime 0 s

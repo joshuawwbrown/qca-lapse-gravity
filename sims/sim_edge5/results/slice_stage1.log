@@ -1,0 +1,48 @@
+cause parab1 {'shift_g': -4.5144e-15, 'shift_0': -4.148e-15, 'grav_shift': -3.6644e-16, 'grav_noburn': -0.93103, 'exp_g': 1.2515, 'exp_0': 1.2515, 'vis_noburn': 1.0, 'runtime': 0.30751}
+cause dirac1 {'shift_g': 6.8326e-05, 'shift_0': 0.0093578, 'grav_shift': -0.0092895, 'grav_noburn': -0.94693, 'exp_g': 1.2611, 'exp_0': 1.2589, 'vis_noburn': 0.99996, 'runtime': 0.30595}
+cause lattice1 {'shift_g': 0.00066319, 'shift_0': 0.0099886, 'grav_shift': -0.0093254, 'grav_noburn': -0.91872, 'exp_g': 1.2589, 'exp_0': 1.2559, 'vis_noburn': 0.99997, 'runtime': 0.30509}
+cause walk {'shift_g': 0.0022855, 'shift_0': 0.014478, 'grav_shift': -0.012193, 'grav_noburn': -0.93284, 'exp_g': 1.2621, 'exp_0': 1.2556, 'vis_noburn': 0.95959, 'runtime': 2.6907}
+order parab1_burn_first {'shift_g': -3.4247e-15, 'shift_0': -8.8172e-15, 'grav_shift': 5.3925e-15, 'grav_noburn': -0.93103, 'exp_g': 1.2515, 'exp_0': 1.2515, 'vis_noburn': 1.0, 'runtime': 0.31324}
+order dirac1_burn_first {'shift_g': 0.00075281, 'shift_0': 0.009374, 'grav_shift': -0.0086212, 'grav_noburn': -0.94693, 'exp_g': 1.2611, 'exp_0': 1.2586, 'vis_noburn': 0.99996, 'runtime': 0.30788}
+order walk_burn_first {'shift_g': 0.0030331, 'shift_0': 0.014437, 'grav_shift': -0.011404, 'grav_noburn': -0.93284, 'exp_g': 1.2621, 'exp_0': 1.2553, 'vis_noburn': 0.95959, 'runtime': 2.7297}
+strength dirac1_p0.25 {'shift_g': 0.00069431, 'shift_0': 0.0020225, 'grav_shift': -0.0013282, 'grav_noburn': -0.94693, 'exp_g': 0.31437, 'exp_0': 0.31344, 'vis_noburn': 0.99996, 'power': 0.25, 'eps': 0.00042011, 'runtime': 0.28181}
+strength walk_p0.25 {'shift_g': 0.0011894, 'shift_0': 0.0031855, 'grav_shift': -0.001996, 'grav_noburn': -0.93284, 'exp_g': 0.31441, 'exp_0': 0.31257, 'vis_noburn': 0.95959, 'power': 0.25, 'eps': 0.00042011, 'runtime': 2.6756}
+strength dirac1_p0.5 {'shift_g': 0.0010585, 'shift_0': 0.004237, 'grav_shift': -0.0031785, 'grav_noburn': -0.94693, 'exp_g': 0.62923, 'exp_0': 0.62755, 'vis_noburn': 0.99996, 'power': 0.5, 'eps': 0.00084023, 'runtime': 0.29735}
+strength walk_p0.5 {'shift_g': 0.0020888, 'shift_0': 0.0066321, 'grav_shift': -0.0045434, 'grav_noburn': -0.93284, 'exp_g': 0.62944, 'exp_0': 0.62584, 'vis_noburn': 0.95959, 'power': 0.5, 'eps': 0.00084023, 'runtime': 2.7432}
+strength dirac1_p2.0 {'shift_g': -0.020448, 'shift_0': 0.024219, 'grav_shift': -0.044667, 'grav_noburn': -0.94693, 'exp_g': 2.5436, 'exp_0': 2.5504, 'vis_noburn': 0.99996, 'power': 2.0, 'eps': 0.0033609, 'runtime': 0.29097}
+strength walk_p2.0 {'shift_g': -0.015557, 'shift_0': 0.036504, 'grav_shift': -0.05206, 'grav_noburn': -0.93284, 'exp_g': 2.549, 'exp_0': 2.5442, 'vis_noburn': 0.95959, 'power': 2.0, 'eps': 0.0033609, 'runtime': 2.6957}
+strength dirac1_p4.0 {'shift_g': -0.92156, 'shift_0': 0.65956, 'grav_shift': -1.5811, 'grav_noburn': -0.94693, 'exp_g': 5.3372, 'exp_0': 6.6895, 'vis_noburn': 0.99996, 'power': 4.0, 'eps': 0.0067218, 'runtime': 0.30641}
+strength walk_p4.0 {'shift_g': -0.96072, 'shift_0': 0.76614, 'grav_shift': -1.7269, 'grav_noburn': -0.93284, 'exp_g': 5.3779, 'exp_0': 6.5383, 'vis_noburn': 0.95959, 'power': 4.0, 'eps': 0.0067218, 'runtime': 2.7977}
+kernel dirac1_gauss_R0_1.5 {'shift_g': -0.030724, 'shift_0': 0.024113, 'grav_shift': -0.054837, 'grav_noburn': -0.94693, 'exp_g': 2.509, 'exp_0': 2.5176, 'vis_noburn': 0.99996, 'R0': 1.5, 'eps': 0.0031878, 'runtime': 0.30752}
+kernel walk_gauss_R0_1.5 {'shift_g': -0.032613, 'shift_0': 0.027006, 'grav_shift': -0.059618, 'grav_noburn': -0.93284, 'exp_g': 2.5066, 'exp_0': 2.522, 'vis_noburn': 0.95959, 'R0': 1.5, 'eps': 0.0031878, 'runtime': 2.7779}
+kernel dirac1_gauss_R0_6.0 {'shift_g': 0.0020129, 'shift_0': 0.0046557, 'grav_shift': -0.0026428, 'grav_noburn': -0.94693, 'exp_g': 0.60088, 'exp_0': 0.59799, 'vis_noburn': 0.99996, 'R0': 6.0, 'eps': 0.00086448, 'runtime': 0.3158}
+kernel walk_gauss_R0_6.0 {'shift_g': 0.0029969, 'shift_0': 0.0067193, 'grav_shift': -0.0037224, 'grav_noburn': -0.93284, 'exp_g': 0.59967, 'exp_0': 0.59493, 'vis_noburn': 0.95959, 'R0': 6.0, 'eps': 0.00086448, 'runtime': 2.7274}
+kernel dirac1_gauss_R0_12.0 {'shift_g': 0.0012613, 'shift_0': 0.0023855, 'grav_shift': -0.0011241, 'grav_noburn': -0.94693, 'exp_g': 0.25744, 'exp_0': 0.2555, 'vis_noburn': 0.99996, 'R0': 12.0, 'eps': 0.00043869, 'runtime': 0.29642}
+kernel walk_gauss_R0_12.0 {'shift_g': 0.0017721, 'shift_0': 0.0031695, 'grav_shift': -0.0013975, 'grav_noburn': -0.93284, 'exp_g': 0.25548, 'exp_0': 0.25275, 'vis_noburn': 0.95959, 'R0': 12.0, 'eps': 0.00043869, 'runtime': 2.6365}
+kernel dirac1_gauss_R0_24.0 {'shift_g': 0.00046935, 'shift_0': 0.00067481, 'grav_shift': -0.00020545, 'grav_noburn': -0.94693, 'exp_g': 0.083524, 'exp_0': 0.082264, 'vis_noburn': 0.99996, 'R0': 24.0, 'eps': 0.00022101, 'runtime': 0.32424}
+kernel walk_gauss_R0_24.0 {'shift_g': 0.00050436, 'shift_0': 0.00084135, 'grav_shift': -0.00033699, 'grav_noburn': -0.93284, 'exp_g': 0.081552, 'exp_0': 0.08024, 'vis_noburn': 0.95959, 'R0': 24.0, 'eps': 0.00022101, 'runtime': 2.6881}
+kernel parab1_exp_R3 {'shift_g': 5.3068e-06, 'shift_0': -1.9206e-07, 'grav_shift': 5.4989e-06, 'grav_noburn': -0.93103, 'exp_g': 1.2919, 'exp_0': 1.2919, 'vis_noburn': 1.0, 'eps': 0.0016805, 'runtime': 0.30031}
+kernel dirac1_exp_R3 {'shift_g': 0.008098, 'shift_0': 0.014681, 'grav_shift': -0.0065826, 'grav_noburn': -0.94693, 'exp_g': 1.305, 'exp_0': 1.2903, 'vis_noburn': 0.99996, 'eps': 0.0016805, 'runtime': 0.30166}
+kernel walk_exp_R3 {'shift_g': 0.0042407, 'shift_0': 0.013822, 'grav_shift': -0.0095812, 'grav_noburn': -0.93284, 'exp_g': 1.3005, 'exp_0': 1.2928, 'vis_noburn': 0.95959, 'eps': 0.0016805, 'runtime': 2.7602}
+kernel parab1_lorentz_R3 {'shift_g': 4.8978e-08, 'shift_0': -1.7931e-09, 'grav_shift': 5.0771e-08, 'grav_noburn': -0.93103, 'exp_g': 1.2647, 'exp_0': 1.2647, 'vis_noburn': 1.0, 'eps': 0.0016805, 'runtime': 0.30455}
+kernel dirac1_lorentz_R3 {'shift_g': 0.0010696, 'shift_0': 0.0093903, 'grav_shift': -0.0083207, 'grav_noburn': -0.94693, 'exp_g': 1.2743, 'exp_0': 1.2701, 'vis_noburn': 0.99996, 'eps': 0.0016805, 'runtime': 0.30901}
+kernel walk_lorentz_R3 {'shift_g': 0.0009799, 'shift_0': 0.012274, 'grav_shift': -0.011294, 'grav_noburn': -0.93284, 'exp_g': 1.2737, 'exp_0': 1.2698, 'vis_noburn': 0.95959, 'eps': 0.0016805, 'runtime': 2.9952}
+kernel parab1_gauss_same_sat_R3 {'shift_g': -1.4799e-15, 'shift_0': -3.5925e-15, 'grav_shift': 2.1126e-15, 'grav_noburn': -0.93103, 'exp_g': 1.2522, 'exp_0': 1.2522, 'vis_noburn': 1.0, 'eps': 0.0016805, 'runtime': 0.2962}
+kernel dirac1_gauss_same_sat_R3 {'shift_g': -2.1236e-05, 'shift_0': 0.0092899, 'grav_shift': -0.0093111, 'grav_noburn': -0.94693, 'exp_g': 1.2618, 'exp_0': 1.2596, 'vis_noburn': 0.99996, 'eps': 0.0016805, 'runtime': 0.30527}
+kernel walk_gauss_same_sat_R3 {'shift_g': 0.0021889, 'shift_0': 0.014422, 'grav_shift': -0.012233, 'grav_noburn': -0.93284, 'exp_g': 1.2628, 'exp_0': 1.2564, 'vis_noburn': 0.95959, 'eps': 0.0016805, 'runtime': 2.7144}
+kernel parab1_gauss_same_sat_R12 {'shift_g': -5.7303e-15, 'shift_0': -1.0725e-14, 'grav_shift': 4.9943e-15, 'grav_noburn': -0.93103, 'exp_g': 0.97573, 'exp_0': 0.97573, 'vis_noburn': 1.0, 'eps': 0.0016805, 'runtime': 0.33985}
+kernel dirac1_gauss_same_sat_R12 {'shift_g': 0.0050174, 'shift_0': 0.011613, 'grav_shift': -0.0065953, 'grav_noburn': -0.94693, 'exp_g': 0.98936, 'exp_0': 0.98194, 'vis_noburn': 0.99996, 'eps': 0.0016805, 'runtime': 0.35847}
+kernel walk_gauss_same_sat_R12 {'shift_g': 0.0069095, 'shift_0': 0.014969, 'grav_shift': -0.00806, 'grav_noburn': -0.93284, 'exp_g': 0.98239, 'exp_0': 0.97161, 'vis_noburn': 0.95959, 'eps': 0.0016805, 'runtime': 3.0994}
+vscan dirac1_kappa0.12000 {'kappa': 0.12, 'T': 200, 'v': 0.38793, 'shift_0': 0.0091238, 'exp_0': 0.62436, 'vis_noburn': 1.0, 'runtime': 0.07997}
+vscan walk_kappa0.12000 {'kappa': 0.12, 'T': 200, 'v': 0.38793, 'shift_0': 0.011424, 'exp_0': 0.61892, 'vis_noburn': 0.98244, 'runtime': 0.92425}
+vscan dirac1_kappa0.06000 {'kappa': 0.06, 'T': 400, 'v': 0.19396, 'shift_0': 0.0093578, 'exp_0': 1.2589, 'vis_noburn': 1.0, 'runtime': 0.16974}
+vscan walk_kappa0.06000 {'kappa': 0.06, 'T': 400, 'v': 0.19396, 'shift_0': 0.014478, 'exp_0': 1.2556, 'vis_noburn': 0.9811, 'runtime': 1.484}
+vscan dirac1_kappa0.03000 {'kappa': 0.03, 'T': 800, 'v': 0.096982, 'shift_0': 0.0078551, 'exp_0': 2.5446, 'vis_noburn': 1.0, 'runtime': 0.35378}
+vscan walk_kappa0.03000 {'kappa': 0.03, 'T': 800, 'v': 0.096982, 'shift_0': 0.013639, 'exp_0': 2.5417, 'vis_noburn': 0.98924, 'runtime': 3.2178}
+vscan dirac1_kappa0.01500 {'kappa': 0.015, 'T': 1600, 'v': 0.048491, 'shift_0': 0.011307, 'exp_0': 6.2906, 'vis_noburn': 1.0, 'runtime': 0.63982}
+vscan walk_kappa0.01500 {'kappa': 0.015, 'T': 1600, 'v': 0.048491, 'shift_0': 0.036454, 'exp_0': 6.3224, 'vis_noburn': 0.99972, 'runtime': 6.3264}
+vscan dirac1_kappa0.00750 {'kappa': 0.0075, 'T': 3200, 'v': 0.024245, 'shift_0': 3.1281, 'exp_0': 4.6776, 'vis_noburn': 1.0, 'runtime': 2.796}
+vscan walk_kappa0.00750 {'kappa': 0.0075, 'T': 3200, 'v': 0.024245, 'shift_0': 3.1286, 'exp_0': 4.7196, 'vis_noburn': 0.99957, 'runtime': 25.638}
+vscan dirac1_kappa0.00375 {'kappa': 0.00375, 'T': 6400, 'v': 0.012123, 'shift_0': 3.1293, 'exp_0': 3.9895, 'vis_noburn': 1.0, 'runtime': 5.3498}
+vscan walk_kappa0.00375 {'kappa': 0.00375, 'T': 6400, 'v': 0.012123, 'shift_0': 3.1264, 'exp_0': 4.1882, 'vis_noburn': 0.99992, 'runtime': 50.711}
+done

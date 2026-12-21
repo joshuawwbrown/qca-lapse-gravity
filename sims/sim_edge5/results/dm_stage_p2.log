@@ -1,0 +1,2 @@
+scale1.5                     n=3584 th=0.3 kap=0.0400 T=900 g=2.963e-05 R0=4.50 1-Fsat=7.466e-04 order=0 every=1: shift_g +2.4693e-03 shift_0 +5.7303e-03 grav_shift -3.2609e-03; grav_noburn -0.91955 (eik -0.92415); exp 1.25396/1.25003=1.0031; vis0 0.9934; sep 115.6  [436 s]
+kappa0.015                   n=2048 th=0.3 kap=0.0150 T=400 g=1.000e-04 R0=3.00 1-Fsat=1.679e-03 order=0 every=1: shift_g -2.7277e-02 shift_0 +3.0833e-02 grav_shift -5.8110e-02; grav_noburn -0.23261 (eik -0.23249); exp 1.02454/0.97384=1.0521; vis0 0.9982; sep 19.4  [72 s]

@@ -1,0 +1,11 @@
+server restart interrupted worker 1 after fall jobs; remaining jobs rerun 2026-12-21T07:54:29Z (finished jobs are skipped, no code change)
+Run notes, items C1 and D (2026-12-21 UTC)
+- c_thresholds.py stamped 07:43:25Z before any run; Amendment 1 (packet geometry of c1_walk, design only) appended before c1_walk ran.
+- c1_walk: the massive-lag job was first called by hand (lag -0.608 / rays -0.743 with both gadgets; unchanged in the final json); a post-hoc
+  reading (part that passed the bump) and a post-hoc packet (th 0.05, k 0.05) were then added.  The registered comparison is unchanged and fails.
+- A server restart killed worker 1 during the gravimeter jobs; unfinished jobs were rerun, then everything was rerun from scratch by run_all.sh.
+- c1_pair: first output kept as c1_pair_firstrun.txt; post-hoc lines (R - 1)/beta added afterwards.  No number changed.
+- d_move: first output kept as d_move_firstrun.txt/.json (registered ramp rule only).  Afterwards: two th = 0.0125 scaling rows were removed (the
+  energy window, width 0.02, cannot separate +-0.05), a post-hoc second ramp rule 'flip' was added (an earlier attempt, a pure relabelling of mesh B,
+  changed nothing and was dropped), and the Earth-arithmetic lines were rewritten because no T-law exists to extrapolate.
+- Compute used: about 30 core-minutes in total including the full rerun (c1_walk 8, c1_sigma 5, rest under 2 per pass).

@@ -1,0 +1,38 @@
+{
+ "engine_file": "/home/claude/sim_quantum/engine.py",
+ "one photon, two time bins, in phase: norm^2 after both left": 1.0000000000000002,
+ "one photon, two time bins, in phase: terminal labels": [
+  [
+   -1,
+   6,
+   5,
+   196
+  ],
+  [
+   -1,
+   6,
+   5,
+   212
+  ]
+ ],
+ "one photon, two time bins, antiphase: norm^2 after both left": 1.0000000000000002,
+ "one photon, two time bins, antiphase: terminal labels": [
+  [
+   -1,
+   6,
+   5,
+   196
+  ],
+  [
+   -1,
+   6,
+   5,
+   212
+  ]
+ ],
+ "Bell pair, Bob analyses after Alice's two bins left by the West edge: P(+) at 0, 22.5, 45 deg": [
+  0.5,
+  0.5,
+  0.5
+ ]
+}

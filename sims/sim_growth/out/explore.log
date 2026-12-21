@@ -1,0 +1,12 @@
+insert greedy (main rule)              hop ratio at 8 N0: 0.998 (ideal 2.000, static Delaunay control 1.900) | degree mean 12.32 sd 8.28 max 72 | valence mean 5.03 sd 1.12 max 10 | d_H 3.91 | ecc 19.5 | 10s
+bisect, no flips                       hop ratio at 8 N0: 1.025 (ideal 2.000, static Delaunay control 1.900) | degree mean 12.72 sd 10.23 max 106 | valence mean 5.06 sd 1.92 max 32 | d_H 3.75 | ecc 19.0 | 2s
+insert greedy + degree term 1          hop ratio at 8 N0: 1.006 (ideal 2.000, static Delaunay control 1.900) | degree mean 13.68 sd 4.43 max 42 | valence mean 5.12 sd 1.13 max 12 | d_H 4.34 | ecc 21.1 | 16s
+bisect greedy                          hop ratio at 8 N0: 1.009 (ideal 2.000, static Delaunay control 1.900) | degree mean 13.68 sd 8.96 max 91 | valence mean 5.12 sd 1.20 max 14 | d_H 3.69 | ecc 18.8 | 11s
+bisect greedy + degree term 1          hop ratio at 8 N0: 1.045 (ideal 2.000, static Delaunay control 1.900) | degree mean 14.84 sd 6.48 max 71 | valence mean 5.19 sd 1.26 max 18 | d_H 3.75 | ecc 20.0 | 14s
+insert thermal R=20 beta=2             hop ratio at 8 N0: 0.997 (ideal 2.000, static Delaunay control 1.900) | degree mean 10.15 sd 9.29 max 84 | valence mean 4.82 sd 1.69 max 16 | d_H 3.76 | ecc 19.1 | 2s
+insert thermal R=20 beta=0.5           hop ratio at 8 N0: 0.991 (ideal 2.000, static Delaunay control 1.900) | degree mean 10.33 sd 9.49 max 85 | valence mean 4.84 sd 1.71 max 18 | d_H 3.84 | ecc 19.0 | 3s
+bisect greedy + degree term 4          hop ratio at 8 N0: 1.065 (ideal 2.000, static Delaunay control 1.900) | degree mean 15.15 sd 5.51 max 75 | valence mean 5.21 sd 1.29 max 18 | d_H 3.85 | ecc 20.4 | 18s
+bisect thermal R=20 beta=2             hop ratio at 8 N0: 1.021 (ideal 2.000, static Delaunay control 1.900) | degree mean 12.99 sd 9.42 max 98 | valence mean 5.08 sd 1.52 max 17 | d_H 3.65 | ecc 18.8 | 4s
+bisect thermal R=20 beta=2 + deg 1     hop ratio at 8 N0: 1.035 (ideal 2.000, static Delaunay control 1.900) | degree mean 13.43 sd 8.76 max 97 | valence mean 5.11 sd 1.60 max 22 | d_H 3.73 | ecc 19.6 | 4s
+bisect thermal R=100 beta=1 + deg 1    hop ratio at 8 N0: 1.044 (ideal 2.000, static Delaunay control 1.900) | degree mean 14.13 sd 7.61 max 81 | valence mean 5.15 sd 1.43 max 17 | d_H 3.70 | ecc 19.6 | 8s
+insert thermal R=100 beta=1 + deg 1    hop ratio at 8 N0: 1.005 (ideal 2.000, static Delaunay control 1.900) | degree mean 11.69 sd 6.88 max 53 | valence mean 4.97 sd 1.49 max 14 | d_H 4.04 | ecc 20.2 | 7s

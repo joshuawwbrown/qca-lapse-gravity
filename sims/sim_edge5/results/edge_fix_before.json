@@ -1,0 +1,26 @@
+{
+ "engine_file": "/home/claude/sim_edge5/prefix_copy/engine.py",
+ "one photon, two time bins, in phase: norm^2 after both left": 2.0000000000000004,
+ "one photon, two time bins, in phase: terminal labels": [
+  [
+   -1,
+   6,
+   5,
+   0
+  ]
+ ],
+ "one photon, two time bins, antiphase: norm^2 after both left": 0.0,
+ "one photon, two time bins, antiphase: terminal labels": [
+  [
+   -1,
+   6,
+   5,
+   0
+  ]
+ ],
+ "Bell pair, Bob analyses after Alice's two bins left by the West edge: P(+) at 0, 22.5, 45 deg": [
+  0.5,
+  0.8535533905932737,
+  1.0
+ ]
+}

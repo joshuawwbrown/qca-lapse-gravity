@@ -1,0 +1,8 @@
+static sink, step 150 (front at r = 75 cells; box half-size 80)
+   r    level deviation / [S/(4 pi c^2 r)]    radial current x 4 pi r^2 / S    tally N x 4 pi c^2 r / S
+    8        -6.85e-12                          -1.00610                        -1.00080
+   16        -7.06e-11                          -1.00241                        -1.00033
+   24        -1.12e-09                          -1.00111                        -1.00016
+   32        -1.08e-08                          -1.00064                        -1.00009
+rotating lumps, sense +1, step 220: largest |circulation of j round a plaquette| = 7.59e-18;  largest |j| = 5.57e-03
+rotating lumps, sense -1, step 220: largest |circulation of j round a plaquette| = 8.67e-18;  largest |j| = 5.57e-03

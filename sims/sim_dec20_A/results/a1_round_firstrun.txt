@@ -1,0 +1,62 @@
+== A-round (1): free fall with the coin angle rounded to 2^-b rad; fall(rounded)/fall(exact) - 1 ==
+-- critique geometry: ring 4096, g 2e-05, T 2000, packet sigma 40; exact falls: th0 0.05: +37.8962, th0 0.0731: +38.8820 cells (g T^2/2 = 40.0)
+   b  | step (cells) for th0 = 0.05 | th0 0.05    | th0 0.0731  | eta(0.05, 0.0731)
+    8 |      3906.25              | -9.997e-01 | -9.714e-01 | -2.828e-02
+    9 |      1953.12              | +8.100e-03 | +1.467e+00 | -1.459e+00
+   10 |       976.56              | -5.481e-01 | -7.098e-01 | +1.617e-01
+   11 |       488.28              | +5.456e-01 | +9.814e-03 | +5.358e-01
+   12 |       244.14              | -9.001e-02 | +1.042e-01 | -1.942e-01
+   13 |       122.07              | +1.838e-02 | +1.176e-04 | +1.826e-02
+   14 |        61.04              | +4.733e-04 | +3.308e-04 | +1.425e-04
+   15 |        30.52              | -3.588e-04 | -4.269e-04 | +6.809e-05
+   16 |        15.26              | +1.241e-04 | +2.900e-05 | +9.508e-05
+   17 |         7.63              | -1.332e-04 | -7.681e-05 | -5.636e-05
+   18 |         3.81              | +2.594e-05 | +5.133e-05 | -2.539e-05
+   19 |         1.91              | -5.621e-06 | +2.818e-05 | -3.380e-05
+   20 |         0.95              | +1.680e-05 | -5.216e-05 | +6.895e-05
+   21 |         0.48              | -3.647e-06 | -2.821e-06 | -8.261e-07
+   22 |         0.24              | -1.264e-06 | +4.920e-07 | -1.756e-06
+   23 |         0.12              | -1.927e-06 | +4.923e-07 | -2.420e-06
+   24 |         0.06              | +2.070e-06 | +4.899e-07 | +1.580e-06
+   25 |         0.03              | -5.642e-07 | +4.088e-07 | -9.729e-07
+   26 |         0.01              | +1.562e-07 | +1.860e-07 | -2.988e-08
+   27 |         0.01              | +3.653e-08 | -5.304e-08 | +8.957e-08
+   28 |         0.00              | +5.141e-08 | -7.497e-09 | +5.890e-08
+-- seam 8x farther: ring 32768, g 2e-05, T 2000, packet sigma 40; exact falls: th0 0.05: +37.8962, th0 0.0731: +38.8820, th0 0.031: +35.5621, th0 0.11: +39.3640, th0 0.17: +39.4224 cells (g T^2/2 = 40.0)
+   b  | step (cells) for th0 = 0.05 | th0 0.05    | th0 0.0731  | th0 0.031   | th0 0.11    | th0 0.17    | eta(0.05, 0.0731)
+    8 |      3906.25              | -9.997e-01 | -9.714e-01 | -1.000e+00 | -9.983e-01 | +3.539e+00 | -2.828e-02
+    9 |      1953.12              | +8.100e-03 | +1.467e+00 | -9.920e-01 | -3.116e-01 | -9.641e-01 | -1.459e+00
+   10 |       976.56              | -5.481e-01 | -7.098e-01 | -5.789e-01 | +3.659e-01 | -6.366e-01 | +1.617e-01
+   11 |       488.28              | +5.456e-01 | +9.814e-03 | +1.407e+00 | +2.991e-02 | -8.641e-02 | +5.358e-01
+   12 |       244.14              | -9.001e-02 | +1.042e-01 | -2.661e-01 | +2.552e-02 | +4.232e-03 | -1.942e-01
+   13 |       122.07              | +1.838e-02 | +1.176e-04 | -8.203e-02 | -6.146e-04 | +3.646e-03 | +1.826e-02
+   14 |        61.04              | +4.733e-04 | +3.308e-04 | -2.645e-03 | +1.080e-04 | +3.572e-03 | +1.425e-04
+   15 |        30.52              | -3.588e-04 | -4.269e-04 | -6.675e-04 | -1.157e-04 | -2.247e-03 | +6.809e-05
+   16 |        15.26              | +1.241e-04 | +2.900e-05 | +7.842e-05 | +1.759e-04 | -7.310e-04 | +9.508e-05
+   17 |         7.63              | -1.332e-04 | -7.681e-05 | +2.706e-05 | -7.641e-05 | -3.864e-05 | -5.636e-05
+   18 |         3.81              | +2.594e-05 | +5.133e-05 | -5.136e-06 | -5.941e-05 | -5.412e-07 | -2.539e-05
+   19 |         1.91              | -5.621e-06 | +2.818e-05 | +4.634e-05 | +2.143e-05 | +1.658e-05 | -3.380e-05
+   20 |         0.95              | +1.680e-05 | -5.216e-05 | +4.986e-05 | -2.705e-06 | +1.529e-05 | +6.895e-05
+   21 |         0.48              | -3.647e-06 | -2.821e-06 | +4.902e-05 | -2.636e-06 | -5.058e-07 | -8.261e-07
+   22 |         0.24              | -1.264e-06 | +4.920e-07 | -4.623e-05 | -1.229e-06 | -4.388e-06 | -1.756e-06
+   23 |         0.12              | -1.927e-06 | +4.923e-07 | -2.685e-06 | +3.270e-06 | +2.334e-07 | -2.420e-06
+   24 |         0.06              | +2.070e-06 | +4.899e-07 | +2.636e-06 | +8.555e-08 | +3.278e-07 | +1.580e-06
+   25 |         0.03              | -5.642e-07 | +4.088e-07 | -2.087e-07 | +5.490e-08 | +1.300e-07 | -9.729e-07
+   26 |         0.01              | +1.562e-07 | +1.860e-07 | +8.164e-10 | +1.426e-07 | -1.838e-07 | -2.988e-08
+   27 |         0.01              | +3.653e-08 | -5.304e-08 | +7.961e-08 | -1.262e-07 | +4.444e-09 | +8.957e-08
+   28 |         0.00              | +5.141e-08 | -7.497e-09 | -6.704e-09 | +5.313e-08 | +5.014e-09 | +5.890e-08
+
+   plan: |eta| at b = 14 in the critique geometry 1.425e-04 (registered 0.00014 +-25%): as registered;  at b = 28 5.890e-08 (registered 5.9e-08 +-25%): as registered
+   cliff (step >= 16 sigma, 19 runs): smallest |fall/exact - 1| = 0.008 (critique geometry, th0 0.05, b 9) (registered >= 0.3): NOT as registered
+   smooth (step <= 2 sigma, 107 runs): largest |fall/exact - 1| = 4.232e-03 (seam 8x farther, th0 0.17, b 12) (registered <= 0.01): as registered
+   seam 8x farther against critique geometry, |eta| ratio at b = 16..28: 16: 1.00e+00, 17: 1.00e+00, 18: 1.00e+00, 19: 1.00e+00, 20: 1.00e+00, 21: 1.00e+00, 22: 1.00e+00, 23: 1.00e+00, 24: 1.00e+00, 25: 1.00e+00, 26: 1.00e+00, 27: 1.00e+00, 28: 1.00e+00
+   plan (envelope is physical, ratio within x10): as registered;   mine (seam artefact, ratio <= 0.1 for b >= 18): NOT as registered
+
+== A-round (2): redshift staircase.  th0 0.6, g 2e-05, b 9 (eps 1.953e-03), step 162.8 cells, T 64; energy error = -arg<psi_exact(T)|psi_rounded(T)>/T ==
+   narrow packet (sigma 12 = 0.074 steps): energy error / eps over 48 heights: min -0.3241, max +0.3279; largest |measured - packet average of the rounding error| = 5.61e-03 eps
+   wide packet (sigma 330 = 2.028 steps): energy error / eps over 48 heights: min -0.0010, max -0.0008; largest |measured - packet average of the rounding error| = 5.13e-04 eps
+   narrow: measured against the packet average: 5.611e-03 eps (registered <= 0.03): as registered
+   two clocks 51 cells apart on the same tread: exact redshift 0.3133 eps; with rounding +6.26e-01 eps (registered |.| <= 0.001): NOT as registered
+   wide: largest |energy error| = 9.75e-04 eps (registered <= 1e-06): NOT as registered
+
+a1_round: 5 of 9 registered comparisons as registered; not: round: cliff while the step exceeds the packet [plan]; round: envelope is a seam artefact [mine]; stair: no redshift between two clocks on one tread [mine]; stair: a packet two steps wide averages the staircase away [mine]   (runtime 35 s)

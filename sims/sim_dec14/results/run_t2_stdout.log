@@ -1,0 +1,63 @@
+== 2.1 Bob's P(+) when a far cell on Alice's side stops (two-time-bin pair; exact) ==
+   blocking per configuration                   | no stop                              | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   blocking per configuration                   | stop t=2 (early bin already inside)  | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   blocking per configuration                   | stop t=1 (early bin still outside)   | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.853553391, 1.000000000
+   blocking per configuration                   | stop t=1..6                          | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.853553391, 1.000000000
+   -> largest shift of Bob's result 0.5; 45 deg values as pre-registered: yes
+   blocking keyed on the cell (any amplitude)   | no stop                              | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   blocking keyed on the cell (any amplitude)   | stop t=2 (early bin already inside)  | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   blocking keyed on the cell (any amplitude)   | stop t=1 (early bin still outside)   | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   blocking keyed on the cell (any amplitude)   | stop t=1..6                          | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   -> largest shift of Bob's result 0; 45 deg values as pre-registered: yes
+   queue (stored rule 15)                       | no stop                              | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   queue (stored rule 15)                       | stop t=2 (early bin already inside)  | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   queue (stored rule 15)                       | stop t=1 (early bin still outside)   | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   queue (stored rule 15)                       | stop t=1..6                          | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   -> largest shift of Bob's result 0; 45 deg values as pre-registered: yes
+   reflect (extra)                              | no stop                              | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   reflect (extra)                              | stop t=2 (early bin already inside)  | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   reflect (extra)                              | stop t=1 (early bin still outside)   | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   reflect (extra)                              | stop t=1..6                          | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   -> largest shift of Bob's result 0; 45 deg values as pre-registered: yes
+   merge (stored round-2 rule)                  | no stop                              | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   merge (stored round-2 rule)                  | stop t=2 (early bin already inside)  | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.853553391, 1.000000000
+   merge (stored round-2 rule)                  | stop t=1 (early bin still outside)   | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   merge (stored round-2 rule)                  | stop t=1..6                          | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.853553391, 1.000000000
+   -> largest shift of Bob's result 0.5; 45 deg values as pre-registered: yes
+
+== 2.2 Alice's side: where her photon is at the end, for Bob analysing at 0 deg (H/V) or 45 deg (stop t = 1..8) ==
+   blocking per configuration                   | Bob 0 deg: {x=5: 1.000000}; Bob 45 deg: {x=5: 1.000000} | shift 0 (pre-registered 0.0): as registered
+   blocking keyed on the cell (any amplitude)   | Bob 0 deg: {x=5: 1.000000}; Bob 45 deg: {x=5: 0.500000, x=6: 0.500000} | shift 0.5 (pre-registered 0.5): as registered
+   queue (stored rule 15)                       | Bob 0 deg: {x=5: 0.500000, x=6: 0.500000}; Bob 45 deg: {x=5: 0.500000, x=6: 0.500000} | shift 0 (pre-registered 0.0): as registered
+   reflect (extra)                              | Bob 0 deg: {x=12: 0.500000, x=13: 0.500000}; Bob 45 deg: {x=12: 0.500000, x=13: 0.500000} | shift 0 (pre-registered 0.0): as registered
+
+== 2.3 one photon in two time bins, stop t = 1..6: norm^2 of the table before renormalising ==
+   blocking per configuration                   | in phase 2.000000000000, antiphase 0.000000000000 (pre-registered 2.0, 0.0): as registered
+   blocking keyed on the cell (any amplitude)   | in phase 1.000000000000, antiphase 1.000000000000 (pre-registered 1.0, 1.0): as registered
+   queue (stored rule 15)                       | in phase 1.000000000000, antiphase 1.000000000000 (pre-registered 1.0, 1.0): as registered
+   reflect (extra)                              | in phase 1.000000000000, antiphase 1.000000000000 (pre-registered 1.0, 1.0): as registered
+
+== 2.4 two identical photons on one splitter (occupation numbers): coincidence P(one in each detector) ==
+   T = 0.5: stored rule 0.000000 (reference 0.0); blocking, no intake limit: differs by 0.0e+00; one at a time: 0.500000 (pre-registered 0.5); served-first order changes the counts by 0.0e+00: as registered
+   T = 0.6: stored rule 0.040000 (reference 0.04); blocking, no intake limit: differs by 0.0e+00; one at a time: 0.520000 (pre-registered 0.52); served-first order changes the counts by 8.3e-17: as registered
+   T = 0.8: stored rule 0.360000 (reference 0.36); blocking, no intake limit: differs by 0.0e+00; one at a time: 0.680000 (pre-registered 0.68); served-first order changes the counts by 5.6e-17: as registered
+   T = 0.8, one at a time: P(first click is at DE) = 0.800000 if the East-mover is served first, 0.200000 if the North-mover is (pre-registered 0.8, 0.2): as registered -> the order shows in arrival times, not in total counts
+
+== 2.5 deadlocks and jams, definite packets, 60 ticks (strict = literal reading; lenient = refused only behind a stopped cell) ==
+   head-on pair in open space, strict  (one packet per cell): stuck for good (pre-registered stuck)
+   head-on pair in open space, lenient: pass each other (pre-registered pass)
+   packet inside a stopped cell facing a waiting sender, strict without a cap, West cell first: clears (pre-registered clears)
+   packet inside a stopped cell facing a waiting sender, strict without a cap, East cell first: stuck for good (pre-registered stuck)
+   four packets converging on a cell stopped for 6 ticks, strict : 0 of 4 are through after 60 ticks (pre-registered 0)
+   four packets converging on a cell stopped for 6 ticks, lenient: 4 of 4 are through after 60 ticks (pre-registered 4)
+   six packets sent 3 ticks apart into a 40-tick stop, strict : at release they fill cells 14..19 (1.00 per cell, pre-registered 1.0); they pass cell 25 at ticks [45, 46, 47, 48, 49, 50] (the 3-tick spacing is gone)
+   six packets sent 3 ticks apart into a 40-tick stop, lenient: at release they fill cells 14..19 (1.00 per cell, pre-registered 1.0); they pass cell 25 at ticks [45, 46, 47, 48, 49, 50] (the 3-tick spacing is gone)
+   all as pre-registered: yes
+
+== 2.6 verdict per rule (no-signalling needs both sides <= 1e-9; isometry needs norm 1) ==
+   blocking per configuration                  : Bob shift 0.5, Alice shift 0, isometry NO -> FAIL (pre-registered fail): as registered
+   blocking keyed on the cell (any amplitude)  : Bob shift 0, Alice shift 0.5, isometry yes -> FAIL (pre-registered fail): as registered
+   queue (stored rule 15)                      : Bob shift 0, Alice shift 0, isometry yes -> PASS (pre-registered pass): as registered
+   reflect (extra)                             : Bob shift 0, Alice shift 0, isometry yes -> PASS (pre-registered pass): as registered
+
+(runtime 0.1 s)

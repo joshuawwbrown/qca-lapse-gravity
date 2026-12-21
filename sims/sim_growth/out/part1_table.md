@@ -1,0 +1,15 @@
+| Rule / control | final N | T1 hop growth (ratio vs ideal) | T2 d_H abs (range) | T2 d_H vs static | T2 d_s (start -> end) | T3 stationary (deg sd, max) | T4 isotropy (median rms) | T5 long links | all |
+|---|---|---|---|---|---|---|---|---|---|
+| Pachner: births + valence flips (main rule) | 1280000 | FAIL (1.00 vs 4.00) | FAIL (3.13-4.63) | FAIL (+1.51) | FAIL (3.13 -> 2.53) | FAIL (sd 3.42 -> 8.85, max 29 -> 143) | PASS (0.025) | FAIL (D1 0.0%, D2 1.1%) | FAIL |
+| Pachner, every cell splits once per generation | 1280000 | FAIL (1.00 vs 4.00) | FAIL (3.13-4.63) | FAIL (+1.51) | FAIL (3.13 -> 2.89) | FAIL (sd 3.42 -> 9.82, max 29 -> 168) | PASS (0.031) | PASS (D1 0.0%, D2 0.8%) | FAIL |
+| Pachner, births only (no flips) | 1280000 | FAIL (1.00 vs 4.00) | FAIL (3.06-4.45) | FAIL (+1.33) | FAIL (3.11 -> 2.64) | FAIL (sd 3.32 -> 10.72, max 31 -> 275) | PASS (0.000) | FAIL (D1 0.0%, D2 38.3%) | FAIL |
+| Pachner variant: birth cuts a link, valence + degree flips | 1280000 | FAIL (1.10 vs 4.00) | FAIL (3.10-4.54) | FAIL (+1.42) | FAIL (3.11 -> 2.41) | FAIL (sd 2.90 -> 6.31, max 29 -> 160) | PASS (0.054) | PASS (D1 0.0%, D2 0.0%) | FAIL |
+| Pachner, births and deaths 3:2 (to 16 N0) | 320000 | FAIL (0.37 vs 2.52) | FAIL (3.13-6.52) | FAIL (+3.34) | FAIL (3.13 -> 3.34) | FAIL (sd 3.42 -> 14.93, max 29 -> 335) | FAIL (0.134) | FAIL (D1 0.0%, D2 1.2%) | FAIL |
+| Edge split (G2) | 1280000 | FAIL (1.09 vs 4.00) | FAIL (3.03-3.92) | FAIL (+0.84) | FAIL (2.90 -> 2.23) | FAIL (sd 1.50 -> 17.23, max 20 -> 787) | PASS (0.039) | PASS (D1 0.1%, D2 0.9%) | FAIL |
+| Edge split, once per generation | 1280000 | FAIL (1.13 vs 4.00) | FAIL (3.03-3.77) | FAIL (+0.69) | FAIL (2.90 -> 2.46) | FAIL (sd 1.50 -> 18.23, max 20 -> 460) | PASS (0.050) | PASS (D1 0.1%, D2 0.6%) | FAIL |
+| Edge split + degree cap (G2e) | 1280000 | FAIL (1.59 vs 4.00) | FAIL (3.03-4.58) | FAIL (+1.50) | FAIL (2.90 -> 1.76) | FAIL (sd 1.50 -> 3.58, max 20 -> 88) | PASS (0.085) | FAIL (D1 3.2%, D2 5.4%) | FAIL |
+| Control (a): kNN scaffold, random births | 1322932 | FAIL (3.35 vs 4.04) | FAIL (3.03-3.29) | FAIL (+0.21) | FAIL (2.90 -> 2.51) | PASS (sd 1.50 -> 1.91, max 20 -> 26) | PASS (0.060) | PASS (D1 0.0%, D2 0.0%) | FAIL |
+| Control (a): kNN scaffold, once per generation | 1280000 | FAIL (3.45 vs 4.00) | FAIL (3.03-3.21) | PASS (+0.13) | FAIL (2.90 -> 2.69) | PASS (sd 1.50 -> 1.74, max 20 -> 23) | PASS (0.050) | PASS (D1 0.0%, D2 0.0%) | FAIL |
+| Control (a): kNN scaffold, births and deaths 3:2 | 1296831 | FAIL (3.13 vs 4.02) | FAIL (3.03-3.42) | FAIL (+0.34) | FAIL (2.90 -> 2.38) | PASS (sd 1.50 -> 2.02, max 20 -> 26) | PASS (0.068) | PASS (D1 0.0%, D2 0.0%) | FAIL |
+| Control (b): fresh Poisson-Delaunay, no growth | 1280000 | PASS (3.68 vs 4.00) | PASS (3.08-3.13) | n/a | PASS (3.12 -> 3.12) | PASS (sd 3.32 -> 3.33, max 31 -> 35) | PASS (0.060) | PASS (D1 0.0%, D2 0.0%) | PASS |
+| Control (b): fresh Poisson kNN, no growth | 1280000 | PASS (3.77 vs 4.00) | PASS (3.03-3.09) | n/a | PASS (2.90 -> 2.89) | PASS (sd 1.50 -> 1.49, max 20 -> 23) | PASS (0.041) | PASS (D1 0.0%, D2 0.0%) | PASS |

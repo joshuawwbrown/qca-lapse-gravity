@@ -1,0 +1,274 @@
+{
+ "bob": {
+  "config": {
+   "table": {
+    "no stop | 0": 0.5,
+    "no stop | 22.5": 0.5,
+    "no stop | 45": 0.5,
+    "stop t=2 (early bin already inside) | 0": 0.5,
+    "stop t=2 (early bin already inside) | 22.5": 0.5,
+    "stop t=2 (early bin already inside) | 45": 0.5,
+    "stop t=1 (early bin still outside) | 0": 0.5,
+    "stop t=1 (early bin still outside) | 22.5": 0.8535533905932737,
+    "stop t=1 (early bin still outside) | 45": 1.0,
+    "stop t=1..6 | 0": 0.5,
+    "stop t=1..6 | 22.5": 0.8535533905932737,
+    "stop t=1..6 | 45": 1.0
+   },
+   "bob_shift": 0.5,
+   "as_registered": true
+  },
+  "amp": {
+   "table": {
+    "no stop | 0": 0.5,
+    "no stop | 22.5": 0.5,
+    "no stop | 45": 0.5,
+    "stop t=2 (early bin already inside) | 0": 0.5,
+    "stop t=2 (early bin already inside) | 22.5": 0.5,
+    "stop t=2 (early bin already inside) | 45": 0.5,
+    "stop t=1 (early bin still outside) | 0": 0.5,
+    "stop t=1 (early bin still outside) | 22.5": 0.5,
+    "stop t=1 (early bin still outside) | 45": 0.5,
+    "stop t=1..6 | 0": 0.5,
+    "stop t=1..6 | 22.5": 0.5,
+    "stop t=1..6 | 45": 0.5
+   },
+   "bob_shift": 0.0,
+   "as_registered": true
+  },
+  "queue": {
+   "table": {
+    "no stop | 0": 0.5,
+    "no stop | 22.5": 0.5,
+    "no stop | 45": 0.5,
+    "stop t=2 (early bin already inside) | 0": 0.5,
+    "stop t=2 (early bin already inside) | 22.5": 0.5,
+    "stop t=2 (early bin already inside) | 45": 0.5,
+    "stop t=1 (early bin still outside) | 0": 0.5,
+    "stop t=1 (early bin still outside) | 22.5": 0.5,
+    "stop t=1 (early bin still outside) | 45": 0.5,
+    "stop t=1..6 | 0": 0.5,
+    "stop t=1..6 | 22.5": 0.5,
+    "stop t=1..6 | 45": 0.5
+   },
+   "bob_shift": 0.0,
+   "as_registered": true
+  },
+  "reflect": {
+   "table": {
+    "no stop | 0": 0.5,
+    "no stop | 22.5": 0.5,
+    "no stop | 45": 0.5,
+    "stop t=2 (early bin already inside) | 0": 0.5,
+    "stop t=2 (early bin already inside) | 22.5": 0.5,
+    "stop t=2 (early bin already inside) | 45": 0.5,
+    "stop t=1 (early bin still outside) | 0": 0.5,
+    "stop t=1 (early bin still outside) | 22.5": 0.5,
+    "stop t=1 (early bin still outside) | 45": 0.5,
+    "stop t=1..6 | 0": 0.5,
+    "stop t=1..6 | 22.5": 0.5,
+    "stop t=1..6 | 45": 0.5
+   },
+   "bob_shift": 0.0,
+   "as_registered": true
+  },
+  "merge": {
+   "table": {
+    "no stop | 0": 0.5,
+    "no stop | 22.5": 0.5,
+    "no stop | 45": 0.5,
+    "stop t=2 (early bin already inside) | 0": 0.5,
+    "stop t=2 (early bin already inside) | 22.5": 0.8535533905932737,
+    "stop t=2 (early bin already inside) | 45": 1.0,
+    "stop t=1 (early bin still outside) | 0": 0.5,
+    "stop t=1 (early bin still outside) | 22.5": 0.5,
+    "stop t=1 (early bin still outside) | 45": 0.5,
+    "stop t=1..6 | 0": 0.5,
+    "stop t=1..6 | 22.5": 0.8535533905932737,
+    "stop t=1..6 | 45": 1.0
+   },
+   "bob_shift": 0.5,
+   "as_registered": true
+  }
+ },
+ "alice": {
+  "config": {
+   "bob0": {
+    "5": 1.0
+   },
+   "bob45": {
+    "5": 1.0
+   },
+   "alice_shift": 0.0,
+   "as_registered": true
+  },
+  "amp": {
+   "bob0": {
+    "5": 1.0
+   },
+   "bob45": {
+    "6": 0.5,
+    "5": 0.5
+   },
+   "alice_shift": 0.5,
+   "as_registered": true
+  },
+  "queue": {
+   "bob0": {
+    "5": 0.5,
+    "6": 0.5
+   },
+   "bob45": {
+    "6": 0.5,
+    "5": 0.5
+   },
+   "alice_shift": 0.0,
+   "as_registered": true
+  },
+  "reflect": {
+   "bob0": {
+    "13": 0.5,
+    "12": 0.5
+   },
+   "bob45": {
+    "12": 0.5,
+    "13": 0.5
+   },
+   "alice_shift": 0.0,
+   "as_registered": true
+  }
+ },
+ "norm": {
+  "config": {
+   "in_phase": 2.0000000000000004,
+   "antiphase": 0.0,
+   "isometry": false,
+   "as_registered": true
+  },
+  "amp": {
+   "in_phase": 1.0000000000000002,
+   "antiphase": 1.0000000000000002,
+   "isometry": true,
+   "as_registered": true
+  },
+  "queue": {
+   "in_phase": 1.0000000000000002,
+   "antiphase": 1.0000000000000002,
+   "isometry": true,
+   "as_registered": true
+  },
+  "reflect": {
+   "in_phase": 1.0000000000000002,
+   "antiphase": 1.0000000000000002,
+   "isometry": true,
+   "as_registered": true
+  }
+ },
+ "splitter": {
+  "0.5": {
+   "stored": 0.0,
+   "blocking_no_limit_diff": 0.0,
+   "one_at_a_time": 0.5,
+   "order_diff_counts": 0.0,
+   "as_registered": true
+  },
+  "0.6": {
+   "stored": 0.04000000000000002,
+   "blocking_no_limit_diff": 0.0,
+   "one_at_a_time": 0.52,
+   "order_diff_counts": 8.326672684688674e-17,
+   "as_registered": true
+  },
+  "0.8": {
+   "stored": 0.36000000000000004,
+   "blocking_no_limit_diff": 0.0,
+   "one_at_a_time": 0.6800000000000002,
+   "order_diff_counts": 5.551115123125783e-17,
+   "as_registered": true
+  },
+  "first_click": {
+   "E first": 0.8,
+   "N first": 0.19999999999999996,
+   "as_registered": true
+  },
+  "as_registered": true
+ },
+ "jam": {
+  "free_headon_strict": true,
+  "free_headon_lenient": false,
+  "released_headon_strict_west_first": false,
+  "released_headon_strict_east_first": true,
+  "shell_strict": true,
+  "shell_lenient": false,
+  "jam_strict": {
+   "cells_at_release": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "density": 1.0,
+   "exit_ticks": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  "jam_lenient": {
+   "cells_at_release": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "density": 1.0,
+   "exit_ticks": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  "as_registered": true
+ },
+ "verdict": {
+  "config": {
+   "passes": false,
+   "bob_shift": 0.5,
+   "alice_shift": 0.0,
+   "isometry": false,
+   "as_registered": true
+  },
+  "amp": {
+   "passes": false,
+   "bob_shift": 0.0,
+   "alice_shift": 0.5,
+   "isometry": true,
+   "as_registered": true
+  },
+  "queue": {
+   "passes": true,
+   "bob_shift": 0.0,
+   "alice_shift": 0.0,
+   "isometry": true,
+   "as_registered": true
+  },
+  "reflect": {
+   "passes": true,
+   "bob_shift": 0.0,
+   "alice_shift": 0.0,
+   "isometry": true,
+   "as_registered": true
+  }
+ },
+ "runtime_s": 0.06157851219177246
+}

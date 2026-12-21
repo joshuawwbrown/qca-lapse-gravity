@@ -1,0 +1,37 @@
+feed 1 packet/sweep for F sweeps, then left alone to sweep 40000 (T0 = 2000, D = 0.2, c = 1, kappa = 1, box radius 48)
+rule     F      held  ticking  inflow/sweep  inflow/(c x held)  matter radius  r(T<=0)  r(T<T0/2)  escape radius  left after feed stop   total debt
+afford    750     348   1.000       517.2       1.486           16.0        0.00     0.00       1.00         398             0
+debt      750     348   1.000       517.2       1.486           16.0        0.00     0.00       1.00         398             0
+afford   1500    1419   0.438       842.8       0.594           22.0        0.00     9.15      14.50          60             0
+debt     1500    1481   0.000      1482.2       1.001            8.0       10.25    22.89      26.50           0             192981
+afford   3000    2971   0.232       691.0       0.233            7.0        0.00     9.22      13.25           0             0
+debt     3000    2856   0.000      2856.6       1.000           13.0       22.25    33.82      35.75           0             1746722
+afford   4500    4459   0.167       756.0       0.170            7.0        0.00    10.70      14.75           0             0
+debt     4500    3945   0.000      3948.6       1.001           18.0       28.14    38.09      39.00           0             3670112
+afford   9000    8907   0.098       876.1       0.098            8.0        0.00    13.23      17.25           0             0
+debt     9000    5115   0.000      5115.8       1.000           26.0       32.40    41.02      41.25           0             5775493
+afford  18000   17654   0.059      1045.0       0.059            9.0        2.82    16.49      20.50           0             0
+debt    18000    5136   0.000      5135.8       1.000           26.0       32.45    41.03      41.25           0             5788914
+debt      F3000_seed2: held 2832, inflow/(c x held) 0.999, r(T<=0) 22.26, r(T<T0/2) 33.80, escape radius 35.50
+debt      F3000_T4000: held 2894, inflow/(c x held) 0.999, r(T<=0) 9.93, r(T<T0/2) 22.54, escape radius 26.00
+
+debt rule against the 2D Laplace profile T = T0 - (cN/2 pi D) ln(R/r)  (R = 1.08 x 48 for the square box):
+      348 packets: r(T<=0) measured  0.00, predicted  0.04;  escape radius measured  1.00, predicted (T = e^-1/2 T0)  3.02
+     1481 packets: r(T<=0) measured 10.25, predicted  9.50;  escape radius measured 26.50, predicted (T = e^-1/2 T0) 26.59
+     2856 packets: r(T<=0) measured 22.25, predicted 21.50;  escape radius measured 35.75, predicted (T = e^-1/2 T0) 36.67
+     3945 packets: r(T<=0) measured 28.14, predicted 27.41;  escape radius measured 39.00, predicted (T = e^-1/2 T0) 40.35
+     5115 packets: r(T<=0) measured 32.40, predicted 31.72;  escape radius measured 41.25, predicted (T = e^-1/2 T0) 42.73
+     5136 packets: r(T<=0) measured 32.45, predicted 31.78;  escape radius measured 41.25, predicted (T = e^-1/2 T0) 42.76
+
+debt rule, F = 3000: sweep / packets / inflow per sweep / total debt   (inflow relaxes to the bill on the diffusion time R^2/D ~ 1e4 sweeps)
+   4000: 2856 / 802 / 708106   10000: 2856 / 2644 / 1634015   16000: 2856 / 2838 / 1753810   22000: 2856 / 2854 / 1758351   28000: 2856 / 2858 / 1754825   34000: 2856 / 2853 / 1756461   40000: 2856 / 2854 / 1746722
+
+3D check (95^3 cells, reservoir on the faces, bill S spread over a ball of radius 3): radius where the level reaches zero / half
+     S (units/sweep)     r(T=0) measured   S/(4 pi D T0) corrected for the box    r(T=T0/2) measured   ratio to r(T=0)
+        15000              2.62               2.82                            5.34            2.04
+        30000              5.34               5.36                            9.75            1.83
+        60000              9.75               9.74                           16.64            1.71
+       120000             16.64              16.44                           25.53            1.53
+   -> the zero-level (frozen) radius grows in proportion to the bill, i.e. to the mass, as a horizon should (until the box wall is felt)
+
+plot: p2_debt_rule.png

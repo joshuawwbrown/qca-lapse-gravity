@@ -1,0 +1,108 @@
+{
+ "zero": {
+  "rel": {
+   "shadow": 0.0462671635960652,
+   "ring_freq": -0.044221175246524025,
+   "damping": -0.0442211495078646,
+   "isco": -0.06920421504574881
+  },
+  "as_registered": true,
+  "light_ring_r": 2.0,
+  "isco_r": 5.236067978768587
+ },
+ "eht_sigma": {
+  "VLTI": 1.4029684844007246,
+  "Keck": 0.9585240399562801
+ },
+ "qnm": {
+  "Schwarzschild, axial gravitational": {
+   "re": 0.37374047125803633,
+   "im": -0.08895661175328519,
+   "spread": 0.00015803631403814826,
+   "ref_re": 0.37367,
+   "ref_im": -0.08896,
+   "rel_err": 0.00018367662542248577,
+   "ok": true
+  },
+  "Schwarzschild, scalar": {
+   "re": 0.4837287606300833,
+   "im": -0.09661470870825295,
+   "spread": 0.00032302406130176443,
+   "ref_re": 0.48364,
+   "ref_im": -0.09677,
+   "rel_err": 0.00036264944085520753,
+   "ok": true
+  },
+  "model, operator A (metric wave operator)": {
+   "re": 0.4642247027566585,
+   "im": -0.09212141896470238,
+   "spread": 0.0003188185399241161,
+   "vs_schw_scalar": {
+    "freq": -0.040320236175371726,
+    "damping": -0.04650730518806334
+   },
+   "vs_schw_grav": {
+    "freq": 0.2423387019473291,
+    "damping": 0.03553753332624088
+   },
+   "within_eikonal_band": true
+  },
+  "model, operator B (transport form)": {
+   "re": 0.4742418317436762,
+   "im": -0.09035513726624753,
+   "spread": 0.0003721841271962701,
+   "vs_schw_scalar": {
+    "freq": -0.01961208358595401,
+    "damping": -0.06478901117331348
+   },
+   "vs_schw_grav": {
+    "freq": 0.2691461228990184,
+    "damping": 0.015682748046847328
+   },
+   "within_eikonal_band": false
+  }
+ },
+ "c3": {
+  "light_ring_ends_at": 0.19700000000000006,
+  "intervals": {
+   "EHT shadow, VLTI, 2 sigma": [
+    -0.248,
+    0.19700000000000006
+   ],
+   "EHT shadow, Keck, 2 sigma": [
+    -0.489,
+    0.19700000000000006
+   ],
+   "GW250114 frequency, pSEOBNR, 90%": [
+    0.14600000000000002,
+    0.19700000000000006
+   ],
+   "GW250114 damping time, pSEOBNR, 90%": [
+    -0.6,
+    0.061000000000000054
+   ],
+   "GW250114 frequency, pyRing, 90%": [
+    -0.5539999999999999,
+    0.19700000000000006
+   ],
+   "GW250114 damping time, pyRing, 90%": [
+    -0.6,
+    0.08000000000000007
+   ]
+  },
+  "joint_pSEOBNR": null,
+  "joint_pyRing": [
+   -0.248,
+   0.08000000000000007
+  ],
+  "zero": {
+   "freq": -0.044221175246524025,
+   "dtau": 0.04626713542059946,
+   "in_pSEOBNR_freq": false,
+   "in_pSEOBNR_tau": true,
+   "in_pyRing_freq": true,
+   "in_pyRing_tau": true
+  }
+ },
+ "runtime_s": 0.398895263671875
+}

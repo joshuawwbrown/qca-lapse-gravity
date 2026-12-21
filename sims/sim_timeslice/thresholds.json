@@ -1,0 +1,153 @@
+{
+ "_note": "Plan C (timeslice_plan.md, Version 2). Thresholds, estimators and predictions fixed BEFORE any simulation of this plan was built or run. Only the critique's own three tiny checks (tsim/review_checks/chk1-3) had been run; their numbers are quoted where a prediction rests on them. Amendments, if any, are appended under 'amendments' with a time and a reason, never edited in place.",
+ "written_utc": "between 2026-12-13T05:02:49Z (output directory made) and 05:09:15Z (first start mesh built); the write itself was not clocked",
+ "by_construction": "Rule 1 on an admissible start (barycentric pre-subdivision, or a Kuhn torus) passes T0, T1, T2 and T3 by construction: children sit inside parents, and a finite number of shape classes is a theorem (Maubach, Traxler, Stevenson). Those rows are checks of the code, not discoveries. The rows that can fail are the ablations, the isotropy tests (H1, W1-W4) and the clock measurements.",
+ "sizes_and_seeds": {
+  "poisson": "300 Poisson points on the unit 3-torus (seed 1), periodic Delaunay, barycentric 1->24, 9 uniform levels (about 2.5e7 tetrahedra). 300 rather than 1000 points so that 9 levels = 3 full cycles fit under 5e7 tetrahedra and the compute budget.",
+  "kuhn": "Kuhn torus, 3x3x3 cubes = 162 tetrahedra, 18 uniform levels (4.25e7 tetrahedra)",
+  "ablation_random_edge": "same pre-subdivided Poisson start, 6 generations (64x), seed 31",
+  "ablation_raw_delaunay": "3000 Poisson points (seed 2), raw periodic Delaunay, labels = global vertex order, type 0, 6 levels (64x)",
+  "ablation_pachner": "Plan A main rule, Plan A binary and start files (20000 points, seed 11), to 64x",
+  "staggered": "Kuhn torus 6x6x6 cubes = 1296 tetrahedra, 12 generations (5.3e6), phases uniform random per start tetrahedron (seed 21); pre-subdivided Poisson start, 6 generations; schedule: generation g lasts 60 * 1.1^g ticks (rate falls 10% per generation); one run with a constant schedule (60 ticks) for comparison",
+  "landmarks": "16 tetrads (96 pairs) of start vertices, all six separations >= 0.33 box side, seed 5; on the dual graph a landmark is a tetrahedron incident to the landmark vertex",
+  "measure_seed": 7
+ },
+ "evaluation_points": "Bisection runs are evaluated every third level (one full cycle). Primary baseline: Poisson level 3 -> level 9 (64x); Kuhn level 9 -> level 18 (512x). The level-0 baseline is also reported. Ablations: generation/doubling 0, 3, 6 (64x). 'One cycle' below = 3 levels/generations/doublings = 8x cells. Both graphs are measured: vertices as cells (links = edges) and tetrahedra as cells (links = shared faces).",
+ "T0_conforming": {
+  "estimator": "after every uniform level: number of tetrahedron edges that have a midpoint vertex some other tetrahedron created (hanging edges); for the dynamic engine a full consistency check (neighbour symmetry, shared faces match, Euler characteristic 0)",
+  "pass": "zero hanging edges at every level and the consistency check passes",
+  "prediction": {
+   "rule_poisson_presubdivided": "PASS",
+   "rule_kuhn": "PASS",
+   "raw_delaunay": "FAIL at level 1 (critique chk1: 214 hanging edges in a 314-tetrahedron mesh)",
+   "random_edge": "PASS trivially (the whole ring round the chosen edge is split)",
+   "pachner": "PASS (Plan A engine keeps a manifold)"
+  }
+ },
+ "T1_hop_growth": {
+  "estimator": "R = mean over the 96 landmark pairs of d(final)/d(baseline), hop distance; ideal = (N_final/N_baseline)^(1/3) with N = number of tetrahedra (bisection) or of cells (Pachner)",
+  "pass": "|R/ideal - 1| <= 0.10 at every evaluated snapshot after the baseline",
+  "prediction": {
+   "rule": "PASS from the primary baseline, per-cycle factor 2.00 +- 0.02 on the vertex graph. From level 0 the first cycle may fall short: the start mesh is not a member of the recurring family of lattices (e.g. a Kuhn lattice has no (1,-1,0) link, the level-3 lattice does), so the level-0 baseline may FAIL; magnitude not known.",
+   "random_edge": "FAIL (hop growth below ideal; slivers and long surviving links); magnitude not known",
+   "raw_delaunay": "not known; children still sit inside parents, so probably PASS on the vertex graph",
+   "pachner": "FAIL (Plan A: 1.00 vs 4.00)"
+  }
+ },
+ "T2_hausdorff": {
+  "estimator": "Plan A's: V(r) = mean number of cells within r hops of 16 random centres; d_H = ln(V(rmax)/V(r1))/ln(rmax/r1), rmax = largest r with V <= 0.25 N, r1 = ceil(rmax/2)",
+  "pass": "2.8 <= d_H <= 3.2 at every evaluated snapshot",
+  "prediction": {
+   "rule": "PASS",
+   "random_edge": "FAIL (above 3.2)",
+   "raw_delaunay": "not known",
+   "pachner": "FAIL (Plan A: up to 4.63)"
+  }
+ },
+ "T2_spectral": {
+  "estimator": "Plan A's: return probability of the lazy random walk by stochastic trace; d_s = -2 ln(P(64)/P(16))/ln 4",
+  "pass": "|d_s(final) - d_s(static control = the run's own baseline snapshot)| <= 0.2",
+  "prediction": {
+   "rule": "PASS",
+   "random_edge": "FAIL",
+   "pachner": "FAIL (Plan A: 3.13 -> 2.53)"
+  }
+ },
+ "T3_stationary": {
+  "estimator": "degree distribution of each graph at each evaluated snapshot",
+  "pass": "sd of degree at the final snapshot within 10% of its value one cycle earlier AND largest degree at final <= 1.5 x largest degree one cycle earlier (the dual graph of a conforming mesh has degree 4 everywhere, so this bites on the vertex graph)",
+  "prediction": {
+   "rule": "PASS (identical histograms up to scale after the first cycle)",
+   "random_edge": "FAIL (hubs: an old vertex gains a link whenever an edge opposite to it is bisected)",
+   "raw_delaunay": "not known",
+   "pachner": "FAIL (Plan A: largest degree 29 -> 143)"
+  }
+ },
+ "T4_tetrad_isotropy": {
+  "estimator": "Plan A's: per tetrad g_p = d(final)/d(baseline) for its six pairs; a = rms over the six of (g_p/mean(g) - 1)",
+  "pass": "median over the 16 tetrads of a <= 0.10",
+  "prediction": {
+   "rule": "PASS",
+   "note": "a pass is empty where T1 fails (nothing scaled)"
+  }
+ },
+ "T4b_label_imprint": {
+  "estimator": "Poisson run, final level, coordinates used for measurement only: (i) orientation tensor <n n^T> of the unit vectors along every tetrahedron's refinement edge, ratio of largest to smallest eigenvalue; (ii) hop ball spanning many grains (radius 0.3 box, vertex graph and dual graph): largest/smallest mean radius over 96 direction bins (cube map 6x4x4)",
+  "pass": "(i) <= 1.10 and (ii) <= 1.10",
+  "prediction": "PASS for both (grains are oriented at random; any imprint is per grain)"
+ },
+ "T5_long_links": {
+  "estimator": "Plan A's D1 and D2 detours on 20000 random edges, depth cap 10; D2 undefined ('enclosed') counted separately",
+  "pass": "fraction of edges whose detour exceeds (99.9th percentile at the baseline + 1 hop) <= 1% at every evaluated snapshot, for D1 and D2",
+  "prediction": {
+   "rule": "PASS",
+   "random_edge": "not known",
+   "raw_delaunay": "not known"
+  }
+ },
+ "T6_uniformity": {
+  "estimator": "sd/mean over 16 centres of the ball volume at the smallest radius where mean V >= 1000 (intrinsic); for staggered runs also sd/mean over lineage regions (descendants of one start tetrahedron) of the cell count, sampled every tick",
+  "pass": "ball-volume cv at the final snapshot <= 1.5 x its value at the baseline",
+  "prediction": {
+   "rule_uniform": "PASS",
+   "staggered": "see clock predictions"
+  }
+ },
+ "H1_hop_sphere_in_grain": {
+  "estimator": "critique chk2's: Kuhn torus (one crystal), BFS from a centre; whiten coordinates by the second moment of the hop ball (removes any affine map); max/min whitened radius over all cells at hop distance exactly h, h = largest shell inside 0.45 box; levels 15, 16, 17, 18; both graphs",
+  "pass": "max/min <= 1.10",
+  "prediction": "FAIL at every level and on both graphs (critique: 1.23 - 1.73). Recorded as the plan requires."
+ },
+ "W_wave_rule": "Scattering transport rule (the 3D form of Plan A Part 2's one-hop-per-tick copy rule): every link carries one pulse in each direction; each tick a cell with d links and incoming pulses a_1..a_d sends out b_k = (2/d) sum_j a_j - a_k on link k; pulses move one hop per tick. Coordinate-free, unit weights, conserves sum a^2 exactly. In 1D it is pure transport. On a static graph the cell potential s = (2/d) sum a obeys s(t+1) = (2/d) sum_nb s(t) - s(t-1), which is what the fast code iterates (equivalence checked against a direct link-pulse implementation). Start: a point source smoothed by k steps of neighbour averaging (also coordinate-free), zero flux. Front radius in a direction bin = energy-weighted (d * s^2) mean distance from the source of the cells in the bin (coordinates used for measurement only). Bins: cube map 6x8x8 = 384.",
+ "W1_wave_front_single_crystal": {
+  "estimator": "Kuhn torus, levels 15, 16, 17, 18, both graphs. Smoothing chosen so the pulse rms half-width sigma >= 4 corner spacings of the level-15 lattice; read when the mean front radius is >= 8 sigma and the shell is still inside half the box. A_raw = max/min of bin radii in the cubic coordinates; A_white = same after dividing out the best-fit ellipsoid (affine map, unobservable from inside).",
+  "pass": "A_white <= 1.02 (decisive test); A_raw reported",
+  "prediction": "PASS, A_white about 1.00-1.01, shrinking as 1/sigma^2 (lattice dispersion is fourth order). A_raw also <= 1.02 at these levels: from level 2 on the refined Kuhn mesh has the full cubic symmetry (critique chk2: second-moment ratio 1.000 at levels 2 and 3), and a second-rank tensor with cubic symmetry is isotropic. Positive control: cubic lattice (hop spheres are octahedra, 1.73) must also pass. Negative control: the same with a point source (no smoothing) should not."
+ },
+ "W2_wave_front_many_grains": {
+  "estimator": "Poisson run, levels 6 and 9, both graphs, true (Euclidean) coordinates of the start mesh, same statistic, no affine correction (there is no single affine map for many grains); A_white also reported",
+  "pass": "A_raw <= 1.02",
+  "prediction": "FAIL, a few percent up to about 10%. In the wave metric every grain is a copy of one reference (Kuhn) simplex, so 2n grains meet at 90n degrees round an original edge of valence n (flat only for n = 4) and 270 degrees round every face-centre/tet-centre segment: frozen angle defects at the grain scale. Uncertain."
+ },
+ "W3_expansion_step_isotropy": {
+  "estimator": "Kuhn torus, levels 15-18: fitted front ellipsoid tensor C_L in fixed (comoving) coordinates; shear between consecutive levels = sqrt(max/min eigenvalue of C_L^-1/2 C_L+1 C_L^-1/2); and the scalar step c_L/c_L+1 of the wave speed in comoving units per tick",
+  "pass": "shear <= 1.02 for every consecutive pair",
+  "prediction": "PASS for levels >= 2 (cubic symmetry at each level). The three scalar steps of a cycle need not be equal (their product is 2); not known."
+ },
+ "W4_wave_on_staggered_mesh": {
+  "estimator": "exploratory, no threshold fixed beyond reporting A_raw and A_white on mid-period snapshots of the staggered Kuhn runs",
+  "prediction": "inherited phases with no offset: fronts distorted at the scale of the phase domains, A_raw > 1.02; with scrambled phases: not known"
+ },
+ "clock_measurements": {
+  "variants": "A: absolute oververse counter, child phase = parent phase. B: same, second child phase = parent phase + 0.618 (mod 1). B2: same with offset 0.1 (exploratory). C: counter reset at birth (child fires one period after its birth). A forced split keeps the forced cell's phase.",
+  "reported": "N per tick (ripple of log2 N about a smooth fit, largest one-tick ratio), own/forced split counts, how early forced splits are, closure recursion depth, generation spread, phase domains (share of faces joining different generations and largest same-generation component at mid-period), cv of lineage-region counts over a period, schedule independence (mesh at generation boundaries vs the uniform mesh)",
+  "predictions": {
+   "A_B": "recursion depth 0 and generation spread <= 1 (generation windows of an absolute clock do not overlap); forced share about 0.8 (critique chk3: 0.79): a ring fires when its earliest member is due. Mesh at every generation boundary identical to the uniform mesh, for any schedule.",
+   "A": "N(t) smooth, but space lumpy: a lineage splits as a block, region-count cv about 0.3 at mid-period and not falling with generation",
+   "B": "space mixed (region-count cv falls with generation), but births front-loaded in each period (critique chk3: ripple 0.71 vs 0.34)",
+   "C": "phase-locks: births collapse into a narrow window (largest one-tick N ratio near 2)"
+  }
+ },
+ "rule_2_red_refinement": "Not simulated separately. Check instead (small, exact arithmetic): one Bey red refinement of a tagged tetrahedron equals three levels of rule 1, so uniform rule 2 with the label-chosen diagonal is rule 1 read every third level. Prediction: equal for type 0.",
+ "dropped_by_plan": "CDT rule, matter test, staggered red-green.",
+ "verdict": "A rule keeps space 3D, even and isotropic only if T0-T6 pass on both graphs AND W1 passes. H1 is recorded but does not enter the verdict (the plan's point: physics cares about waves, not hop counts). W2 says whether that survives grain boundaries.",
+ "amendments": [
+  {
+   "utc": "2026-12-13, between 05:09Z and 05:12:55Z (the stamp first written here, 05:16Z, was an estimate; corrected from file times)",
+   "what": "The prediction under 'rule_2_red_refinement' was WRONG. The exact-arithmetic self-test (no growth run had been made or measured yet; only code checks on tiny meshes) shows that three levels of rule 1 are not a red refinement for any type: rule 1 keeps the links from the first midpoint x03 to x1 and x2, which a red refinement does not have. Rule 2 is therefore a different rule and gets its own run.",
+   "rule_2_run": "Uniform red refinement with Bey's label-chosen diagonal (x02-x13) and Bey's child order, numpy, reduced size because it is not the main rule: pre-subdivided Poisson start, 2 red levels (64x, 3.1e6 tetrahedra) for T0-T6, evaluated at every red level (its cycle is one level, so 'one cycle earlier' = one red level); Kuhn torus 3^3, 5 red levels (5.3e6 tetrahedra) for H1 and W1.",
+   "rule_2_predictions": "T0-T6 PASS by construction (Bey: at most 3 shape classes; conforming for any diagonal choice because the diagonal is interior). T1 baseline level 0. H1 FAIL (the Kuhn lattice: critique chk2 level 0, 1.40 vertex graph, 1.34 dual). W1: A_white PASS (<= 1.02). A_raw in cubic coordinates will be about 2 on the vertex graph: red refinement keeps the Kuhn lattice at every level, whose link second moment is 4I+4J (speed ratio 2 along the body diagonal). That number belongs to my cubic coordinates, not to the mesh (the Kuhn lattice is an affine image of the body-centred cubic lattice)."
+  },
+  {
+   "utc": "2026-12-13T05:12:55Z (file modification time; the stamp first written here, 05:24Z, was an estimate)",
+   "what": "W1/W2 pulse width, changed before any wave was run (the wave tool was not yet written). The original text fixed sigma >= 4 corner spacings of the level-15 lattice at every level. Building that pulse by neighbour averaging at level 18 needs of order 1e4 passes over 4e7 cells: outside the budget. New, and physically the right reading of 'long wavelength' (many cells, whatever the level): sigma = 4a with a = box * (6 / number of tetrahedra)^(1/3), the corner spacing of the level's own lattice (at Kuhn level 15, a = 1/32 cube: unchanged there). Read at mean front radius >= 8 sigma. Extra runs for the trend, not for the verdict: sigma = 2a and 8a at Kuhn level 18.",
+   "W2": "Poisson level 9 with sigma = 4a (about one grain wide) is the W2 statistic. Poisson level 6 and sigma = 8a do not fit 8 sigma inside half the box; they are read at 6 sigma and reported as information only.",
+   "also": "The code updates only the cells within 6.5 sigma beyond the current front (the pulse is below 1e-8 of its peak outside); this truncation is the only departure from the rule as stated."
+  },
+  {
+   "utc": "2026-12-13T05:34:58Z",
+   "what": "POST HOC follow-up, added after all registered runs were finished and read. Not part of any verdict. Reason: on the Poisson start the registered tests gave d_H up to 3.93 (dual graph, slope rising with radius) and wave fronts off by a factor 3-4.5 in the start coordinates, far beyond my W2 prediction (which was wrong). The 300-point torus is only 6.7 point spacings wide, so the front spans about 1.3 spacings. Follow-up: 20000 Poisson points (seed 3), pre-subdivided (about 3.2e6 start tetrahedra), level 0 and level 3 (about 2.6e7); ball-growth slope against scale on both graphs; wave front (sigma = 4a, read at 8 sigma, about 5 point spacings) from 3 sources at level 3.",
+   "prediction_before_running": "Ball-growth slope at the largest scale stays above 3.2 and keeps rising with radius (the space built from equal copies of one reference tetrahedron is curved: mean original-edge valence 5.2 against 4 for flat). Wave front A_raw at 5 spacings is smaller than the 3-4.5 seen at 1.3 spacings but still above 1.10."
+  }
+ ]
+}

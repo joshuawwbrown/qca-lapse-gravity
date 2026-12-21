@@ -1,0 +1,38 @@
+== W1 band of the new tick ==
+   th 0.0      rho 0.0: E(0) - 4 th = +0.0e+00; cx 2.000000 cy 2.000000 (cx/cy - 1 = -1.11e-10); smallest |E| for |kx| >= pi/4: 0.0000; E(X) 0.0000  E(Y) 0.0000  E(M) 0.0000  E(H) 0.0000
+   th 0.0      rho 0.3: E(0) - 4 th = +0.0e+00; cx 2.000000 cy 2.000000 (cx/cy - 1 = +4.97e-08); smallest |E| for |kx| >= pi/4: 0.4745; E(X) 1.2000  E(Y) 0.0000  E(M) 1.2000  E(H) 0.5724
+   th 0.003125 rho 0.0: E(0) - 4 th = +4.8e-15; cx 1.999977 cy 1.999977 (cx/cy - 1 = -1.39e-10); smallest |E| for |kx| >= pi/4: 0.0000; E(X) 0.0125  E(Y) 0.0125  E(M) 0.0125  E(H) 0.0000
+   th 0.003125 rho 0.3: E(0) - 4 th = +4.8e-15; cx 2.001741 cy 1.999977 (cx/cy - 1 = +8.82e-04); smallest |E| for |kx| >= pi/4: 0.4741; E(X) 1.2125  E(Y) 0.0125  E(M) 1.2125  E(H) 0.5724
+   th 0.0125   rho 0.0: E(0) - 4 th = -2.9e-15; cx 1.999635 cy 1.999635 (cx/cy - 1 = -1.11e-10); smallest |E| for |kx| >= pi/4: 0.0000; E(X) 0.0500  E(Y) 0.0500  E(M) 0.0500  E(H) 0.0000
+   th 0.0125   rho 0.3: E(0) - 4 th = -2.9e-15; cx 2.006682 cy 1.999635 (cx/cy - 1 = +3.52e-03); smallest |E| for |kx| >= pi/4: 0.4731; E(X) 1.2500  E(Y) 0.0500  E(M) 1.2500  E(H) 0.5724
+   th 0.05     rho 0.0: E(0) - 4 th = -5.6e-16; cx 1.994141 cy 1.994141 (cx/cy - 1 = -1.69e-10); smallest |E| for |kx| >= pi/4: 0.0000; E(X) 0.2000  E(Y) 0.2000  E(M) 0.2000  E(H) 0.0000
+   th 0.05     rho 0.3: E(0) - 4 th = -5.6e-16; cx 2.022258 cy 1.994141 (cx/cy - 1 = +1.41e-02); smallest |E| for |kx| >= pi/4: 0.4691; E(X) 1.4000  E(Y) 0.2000  E(M) 1.4000  E(H) 0.5724
+   th 0.1      rho 0.0: E(0) - 4 th = -6.7e-16; cx 1.976252 cy 1.976252 (cx/cy - 1 = -5.69e-11); smallest |E| for |kx| >= pi/4: 0.0000; E(X) 0.4000  E(Y) 0.4000  E(M) 0.4000  E(H) 0.0000
+   th 0.1      rho 0.3: E(0) - 4 th = -6.7e-16; cx 2.032592 cy 1.976252 (cx/cy - 1 = +2.85e-02); smallest |E| for |kx| >= pi/4: 0.4638; E(X) 1.6000  E(Y) 0.4000  E(M) 1.6000  E(H) 0.5724
+   rest energy 4 th: as registered;  isotropy at th = 0 (<= 1e-5): as registered;  |cx/cy - 1| <= 1.0 th: as registered;  doubler gap >= 0.4 for th <= 0.05: as registered
+   Y = (0, pi) stays degenerate with G: E(Y) - E(G) = +0.0e+00, +0.0e+00, +0.0e+00, +0.0e+00, +0.0e+00  (registered: NOT lifted by this design)
+
+== W7a free fall of one walker along x: a/(g c^2) = f dE/df E''(0) / 4 (c = 2) ==
+   m 0.05: rho 0: 0.993755   rho 0.3: 1.021965   difference +0.02821  (= +0.564 m)
+   m 0.0125: rho 0: 0.999236   rho 0.3: 1.006288   difference +0.00705  (= +0.564 m)
+   m 0.003125: rho 0: 0.999578   rho 0.3: 1.001341   difference +0.00176  (= +0.564 m)
+   |difference| <= 0.01 at m = 0.05, 0.0125: NOT as registered
+
+== W7b composite (two walkers, contact phase 0.6 per tick for opposite movers in the same cell, unslowed): R = a_pair / a_free ==
+   rho 0.0: E_b = 0.397235 (threshold 2 E(0) = 0.400000, E_b/2E = 0.99309); weight at the far side of the ring 8.6e-04; weight/energy f dE/df / E = 0.59796; inertia E E_KK / c^2 = 0.59804;  R = a_pair/a_free = 0.35985   (4 s)
+   rho 0.3: E_b = 0.399350 (threshold 2 E(0) = 0.400000, E_b/2E = 0.99837); weight at the far side of the ring 2.7e-09; weight/energy f dE/df / E = 0.99914; inertia E E_KK / c^2 = 1.02166;  R = a_pair/a_free = 0.99885   (5 s)
+   |R(rho) - R(0)| = 0.63900 (<= 0.01): NOT as registered;  |R(rho) - 1| = 0.00115 (<= 0.02): as registered
+
+== W7c gravimeter phase: one walker, two rest packets (sigma 40) at x1 = N/2 - 200, x2 = N/2 + 200, f = exp(-g (x - N/2)), g = 2e-5, m = 0.05, T = 400 ticks ==
+   rho 0.0: relative phase -0.630682 rad; -4 m (f1 - f2) T = -0.640002; ratio 0.98544; overlaps with the f = 1 packets 0.99430, 0.99437; norm error 6.6e-15
+   rho 0.3: relative phase -0.630695 rad; -4 m (f1 - f2) T = -0.640002; ratio 0.98546; overlaps with the f = 1 packets 0.99414, 0.99421; norm error 1.5e-13
+   within 1 % of the expected phase at both rho: NOT as registered;  phase(rho)/phase(0) - 1 = +2.07e-05 (<= 0.005): as registered
+
+== W7d no signalling ==
+   two walkers, rho 0.0: largest change of Bob's position marginal when Alice applies a random local unitary: 5.6e-17
+   two walkers, rho 0.3: largest change of Bob's position marginal when Alice applies a random local unitary: 9.7e-17
+   <= 1e-12 with the gadget on: as registered
+   rho 0.0: one tick moves amplitude by at most 2 cells (c = 2 cells per tick); massless packet (sigma 8) after 100 ticks: probability beyond 2 t + 6 sigma = 6.5e-10
+   rho 0.3: one tick moves amplitude by at most 4 cells (c = 2 cells per tick); massless packet (sigma 8) after 100 ticks: probability beyond 2 t + 6 sigma = 1.9e-10
+
+reg1d: 7 of 10 registered comparisons as registered; not: W7a free fall; W7b composite R unchanged; W7c gravimeter phase

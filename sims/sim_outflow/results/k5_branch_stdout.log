@@ -1,0 +1,27 @@
+== K5 96^3 flow lattice, c^2 = 0.25, lump sink, split at step 80 in A = centre + (8, 0, 0), all branches in B = centre + (2, 6, 0) at step 120 ==
+
+   steady source: U gained by b1 under the signed rule = +1.044752e-02 (unit for the mismatches below)
+      b1 (-x then +y)                  signed + level +1.044752307e-02   rectified + level +6.976746501e-02   signed, no level +1.044752286e-02   (level terms met +2.102e-10, against-flow hops 5.932e-02)
+      b2 (+y then -x)                  signed + level +1.044752307e-02   rectified + level +1.850229211e-02   signed, no level +1.044752219e-02   (level terms met +8.817e-10, against-flow hops 8.055e-03)
+      b3 (waits 28, then as b1)        signed + level +1.044752307e-02   rectified + level +6.976746504e-02   signed, no level +1.044752256e-02   (level terms met +5.119e-10, against-flow hops 5.932e-02)
+      b4 (b1 + detour 5 out, 5 back)   signed + level +1.044752307e-02   rectified + level +9.158388650e-02   signed, no level +1.044752296e-02   (level terms met +1.166e-10, against-flow hops 8.114e-02)
+      largest mismatch / unit:  signed + level 0.0e+00;  rectified + level 6.9951;  signed without level 7.32e-08
+      signed + level (registered <= 1e-10): as registered
+      rectified, b4 - b1 = +2.0882 (registered >= 0.5; hand estimate 2.1): as registered
+      no level term, b3 - b1 = -2.89e-08 (steady flow: reported; it is the residual level deficit 8.4e-08 of the unit)
+
+   pulsing source (+-50%): U gained by b1 under the signed rule = +1.642036e-02 (unit for the mismatches below)
+      b1 (-x then +y)                  signed + level +1.642035875e-02   rectified + level +2.921327843e-02   signed, no level +5.699644023e-02   (level terms met -4.058e-02, against-flow hops 1.279e-02)
+      b2 (+y then -x)                  signed + level +1.642035875e-02   rectified + level +3.499733676e-02   signed, no level -4.924657336e-04   (level terms met +1.691e-02, against-flow hops 1.858e-02)
+      b3 (waits 28, then as b1)        signed + level +1.642035875e-02   rectified + level +4.736241474e-02   signed, no level +6.704246401e-02   (level terms met -5.062e-02, against-flow hops 3.094e-02)
+      b4 (b1 + detour 5 out, 5 back)   signed + level +1.642035875e-02   rectified + level +3.253693636e-02   signed, no level +6.054348678e-02   (level terms met -4.412e-02, against-flow hops 1.612e-02)
+      largest mismatch / unit:  signed + level 0.0e+00;  rectified + level 1.1053;  signed without level 4.11e+00
+      signed + level (registered <= 1e-10): as registered
+      rectified, b4 - b1 = +0.2024 (registered >= 0.5; hand estimate 2.1): NOT as registered
+      no level term, b3 - b1 = +0.6118 (registered |.| >= 0.01): as registered;  it equals the level terms the branches missed to 0.0e+00 (registered <= 1e-10): as registered
+
+   -> only 'signed current on the link crossed + level term' gives every branch the same U in the same cell (it is then a function of the cell: the tally).
+      Outflow-only counting, or dropping the level term, makes U a record of the route: a per-copy label that differs between arms.
+      Stored consequence of such a label (sim_sm/results/t4.txt, not rerun): 'arm timers 3 and 4: visibility 0.000000000'.
+
+k5: 5 of 6 registered comparisons as registered; not: K5 rectified mismatch, pulsing source (+-50%) [mine]   (runtime 4 s)

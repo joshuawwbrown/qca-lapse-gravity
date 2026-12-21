@@ -1,0 +1,104 @@
+{
+ "battery_threshold_row": {
+  "B": 1.3183098861837907,
+  "rate_over_inflow": 0.9999995721660037,
+  "worst": 0.9999996380647644
+ },
+ "battery": [
+  {
+   "B": 1.0,
+   "rate_over_inflow": 0.7853981633974483,
+   "worst_timing_error": 273240.2264252766
+  },
+  {
+   "B": 10.0,
+   "rate_over_inflow": 0.9999995721660037,
+   "worst_timing_error": 0.9999996380647644
+  },
+  {
+   "B": 100.0,
+   "rate_over_inflow": 0.9999995721660037,
+   "worst_timing_error": 0.9999996380647644
+  },
+  {
+   "B": 10000.0,
+   "rate_over_inflow": 0.9999995721660037,
+   "worst_timing_error": 0.9999996380647644
+  }
+ ],
+ "battery_full": [
+  {
+   "B": 10.0,
+   "lead": 9.681686607626034
+  },
+  {
+   "B": 100.0,
+   "lead": 99.68168660762603
+  },
+  {
+   "B": 10000.0,
+   "lead": 9999.681686607626
+  }
+ ],
+ "noisy": [
+  {
+   "B": 1.0,
+   "rate_over_inflow": 0.8637079166666667,
+   "var_over_inflow_var": 0.6564727072916667
+  },
+  {
+   "B": 3.0,
+   "rate_over_inflow": 0.9975841666666667,
+   "var_over_inflow_var": 1.027183329166667
+  },
+  {
+   "B": 10.0,
+   "rate_over_inflow": 0.9999870833333334,
+   "var_over_inflow_var": 1.0475777489583336
+  },
+  {
+   "B": 1000.0,
+   "rate_over_inflow": 0.9999870833333334,
+   "var_over_inflow_var": 1.0475777489583336
+  }
+ ],
+ "D_jila": 4.839999999999999e-31,
+ "D_cs": 2.0191130627717758e-54,
+ "D_random": 3.7523079093883933e-53,
+ "slack_s": 2.5171199999999998e-15,
+ "slack_ticks": 4.668901276457932e+28,
+ "cell_max_m": 7.962373898256609e-28,
+ "supply_planck": 1.5915492448077941,
+ "supply_threshold": 1.6946768490610393e-16,
+ "checks": [
+  {
+   "label": "3.1 battery drops out (rate)",
+   "as_registered": false
+  },
+  {
+   "label": "3.1 battery drops out (timing)",
+   "as_registered": false
+  },
+  {
+   "label": "3.1 battery does not smooth noise",
+   "as_registered": true
+  },
+  {
+   "label": "3.2 D from JILA",
+   "as_registered": true
+  },
+  {
+   "label": "3.2 D from Cs hold",
+   "as_registered": true
+  },
+  {
+   "label": "3.2 cell size",
+   "as_registered": true
+  },
+  {
+   "label": "3.2 supply rate",
+   "as_registered": true
+  }
+ ],
+ "runtime_s": 3.256722927093506
+}

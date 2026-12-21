@@ -1,0 +1,5 @@
+run_t2.py 0.1 s
+t1_blips.py 0.4 s
+t3_truezero.py 12.3 s
+t5_parity.py 80.8 s
+t4_corepull.py 1.5 s

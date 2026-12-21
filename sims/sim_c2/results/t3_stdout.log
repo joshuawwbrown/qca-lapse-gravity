@@ -1,0 +1,42 @@
+== T3 gravimeter (pi/2, pi, pi/2 at 0, T, 2T), N = 16384, T = 20000 steps, f = 1 + g (x - 9000), kappa g T^2 = 2.88 ==
+   A (registered): m = 0.2, kappa = 0.006, g = 1.200e-06, t0 = 0.95, largest hop amplitude on the ring 0.9669
+      phase sim -2.552648 rad, eikonal -2.552547, sim/eikonal - 1 = +3.95e-05 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.88634;  / (kappa g c^2 T^2) with c = vacuum hop speed 0.95: 0.98209
+      raw visibility: gradient on 0.99954371, off 0.99939705, |1 - on/off| = 1.47e-04 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99955088 (dx = +0.196 cells, dk = +8.47e-06), off 0.99939716 (dx = -0.108, dk = +1.34e-06), |1 - on/off| = 1.54e-04: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = -0.226 cells, dk = -9.65e-06; off: dx = -0.000, dk = +0.00e+00; arm separation at T 532 cells
+      |norm^2 - 1| = 1.6e-13 (on), 2.9e-13 (off) (needed <= 1e-12): PASS; mean fall -318 cells (eikonal -319); share within 200 cells of the seam 5.4e-30  [8 s]
+      POST HOC sublattice test: C_even = -0.277813843+0.415441181i, C_odd = -0.277852633+0.415478694i, |C_odd/C_even - 1| = 1.08e-04, ensemble visibility loss 6.49e-11 (compare 1e-06): below
+   B control (registered geometry): m = 0.2, kappa = 0.006, g = 1.200e-06, t0 = 1.0, largest hop amplitude on the ring 0.0000
+      phase sim -2.840585 rad, eikonal -2.840300, sim/eikonal - 1 = +1.00e-04 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.98631;  / (kappa g c^2 T^2) with c = vacuum hop speed 1.00: 0.98631
+      raw visibility: gradient on 0.99956321, off 0.99942034, |1 - on/off| = 1.43e-04 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99956420 (dx = +0.925 cells, dk = -4.45e-06), off 0.99942046 (dx = -0.188, dk = +1.46e-06), |1 - on/off| = 1.44e-04: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = +0.594 cells, dk = +3.50e-06; off: dx = -0.000, dk = +0.00e+00; arm separation at T 592 cells
+      |norm^2 - 1| = 1.1e-15 (on), 3.7e-13 (off) (needed <= 1e-12): PASS; mean fall -355 cells (eikonal -355); share within 200 cells of the seam 4.3e-30  [8 s]
+   A, m = 0.1 (extra): m = 0.1, kappa = 0.003, g = 2.400e-06, t0 = 0.95, largest hop amplitude on the ring 0.9840
+      phase sim -2.572493 rad, eikonal -2.573560, sim/eikonal - 1 = -4.15e-04 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.89323;  / (kappa g c^2 T^2) with c = vacuum hop speed 0.95: 0.98973
+      raw visibility: gradient on 0.99958957, off 0.99961177, |1 - on/off| = 2.22e-05 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99966123 (dx = +1.041 cells, dk = +1.87e-05), off 0.99961182 (dx = +0.182, dk = -7.04e-07), |1 - on/off| = 4.94e-05: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = +1.235 cells, dk = -1.88e-05; off: dx = +0.000, dk = +0.00e+00; arm separation at T 538 cells
+      |norm^2 - 1| = 1.4e-14 (on), 1.0e-12 (off) (needed <= 1e-12): FAIL; mean fall -1178 cells (eikonal -1181); share within 200 cells of the seam 7.4e-30  [8 s]
+      POST HOC sublattice test: C_even = -0.269226178+0.421084425i, C_odd = -0.269284727+0.421071704i, |C_odd/C_even - 1| = 1.20e-04, ensemble visibility loss 1.58e-09 (compare 1e-06): below
+   A, t0 = 0.98 (extra): m = 0.2, kappa = 0.006, g = 1.200e-06, t0 = 0.98, largest hop amplitude on the ring 0.9974
+      phase sim -2.723777 rad, eikonal -2.723761, sim/eikonal - 1 = +5.84e-06 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.94576;  / (kappa g c^2 T^2) with c = vacuum hop speed 0.98: 0.98475
+      raw visibility: gradient on 0.99953708, off 0.99939461, |1 - on/off| = 1.43e-04 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99954560 (dx = +0.120 cells, dk = +9.19e-06), off 0.99939473 (dx = -0.157, dk = +1.44e-06), |1 - on/off| = 1.51e-04: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = -0.257 cells, dk = -1.03e-05; off: dx = -0.000, dk = +0.00e+00; arm separation at T 567 cells
+      |norm^2 - 1| = 2.7e-14 (on), 2.7e-12 (off) (needed <= 1e-12): FAIL; mean fall -339 cells (eikonal -341); share within 200 cells of the seam 7.9e-30  [8 s]
+      POST HOC sublattice test: C_even = -0.202998200+0.456684052i, C_odd = -0.203024199+0.456710527i, |C_odd/C_even - 1| = 7.42e-05, ensemble visibility loss 8.46e-11 (compare 1e-06): below
+   C control (extra): m = 0.2, kappa = 0.006, g = 1.200e-06, t0 = 0.95, largest hop amplitude on the ring 0.9584
+      phase sim -2.552563 rad, eikonal -2.552321, sim/eikonal - 1 = +9.49e-05 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.88631;  / (kappa g c^2 T^2) with c = vacuum hop speed 0.95: 0.98206
+      raw visibility: gradient on 0.99955011, off 0.99939705, |1 - on/off| = 1.53e-04 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99955137 (dx = +0.551 cells, dk = +2.06e-06), off 0.99939716 (dx = -0.108, dk = +1.34e-06), |1 - on/off| = 1.54e-04: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = +0.128 cells, dk = -3.23e-06; off: dx = -0.000, dk = +0.00e+00; arm separation at T 532 cells
+      |norm^2 - 1| = 1.0e-14 (on), 2.9e-13 (off) (needed <= 1e-12): PASS; mean fall -319 cells (eikonal -319); share within 200 cells of the seam 4.9e-30  [8 s]
+      POST HOC sublattice test: C_even = -0.277850730+0.415420362i, C_odd = -0.277886021+0.415460102i, |C_odd/C_even - 1| = 1.06e-04, ensemble visibility loss 2.62e-11 (compare 1e-06): below
+
+(runtime 55 s)

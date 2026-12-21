@@ -1,0 +1,33 @@
+{
+ "sim_quantum run_tests.py": {
+  "rerun": true,
+  "rows_old": 83,
+  "rows_new": 83,
+  "verdicts_differing": [],
+  "values_differing": [],
+  "runtime_old": 1199.1717970371246,
+  "runtime_new": 1126.061280965805
+ },
+ "sim_burns run_burn_tests.py": {
+  "rerun": true,
+  "rows_old": 38,
+  "rows_new": 38,
+  "identical_log_rows": 38,
+  "differing": [],
+  "note": "stored burn_tests.json overwritten by the rerun; comparison is of the printed rows (stored log vs new log)"
+ },
+ "sim_burns B3b (sim_quantum suite on BurnEngine)": {
+  "rerun": true,
+  "rows_old": 83,
+  "rows_new": 83,
+  "verdicts_differing": [],
+  "values_differing": [],
+  "runtime_old": 695.1994459629059,
+  "runtime_new": 721.5447936058044
+ },
+ "sim_quantum run_cost.py": {
+  "rerun": true,
+  "differing_other_than_wall_time": [],
+  "n_wall_time_entries_differing": 105
+ }
+}

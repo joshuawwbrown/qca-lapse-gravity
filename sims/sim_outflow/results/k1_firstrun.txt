@@ -1,0 +1,91 @@
+== K1 1D walk, N = 16384, T = 4000 ticks, U = 0.02 + g (x - x0), g = 1e-06, packet sigma = 200 cells; a = 2 x quadratic coefficient of the centroid ==
+   columns: a_wave / g,  a_eikonal / g (own lattice H, bundled over the packet's momenta),  wave / eikonal - 1,  |norm^2 - 1|
+
+   m = 0.05, k0 = 0.00000 (at rest)
+      per rotation (clock: coin m f, hop f^2)        +0.915578  +0.915580  -1.52e-06  1e-14   (v0 = -0.00006)
+      rest rotation only (coin m f, hop unslowed)    +0.996622  +0.996622  -3.17e-07  5e-15   (v0 = +0.00000)
+      explicit tilt, weight m per tick, no clock     +0.975742  +0.975742  -4.14e-07  3e-13   (v0 = +0.00000)
+      per hop, signed, W = 1                         +0.000000  -0.000000  +nan  5e-13   (v0 = -0.00000)
+      per hop, signed, W = 1000                      +0.000067  -0.000000  +nan  3e-13   (v0 = -0.00100)
+      per hop, rectified, W = 1000                   +0.000034  -0.000000  +nan  3e-13   (v0 = -0.00050)
+      fixed per tick, weight 0.1                     +1.951441  +1.951442  -4.20e-07  3e-13   (v0 = +0.00000)
+      clock + own-rotation tilt (double)             +1.834406  +1.834405  +4.90e-07  1e-14   (v0 = -0.00006)
+      rectified running total (clock)                +0.454652  +0.454604  +1.05e-04  4e-15   (v0 = -0.00003)
+
+   m = 0.05, k0 = 0.01572 (moving towards the mass)
+      per rotation (clock: coin m f, hop f^2)        +0.674508  +0.674418  +1.33e-04  4e-15   (v0 = +0.28159)
+      rest rotation only (coin m f, hop unslowed)    +0.903835  +0.903836  -3.39e-07  3e-15   (v0 = +0.30399)
+      explicit tilt, weight m per tick, no clock     +0.847008  +0.847008  -8.75e-08  3e-13   (v0 = +0.29855)
+      per hop, signed, W = 1                         +0.000000  -0.000000  +nan  5e-13   (v0 = +0.29855)
+      per hop, signed, W = 1000                      +0.000069  +0.000000  +nan  3e-13   (v0 = +0.29768)
+      per hop, rectified, W = 1000                   +0.000034  -0.000000  +nan  3e-13   (v0 = +0.29812)
+      fixed per tick, weight 0.1                     +1.691178  +1.691178  -5.11e-07  3e-13   (v0 = +0.29856)
+      clock + own-rotation tilt (double)             +1.470964  +1.470831  +9.05e-05  2e-16   (v0 = +0.28160)
+      rectified running total (clock)                -0.073322  -0.073380  -7.99e-04  3e-15   (v0 = +0.28162)
+
+   m = 0.1, k0 = 0.00000 (at rest)
+      per rotation (clock: coin m f, hop f^2)        +0.917742  +0.917741  +1.01e-06  4e-15   (v0 = -0.00003)
+      rest rotation only (coin m f, hop unslowed)    +0.996148  +0.996148  +5.30e-08  2e-15   (v0 = +0.00000)
+      explicit tilt, weight m per tick, no clock     +0.976010  +0.976010  +9.80e-08  5e-13   (v0 = +0.00000)
+      per hop, signed, W = 1                         +0.000000  -0.000000  +nan  5e-13   (v0 = -0.00000)
+      per hop, signed, W = 1000                      +0.000043  -0.000000  +nan  6e-13   (v0 = -0.00100)
+      per hop, rectified, W = 1000                   +0.000021  -0.000000  +nan  5e-13   (v0 = -0.00050)
+      fixed per tick, weight 0.1                     +0.976010  +0.976010  +9.80e-08  5e-13   (v0 = +0.00000)
+      clock + own-rotation tilt (double)             +1.836256  +1.836253  +1.20e-06  2e-14   (v0 = -0.00003)
+      rectified running total (clock)                +0.455671  +0.455647  +5.31e-05  1e-15   (v0 = -0.00001)
+
+   m = 0.1, k0 = 0.03145 (moving towards the mass)
+      per rotation (clock: coin m f, hop f^2)        +0.674165  +0.674119  +6.75e-05  6e-15   (v0 = +0.28163)
+      rest rotation only (coin m f, hop unslowed)    +0.902945  +0.902945  -2.96e-07  4e-15   (v0 = +0.30426)
+      explicit tilt, weight m per tick, no clock     +0.846165  +0.846166  -3.23e-07  4e-13   (v0 = +0.29875)
+      per hop, signed, W = 1                         +0.000000  -0.000000  +nan  5e-13   (v0 = +0.29875)
+      per hop, signed, W = 1000                      +0.000014  -0.000000  +nan  6e-13   (v0 = +0.29788)
+      per hop, rectified, W = 1000                   +0.000007  -0.000000  +nan  6e-13   (v0 = +0.29832)
+      fixed per tick, weight 0.1                     +0.846165  +0.846166  -3.23e-07  4e-13   (v0 = +0.29875)
+      clock + own-rotation tilt (double)             +1.469297  +1.469230  +4.54e-05  2e-14   (v0 = +0.28164)
+      rectified running total (clock)                -0.077725  -0.077755  -3.81e-04  1e-15   (v0 = +0.28165)
+
+   m = 0.2, k0 = 0.00000 (at rest)
+      per rotation (clock: coin m f, hop f^2)        +0.907836  +0.907835  +6.29e-07  1e-15   (v0 = -0.00002)
+      rest rotation only (coin m f, hop unslowed)    +0.986996  +0.986996  +8.71e-10  6e-15   (v0 = +0.00000)
+      explicit tilt, weight m per tick, no clock     +0.966862  +0.966862  +3.33e-08  5e-14   (v0 = +0.00000)
+      per hop, signed, W = 1                         -0.000000  -0.000000  +nan  9e-14   (v0 = -0.00000)
+      per hop, signed, W = 1000                      -0.000008  -0.000000  +nan  4e-13   (v0 = -0.00099)
+      per hop, rectified, W = 1000                   -0.000004  -0.000000  +nan  2e-13   (v0 = -0.00049)
+      fixed per tick, weight 0.1                     +0.483434  +0.483434  +3.51e-08  9e-15   (v0 = +0.00000)
+      clock + own-rotation tilt (double)             +1.815821  +1.815819  +7.32e-07  9e-15   (v0 = -0.00002)
+      rectified running total (clock)                +0.450645  +0.450632  +2.72e-05  1e-15   (v0 = -0.00001)
+
+   m = 0.2, k0 = 0.06290 (moving towards the mass)
+      per rotation (clock: coin m f, hop f^2)        +0.664193  +0.664170  +3.39e-05  2e-15   (v0 = +0.27854)
+      rest rotation only (coin m f, hop unslowed)    +0.896135  +0.896136  -2.82e-07  4e-15   (v0 = +0.30169)
+      explicit tilt, weight m per tick, no clock     +0.839028  +0.839028  -3.76e-07  3e-14   (v0 = +0.29610)
+      per hop, signed, W = 1                         -0.000000  +0.000000  +nan  9e-14   (v0 = +0.29610)
+      per hop, signed, W = 1000                      -0.000001  -0.000000  +nan  4e-13   (v0 = +0.29524)
+      per hop, rectified, W = 1000                   -0.000000  -0.000000  +nan  2e-13   (v0 = +0.29567)
+      fixed per tick, weight 0.1                     +0.419864  +0.419864  -1.66e-07  3e-14   (v0 = +0.29610)
+      clock + own-rotation tilt (double)             +1.450675  +1.450642  +2.23e-05  6e-15   (v0 = +0.27855)
+      rectified running total (clock)                -0.093366  -0.093381  -1.59e-04  1e-15   (v0 = +0.27855)
+
+== registered comparisons ==
+   per rotation (the clock): largest |wave / eikonal - 1| over 3 masses x 2 speeds = 1.3e-04 (plan <= 1e-3): as registered
+   rest rotation only: largest |wave / own eikonal - 1| = 3.4e-07 (reported; the eikonal is the variant's own)
+   explicit tilt: largest |wave / own eikonal - 1| = 4.1e-07 (reported; the eikonal is the variant's own)
+   fixed per tick: largest |wave / own eikonal - 1| = 5.1e-07 (reported; the eikonal is the variant's own)
+   clock + own-rotation: largest |wave / own eikonal - 1| = 9.0e-05 (reported; the eikonal is the variant's own)
+   rectified running: largest |wave / own eikonal - 1| = 8.0e-04 (reported; the eikonal is the variant's own)
+   per hop tilt (signed W = 1, 1000; rectified W = 1000; all masses and speeds): largest |a| / g = 6.9e-05 (plan <= 1e-3): as registered
+      its only effect is a constant momentum shift: v0 changes by -9.96e-04 (m = 0.05), -9.96e-04 (m = 0.1), -9.86e-04 (m = 0.2) for W = 1000 at rest
+   fixed per tick: a/g at rest = 1.9514 (m = 0.05), 0.9760 (m = 0.1), 0.4834 (m = 0.2);  a(0.05) / a(0.2) = 4.0366 (plan ~ 1/E: 4.0508 within 1%): as registered
+   clock + separate tilt, at rest: a / a(clock alone) = 2.00355, 2.00084, 2.00016 (plan 2.000 +- 0.002): NOT as registered
+   rectified running total, at rest: a / a(signed) = 0.49657, 0.49651, 0.49639 (plan 0.500 +- 0.005): as registered
+      moving packets (reported): rectified / signed = -0.1087, -0.1153, -0.1406;  double / clock = 2.1808, 2.1794, 2.1841
+
+== universality of the per-rotation rule (reported) ==
+   k0/m = 0.0: a_wave / (g f0^4) = 0.99183 (m = 0.05, v0 = -0.0001), 0.99418 (m = 0.1, v0 = -0.0000), 0.98345 (m = 0.2, v0 = -0.0000)
+   k0/m = 0.3145: a_wave / (g f0^4) = 0.73069 (m = 0.05, v0 = +0.2816), 0.73031 (m = 0.1, v0 = +0.2816), 0.71951 (m = 0.2, v0 = +0.2785)
+   at rest the eikonal a / (g f0^4) = 0.99440 -0.262 m^2: the mass dependence is the lattice term, slope against m^2 = -0.262 (continuum -1/3 = -0.333)
+   moving: a / (g f0^4) against the continuum 1 - 3 (v/c)^2, c = f0^2: 0.7307 vs 0.7423, 0.7303 vs 0.7422, 0.7195 vs 0.7479
+   explicit tilt of weight m (no clock) / clock, at rest: 1.0657, 1.0635, 1.0650  (same force to O(U): the separate tilt IS the clock gradient)
+
+k1: 4 of 5 registered comparisons as registered; not: K1 double counting [plan]   (runtime 74 s)

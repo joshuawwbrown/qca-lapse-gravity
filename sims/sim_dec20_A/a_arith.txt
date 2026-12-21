@@ -1,0 +1,15 @@
+Compton angular phase per Planck tick (rad) and ticks per full rotation:
+  electron  4.185e-23 rad/tick   ticks per 2pi: 1.501e+23
+  muon      8.654e-21 rad/tick   ticks per 2pi: 7.260e+20
+  proton    7.685e-20 rad/tick   ticks per 2pi: 8.176e+19
+  top       1.413e-17 rad/tick   ticks per 2pi: 4.445e+17
+  up        1.769e-22 rad/tick   ticks per 2pi: 3.551e+22
+A1 integer hop delay: speeds c/N; gap between c and c/2. Observed:
+  LHC proton 6.8 TeV: gamma 7.247e+03, 1-v/c 9.519e-09
+  OMG cosmic ray 3.2e20 eV: gamma 3.411e+11, 1-v/c 4.299e-24
+A2 bits needed so rounding error relative to the electron's per-tick increment is below eps:
+  electron mass precision ~3e-10: b >= 106.0 bits (fraction of a radian)
+  Al+ clock 1e-18 (redshift comparisons): b >= 134.1 bits (fraction of a radian)
+  JILA mm redshift ~1e-19: b >= 137.5 bits (fraction of a radian)
+  MICROSCOPE eta 2.7e-15: b >= 122.7 bits (fraction of a radian)
+  motion accumulator for gamma 3.4e+11: 1-v/c needs b >= 77.6 bits

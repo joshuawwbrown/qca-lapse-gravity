@@ -1,0 +1,1 @@
+rho (0.3, 0.3) S-cos-12, th 0.1, one start: 30 states with |E| < 4 th; weight within rows 16..23: largest 0.006 (that state: E 0.3998, wall weight 0.457); states with more than half their weight there: 0; states with more than half their weight within 2 rows of a wall: 28; uniform would give 0.20

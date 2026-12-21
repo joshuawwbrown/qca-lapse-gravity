@@ -1,0 +1,38 @@
+A. cell creation fed by T inflow (level reading f = n/n_ref; q = inflow per cell, G = creation rate per cell, m A^-3 = matter's bill per cell)
+      dlnA/dt = G/3,   dn/dt = q - G n - m A^-3
+   (i)   G = const x inflow                     : w_tot = -1.0209 after 3x growth, -1.00007 after 30x, -1.00e+00+(-1) at the end;  |w+1| decays as a^-2.8
+   (ii)  G ~ local T level                      : w_tot = -1.0115 after 3x growth, -1.00001 after 30x, -1.00e+00+(-1) at the end;  |w+1| decays as a^-3.0
+   (ii') G ~ starvation (1 - n), no inflow limit : w_tot = -1.7845 after 3x growth, -1.33195 after 30x, -1.00e+00+(-1) at the end;  |w+1| decays as a^-0.3
+   -> any rule in which the creation rate per cell settles to a constant gives exact de Sitter (w = -1); the matter bill only leaves a transient ~ a^-3.
+      The same holds for T energy that gravitates with constant density per cell (iii): w = -1 by construction.
+   But the creation rate does not respond to matter with the right law.  If creation is driven by matter's starvation alone:
+      G ~ rho_m only: a ~ t^0.333, w_tot = +1.000  (stiff, decelerating: not dark energy)
+      G = G_Lambda + k rho_m (starvation plus steady inflow): the expansion RATE, not its square, is linear in density: H/H0 = (1-x) + x (1+z)^3
+         x = 0.15: H/H0 at z = 0.51, 1.0, 2.33: 1.37, 2.05, 6.39;   LCDM (Om = 0.3): 1.32, 1.76, 3.43
+         x = 0.068: H/H0 at z = 0.51, 1.0, 2.33: 1.17, 1.48, 3.44;   LCDM (Om = 0.3): 1.32, 1.76, 3.43
+         (x = 0.15 matches the slope today, x = 0.068 matches z = 2.33; neither fits both.  BAO fix H(z)/H0 to a few per cent.)  At z = 1100 it is off by ~1e4.
+
+B. no new cells: expansion as a falling T level (a = 1/f).  Uniform drain  dn/dt = -k n^p  (p = 0: constant unseen activity; p = 1: activity ~ level)
+   p = 0: w_tot = -2.333   (formula (2p - 7)/3 = -2.333)
+   p = 1: w_tot = -1.667   (formula (2p - 7)/3 = -1.667)
+   p = 2: w_tot = -1.000   (formula (2p - 7)/3 = -1.000)
+   p = 3.5: w_tot = +0.000   (formula (2p - 7)/3 = +0.000)
+   p = 4: w_tot = +0.333   (formula (2p - 7)/3 = +0.333)
+   tally reading (f = exp(running sum of the deficit)) with a constant uniform deficit: d ln f/dt = -k  ->  a = e^{kt}, d tau = e^{-kt} dt
+      w_tot = -1.667  (phantom; a diverges in finite proper time)
+   -> an unbalanced uniform drain is not a cosmological constant unless it happens to scale as (level)^2.  Observed: w = -1.03 +- 0.03 (Planck 2018 + BAO + SNe).
+
+C. matter + cell creation at a constant rate Hc per cell: shell of cells of radius r enclosing mass M, u = speed of the matter through the cells
+      dr/dt = Hc r + u,   du/dt = -GM/r^2 - s Hc u     (s = 1: insertion dilutes a packet's momentum as 1/A, as it stretches light;  s = 0: stored velocity untouched)
+   s = 1: Hc/H0 = 0.837;  H/H0 at z = 0.51, 1.0, 2.33: 1.316, 1.761, 3.432  (LCDM: 1.316, 1.761, 3.432);  dark part: w0 = -1.000;  distance modulus - LCDM at z = 0.5, 1: -0.000, -0.000 mag
+   s = 0: Hc/H0 = 0.271;  H/H0 at z = 0.51, 1.0, 2.33: 1.489, 2.031, 3.818  (LCDM: 1.316, 1.761, 3.432);  dark part: w0 = -0.584;  distance modulus - LCDM at z = 0.5, 1: -0.154, -0.214 mag
+   bound two-body orbit while cells are inserted at rate Hc: d ln(radius)/dt = +2.000 Hc for s = 0,  -0.00001 Hc for s = 1
+      s = 0: every orbit widens at 2 Hc = 3.7e-11 per year (H0 = 6.89e-11/yr).  Lunar and planetary ranging allow ~1e-13 per year (the bound on Gdot/G).  Excluded.
+      s = 1: the shell equation is exactly Newtonian LCDM (r'' = -GM/r^2 + Hc^2 r), w = -1, bound orbits untouched.
+
+D. (iii) size of the energy in the T layer
+   observed dark-energy density 5.25e-10 J/m^3;  one Planck energy per Planck-size cell = 4.6e+113 J/m^3;  ratio 9e+122
+   so a uniform level gravitating at its natural size is excluded by ~123 orders; it must not gravitate at all (in the model only sinks pull), or be tuned.
+   energy of the currents and gradients round masses ~ |phi| x rho_m c^2 ~ 1e-6 rho_m (galaxies) to 1e-5 (clusters): clusters with matter, dilutes like matter (w ~ 0): not dark energy.
+
+plot: p4_dark_energy.png

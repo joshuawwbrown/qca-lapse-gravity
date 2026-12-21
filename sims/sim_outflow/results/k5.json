@@ -1,0 +1,119 @@
+{
+ "runs": {
+  "steady source": {
+   "U": {
+    "b1 (-x then +y)": {
+     "signed": 0.010447523072318998,
+     "rect": 0.06976746501415687,
+     "nolevel": 0.010447522862168324,
+     "level_met": 2.1015067463991954e-10,
+     "against": 0.05931994194183787
+    },
+    "b2 (+y then -x)": {
+     "signed": 0.010447523072318998,
+     "rect": 0.01850229211213339,
+     "nolevel": 0.010447522190654368,
+     "level_met": 8.81664630192347e-10,
+     "against": 0.008054769039814391
+    },
+    "b3 (waits 28, then as b1)": {
+     "signed": 0.010447523072318998,
+     "rect": 0.06976746503595721,
+     "nolevel": 0.010447522560450007,
+     "level_met": 5.118689916372432e-10,
+     "against": 0.05931994196363821
+    },
+    "b4 (b1 + detour 5 out, 5 back)": {
+     "signed": 0.010447523072318998,
+     "rect": 0.09158388650185478,
+     "nolevel": 0.010447522955707611,
+     "level_met": 1.1661138721308362e-10,
+     "against": 0.08113636342953578
+    }
+   },
+   "mismatch": {
+    "signed": 0.0,
+    "rect": 6.995112036014842,
+    "nolevel": 7.322819367647946e-08
+   },
+   "rect_b4_b1": 2.0881907928493715,
+   "nolevel_b3_b1": -2.887941140773689e-08,
+   "nolevel_identity": 0.0,
+   "unit": 0.010447523072318998
+  },
+  "pulsing source (+-50%)": {
+   "U": {
+    "b1 (-x then +y)": {
+     "signed": 0.016420358745985464,
+     "rect": 0.029213278432722256,
+     "nolevel": 0.056996440225643874,
+     "level_met": -0.04057608147965841,
+     "against": 0.012792919686736792
+    },
+    "b2 (+y then -x)": {
+     "signed": 0.016420358745985464,
+     "rect": 0.03499733676098449,
+     "nolevel": -0.0004924657336000671,
+     "level_met": 0.01691282447958553,
+     "against": 0.018576978014999024
+    },
+    "b3 (waits 28, then as b1)": {
+     "signed": 0.016420358745985464,
+     "rect": 0.047362414743262304,
+     "nolevel": 0.06704246400775737,
+     "level_met": -0.05062210526177191,
+     "against": 0.03094205599727684
+    },
+    "b4 (b1 + detour 5 out, 5 back)": {
+     "signed": 0.016420358745985464,
+     "rect": 0.032536936355649915,
+     "nolevel": 0.06054348677517729,
+     "level_met": -0.04412312802919183,
+     "against": 0.01611657760966445
+    }
+   },
+   "mismatch": {
+    "signed": 0.0,
+    "rect": 1.1052825697232251,
+    "nolevel": 4.112877847925748
+   },
+   "rect_b4_b1": 0.20241079834752357,
+   "nolevel_b3_b1": 0.6118029415508114,
+   "nolevel_identity": 0.0,
+   "unit": 0.016420358745985464
+  }
+ },
+ "checks": [
+  {
+   "label": "K5 signed + level, steady source",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K5 rectified mismatch, steady source",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K5 signed + level, pulsing source (+-50%)",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K5 rectified mismatch, pulsing source (+-50%)",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K5 no-level mismatch, pulsing",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K5 no-level mismatch = missed level terms",
+   "as_registered": true,
+   "registered_by": "mine"
+  }
+ ],
+ "runtime_s": 3.5836431980133057
+}

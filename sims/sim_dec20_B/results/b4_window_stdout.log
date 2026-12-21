@@ -1,0 +1,42 @@
+== B4 Diosi-Penrose-type resolution (R3): rates ==
+   integral check, uniform ball in two places 10 radii apart: E_G / [G M^2 (6/(5R) - 1/d)] = 1.00000
+   sodium cluster as a uniform ball: E_G/hbar = 1.475e-11 /s (registered 1.5e-11 +-25%): as registered
+   QGEM mass as a uniform ball: E_G/hbar = 75.69 /s (registered 76 +-15%): as registered;  entanglement survives 2.5 s only if kappa > 189 (registered 190 +-15%): as registered
+   with nuclei resolved (width R0):   R0 (m)   | cluster E_G/hbar (/s) | QGEM E_G/hbar (/s)
+                                       1.0e-15 | 3.863e-09             | 7.577e+01
+                                       1.0e-14 | 3.996e-10             | 7.570e+01
+                                       1.0e-13 | 5.323e-11             | 7.569e+01
+                                       1.0e-12 | 1.860e-11             | 7.569e+01
+                                       1.0e-11 | 1.514e-11             | 7.569e+01
+                                       1.0e-10 | 1.477e-11             | 7.569e+01
+                                       1.0e-09 | 1.304e-11             | 7.569e+01
+                                       1.0e-08 | 2.422e-12             | 7.568e+01
+                                       1.0e-07 | 3.691e-14             | 7.401e+01
+                                       1.0e-06 | 4.189e-17             | 3.229e+01
+                                       1.0e-05 | 4.195e-20             | 3.314e+00
+                                       1.0e-04 | 4.196e-23             | 1.234e-01
+                                       1.0e-03 | 4.372e-26             | 1.851e-04
+
+== B4 window: kappa must exceed each of these lower bounds; gravity-mediated entanglement (GIE) of the QGEM masses is visible only if kappa > last column ==
+     R0 (m)   | Gran Sasso radiation | record cluster keeps fringes | Earth heat 47 TW | => kappa >  | GIE visible if kappa >
+      1.0e-15 | 1.57e+14             | 4.83e-11                     | 1.26e+11         | 1.57e+14    | 1.89e+02
+      1.0e-14 | 1.57e+11             | 4.99e-12                     | 1.26e+08         | 1.57e+11    | 1.89e+02
+      1.0e-13 | 1.57e+08             | 6.65e-13                     | 1.26e+05         | 1.57e+08    | 1.89e+02
+      1.0e-12 | 1.57e+05             | 2.32e-13                     | 1.26e+02         | 1.57e+05    | 1.89e+02
+      1.0e-11 | 1.57e+02             | 1.89e-13                     | 1.26e-01         | 1.57e+02    | 1.89e+02
+      1.0e-10 | 1.57e-01             | 1.85e-13                     | 1.26e-04         | 1.57e-01    | 1.89e+02
+      1.0e-09 | 1.57e-04             | 1.63e-13                     | 1.26e-07         | 1.57e-04    | 1.89e+02
+      1.0e-08 | 1.57e-07             | 3.03e-14                     | 1.26e-10         | 1.57e-07    | 1.89e+02
+      1.0e-07 | 1.57e-10             | 4.61e-16                     | 1.26e-13         | 1.57e-10    | 1.85e+02
+      1.0e-06 | 1.57e-13             | 5.24e-19                     | 1.26e-16         | 1.57e-13    | 8.07e+01
+      1.0e-05 | 1.57e-16             | 5.24e-22                     | 1.26e-19         | 1.57e-16    | 8.28e+00
+      1.0e-04 | 1.57e-19             | 5.24e-25                     | 1.26e-22         | 1.57e-19    | 3.09e-01
+      1.0e-03 | 1.57e-22             | 5.46e-28                     | 1.26e-25         | 1.57e-22    | 4.63e-04
+
+   Reading.  kappa = 1 (the parameter-free model): allowed for R0 > 5.4e-11 m, and there the QGEM superposition is resolved in 13 ms: NO entanglement,
+      unless R0 exceeds 5.6e-05 m (first scan point where E_G t / hbar < 1).
+   The record cluster hardly constrains R3: it only needs kappa > 1.8e-13 at R0 = 1e-10 m.  The radiation bound is the one that bites at small R0.
+   So R3 has a wide window, and inside it everything with kappa < ~189 (for R0 below the size of the masses) predicts that QGEM sees NO entanglement,
+   while kappa >> 190 is indistinguishable from R2 in that experiment.  Resolution does kick: it is momentum diffusion (the radiation and heat columns are its trace).
+
+b4_window: 3 of 3 registered comparisons as registered; not: none   (runtime 1 s)

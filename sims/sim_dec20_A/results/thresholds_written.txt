@@ -1,0 +1,6 @@
+a_thresholds.py written 2026-12-21T06:58:57Z (before any run of a1/a2/a3)
+7bd0081c6cc9cd9b4f248d53ef03cb6f  a_thresholds.py
+a_thresholds.py STAIR line fixed (parameters only; still before any run) 2026-12-21T06:59:05Z
+ae199a39ff6ca1a4c6c59f20b1871597  a_thresholds.py
+a_thresholds.py POST-HOC block 1 appended 2026-12-21T07:02:36Z (after a1 first run, before a1 section 3 ran)
+0248d837d74b4f6d85ae200c8b8ad811  a_thresholds.py

@@ -1,0 +1,13 @@
+code 0.0 s
+fall_th0.1_d10_both 30.7 s
+fall_th0.1_d01_both 24.0 s
+fall_th0.1_d11_both 22.8 s
+fall_th0.1_d21_both 20.5 s
+fall_th0.05_d10_both 21.2 s
+fall_th0.05_d01_both 20.6 s
+fall_th0.05_d11_both 23.9 s
+fall_th0.05_d21_both 24.4 s
+grav_d10_both 52.6 s
+grav_d11_both 52.6 s
+mesh1d_both 6.4 s
+mesh1d_posthoc_both 6.3 s

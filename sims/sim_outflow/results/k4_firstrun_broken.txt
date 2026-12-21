@@ -1,0 +1,32 @@
+== K4 two walkers, N = 512, m = 0.2, contact phase phi f^n with phi = 0.6, U = 0.02 + g (x - N/2), g = 2e-06, T = 3000; centre-of-mass packet sigma = 40 ==
+
+   world 'A' (coin m f, hop f^2): free packet of mass m at rest, eikonal a / g = 0.90822
+      n = 0: bound band E_b = 0.317089 per tick (two free: 0.392079), binding fraction beta = 0.23649;  a_wave / g = 0.25158 (raw 0.31650), composite eikonal -2.30916, wave / eikonal - 1 = -1.1e+00;  R = a / a_free = 0.27700;  bound share at the end 0.747685, |norm^2 - 1| = 1e-14, |E_b(K) - E_b(-K)| = 1e-15
+      n = 1: bound band E_b = 0.320005 per tick (two free: 0.392079), binding fraction beta = 0.22523;  a_wave / g = 0.37186 (raw 0.42989), composite eikonal -2.52628, wave / eikonal - 1 = -1.1e+00;  R = a / a_free = 0.40944;  bound share at the end 0.754482, |norm^2 - 1| = 4e-15, |E_b(K) - E_b(-K)| = 6e-17
+      n = 2: bound band E_b = 0.322816 per tick (two free: 0.392079), binding fraction beta = 0.21456;  a_wave / g = 0.36644 (raw 0.40900), composite eikonal -2.72062, wave / eikonal - 1 = -1.1e+00;  R = a / a_free = 0.40347;  bound share at the end 0.760911, |norm^2 - 1| = 5e-15, |E_b(K) - E_b(-K)| = 1e-15
+
+   world 'coin' (coin m f, hop unslowed): free packet of mass m at rest, eikonal a / g = 0.98715
+      n = 0: bound band E_b = 0.349947 per tick (two free: 0.392079), binding fraction beta = 0.12040;  a_wave / g = 0.50264 (raw 0.36100), composite eikonal 0.10681, wave / eikonal - 1 = +3.7e+00;  R = a / a_free = 0.50918;  bound share at the end 0.170436, |norm^2 - 1| = 3e-14, |E_b(K) - E_b(-K)| = 4e-05
+      n = 1: bound band E_b = 0.350694 per tick (two free: 0.392079), binding fraction beta = 0.11801;  a_wave / g = 0.43631 (raw 0.29327), composite eikonal 0.06540, wave / eikonal - 1 = +5.7e+00;  R = a / a_free = 0.44200;  bound share at the end 0.168191, |norm^2 - 1| = 3e-14, |E_b(K) - E_b(-K)| = 4e-05
+      n = 2: bound band E_b = 0.351423 per tick (two free: 0.392079), binding fraction beta = 0.11569;  a_wave / g = 0.37123 (raw 0.22679), composite eikonal 0.02760, wave / eikonal - 1 = +1.2e+01;  R = a / a_free = 0.37607;  bound share at the end 0.164152, |norm^2 - 1| = 3e-14, |E_b(K) - E_b(-K)| = 4e-05
+
+== registered comparisons ==
+   wave against the composite's own eikonal, six runs: largest |ratio - 1| = 1.2e+01 (registered <= 2e-3): NOT as registered
+   smallest bound share 0.164152 (>= 0.99): NOT as registered;  largest |norm^2 - 1| = 3e-14 (<= 1e-10): as registered
+   world 'A':
+      plan: phase scaled by f (n = 1) -> R = 1.000 +- 0.01: R_1 = 0.4094: NOT as registered
+      plan: unscaled -> excess over the f-scaled pair = binding fraction: (R_0 / R_1 - 1) / beta = -1.436 (1 within 25%): NOT as registered
+      mine: universal at n = 2: R_2 = 0.4035 (1.00 +- 0.02): NOT as registered
+      mine: (R_0 / R_2 - 1) / beta = -1.461 (registered +4.0 within 25%): NOT as registered
+      mine: (R_1 / R_2 - 1) / beta = +0.069 (registered +2.0 within 25%): NOT as registered
+   world 'coin':
+      plan: phase scaled by f (n = 1) -> R = 1.000 +- 0.01: R_1 = 0.4420: NOT as registered
+      plan: unscaled -> excess over the f-scaled pair = binding fraction: (R_0 / R_1 - 1) / beta = 1.288 (1 within 25%): NOT as registered
+      mine: universal at n = 0: R_0 = 0.5092 (1.00 +- 0.02): NOT as registered
+      mine: (R_1 / R_0 - 1) / beta = -1.096 (registered -2.0 within 25%): NOT as registered
+      mine: (R_2 / R_0 - 1) / beta = -2.171 (registered -4.0 within 25%): NOT as registered
+
+   -> a bound pair falls like a free packet only if its binding phase is slowed by the power the hop rule dictates (f^2 under rule A, where a contact
+      coupling rides on the hop rate c = f^2; f^0 where hops are not slowed).  'Scaled by f' is right in neither world for a contact phase.
+
+k4: 1 of 13 registered comparisons as registered; not: K4 wave = composite eikonal [mine]; K4 pair stays bound [mine]; K4 plan: f-scaled composite falls like a free packet, world A [plan]; K4 plan: unscaled excess = beta, world A [plan]; K4 mine: universal power n = 2, world A [mine]; K4 mine: slope n = 0, world A [mine]; K4 mine: slope n = 1, world A [mine]; K4 plan: f-scaled composite falls like a free packet, world coin [plan]; K4 plan: unscaled excess = beta, world coin [plan]; K4 mine: universal power n = 0, world coin [mine]; K4 mine: slope n = 1, world coin [mine]; K4 mine: slope n = 2, world coin [mine]   (runtime 91 s)

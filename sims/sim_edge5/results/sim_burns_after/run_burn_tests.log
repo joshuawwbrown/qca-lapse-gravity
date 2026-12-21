@@ -1,0 +1,40 @@
+[   3.1s] B1a   two-site mass, b=0.2, s=0.3: Bob record vs reference, 4 Alice conds (exact) PASS                   maxdiff=5.6e-17  [<=1e-09] 64 records; leaves [4096, 4096, 512, 2048]
+[   3.1s] B1a   two-site mass, b=0.2, s=0.3: Bob record, settle vs never vs no detector (exact) PASS                   max TV=1.1e-16  [<=1e-09] 
+[   3.1s] ABL   no amplitude update, two-site b=0.2, s=0.3: settle(t=1) vs never (exact) FAILS (as predicted)   TV=0.101  [fail if >=0.05] 
+[   4.3s] B1a   two-site mass, b=0.0, s=0.4: Bob record vs reference, 4 Alice conds (exact) PASS                   maxdiff=1.1e-16  [<=1e-09] 64 records; leaves [127, 127, 68, 80]
+[   4.3s] B1a   two-site mass, b=0.0, s=0.4: Bob record, settle vs never vs no detector (exact) PASS                   max TV=1.2e-16  [<=1e-09] 
+[   4.3s] ABL   no amplitude update, two-site b=0.0, s=0.4: settle(t=1) vs never (exact) FAILS (as predicted)   TV=0.237  [fail if >=0.05] 
+[  23.3s] B1b   photon-mass pair: Bob record vs reference, 5 Alice conds (exact) PASS                   maxdiff=3.5e-18  [<=1e-09] 4096 records
+[  23.3s] B1b   photon-mass pair: Bob record vs Alice basis / timing / no measurement (exact) PASS                   max TV=1.8e-16  [<=1e-09] 
+[  23.4s] ABL   no amplitude update, photon-mass pair: basis a=0 vs a=pi/4 (exact) FAILS (as predicted)   TV=0.082  [fail if >=0.05] a=0 vs none: TV=0.082
+[ 166.9s] B1a   two-site mass, finite-resolution meter (13 cells, 12 ticks, read noise): 4 conds x 50000 PASS                   chi2 p=0.728  [p>=0.0001] 38 pooled reading bins
+[ 166.9s] B1a   two-site mass, footprint burn count vs reference, each cond (sampled) PASS                   worst z=2.58  [z<=4.0] 
+[ 166.9s] ABL   no amplitude update, two-site meter reading: settle(t=2) vs never, 2 x 50000 FAILS (as predicted)   chi2 p=0.0e+00  [fail if p<0.0001] 
+[ 332.6s] B1b   photon-mass pair, finite-resolution meter on B1: 4 conds x 50000 PASS                   chi2 p=0.825  [p>=0.0001] 38 pooled reading bins
+[ 332.6s] B1b   photon-mass pair, footprint burn count vs reference, each cond (sampled) PASS                   worst z=2.98  [z<=4.0] 
+[ 332.6s] ABL   no amplitude update, photon-mass pair meter: none / a=0 / a=pi/4, 3 x 50000 FAILS (as predicted)   chi2 p=3.4e-173  [fail if p<0.0001] 
+[ 339.8s] B2    hold+interfere b=0.2, s=0.1, m=1: joint (record, detector) vs reference, K=0..4 x 5 phases PASS                   maxdiff=1.1e-16  [<=1e-09] 
+[ 339.8s] B2    hold+interfere b=0.2, s=0.1, m=1: visibility vs back-action prediction PASS                   max|dV|=1.1e-16  [<=1e-09] V(K=4)=0.947491 (ref 0.947491)
+[ 339.8s] B2    hold+interfere b=0.2, s=0.1, m=1: V = overlap of the two branch records (trade-off identity) PASS                   max|V-BC|=2.2e-16  [<=1e-09] 
+[ 339.8s] B2    hold+interfere b=0.2, s=0.1, m=1: duality D^2+V^2<=1 (D = best meter) PASS                   max excess=0.0e+00  [<=1e-09] K=4: D=0.2435 V=0.9475
+[ 340.3s] B2    hold+interfere b=0.0, s=0.15, m=1: joint (record, detector) vs reference, K=0..4 x 5 phases PASS                   maxdiff=4.4e-16  [<=1e-09] 
+[ 340.3s] B2    hold+interfere b=0.0, s=0.15, m=1: visibility vs back-action prediction PASS                   max|dV|=1.1e-16  [<=1e-09] V(K=4)=0.522006 (ref 0.522006)
+[ 340.3s] B2    hold+interfere b=0.0, s=0.15, m=1: V = overlap of the two branch records (trade-off identity) PASS                   max|V-BC|=2.2e-16  [<=1e-09] 
+[ 340.3s] B2    hold+interfere b=0.0, s=0.15, m=1: duality D^2+V^2<=1 (D = best meter) PASS                   max excess=0.0e+00  [<=1e-09] K=4: D=0.4780 V=0.5220
+[ 348.1s] B2    hold+interfere b=0.4, s=0.3, m=1: joint (record, detector) vs reference, K=0..4 x 5 phases PASS                   maxdiff=1.4e-16  [<=1e-09] 
+[ 348.1s] B2    hold+interfere b=0.4, s=0.3, m=1: visibility vs back-action prediction PASS                   max|dV|=1.1e-16  [<=1e-09] V(K=4)=0.682737 (ref 0.682737)
+[ 348.1s] B2    hold+interfere b=0.4, s=0.3, m=1: V = overlap of the two branch records (trade-off identity) PASS                   max|V-BC|=2.2e-16  [<=1e-09] 
+[ 348.1s] B2    hold+interfere b=0.4, s=0.3, m=1: duality D^2+V^2<=1 (D = best meter) PASS                   max excess=0.0e+00  [<=1e-09] K=4: D=0.6027 V=0.6827
+[ 355.0s] B2    hold+interfere b=0.1, s=0.2, m=2: joint (record, detector) vs reference, K=0..4 x 5 phases PASS                   maxdiff=1.1e-16  [<=1e-09] 
+[ 355.0s] B2    hold+interfere b=0.1, s=0.2, m=2: visibility vs back-action prediction PASS                   max|dV|=2.2e-16  [<=1e-09] V(K=4)=0.409600 (ref 0.409600)
+[ 355.0s] B2    hold+interfere b=0.1, s=0.2, m=2: V = overlap of the two branch records (trade-off identity) PASS                   max|V-BC|=1.1e-16  [<=1e-09] 
+[ 355.0s] B2    hold+interfere b=0.1, s=0.2, m=2: duality D^2+V^2<=1 (D = best meter) PASS                   max excess=0.0e+00  [<=1e-09] K=4: D=0.7950 V=0.4096
+[ 356.4s] ABL   no amplitude update, hold+interfere b=0.4, s=0.3, K=4: duality FAILS (as predicted)   V=1.0000, D=0.6027, D^2+V^2-1=0.363  [fail if >=0.05] meter reads which-branch, fringes untouched
+[ 572.8s] B2    hold+interfere b=0.2, s=0.05: P(DE) at K=[0, 10, 20, 40], 2 phases x 20000 (sampled) PASS                   worst z=0.98  [z<=4.0] K=0 V=1.000+-0.000 (ref 1.000); K=10 V=0.966+-0.001 (ref 0.965); K=20 V=0.930+-0.002 (ref 0.931); K=40 V=0.866+-0.002 (ref 0.866)
+[ 572.9s] B2    hold+interfere b=0.1, s=0.2: P(DE) at K=[0, 10, 20, 40], 2 phases x 20000 (sampled) PASS                   worst z=1.10  [z<=4.0] K=0 V=1.000+-0.000 (ref 1.000); K=10 V=0.516+-0.004 (ref 0.510); K=20 V=0.260+-0.005 (ref 0.261); K=40 V=0.066+-0.005 (ref 0.068)
+[ 572.9s] B2    hold+interfere b=0.0, s=0.05: P(DE) at K=[10, 40], 2 phases x 20000 (sampled) PASS                   worst z=1.12  [z<=4.0] K=10 V=0.595+-0.004 (ref 0.599); K=40 V=0.129+-0.005 (ref 0.129)
+[ 604.0s] B2    finite-resolution meter (5 cells, read noise) b=0.1, s=0.2, K=20: D_meter vs sqrt(1-V^2) PASS                   D_meter=0.693+-0.005, bound=0.965  [D-4sig<=bound] V_ref=0.261; D^2+V^2=0.549
+[ 604.0s] B2    finite-resolution meter (5 cells, read noise) b=0.2, s=0.05, K=40: D_meter vs sqrt(1-V^2) PASS                   D_meter=0.246+-0.005, bound=0.500  [D-4sig<=bound] V_ref=0.866; D^2+V^2=0.811
+[ 609.4s] B3a   photon MZ next to a burning superposed mass: fringe vs sim_quantum reference (exact) PASS                   maxdiff=1.0e-14, V=1.0000000000  [<=1e-09] leaves per phase 4096 (mass burns drawn every tick)
+
+38/38 rows as required.  runtime 609s

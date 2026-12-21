@@ -1,0 +1,374 @@
+{
+ "uniform": {
+  "rule: source rho - rho_sched | copy everything (0,0,0)": {
+   "D_end": 0.0,
+   "D_absmax": 0.0,
+   "stretch_over_creation_only": 1.0,
+   "traced_pulse_pair": 0.9999999999964465,
+   "exponent": 1.0,
+   "tally_ok": true,
+   "exponent_ok": true,
+   "value_ok": true
+  },
+  "rule: source rho - rho_sched | shared current, copied tally (0,2,0)": {
+   "D_end": 0.0,
+   "D_absmax": 0.0,
+   "stretch_over_creation_only": 1.0,
+   "traced_pulse_pair": 0.9999999999964465,
+   "exponent": 1.0,
+   "tally_ok": true,
+   "exponent_ok": true,
+   "value_ok": true
+  },
+  "rule: source rho - rho_sched | shared current, tally thinned as 1/a (0,2,1)": {
+   "D_end": 0.0,
+   "D_absmax": 0.0,
+   "stretch_over_creation_only": 1.0,
+   "traced_pulse_pair": 0.9999999999964465,
+   "exponent": 1.0,
+   "tally_ok": true,
+   "exponent_ok": true,
+   "value_ok": true
+  },
+  "rule: source rho - rho_sched | current thinned as 1/a, copied tally (0,1,0)": {
+   "D_end": 0.0,
+   "D_absmax": 0.0,
+   "stretch_over_creation_only": 1.0,
+   "traced_pulse_pair": 0.9999999999964465,
+   "exponent": 1.0,
+   "tally_ok": true,
+   "exponent_ok": true,
+   "value_ok": true
+  },
+  "no subtraction (source = full rho) | copy everything (0,0,0)": {
+   "D_end": -18.112599308643663,
+   "D_absmax": 18.112599308643663,
+   "stretch_over_creation_only": 73485547.23900828,
+   "traced_pulse_pair": null,
+   "exponent": 8.866201932668595,
+   "tally_ok": false,
+   "exponent_ok": false,
+   "value_ok": false
+  },
+  "no subtraction (source = full rho) | shared current, copied tally (0,2,0)": {
+   "D_end": -18.112599308643663,
+   "D_absmax": 18.112599308643663,
+   "stretch_over_creation_only": 73485547.23900828,
+   "traced_pulse_pair": null,
+   "exponent": 8.866201932668595,
+   "tally_ok": false,
+   "exponent_ok": false,
+   "value_ok": false
+  },
+  "no subtraction (source = full rho) | shared current, tally thinned as 1/a (0,2,1)": {
+   "D_end": -11.709110641267714,
+   "D_absmax": 11.709110641267714,
+   "stretch_over_creation_only": 121675.21981412372,
+   "traced_pulse_pair": null,
+   "exponent": 6.085202139497214,
+   "tally_ok": false,
+   "exponent_ok": false,
+   "value_ok": false
+  },
+  "no subtraction (source = full rho) | current thinned as 1/a, copied tally (0,1,0)": {
+   "D_end": -18.112599308643663,
+   "D_absmax": 18.112599308643663,
+   "stretch_over_creation_only": 73485547.23900828,
+   "traced_pulse_pair": null,
+   "exponent": 8.866201932668595,
+   "tally_ok": false,
+   "exponent_ok": false,
+   "value_ok": false
+  },
+  "rule, but density 0.1% above schedule | copy everything (0,0,0)": {
+   "D_end": -0.018112599310155113,
+   "D_absmax": 0.018112599310155113,
+   "stretch_over_creation_only": 1.018277627293246,
+   "traced_pulse_pair": 1.0182884006196657,
+   "exponent": 1.007866201933325,
+   "tally_ok": false,
+   "exponent_ok": false,
+   "value_ok": false
+  },
+  "rule, but density 0.1% above schedule | shared current, copied tally (0,2,0)": {
+   "D_end": -0.018112599310155113,
+   "D_absmax": 0.018112599310155113,
+   "stretch_over_creation_only": 1.018277627293246,
+   "traced_pulse_pair": 1.0182884006196657,
+   "exponent": 1.007866201933325,
+   "tally_ok": false,
+   "exponent_ok": false,
+   "value_ok": false
+  },
+  "rule, but density 0.1% above schedule | shared current, tally thinned as 1/a (0,2,1)": {
+   "D_end": -0.011709110641262168,
+   "D_absmax": 0.011709110641262168,
+   "stretch_over_creation_only": 1.0117779306218893,
+   "traced_pulse_pair": 1.0117845858282999,
+   "exponent": 1.0050852021394947,
+   "tally_ok": false,
+   "exponent_ok": false,
+   "value_ok": false
+  },
+  "rule, but density 0.1% above schedule | current thinned as 1/a, copied tally (0,1,0)": {
+   "D_end": -0.018112599310155113,
+   "D_absmax": 0.018112599310155113,
+   "stretch_over_creation_only": 1.018277627293246,
+   "traced_pulse_pair": 1.0182884006196657,
+   "exponent": 1.007866201933325,
+   "tally_ok": false,
+   "exponent_ok": false,
+   "value_ok": false
+  }
+ },
+ "lump": {
+  "rule | copy everything (0,0,0) | pull from current": {
+   "variant": "ok",
+   "inherit": [
+    0,
+    0,
+    0
+   ],
+   "reading": "R1",
+   "ratio": 6.031451436454797,
+   "ratio_over_linear": 1.0030972986783053,
+   "exponent": 1.002346381452746,
+   "expected": 1.0,
+   "ok": true,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 2.2210197587388442e-08,
+   "D_centre_end": 2.088276184931964e-08,
+   "seconds": 2.502671241760254
+  },
+  "rule | copy everything (0,0,0) | pull from tally gradient": {
+   "variant": "ok",
+   "inherit": [
+    0,
+    0,
+    0
+   ],
+   "reading": "R2",
+   "ratio": -1.266531465142372,
+   "ratio_over_linear": -0.21063823604657003,
+   "exponent": -1.4996694483148354,
+   "expected": 1.0,
+   "ok": false,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 2.492973020616914e-08,
+   "D_centre_end": 2.492973020616914e-08,
+   "seconds": 2.689732313156128
+  },
+  "rule | shared current, copied tally (0,2,0) | pull from current": {
+   "variant": "ok",
+   "inherit": [
+    0,
+    2,
+    0
+   ],
+   "reading": "R1",
+   "ratio": 6.0314904514695185,
+   "ratio_over_linear": 1.0031037873081627,
+   "exponent": 1.0023546881908363,
+   "expected": 1.0,
+   "ok": true,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 4.761960856603368e-08,
+   "D_centre_end": -4.761960856603368e-08,
+   "seconds": 2.501685619354248
+  },
+  "rule | shared current, copied tally (0,2,0) | pull from tally gradient": {
+   "variant": "ok",
+   "inherit": [
+    0,
+    2,
+    0
+   ],
+   "reading": "R2",
+   "ratio": 15.427117697682514,
+   "ratio_over_linear": 2.565700851938474,
+   "exponent": 1.6310934301389364,
+   "expected": 1.0,
+   "ok": false,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 8.225166590039146e-08,
+   "D_centre_end": -8.225166590039146e-08,
+   "seconds": 2.664189577102661
+  },
+  "rule | shared current, tally thinned as 1/a (0,2,1) | pull from current": {
+   "variant": "ok",
+   "inherit": [
+    0,
+    2,
+    1
+   ],
+   "reading": "R1",
+   "ratio": 6.0314904514695185,
+   "ratio_over_linear": 1.0031037873081627,
+   "exponent": 1.0023546881908363,
+   "expected": 1.0,
+   "ok": true,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 2.2210197587388442e-08,
+   "D_centre_end": -1.3373451948604915e-08,
+   "seconds": 2.5805552005767822
+  },
+  "rule | shared current, tally thinned as 1/a (0,2,1) | pull from tally gradient": {
+   "variant": "ok",
+   "inherit": [
+    0,
+    2,
+    1
+   ],
+   "reading": "R2",
+   "ratio": 6.028426234319842,
+   "ratio_over_linear": 1.0025941739957143,
+   "exponent": 1.00222136718793,
+   "expected": 1.0,
+   "ok": true,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 2.2210197587388442e-08,
+   "D_centre_end": -1.3372088509590184e-08,
+   "seconds": 2.8159241676330566
+  },
+  "rule | current thinned as 1/a, copied tally (0,1,0) | pull from current": {
+   "variant": "ok",
+   "inherit": [
+    0,
+    1,
+    0
+   ],
+   "reading": "R1",
+   "ratio": 6.031470944673263,
+   "ratio_over_linear": 1.0031005431114988,
+   "exponent": 1.0023505347196962,
+   "expected": 1.0,
+   "ok": true,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 2.2210197587388442e-08,
+   "D_centre_end": -1.3368305297091007e-08,
+   "seconds": 2.574206829071045
+  },
+  "rule | current thinned as 1/a, copied tally (0,1,0) | pull from tally gradient": {
+   "variant": "ok",
+   "inherit": [
+    0,
+    1,
+    0
+   ],
+   "reading": "R2",
+   "ratio": 6.023698464674413,
+   "ratio_over_linear": 1.0018078934444958,
+   "exponent": 1.0017172527327523,
+   "expected": 1.0,
+   "ok": true,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 2.2210197587388442e-08,
+   "D_centre_end": -1.3363448907922924e-08,
+   "seconds": 2.614288568496704
+  },
+  "double counted | shared current, tally thinned as 1/a (0,2,1) | pull from current": {
+   "variant": "dc",
+   "inherit": [
+    0,
+    2,
+    1
+   ],
+   "reading": "R1",
+   "ratio": 18.282009877455785,
+   "ratio_over_linear": 3.040549733301696,
+   "exponent": 1.5097692028503218,
+   "expected": 1.5,
+   "ok": true,
+   "a_reached": 10.000138146410338,
+   "steps": 38959,
+   "Dmax": 4.0009101546755466e-08,
+   "D_centre_end": -4.0009101546755466e-08,
+   "seconds": 2.904367208480835
+  },
+  "density-driven creation alone | no tally pull": {
+   "variant": "dens",
+   "inherit": [
+    0,
+    2,
+    1
+   ],
+   "reading": "R1",
+   "ratio": 0.03160461179836615,
+   "ratio_over_linear": 0.005256304303715383,
+   "exponent": -1.5001737389332115,
+   "expected": -1.5,
+   "ok": true,
+   "a_reached": 10.000094917128088,
+   "steps": 38927,
+   "Dmax": 2.2210197587388442e-08,
+   "D_centre_end": -2.2210197587388442e-08,
+   "seconds": 2.0209617614746094
+  },
+  "no subtraction, infinite uniform universe | (0,2,1) | pull from current": {
+   "variant": "full",
+   "inherit": [
+    0,
+    2,
+    1
+   ],
+   "reading": "R1",
+   "ratio": 6.031490371495631,
+   "ratio_over_linear": 1.003103774007618,
+   "exponent": 1.0023546539679609,
+   "expected": 1.0,
+   "ok": true,
+   "a_reached": 10.000298948435692,
+   "steps": 38923,
+   "Dmax": 11.708214767651347,
+   "D_centre_end": -11.708214767651347,
+   "seconds": 2.6283462047576904
+  }
+ },
+ "static": {
+  "copy everything (0,0,0)": {
+   "G_current": 0.9994151622442863,
+   "G_tally": 0.002547997442419437,
+   "predicted_tally": 0.0,
+   "matches_prediction": true,
+   "dG_dlna_late": -1.7394739907569463,
+   "Gdot_over_G_per_yr": -1.1991158124881529e-10,
+   "llr_ok": false
+  },
+  "shared current, copied tally (0,2,0)": {
+   "G_current": 1.0005332191661225,
+   "G_tally": 2.0027665771504917,
+   "predicted_tally": 2.0,
+   "matches_prediction": true,
+   "dG_dlna_late": 1.7428824477935037,
+   "Gdot_over_G_per_yr": 1.2014654507986078e-10,
+   "llr_ok": false
+  },
+  "shared current, tally thinned as 1/a (0,2,1)": {
+   "G_current": 1.0005332191661225,
+   "G_tally": 1.0021409702216928,
+   "predicted_tally": 1.0,
+   "matches_prediction": true,
+   "dG_dlna_late": 0.0003070015469312714,
+   "Gdot_over_G_per_yr": 2.1163317838596503e-14,
+   "llr_ok": true
+  },
+  "current thinned as 1/a, copied tally (0,1,0)": {
+   "G_current": 1.0001061672528135,
+   "G_tally": 1.0026940018512094,
+   "predicted_tally": 1.0,
+   "matches_prediction": true,
+   "dG_dlna_late": 0.0015876521298976874,
+   "Gdot_over_G_per_yr": 1.094456590789476e-13,
+   "llr_ok": false
+  }
+ },
+ "runtime_s": 31.676961421966553
+}

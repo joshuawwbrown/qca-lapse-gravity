@@ -1,0 +1,173 @@
+== T1.1 uniform f: massless wave-packet speed (cells per step) and massive rest tick rate (rad per step) ==
+   N = 8192, 3000 steps, k0 = 0.15, sigma = 150.0, m = 0.05; needed: speed/f^2 and rate/(m f) within 0.01
+   A  f = 1.000: speed 1.000000 (speed/f^2 = 1.00000, own dispersion 1.000000); tick 0.050110 (tick/(m f) = 1.002208); |norm^2 - 1| = 2.2e-13
+   A  f = 0.999: speed 0.997955 (speed/f^2 = 0.99995, own dispersion 0.997955); tick 0.050060 (tick/(m f) = 1.002204); |norm^2 - 1| = 4.6e-14
+   A  f = 0.990: speed 0.979659 (speed/f^2 = 0.99955, own dispersion 0.979659); tick 0.049607 (tick/(m f) = 1.002164); |norm^2 - 1| = 4.5e-14
+   A  f = 0.900: speed 0.806836 (speed/f^2 = 0.99609, own dispersion 0.806837); tick 0.045080 (tick/(m f) = 1.001789); |norm^2 - 1| = 8.3e-14
+   A  f = 0.700: speed 0.485800 (speed/f^2 = 0.99143, own dispersion 0.485802); tick 0.035038 (tick/(m f) = 1.001081); |norm^2 - 1| = 1.8e-13
+   A  f = 0.500: speed 0.247364 (speed/f^2 = 0.98946, own dispersion 0.247365); tick 0.025014 (tick/(m f) = 1.000549); |norm^2 - 1| = 2.0e-13
+   A: FAIL (speed ~ f^2 and tick ~ f)
+   B  f = 1.000: speed 1.000000 (speed/f^2 = 1.00000, own dispersion 1.000000); tick 0.050110 (tick/(m f) = 1.002208); |norm^2 - 1| = 2.2e-13
+   B  f = 0.999: speed 1.000000 (speed/f^2 = 1.00200, own dispersion 1.000000); tick 0.050061 (tick/(m f) = 1.002213); |norm^2 - 1| = 2.8e-13
+   B  f = 0.990: speed 1.000000 (speed/f^2 = 1.02030, own dispersion 1.000000); tick 0.049612 (tick/(m f) = 1.002253); |norm^2 - 1| = 5.7e-14
+   B  f = 0.900: speed 1.000000 (speed/f^2 = 1.23457, own dispersion 1.000000); tick 0.045123 (tick/(m f) = 1.002723); |norm^2 - 1| = 2.9e-13
+   B  f = 0.700: speed 1.000000 (speed/f^2 = 2.04082, own dispersion 1.000000); tick 0.035157 (tick/(m f) = 1.004484); |norm^2 - 1| = 1.0e-13
+   B  f = 0.500: speed 1.000000 (speed/f^2 = 4.00000, own dispersion 1.000000); tick 0.025218 (tick/(m f) = 1.008702); |norm^2 - 1| = 2.4e-13
+   B: FAIL (speed ~ f^2 and tick ~ f)
+   C  f = 1.000: speed 1.000000 (speed/f^2 = 1.00000, own dispersion 1.000000); tick 0.050110 (tick/(m f) = 1.002208); |norm^2 - 1| = 2.2e-13
+   C  f = 0.999: speed 0.998977 (speed/f^2 = 1.00098, own dispersion 0.998977); tick 0.050060 (tick/(m f) = 1.002208); |norm^2 - 1| = 2.5e-13
+   C  f = 0.990: speed 0.989775 (speed/f^2 = 1.00987, own dispersion 0.989775); tick 0.049609 (tick/(m f) = 1.002208); |norm^2 - 1| = 1.0e-13
+   C  f = 0.900: speed 0.898052 (speed/f^2 = 1.10871, own dispersion 0.898053); tick 0.045099 (tick/(m f) = 1.002207); |norm^2 - 1| = 1.2e-13
+   C  f = 0.700: speed 0.695956 (speed/f^2 = 1.42032, own dispersion 0.695958); tick 0.035077 (tick/(m f) = 1.002206); |norm^2 - 1| = 2.9e-13
+   C  f = 0.500: speed 0.495769 (speed/f^2 = 1.98308, own dispersion 0.495771); tick 0.025055 (tick/(m f) = 1.002205); |norm^2 - 1| = 1.9e-13
+   C: FAIL (speed ~ f^2 and tick ~ f)
+
+== T1.2 2D rule A, massless: speed / (2 f^2) per tick by direction (group velocity of the exact dispersion) ==
+   f = 1.00, k = 0.05: 0.99875 to 1.00000 over 0..90 deg
+   f = 1.00, k = 0.2: 0.97953 to 1.00000 over 0..90 deg
+   f = 0.99, k = 0.05: 0.99885 to 0.99995 over 0..90 deg
+   f = 0.99, k = 0.2: 0.98119 to 0.99919 over 0..90 deg
+   f = 0.90, k = 0.05: 0.99957 to 0.99961 over 0..90 deg
+   f = 0.90, k = 0.2: 0.99301 to 0.99374 over 0..90 deg
+   f = 0.50, k = 0.05: 0.99883 to 1.00109 over 0..90 deg
+   f = 0.50, k = 0.2: 0.98128 to 1.01693 over 0..90 deg
+   massive, k = 0: phase per tick 0.07200000, 4 m f = 0.07200000
+   ablation (sign by the stepped coordinate only), chi = 0.3, k = 0.05: phase/(2 k cos chi) = 0.883, 0.671, 0.900, 1.235 by direction: anisotropic
+
+== T1.3 rule E (left, wait, right; coin of Stefanak et al., recalled): dispersion level only ==
+   rho = 1.0: |C C^T - 1| = 0.0e+00; branch slopes at k -> 0: 0.0000, 1.0000, 1.0000; a k-independent eigenphase (flat band) to 0.0e+00
+   rho = 0.99: |C C^T - 1| = 5.2e-18; branch slopes at k -> 0: 0.0000, 0.9900, 0.9900; a k-independent eigenphase (flat band) to 1.3e-16
+   rho = 0.9: |C C^T - 1| = 1.1e-16; branch slopes at k -> 0: 0.0000, 0.9000, 0.9000; a k-independent eigenphase (flat band) to 0.0e+00
+   rho = 0.5: |C C^T - 1| = 1.1e-16; branch slopes at k -> 0: 0.0000, 0.5000, 0.5000; a k-independent eigenphase (flat band) to 5.2e-18
+   reading: the massless speed is rho (so rho = f^2 would do), but one third of the state space is a flat band (amplitude that never moves),
+   and no mass term or position-dependent run was made.  Not tested further.
+
+== T1.4 1D wave packet through f(x) = exp(-a/sqrt(x^2 + b^2)), a = 1.0, b = 100.0, path -3000..+3000, k0 = 0.2, 6000 steps ==
+   lag of the packet centre behind the f = 1 run, divided by a ln((X+h)/(-X+h)) = 8.1892 cells; needed 2.0 within 1%
+   f = 1: centre moved 6000.0000 cells in 6000 steps; |norm^2 - 1| = 5.6e-16
+   A: lag 17.1083 cells -> factor 2.0891 (own dispersion at fixed k: centre ray 2.0883, bundle over the packet 2.0879); share more than 8 sigma behind 7.17e-16; |norm^2 - 1| = 2.2e-16: FAIL  [1 s]
+   B: lag 0.0000 cells -> factor 0.0000 (own dispersion at fixed k: centre ray 0.0000, bundle over the packet 0.0000); share more than 8 sigma behind 6.65e-16; |norm^2 - 1| = 5.6e-16: FAIL  [1 s]
+   C: lag 8.5393 cells -> factor 1.0427 (own dispersion at fixed k: centre ray 1.0426, bundle over the packet 1.0424); share more than 8 sigma behind 6.45e-16; |norm^2 - 1| = 8.9e-16: FAIL  [1 s]
+
+== T1.5 POST HOC (amendment A2): the same tests for rule A at smaller wavenumbers ==
+   uniform f = 0.5, k0 = 0.15: speed/f^2 = 0.98946; 1 - k^2 (1 - f^4)/2 = 0.98945
+   uniform f = 0.5, k0 = 0.1: speed/f^2 = 0.99531; 1 - k^2 (1 - f^4)/2 = 0.99531
+   uniform f = 0.5, k0 = 0.05: speed/f^2 = 0.99882; 1 - k^2 (1 - f^4)/2 = 0.99883
+   uniform f = 0.5, k0 = 0.025: speed/f^2 = 0.99971; 1 - k^2 (1 - f^4)/2 = 0.99971
+
+== T1.4 1D wave packet through f(x) = exp(-a/sqrt(x^2 + b^2)), a = 1.0, b = 100.0, path -3000..+3000, k0 = 0.1, 6000 steps ==
+   lag of the packet centre behind the f = 1 run, divided by a ln((X+h)/(-X+h)) = 8.1892 cells; needed 2.0 within 1%
+   f = 1: centre moved 6000.0000 cells in 6000 steps; |norm^2 - 1| = 2.2e-16
+   A: lag 16.5762 cells -> factor 2.0241 (own dispersion at fixed k: centre ray 2.0263, bundle over the packet 2.0238); share more than 8 sigma behind 4.71e-08; |norm^2 - 1| = 1.7e-15: FAIL  [1 s]
+
+== T1.4 1D wave packet through f(x) = exp(-a/sqrt(x^2 + b^2)), a = 1.0, b = 100.0, path -3000..+3000, k0 = 0.05, 6000 steps ==
+   lag of the packet centre behind the f = 1 run, divided by a ln((X+h)/(-X+h)) = 8.1892 cells; needed 2.0 within 1%
+   f = 1: centre moved 6000.0000 cells in 6000 steps; |norm^2 - 1| = 2.2e-16
+   A: lag 16.3830 cells -> factor 2.0005 (own dispersion at fixed k: centre ray 2.0112, bundle over the packet 2.0007); share more than 8 sigma behind 2.32e-06; |norm^2 - 1| = 1.6e-15: PASS  [1 s]
+
+== T1.4 1D wave packet through f(x) = exp(-a/sqrt(x^2 + b^2)), a = 1.0, b = 100.0, path -3000..+3000, k0 = 0.025, 6000 steps ==
+   lag of the packet centre behind the f = 1 run, divided by a ln((X+h)/(-X+h)) = 8.1892 cells; needed 2.0 within 1%
+   f = 1: centre moved 6000.0000 cells in 6000 steps; |norm^2 - 1| = 0.0e+00
+   A: lag 16.3519 cells -> factor 1.9968 (own dispersion at fixed k: centre ray 2.0075, bundle over the packet 1.9969); share more than 8 sigma behind 2.31e-06; |norm^2 - 1| = 1.3e-15: PASS  [1 s]
+
+(runtime 22 s)
+== T2 rays of each rule's own 2D dispersion, f = exp(-a/r), a = 1.0 cell, k = 0.05, heading 27.0 deg, path -X..+X with X = 1e+06 a ==
+   deflection x b / a (after dividing by the straight-line factor X/sqrt(X^2+b^2)); needed 4.0 within 1%
+   one-way delay / [a ln((X+h)/(-X+h))]; needed 2.0 within 1%
+   A  b/a =    1000: bending 4.01544, Shapiro factor 1.99645   (2429 ODE steps)
+   A  b/a =   10000: bending 4.00421, Shapiro factor 1.99535   (2651 ODE steps)
+   A: PASS; by k at b/a = 1000: k = 0.025: 4.0133 / 2.0000, k = 0.1: 4.0237 / 1.9819, k = 0.2: 4.0537 / 1.9214; by heading at k = 0.05: 0 deg: 4.0026 / 2.0063, 45 deg: 4.0226 / 1.9912, 63 deg: 4.0159 / 1.9964, 152 deg: 4.0166 / 1.9959
+   B  b/a =    1000: bending 0.00000, Shapiro factor 0.00000   (18 ODE steps)
+   B  b/a =   10000: bending 0.00000, Shapiro factor 0.00000   (18 ODE steps)
+   B: FAIL
+   C  b/a =    1000: bending 2.00462, Shapiro factor 0.99790   (3090 ODE steps)
+   C  b/a =   10000: bending 2.00180, Shapiro factor 0.99763   (3224 ODE steps)
+   C: FAIL
+   D  b/a =    1000: bending 4.01373, Shapiro factor -0.00000   (148 ODE steps)
+   D  b/a =   10000: bending 4.00802, Shapiro factor -0.00000   (105 ODE steps)
+   D: FAIL; by k at b/a = 1000: k = 0.025: 8.0290 / -0.0000, k = 0.1: 2.0164 / -0.0000, k = 0.2: 1.0300 / -0.0000; by heading at k = 0.05: 0 deg: 3.9929 / 0.0000, 45 deg: 4.0248 / -0.0000, 63 deg: 4.0137 / -0.0000, 152 deg: 4.0148 / -0.0000
+
+(runtime 4 s)
+== T3 gravimeter (pi/2, pi, pi/2 at 0, T, 2T), N = 16384, T = 20000 steps, f = 1 + g (x - 9000), kappa g T^2 = 2.88 ==
+   A (registered): m = 0.2, kappa = 0.006, g = 1.200e-06, t0 = 0.95, largest hop amplitude on the ring 0.9669
+      phase sim -2.552648 rad, eikonal -2.552547, sim/eikonal - 1 = +3.95e-05 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.88634;  / (kappa g c^2 T^2) with c = vacuum hop speed 0.95: 0.98209
+      raw visibility: gradient on 0.99954371, off 0.99939705, |1 - on/off| = 1.47e-04 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99955088 (dx = +0.196 cells, dk = +8.47e-06), off 0.99939716 (dx = -0.108, dk = +1.34e-06), |1 - on/off| = 1.54e-04: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = -0.226 cells, dk = -9.65e-06; off: dx = -0.000, dk = +0.00e+00; arm separation at T 532 cells
+      |norm^2 - 1| = 1.6e-13 (on), 2.9e-13 (off) (needed <= 1e-12): PASS; mean fall -318 cells (eikonal -319); share within 200 cells of the seam 5.4e-30  [8 s]
+      POST HOC sublattice test: C_even = -0.277813843+0.415441181i, C_odd = -0.277852633+0.415478694i, |C_odd/C_even - 1| = 1.08e-04, ensemble visibility loss 6.49e-11 (compare 1e-06): below
+   B control (registered geometry): m = 0.2, kappa = 0.006, g = 1.200e-06, t0 = 1.0, largest hop amplitude on the ring 0.0000
+      phase sim -2.840585 rad, eikonal -2.840300, sim/eikonal - 1 = +1.00e-04 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.98631;  / (kappa g c^2 T^2) with c = vacuum hop speed 1.00: 0.98631
+      raw visibility: gradient on 0.99956321, off 0.99942034, |1 - on/off| = 1.43e-04 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99956420 (dx = +0.925 cells, dk = -4.45e-06), off 0.99942046 (dx = -0.188, dk = +1.46e-06), |1 - on/off| = 1.44e-04: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = +0.594 cells, dk = +3.50e-06; off: dx = -0.000, dk = +0.00e+00; arm separation at T 592 cells
+      |norm^2 - 1| = 1.1e-15 (on), 3.7e-13 (off) (needed <= 1e-12): PASS; mean fall -355 cells (eikonal -355); share within 200 cells of the seam 4.3e-30  [8 s]
+   A, m = 0.1 (extra): m = 0.1, kappa = 0.003, g = 2.400e-06, t0 = 0.95, largest hop amplitude on the ring 0.9840
+      phase sim -2.572493 rad, eikonal -2.573560, sim/eikonal - 1 = -4.15e-04 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.89323;  / (kappa g c^2 T^2) with c = vacuum hop speed 0.95: 0.98973
+      raw visibility: gradient on 0.99958957, off 0.99961177, |1 - on/off| = 2.22e-05 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99966123 (dx = +1.041 cells, dk = +1.87e-05), off 0.99961182 (dx = +0.182, dk = -7.04e-07), |1 - on/off| = 4.94e-05: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = +1.235 cells, dk = -1.88e-05; off: dx = +0.000, dk = +0.00e+00; arm separation at T 538 cells
+      |norm^2 - 1| = 1.4e-14 (on), 1.0e-12 (off) (needed <= 1e-12): FAIL; mean fall -1178 cells (eikonal -1181); share within 200 cells of the seam 7.4e-30  [8 s]
+      POST HOC sublattice test: C_even = -0.269226178+0.421084425i, C_odd = -0.269284727+0.421071704i, |C_odd/C_even - 1| = 1.20e-04, ensemble visibility loss 1.58e-09 (compare 1e-06): below
+   A, t0 = 0.98 (extra): m = 0.2, kappa = 0.006, g = 1.200e-06, t0 = 0.98, largest hop amplitude on the ring 0.9974
+      phase sim -2.723777 rad, eikonal -2.723761, sim/eikonal - 1 = +5.84e-06 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.94576;  / (kappa g c^2 T^2) with c = vacuum hop speed 0.98: 0.98475
+      raw visibility: gradient on 0.99953708, off 0.99939461, |1 - on/off| = 1.43e-04 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99954560 (dx = +0.120 cells, dk = +9.19e-06), off 0.99939473 (dx = -0.157, dk = +1.44e-06), |1 - on/off| = 1.51e-04: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = -0.257 cells, dk = -1.03e-05; off: dx = -0.000, dk = +0.00e+00; arm separation at T 567 cells
+      |norm^2 - 1| = 2.7e-14 (on), 2.7e-12 (off) (needed <= 1e-12): FAIL; mean fall -339 cells (eikonal -341); share within 200 cells of the seam 7.9e-30  [8 s]
+      POST HOC sublattice test: C_even = -0.202998200+0.456684052i, C_odd = -0.203024199+0.456710527i, |C_odd/C_even - 1| = 7.42e-05, ensemble visibility loss 8.46e-11 (compare 1e-06): below
+   C control (extra): m = 0.2, kappa = 0.006, g = 1.200e-06, t0 = 0.95, largest hop amplitude on the ring 0.9584
+      phase sim -2.552563 rad, eikonal -2.552321, sim/eikonal - 1 = +9.49e-05 (needed <= 1e-03): PASS
+      |phase| / (kappa g T^2) = 0.88631;  / (kappa g c^2 T^2) with c = vacuum hop speed 0.95: 0.98206
+      raw visibility: gradient on 0.99955011, off 0.99939705, |1 - on/off| = 1.53e-04 (needed <= 1e-06): FAIL
+      mode-matched visibility: on 0.99955137 (dx = +0.551 cells, dk = +2.06e-06), off 0.99939716 (dx = -0.108, dk = +1.34e-06), |1 - on/off| = 1.54e-04: FAIL
+      eikonal end mismatch of the two arms, gradient on: dx = +0.128 cells, dk = -3.23e-06; off: dx = -0.000, dk = +0.00e+00; arm separation at T 532 cells
+      |norm^2 - 1| = 1.0e-14 (on), 2.9e-13 (off) (needed <= 1e-12): PASS; mean fall -319 cells (eikonal -319); share within 200 cells of the seam 4.9e-30  [8 s]
+      POST HOC sublattice test: C_even = -0.277850730+0.415420362i, C_odd = -0.277886021+0.415460102i, |C_odd/C_even - 1| = 1.06e-04, ensemble visibility loss 2.62e-11 (compare 1e-06): below
+
+(runtime 55 s)
+== T4 Bell pair, slow region of rule A on Alice's side (sim_quantum Engine, unmodified): Bob's P(+) ==
+   no slow region               | P(+) at 0, 22.5, 45 deg: 0.500000000000, 0.500000000000, 0.500000000000 | P(-): 0.500000000000, 0.500000000000, 0.500000000000 | outcomes seen: ['+', '-']
+   f_slow = 0.9 (chi = 0.6266)  | P(+) at 0, 22.5, 45 deg: 0.500000000000, 0.500000000000, 0.500000000000 | P(-): 0.500000000000, 0.500000000000, 0.500000000000 | outcomes seen: ['+', '-']
+   f_slow = 0.5 (chi = 1.3181)  | P(+) at 0, 22.5, 45 deg: 0.500000000000, 0.500000000000, 0.500000000000 | P(-): 0.500000000000, 0.500000000000, 0.500000000000 | outcomes seen: ['+', '-']
+   Bob's largest shift 1.1e-16 (needed <= 1e-09): PASS
+
+== T4 one photon in two time bins through the slow region: norm^2 of the table, and the share turned back ==
+   f_slow = 0.9, in phase : largest |norm^2 - 1| over 15 ticks 2.2e-16 (needed <= 1e-12): PASS; share moving back East at the end 0.5839
+   f_slow = 0.9, antiphase: largest |norm^2 - 1| over 15 ticks 2.2e-16 (needed <= 1e-12): PASS; share moving back East at the end 0.5839
+   f_slow = 0.5, in phase : largest |norm^2 - 1| over 15 ticks 4.4e-16 (needed <= 1e-12): PASS; share moving back East at the end 0.9704
+   f_slow = 0.5, antiphase: largest |norm^2 - 1| over 15 ticks 4.4e-16 (needed <= 1e-12): PASS; share moving back East at the end 0.9704
+   (the share turned back is the reflection off the sharp edges of a 4-cell region: see the report)
+
+T4 overall: PASS
+== T5a (exploratory) light packet meets a slab of slow cells with sharp edges in vacuum (k0 = 0.15, sigma = 150): share turned back ==
+   rule A, f_slab = 0.999 (1 - f^4 = 0.0040): 1 cells: 3.994e-03, 2 cells: 3.597e-04, 4 cells: 1.311e-03, 64 cells: 3.192e-04, 1000 cells: 1.111e-03
+   rule A, f_slab = 0.99 (1 - f^4 = 0.0394): 1 cells: 3.940e-02, 2 cells: 3.802e-03, 4 cells: 1.369e-02, 64 cells: 6.861e-03, 1000 cells: 1.073e-02
+   rule A, f_slab = 0.9 (1 - f^4 = 0.3439): 1 cells: 3.439e-01, 2 cells: 6.663e-02, 4 cells: 1.986e-01, 64 cells: 1.766e-01, 1000 cells: 1.080e-01
+   rule B, f_slab = 0.9, 64 cells: 1.1e-15
+   rule A, f_slab = 0.9, 1000 cells, edges blurred over 40 cells: 2.1e-09
+
+== T5b (exploratory) white cell-to-cell noise in f, rms s, on a uniform background: light lost from the forward packet over 3000 steps; matter (m = 0.1, at rest) 1 - overlap^2 with the noise-free run ==
+   A, t0 = 1, f0 = 0.999    s = 1e-05: light lost 3.250e-04; matter 1 - overlap^2 = 6.576e-03; rms d(chi) = 3.16e-04; share of cells clipped at f <= max 0.000
+   A, t0 = 1, f0 = 0.999    s = 2e-05: light lost 5.783e-04; matter 1 - overlap^2 = 1.095e-02; rms d(chi) = 6.32e-04; share of cells clipped at f <= max 0.000
+   A, t0 = 1, f0 = 0.999    s = 1e-04: light lost 2.702e-02; matter 1 - overlap^2 = 2.092e-01; rms d(chi) = 3.16e-03; share of cells clipped at f <= max 0.000
+   A, t0 = 1, f0 = 0.99999  s = 1e-05: light lost 2.294e-02; matter 1 - overlap^2 = 1.755e-01; rms d(chi) = 3.16e-03; share of cells clipped at f <= max 0.162
+   A, t0 = 1, f0 = 0.99999  s = 2e-05: light lost 4.855e-02; matter 1 - overlap^2 = 1.593e-01; rms d(chi) = 6.32e-03; share of cells clipped at f <= max 0.306
+   A, t0 = 1, f0 = 0.99999  s = 1e-04: light lost 1.824e-01; matter 1 - overlap^2 = 9.291e-01; rms d(chi) = 3.16e-02; share of cells clipped at f <= max 0.461
+   A, t0 = 0.8, f0 = 0.999  s = 1e-05: light lost 2.302e-06; matter 1 - overlap^2 = 2.339e-06; rms d(chi) = 2.65e-05; share of cells clipped at f <= max 0.000
+   A, t0 = 0.8, f0 = 0.999  s = 2e-05: light lost 7.115e-06; matter 1 - overlap^2 = 1.308e-04; rms d(chi) = 5.31e-05; share of cells clipped at f <= max 0.000
+   A, t0 = 0.8, f0 = 0.999  s = 1e-04: light lost 2.383e-04; matter 1 - overlap^2 = 1.126e-03; rms d(chi) = 2.65e-04; share of cells clipped at f <= max 0.000
+   B, f0 = 0.999            s = 1e-05: light lost 0.000e+00; matter 1 - overlap^2 = 1.022e-08; rms d(chi) = 0.00e+00; share of cells clipped at f <= max 0.000
+   B, f0 = 0.999            s = 2e-05: light lost 0.000e+00; matter 1 - overlap^2 = 1.956e-08; rms d(chi) = 0.00e+00; share of cells clipped at f <= max 0.000
+   B, f0 = 0.999            s = 1e-04: light lost 0.000e+00; matter 1 - overlap^2 = 7.752e-07; rms d(chi) = 0.00e+00; share of cells clipped at f <= max 0.000
+== T6 2D wave packet of rule A past a mass: a = 2.0, b = 1000, path -2000..+2000 cells, core 30.0, k = 0.15, 2000 ticks, window 256 x 2048 ==
+   deflection: wave 7.366526e-03 rad, ray bundle of own dispersion 7.402654e-03, wave/bundle - 1 = -4.88e-03 (needed within 1e-02)
+   lag behind the f = 1 run: wave 11.9653 cells, ray bundle 12.0123, wave/bundle - 1 = -3.91e-03 (needed within 1e-02)
+   largest |norm^2 - 1| in either run 1.1e-15 (needed <= 1e-12); share at q_x < 0 at the end 3.0e-09; norm off the starting sublattice 1.1e-16; packet width in y: 100 -> 168 cells (f = 1 run: 167)
+   PASS
+   no pass mark: centre ray bending x b/a/(X/h) = 4.0424 (wave: 4.1180); lag/(a ln((X+h)/(-X+h))): centre ray 2.0557, wave 2.0721
+   (runtimes: mass 145 s, f = 1 90 s)

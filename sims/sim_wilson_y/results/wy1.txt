@@ -1,0 +1,61 @@
+== WY1: Wilson gadget along y with a seam rule (tick Sy C Sy C G2y Sx C Sx C G2x, rho_x = rho_y = 0.3) ==
+   pre-registration written 2026-12-15T18:19:41Z, packet runs started 2026-12-15T18:21:32Z, rerun with one extra (post-hoc) reading 2026-12-15T18:26:22Z
+
+== Y1 - Y3c (results/checks.txt) ==
+   Y1 rest energy: as registered;  Y1 gap: as registered;  Y1 E(Y): as registered;  Y1 isotropy: as registered;  Y2 seam algebra: as registered;  Y3a = C stepper: as registered;  Y3b = Bloch tick: as registered;  Y3c rest state: as registered;  Y3c norm: as registered
+   band with both gadgets: th 0.0: gap outside the G box 0.6209, E(Y) 1.2000, E(X) 1.2000, E(M) 2.4000, E(H) 1.1141, c 2.000000..2.000000;  th 0.003125: gap outside the G box 0.6242, E(Y) 1.2125, E(X) 1.2125, E(M) 2.4125, E(H) 1.1141, c 2.001741..2.001741;  th 0.0125: gap outside the G box 0.6337, E(Y) 1.2500, E(X) 1.2500, E(M) 2.4500, E(H) 1.1141, c 2.006682..2.006682;  th 0.05: gap outside the G box 0.6678, E(Y) 1.4000, E(X) 1.4000, E(M) 2.6000, E(H) 1.1141, c 2.022258..2.022258;  th 0.1: gap outside the G box 0.7054, E(Y) 1.6000, E(X) 1.6000, E(M) 2.8000, E(H) 1.1141, c 2.032592..2.032592
+   light cone: c/2 - 1 = -0.00000 (th 0.0), +0.00087 (th 0.003125), +0.00334 (th 0.0125), +0.01113 (th 0.05), +0.01630 (th 0.1)   (same in all 8 directions; it was cx/cy - 1 = 0.28 th with the x gadget alone)
+   seam matrices: S-cos-12: |H - H^T| 0.0e+00, |H^2 - 1| 2.2e-15, |H 1 - 1| 2.0e-15, nearest-neighbour solve 1.3e-15 (no fallback used);  S-cos-16: |H - H^T| 0.0e+00, |H^2 - 1| 3.1e-15, |H 1 - 1| 2.7e-15, nearest-neighbour solve 2.2e-15 (no fallback used)
+   sparse stepper = C stepper at rho = 0: 2.5e-15;  = Bloch tick in the bulk: 1.6e-14;  rest state after 50 ticks 1.4e-14;  norm 3.0e-14;  U^+ U - 1 2.0e-15
+
+== Y3d regression: the packet of sim_wilson W6b (S-cos-12, rho = (0.3, 0)) with the sparse stepper ==
+   left the incident channel 1.000387e-04 (stored 1.000388e-04; relative difference -8.6e-07);  |k_x| > pi/4: 1.6850e-12 (stored 1.7008e-12; -0.93%)
+   left within 1e-5: as registered;  |k_x| > pi/4 within 10 %: as registered
+   same packet, S-cos-12, rho = (0.3, 0.3): left 9.68102e-05; |k_x| > pi/4 9.132e-12; norm error 3.3e-13   (not registered; this packet is cut sharply at the seam row at t = 0)
+   same packet, S-cos-16, rho = (0.3, 0.3): left 9.44642e-05; |k_x| > pi/4 1.697e-12; norm error 3.3e-13   (not registered; this packet is cut sharply at the seam row at t = 0)
+
+== Y4 massive packet through one seam (th = 0.05, q0 = 0.115, sigma_y = 8/q0, 7 sigma margins, N = 128) ==
+   S-cos-12   (1948 rows, 648 / 634 ticks; packet frequency 0.3043 / 0.3068 per tick)
+      tick (rho_x, rho_y)   left (k_x != 0)   |k_x| > pi/4   Y box       X box       M box       H boxes     other       within 20 rows of the seam   norm error
+      (0, 0)                1.85879e-04       2.107e-08      6.632e-08   1.551e-10   3.220e-13   6.759e-09   1.115e-14   8.411e-07                    2.1e-13
+      (0.3, 0)              1.93163e-04       3.067e-14      6.197e-08   8.023e-23   6.234e-24   3.031e-20   1.115e-14   1.341e-06                    1.5e-14
+      (0.3, 0.3)            1.86849e-04       1.960e-14      7.654e-16   1.541e-22   2.320e-23   2.182e-19   8.728e-15   8.471e-07                    3.8e-13
+      ratios: Y(0.3, 0)/Y(0, 0) = 0.934;  Y(0.3, 0.3)/Y(0.3, 0) = 1.24e-08;  (X + M + H + other)/(0, 0): 1.6e-06 (x gadget), 1.3e-06 (both);  left(0.3, 0.3)/left(0.3, 0) = 0.9673, /left(0, 0) = 1.0052
+   S-cos-16   (1948 rows, 648 / 634 ticks; packet frequency 0.3043 / 0.3068 per tick)
+      tick (rho_x, rho_y)   left (k_x != 0)   |k_x| > pi/4   Y box       X box       M box       H boxes     other       within 20 rows of the seam   norm error
+      (0, 0)                1.80847e-04       5.124e-09      6.473e-08   2.674e-11   1.308e-13   1.465e-09   1.115e-14   8.101e-07                    2.1e-13
+      (0.3, 0)              1.87887e-04       2.577e-15      6.055e-08   1.631e-23   1.357e-24   7.329e-21   1.115e-14   1.292e-06                    1.5e-14
+      (0.3, 0.3)            1.81799e-04       1.477e-15      7.645e-16   2.230e-23   2.035e-24   5.085e-20   8.727e-15   8.159e-07                    3.8e-13
+      ratios: Y(0.3, 0)/Y(0, 0) = 0.935;  Y(0.3, 0.3)/Y(0.3, 0) = 1.26e-08;  (X + M + H + other)/(0, 0): 7.5e-06 (x gadget), 5.9e-06 (both);  left(0.3, 0.3)/left(0.3, 0) = 0.9676, /left(0, 0) = 1.0053
+   same packets on a mesh without a start: rho (0, 0): left 0.0e+00, Y box 1.714e-15, X 2.5e-32, M 2.4e-32, H 1.2e-30, other 1.11e-14, near 6.6e-11, norm 2.1e-13;  rho (0.3, 0): left 0.0e+00, Y box 1.714e-15, X 5.9e-31, M 6.1e-31, H 2.7e-30, other 1.11e-14, near 6.6e-11, norm 1.5e-14;  rho (0.3, 0.3): left 0.0e+00, Y box 7.601e-16, X 8.4e-31, M 8.3e-31, H 3.3e-30, other 8.71e-15, near 6.2e-11, norm 3.8e-13
+   rho (0.3, 0): Y within a factor 3 of rho (0, 0): as registered;  X + M + H + other <= 0.1 x: as registered
+   rho (0.3, 0.3): Y <= 1e-2 x the rho (0.3, 0) value: as registered;  X + M + H + other <= 0.1 x rho (0, 0): as registered;  nothing outside the G box above 1e-10: as registered
+   same-valley scattering within a factor 2 of rho (0.3, 0): as registered;  norm error <= 1e-12 (largest 3.8e-13): as registered;  no-start left <= 1e-20: as registered
+   Y box with both gadgets minus the same packet without a start: S-cos-12: +5.3e-18, S-cos-16: +4.4e-18   (the Y-box content is the packet's own spectral floor)
+   rival (i) strong extra scatterer: rejected (left changes by -3.3%, -3.2% against the x gadget alone)
+   rival (ii) probability bound at the seam: no window was fixed in the pre-registration (its sentence is incomplete). Read-out, within 20 rows of the seam after the passage: S-cos-12: 8.47e-07 (rho (0, 0): 8.41e-07; (0.3, 0): 1.34e-06), S-cos-16: 8.16e-07 (rho (0, 0): 8.10e-07; (0.3, 0): 1.29e-06); without a start 6.2e-11
+
+====================================================================================================
+POST-HOC (not registered)
+====================================================================================================
+   second reading, rows tapered over 64 rows only at each block end (the registered Hann^2 taper weights down waves that stay near the seam):
+      S-cos-12: Y box 3.302e-07 (0, 0), 3.415e-07 (0.3, 0), 9.389e-15 (0.3, 0.3; without a start 8.888e-15);  all |k_x| >= pi/4: 2.089e-08, 2.895e-19, 1.617e-18;   Y probability x N = 4.37e-05  (0.048 q0^3 = 7.30e-05: massless law, other packet; same order only)
+      S-cos-16: Y box 3.190e-07 (0, 0), 3.299e-07 (0.3, 0), 9.375e-15 (0.3, 0.3; without a start 8.888e-15);  all |k_x| >= pi/4: 5.070e-09, 4.817e-20, 2.980e-19;   Y probability x N = 4.22e-05  (0.048 q0^3 = 7.30e-05: massless law, other packet; same order only)
+   W6b packet (sharp cut at the seam row at t = 0, 4 sigma): Y box with both gadgets 6.80e-09, 6.79e-09 (x gadget alone, S-cos-12: 4.71e-08): the cut itself puts weight at k_y ~ pi; this is why Y4 uses 7 sigma margins (decided before the runs).
+   states below the rest energy on a small mesh (40 rows x 40 / 41 columns, walls, th = 0.1; y_bound.py, y_bound2.py; exploratory):
+      rho (0.0, 0.0) S-cos-12, th 0.1, one start: 112 states with |E| < 4 th; weight within rows 16..23: largest 0.375 (that state: E 0.3918, wall weight 0.097); states with more than half their weight there: 0; states with more than half their weight within 2 rows of a wall: 60; uniform would give 0.20
+      rho (0.3, 0.3) S-cos-12, th 0.1, one start: 30 states with |E| < 4 th; weight within rows 16..23: largest 0.006 (that state: E 0.3998, wall weight 0.457); states with more than half their weight there: 0; states with more than half their weight within 2 rows of a wall: 28; uniform would give 0.20
+      counts without / with one start (results/bound.txt): rho (0.0, 0.0): without a start 108, with one start 112; rho (0.3, 0.0): without a start 44, with one start 46; rho (0.3, 0.3): without a start 28, with one start 30
+
+====================================================================================================
+ARITHMETIC (not measurements)
+====================================================================================================
+   nucleon, Planck cells (w1.txt): frequency 4 th = 1.5e-19 per tick; smallest doubler energy with both gadgets (band scan, th <= 0.05) 0.62 per tick -> no propagating state in Y, X, M or H:
+   on a static mesh sigma_Y = sigma_X = sigma_M = sigma_H = 0 (energy conservation); invisible-decay lifetime not limited by these channels (SNO+ 9.0e29 yr).
+   for comparison, the ungapped Y law 0.048 q^3 at q = 7.63e-24: 2.1e-71 per column start (w1.txt: kappa_tr 2.42e-24 per radian was already set by the same-valley term, not by Y).
+   NOT covered / open: (1) frequency-domain sigma tables (sigma_G against q, th) with the y gadget: not redone (the row transfer matrix needs range 2); one packet (th 0.05, q 0.115) only;
+   (2) 1D regressions W7 (free fall, composite, gravimeter) not redone: by the x <-> y symmetry of placement B the three W7 items that were NOT as registered for the x gadget are expected along y too;
+   (3) a mesh that changes in time can supply the gap energy: not simulated; (4) states bound to the seam block: none found below the rest energy on ONE small mesh (above); not searched above the rest energy; the reflecting walls of the test meshes do carry such states;
+   (5) one tick now moves amplitude up to 4 cells along x and y while c = 2 (1 + 0.27 th); (6) one isolated start, 2D, two splice rules, rho = 0.3 only.
+
+wy1: 19 of 19 registered comparisons as registered; not: none.  Verdict rule (Y2, Y3a-c, Y ratio of Y4, both rules): Y gapped on the graded mesh

@@ -1,0 +1,46 @@
+== L4 world S2: go/wait flag per mover, go amplitude f (speed f^2), mover label kept;  U_off = 0.02 ==
+   POST-HOC variant, built after world S failed (results/l2.txt): in world S the partner band sits at quasi-energy pi, so a pair of partner-band walkers
+   (2 pi = 0) is resonant with an ordinary pair and the gap fills with extra contact-bound states.  Here the flag coin is exp(i w0) [[a, b], [-b, conj a]],
+   w0 = pi/3: partner band at 2 pi/3, pairs of it at 4 pi/3, off resonance.  Price: the low band of a mover gets curvature cot(w0) f^2 (1 - f^2) at k = 0.
+   Same thresholds as registered for world S; nothing here was registered for S2 itself.
+   free walker:  m 0.2: a/g = 0.91377, / f0^4 = 0.98987;  m 0.1: a/g = 0.92183, / f0^4 = 0.99861;  m 0.05: a/g = 0.92332, / f0^4 = 1.00022;  m 0.025: a/g = 0.92343, / f0^4 = 1.00034
+      |a_free / (g f0^4) - 1| at m = 0.2: 1.01e-02 (<= 0.02): as registered
+      |a_free / (g f0^4) - 1| at m = 0.05: 2.24e-04 (<= 0.002): as registered
+
+   bond 'cross', phi 0.6, run at n = 0 (* = primary state):
+      m 0.200  E/2mf 0.95735 * low-band share 0.999: R = 0.96297, inertia f^4/E 1.0196, weight/E 0.9719, s 0.0858, power for R = 1: -0.435; lengths 7.5, overlap 0.9938
+      m 0.200  [1 state(s), 1 s]
+      m 0.100  E/2mf 0.95659 * low-band share 0.999: R = 1.01335, inertia f^4/E 0.9846, weight/E 0.9964, s 0.0886, power for R = 1: +0.148; lengths 7.6, overlap 0.9885
+      m 0.100  [1 state(s), 2 s]
+      m 0.050  [0 state(s), 2 s]
+      m 0.025  [0 state(s), 4 s]
+
+   bond 'cross', phi 0.9, run at n = 0 (* = primary state):
+      m 0.200  [0 state(s), 0 s]
+      m 0.100  [0 state(s), 1 s]
+      m 0.050  [0 state(s), 3 s]
+      m 0.025  [0 state(s), 4 s]
+
+   bond 'tick', phi 1.2, run at n = 2 (* = primary state):
+      m 0.200  [0 state(s), 0 s]
+      m 0.100  [0 state(s), 1 s]
+      m 0.050  [0 state(s), 2 s]
+
+   bond 'tick', phi 1.8, run at n = 2 (* = primary state):
+      m 0.200  [0 state(s), 0 s]
+      m 0.100  [0 state(s), 1 s]
+      m 0.050  [0 state(s), 2 s]
+
+   weaker field, U_off = 0.002:
+      'cross' phi 0.6 m 0.100  E/2mf 0.95649 * low-band share 0.998: R = 1.27716, inertia f^4/E 0.7835, weight/E 0.9976, s 0.0887, power for R = 1: +2.441; lengths 7.5, overlap 0.0791
+
+== registered comparisons (primary state) ==
+   'cross' phi 0.6: no bound state at some m: NOT as registered
+   'cross' phi 0.9: no bound state at some m: NOT as registered
+   'tick' phi 1.2: no bound state at some m: NOT as registered
+   'tick' phi 1.8: no bound state at some m: NOT as registered
+Traceback (most recent call last):
+  File "/home/claude/sim_composite/l2_stay.py", line 112, in <module>
+    dv = [abs(prim('cross', phi, m)['R_by_n'][1] - (1 - prim('cross', phi, m)['s'])) for m in TH.MASSES]
+              ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable

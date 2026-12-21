@@ -1,0 +1,155 @@
+{
+ "gravitons": {
+  "1e-14 kg, 100 um, 1 /s": 2.613521325844123e-63,
+  "1 kg, 1 m, 1 /s": 2.613521325844123e-19,
+  "planetoid 1e20 kg, 1 m, 1 /s": 2.613521325844123e+21
+ },
+ "planetoid_atom_phase_rate": 105858.89292055836,
+ "bubble": {
+  "electron, 1 um (classical radius as its surface)": {
+   "surface_dU": 2.4159908328655865e-43,
+   "clock precision 7.6e-21": {
+    "r": 2.983457534124769e-22,
+    "cells": 0.0
+   },
+   "2^-202 (one nucleon at the Earth radius)": {
+    "r": 0.06594110473735025,
+    "cells": 2.844641896311061e+101
+   }
+  },
+  "sodium cluster 2.8e-22 kg, 133 nm": {
+   "surface_dU": 5.235442989728659e-41,
+   "clock precision 7.6e-21": {
+    "r": 1.9143693720936047e-18,
+    "cells": 0.0
+   },
+   "2^-202 (one nucleon at the Earth radius)": {
+    "r": 423.11857912277094,
+    "cells": 7.515281153838749e+112
+   }
+  },
+  "QGEM mass 1e-14 kg, 250 um": {
+   "surface_dU": 7.426160269118665e-36,
+   "clock precision 7.6e-21": {
+    "r": 4.94248508141356e-13,
+    "cells": 0.0
+   },
+   "2^-202 (one nucleon at the Earth radius)": {
+    "r": 109240008.50975509,
+    "cells": 1.293314425495013e+129
+   }
+  },
+  "1 kg, 1 m": {
+   "surface_dU": 1.485232053823733e-26,
+   "clock precision 7.6e-21": {
+    "r": 0.0003125902031733919,
+    "cells": 0.0
+   },
+   "2^-202 (one nucleon at the Earth radius)": {
+    "r": 6.908944770140044e+16,
+    "cells": 3.271855452253106e+155
+   }
+  },
+  "planetoid 1e20 kg, 1 m": {
+   "surface_dU": 3.7130801345593324e-13,
+   "clock precision 7.6e-21": {
+    "r": 3125902.0317339194,
+    "cells": 3.030295870936214e+124
+   },
+   "2^-202 (one nucleon at the Earth radius)": {
+    "r": 6.908944770140044e+26,
+    "cells": 3.271855452253105e+185
+   }
+  }
+ },
+ "cost": {
+  "sodium cluster": {
+   "E_G": 1.552393803870676e-45,
+   "ratio": 6.125074655652474e-41,
+   "rate": 1.47206077276639e-11
+  },
+  "QGEM mass": {
+   "E_G": 7.9824628e-33,
+   "ratio": 8.881687681865924e-36,
+   "rate": 75.6938756689721
+  },
+  "planetoid 1e20 kg split by 1 m": {
+   "E_G": 41714374999999.99,
+   "ratio": 4.641350168199165e-24,
+   "rate": 3.95557460644712e+47
+  }
+ },
+ "bubble1d": {
+  "marks": [
+   600.0,
+   1200.0,
+   2400.0,
+   3200.0
+  ],
+  "max_difference": [
+   300.1399860271433,
+   300.15018435170714,
+   300.1706067196176,
+   300.1842404235572
+  ]
+ },
+ "r6_linear": {
+  "rounded": 0.0,
+  "carried": 299999.0,
+  "true": 300000.0
+ },
+ "mass_superposition": {
+  "Sr-87 optical clock superposition (1.78 eV)": {
+   "dM": 3.16689890377196e-36,
+   "frac": 2.194423014623933e-11,
+   "dU_1m": 2.3517898815506787e-63,
+   "phase_1kg": 2.004304781591294e-11,
+   "EG_rate": 6.347430615646367e-38
+  },
+  "Fe-57 nuclear level (14.4 keV)": {
+   "dM": 2.5670331671441726e-32,
+   "frac": 2.7152077058879645e-07,
+   "dU_1m": 1.9063199715355909e-59,
+   "phase_1kg": 1.6246545935780825e-07,
+   "EG_rate": 4.170542226868074e-30
+  },
+  "neutrino flavour state: mass states m3 - m1 >= 0.05 eV (sqrt of 2.5e-3 eV^2, recalled)": {
+   "dM": 8.91330960813949e-38,
+   "frac": null,
+   "dU_1m": 6.619166567831914e-65,
+   "phase_1kg": 5.641161783257232e-13,
+   "EG_rate": 5.028142152377599e-41
+  },
+  "same neutrino at 1 MeV: energies of the mass states differ by dm^2/(2E)": {
+   "dM": 2.228327402034872e-45,
+   "frac": null,
+   "dU_1m": 1.6547916419579782e-72,
+   "phase_1kg": 1.4102904458143076e-20,
+   "EG_rate": 3.1425888452359975e-56
+  }
+ },
+ "clock_redshift_phase_rate": 1878780.1217490518,
+ "checks": [
+  {
+   "label": "graviton numbers",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "R6 numbers",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "1D difference pulse never decays",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "R6 needs carry to stay linear",
+   "as_registered": true,
+   "registered_by": "mine"
+  }
+ ],
+ "runtime_s": 1.2929837703704834
+}

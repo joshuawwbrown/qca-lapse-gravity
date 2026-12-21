@@ -1,0 +1,66 @@
+== F3-2D-0 mesh 64 rows x 64 / 65 columns, S-cos-12, th 0.05, both gadgets (rho 0.3); new slot 2016, row neighbours 2015, 2017 ==
+   rest state of the final mesh stationary to 9.1e-17;  local blocks of the registered ramp unitary to 4.2e-15: as registered
+   Readings per density (x cells), all against the reference b = the copied (slot full) state evolved on the final mesh:  exc = 1 - |<b|a>|^2;
+   high_d = part of the difference vector at |E| > 0.55;  h = <|E|>_a - <|E|>_b;  high = high-energy share of a minus that of b.
+
+== F3-2D-1 registered ramp; rows = what the slot holds; per T: exc / high_d / h ==
+   -- row phase q = 0.0000 (reference: <|E|> = 0.20000, high share 9.77e-15) --
+   empty  T 1: 9.998e-01 / 9.947e-01 / +1.351e+00;   T 16: 9.998e-01 / 9.894e-01 / +1.227e+00;   T 64: 9.998e-01 / 9.602e-01 / +7.972e-01;   T 256: 9.998e-01 / 8.549e-01 / +5.443e-01
+   copy   T 1: 4.583e-12 / 0.000e+00 / -3.025e-11;   T 16: 1.100e-10 / 0.000e+00 / -6.600e-11;   T 64: 1.054e-10 / 0.000e+00 / +1.283e-11;   T 256: 6.251e-10 / 0.000e+00 / -1.430e-10
+   Y      T 1: 1.715e-01 / 1.698e-01 / +2.354e-01;   T 16: 1.715e-01 / 1.696e-01 / +2.208e-01;   T 64: 1.715e-01 / 1.670e-01 / +1.848e-01;   T 256: 1.715e-01 / 1.594e-01 / +1.643e-01
+   iso26  T 1: 1.009e-01 / 9.943e-02 / +1.387e-01;   T 16: 1.009e-01 / 9.950e-02 / +1.340e-01;   T 64: 1.009e-01 / 9.842e-02 / +1.188e-01;   T 256: 1.009e-01 / 9.586e-02 / +1.105e-01
+   -- row phase q = 0.0982 (reference: <|E|> = 0.27422, high share 4.41e-03) --
+   empty  T 1: 9.998e-01 / 9.947e-01 / +1.263e+00;   T 16: 2.491e+00 / 2.446e+00 / +2.426e+00;   T 64: 6.646e+00 / 6.402e+00 / +4.027e+00;   T 256: 1.824e+01 / 1.600e+01 / +7.267e+00
+   copy   T 1: -1.100e-11 / 0.000e+00 / -8.249e-12;   T 16: 1.259e+00 / 1.220e+00 / +9.972e-01;   T 64: 8.509e+00 / 8.227e+00 / +5.248e+00;   T 256: 2.160e+01 / 1.874e+01 / +8.568e+00
+   Y      T 1: 1.715e-01 / 1.698e-01 / +2.155e-01;   T 16: 1.451e+00 / 1.411e+00 / +1.241e+00;   T 64: 7.903e+00 / 7.641e+00 / +4.891e+00;   T 256: 2.049e+01 / 1.784e+01 / +8.199e+00
+   iso26  T 1: 1.009e-01 / 9.943e-02 / +1.238e-01;   T 16: 1.365e+00 / 1.325e+00 / +1.145e+00;   T 64: 8.109e+00 / 7.843e+00 / +5.016e+00;   T 256: 2.091e+01 / 1.819e+01 / +8.346e+00
+   -- row phase q = 0.3927 (reference: <|E|> = 0.80313, high share 9.43e-01) --
+   empty  T 1: 9.998e-01 / 9.944e-01 / +7.284e-01;   T 16: 5.588e+00 / 5.546e+00 / +2.188e+00;   T 64: 1.814e+01 / 1.802e+01 / +1.840e+00;   T 256: 1.036e+02 / 9.984e+01 / +7.739e+00
+   copy   T 1: -9.533e-11 / 0.000e+00 / +8.433e-11;   T 16: 7.876e+00 / 7.837e+00 / +3.655e+00;   T 64: 1.959e+01 / 1.945e+01 / +2.475e+00;   T 256: 1.017e+02 / 9.743e+01 / +7.539e+00
+   Y      T 1: 1.715e-01 / 1.697e-01 / +1.226e-01;   T 16: 7.242e+00 / 7.202e+00 / +3.250e+00;   T 64: 1.904e+01 / 1.892e+01 / +2.291e+00;   T 256: 1.020e+02 / 9.792e+01 / +7.655e+00
+   iso26  T 1: 1.009e-01 / 9.936e-02 / +6.671e-02;   T 16: 7.414e+00 / 7.374e+00 / +3.381e+00;   T 64: 1.922e+01 / 1.909e+01 / +2.355e+00;   T 256: 1.019e+02 / 9.779e+01 / +7.609e+00
+   P1 born full, q = 0.098: exc x cells at T = 16, 64, 256 = 1.26, 8.51, 21.60 (critique 1.3, 8.5, 21.6 within 15 %): as registered
+      of which above the low band (high_d): 1.22, 8.23, 18.74;  heat h: +0.997, +5.248, +8.568
+   M9 sudden, exc x cells at q = 0 / 0.393: empty 0.9998 / 0.9998 (0.9 .. 1.1);  copy 4.6e-12 (0 by construction);  Y 0.1715 / 0.1715 (0.1 .. 0.25);  iso26 0.1009 / 0.1009 (0.05 .. 0.15): as registered
+      their heat h at q = 0: empty 1.351, Y 0.235, iso26 0.139, copy -3.0e-11   (1D ring: 1.39, 0.22, 0.10, 0)
+
+== F3-2D-2 ADDED (run_notes.txt): fractional cell on the 2D mesh.  factor(g) = O_A T_g W0 (W0^+ W)^g T_g^+ for every mesh-dependent factor ==
+   CORRECTED after its first run (results/f3_mesh2d_firstrun.txt): there the start F0 was 'flip along the rest spinor' or 'identity' only, and for the two Sx
+   factors W0^+ W kept an eigenvalue -1, whose fractional power is a complex link phase (the fault diagnosed in item D).  Now F0 may also flip the whole slot;
+   the start with no eigenvalue -1 and the smallest rotation angles is taken.
+   CORRECTED again after the third run (results/f3_mesh2d_thirdrun.txt): the diagnostics showed one level of the unlinked slot at the rest energy 0.2 (in the
+   1D kernel both sit at +-1.4, outside the low band) and moving matter hot.  The starts are now chosen, among all combinations without an eigenvalue -1,
+   to put the slot's two levels as far from zero as possible.
+   admissible starts per factor: {'0:Lp': ['spinor'], '1:Lm': ['spinor'], '2:Lm': ['spinor'], '3:Lp': ['spinor'], '4:Sx': ['slot'], '5:Sx': ['slot'], '6:Gdn': ['slot', 'spinor', 'none'], '7:Gup': ['slot', 'spinor', 'none'], '8:Sy': ['spinor'], '9:Sy': ['spinor']};  9 combinations;  slot levels reachable at g = 0: [(-2.942, -1.4), (-2.942, 1.742), (-1.4, 0.2), (0.2, 1.742)]
+   chosen: slot levels -2.942, +1.742
+   factor Lp  : block   4 slots; W keeps the stage's rest vector to 0.0e+00; start: flip along the rest spinor; eigen-angles of W0^+ W up to 1.571 (distance to pi 1.571); normal to 8.6e-16
+   factor Lm  : block   4 slots; W keeps the stage's rest vector to 0.0e+00; start: flip along the rest spinor; eigen-angles of W0^+ W up to 1.571 (distance to pi 1.571); normal to 3.9e-16
+   factor Lm  : block   4 slots; W keeps the stage's rest vector to 0.0e+00; start: flip along the rest spinor; eigen-angles of W0^+ W up to 1.571 (distance to pi 1.571); normal to 7.2e-16
+   factor Lp  : block   4 slots; W keeps the stage's rest vector to 0.0e+00; start: flip along the rest spinor; eigen-angles of W0^+ W up to 1.571 (distance to pi 1.571); normal to 9.0e-16
+   factor Sx  : block   6 slots; W keeps the stage's rest vector to 0.0e+00; start: flip of the whole slot; eigen-angles of W0^+ W up to 1.571 (distance to pi 1.571); normal to 7.5e-16
+   factor Sx  : block   6 slots; W keeps the stage's rest vector to 0.0e+00; start: flip of the whole slot; eigen-angles of W0^+ W up to 1.571 (distance to pi 1.571); normal to 6.5e-16
+   factor Gdn : block  51 slots; W keeps the stage's rest vector to 6.0e-16; start: flip of the whole slot; eigen-angles of W0^+ W up to 2.986 (distance to pi 0.155); normal to 2.7e-15
+   factor Gup : block  51 slots; W keeps the stage's rest vector to 6.0e-16; start: identity; eigen-angles of W0^+ W up to 0.600 (distance to pi 2.542); normal to 4.6e-15
+   factor Sy  : block  76 slots; W keeps the stage's rest vector to 5.7e-15; start: flip along the rest spinor; eigen-angles of W0^+ W up to 2.316 (distance to pi 0.826); normal to 3.5e-15
+   factor Sy  : block  76 slots; W keeps the stage's rest vector to 5.7e-15; start: flip along the rest spinor; eigen-angles of W0^+ W up to 2.316 (distance to pi 0.826); normal to 3.9e-15
+   (a) tick(g = 1) - U_B 1.2e-16;  tick(g = 0) on the old mesh's rest state - U_A 8.8e-15;  norm kept to 5.6e-16;  uniform state with g in the slot at rest for g = 0, 0.3, 0.7, 1 to 1.1e-14: as registered
+   one move, slot empty at the start; per T: exc / high / h   (high = share of the final state above |E| = 0.55 minus the reference's)
+   q = 0.0000: T 1: 9.998e-01 / 9.947e-01 / +1.351e+00;   T 16: 2.260e-02 / 2.178e-02 / +1.556e-02;   T 64: 5.619e-03 / 5.221e-03 / +2.958e-03;   T 256: 1.347e-03 / 1.070e-03 / +5.761e-04;   T 1024: 3.358e-04 / 1.342e-04 / +9.353e-05
+   q = 0.0982: T 1: 9.998e-01 / 1.001e+00 / +1.263e+00;   T 16: 1.601e+00 / 1.630e+00 / +9.825e-01;   T 64: 1.974e+00 / 1.792e+00 / +7.425e-01;   T 256: 2.338e+01 / 1.907e+01 / +8.126e+00;   T 1024: 5.469e+01 / 2.819e+01 / +1.013e+01
+   closed cycle at rest (in over T, out over T): left in the slot / high / h, measured on the old mesh
+   T 1: 9.61e-01 / 9.947e-01 / +1.388e+00;   T 16: 5.74e-03 / 3.610e-02 / +2.938e-02;   T 64: 3.68e-04 / 9.056e-03 / +5.970e-03;   T 256: 1.12e-07 / 2.392e-03 / +1.245e-03;   T 1024: 3.55e-16 / 3.526e-04 / +1.966e-04
+   (b) at rest: high at T = 256: 1.07e-03 (<= 1e-3; registered rule 0.85);  h = 1.351e+00, 1.556e-02, 2.958e-03, 5.761e-04, 9.353e-05;  log-slope 64 .. 1024: -1.25 (<= -1): NOT as registered
+   (c) closed cycle: left in the slot at T >= 64 at most 3.7e-04 (<= 1e-3): as registered
+   (d) moving matter, q = 0.098: h at T = 16, 256: +9.825e-01, +8.126e+00;  |h(256)| <= |h(16)|: NOT as registered
+   closed-cycle heat at rest = 1 T^-1.23  ->  below 1.6e-31 for T >= 1.0e+25 ticks (available 4e+59).   One start, 64 x 64 mesh, th 0.05.
+
+== F3-2D-3 ADDED after the corrected run: matter moving across the rows under the 2D fractional cell ==
+   q = 0.0982 (wave energy 0.2742): exc / high / h:  T 64: 1.974e+00 / 1.792e+00 / +7.425e-01;   T 256: 2.338e+01 / 1.907e+01 / +8.126e+00;   T 1024: 5.469e+01 / 2.819e+01 / +1.013e+01;   T 4096: 1.882e+02 / 7.004e+00 / +9.682e+00
+   q = 0.0491 (wave energy 0.2205): exc / high / h:  T 256: 1.112e+01 / 8.828e+00 / +4.402e+00;   T 1024: 1.150e+01 / 4.613e+00 / +2.963e+00
+   q = 0.0245 (wave energy 0.2053): exc / high / h:  T 256: 3.763e+00 / 3.004e+00 / +1.518e+00;   T 1024: 4.520e+00 / 1.878e+00 / +1.166e+00
+   T = 256: h(q) - h(0) = +1.517e+00, +4.401e+00, +8.125e+00 for q = 0.0245, 0.0491, 0.0982;  log-slope in q: 1.21
+   T = 1024: h(q) - h(0) = +1.166e+00, +2.963e+00, +1.013e+01 for q = 0.0245, 0.0491, 0.0982;  log-slope in q: 1.56
+   quasi-energy of the still unlinked slot (g = 0):  2D fractional cell -2.942, +1.742;  registered rule -1.400, +0.200;  1D fractional cell -1.400, +1.400 (wilson), -1.208, +1.208 (twisted).   Low band: 0.2 to 0.55; rest energy 0.2.
+   reading: see README (F3, what is left).
+
+f3_mesh2d: 5 of 7 registered comparisons as registered; not: 2D fractional cell: cold at rest, falling with T [mine]; 2D fractional cell: not worse when slower [mine]   (runtime 177 s)

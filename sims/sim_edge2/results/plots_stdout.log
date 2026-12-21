@@ -1,0 +1,7 @@
+wrote item_a
+/home/claude/sim_edge2/make_plots.py:43: RuntimeWarning: All-NaN slice encountered
+  v_own = 1 - np.nanmin(z['loss_own'], axis=1); v_no = 1 - np.nanmin(z['loss_noown'], axis=1)
+wrote item_d
+wrote item_c
+wrote item_b
+wrote item_e

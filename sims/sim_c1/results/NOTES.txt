@@ -1,0 +1,6 @@
+16:53 UTC  First launch of run_sources.py killed after 3 minutes: the pre-registered constraint check read 1.23 instead
+           of <1e-13 for the two conserved sources.  Cause: sign error in the T0i source in c1_box.py (T0i = +d_j dM/dt
+           instead of -d_j dM/dt).  Fixed; all runs restarted from scratch.  No number from the first launch is used.
+16:54 UTC  Second launch killed within a minute: constraint still 0.3.  Cause: the record started at step 0, so the
+           centred time differences of M needed source terms at steps -1 and -2 that were never applied.  Fix: the
+           record is zero for the first two steps (c1_box.LEAD).  Restarted from scratch; nothing earlier is used.

@@ -1,0 +1,72 @@
+== B1 (a) signalling.  Ring 1600, probe m 0.1, k 0.05 (0.447 c), starts at 400, T 1600; source places L = 800 (on the probe's path), R = 1500; before the split it sat at O = 1150; U = U0/(1 + (d/20)^2), enters the coin angle only ==
+   Alice holds the qubit entangled with the place and measures Z (learns the place, posts it) or X at t = 0.  Bob records the probe's cell and the
+   port of the source recombined at angle theta.  TV = total-variation distance of Bob's statistics between Alice-Z and Alice-X.
+   at U0 = 0.01:  rule      | probe only       | joint, theta = 0  | joint, pi/8       | joint, pi/4
+                  R0        | 3.650e-16        | 4.637e-16         | 3.216e-16         | 4.159e-16        
+                  R1a       | 3.893e-04        | 4.707e-03         | 3.340e-03         | 3.893e-04        
+                  R1b       | 9.512e-17        | 9.512e-17         | 1.251e-16         | 1.058e-16        
+                  R2        | 9.023e-17        | 9.725e-17         | 1.350e-16         | 1.095e-16        
+                  R3        | 4.624e-17        | 6.100e-17         | 7.794e-17         | 9.061e-17        
+                  R4        | 1.578e-17        | 4.691e-03         | 3.317e-03         | 4.387e-17        
+                  R5a       | 6.849e-03        | 7.059e-03         | 6.918e-03         | 6.849e-03        
+                  R5b_far   | 9.026e-17        | 9.026e-17         | 1.237e-16         | 1.110e-16        
+                  R5b_near  | 6.857e-03        | 7.063e-03         | 6.927e-03         | 6.857e-03        
+                  R6a       | 9.460e-17        | 9.699e-17         | 1.332e-16         | 1.089e-16        
+                  R6a_cond  | 3.868e-05        | 6.933e-04         | 4.910e-04         | 3.868e-05        
+                  R6b       | 7.298e-17        | 7.940e-17         | 9.387e-17         | 1.311e-16        
+   for scale: TV between the probe distributions with the source at L and at R (what one probe can tell): U0 0.00125: 1.257e-03, U0 0.0025: 2.487e-03, U0 0.005: 4.874e-03, U0 0.01: 9.382e-03
+   plan: R2 at the numerical floor: largest TV over U0 and angles 1.4e-16 (registered <= 1e-12): as registered
+   plan: R0 at the numerical floor: largest TV over U0 and angles 4.6e-16 (registered <= 1e-12): as registered
+   plan: R3 at the numerical floor: largest TV over U0 and angles 9.1e-17 (registered <= 1e-12): as registered
+   mine: R1b: largest TV 1.3e-16 (registered <= 1e-12): as registered
+   mine: R6a: largest TV 1.3e-16 (registered <= 1e-12): as registered
+   mine: R6b: largest TV 1.4e-16 (registered <= 1e-12): as registered
+   mine: R5b_far: largest TV 1.3e-16 (registered <= 1e-12): as registered
+   plan: R1a probe-only TV: 6.691e-06, 2.641e-05, 1.028e-04, 3.893e-04; exponents 1.98, 1.96, 1.92 (registered (1.7, 2.3)): as registered;  size at U0 = 0.01: as registered
+   mine: R1a joint TV at theta = 0: 6.283e-04, 1.244e-03, 2.439e-03, 4.707e-03; exponents 0.99, 0.97, 0.95 (registered (0.8, 1.2)): as registered
+   plan: R5a probe-only TV: 9.057e-04, 1.796e-03, 3.534e-03, 6.849e-03; exponents 0.99, 0.98, 0.95 (registered (0.8, 1.2)): as registered
+   plan: R4, hidden place read perfectly (many probes), best case over ALL ways to complete the rule: summed TV over Bob's angles 0 and pi/8 = 0.2071 (registered 0.2071 +- 0.002, and >= 0.2): as registered
+         (one angle alone can be hidden: 0.0000, 0.0000; Bob's free choice between two angles cannot)
+   mine: R4 with ONE weak probe (outcomes by the Born rule, blind to h): joint TV at theta = 0 = 6.283e-04, 1.243e-03, 2.437e-03, 4.691e-03 = 1.0000, 1.0000, 1.0000, 1.0000 x 0.5 TV(P_L, P_R) (registered 1 +- 0.02): as registered
+   mine: R5b, posting 2000 cells up a spur (news cannot arrive in 1600 ticks): 1.3e-16;  posting on the ring at 400: 7.063e-03 (registered >= 1e-06; inside the light cone, an ordinary message): as registered
+   mine: R6a with the merged mean conditioned on postings (eps = 0.1 U0): probe-only TV 6.120e-07, 2.444e-06, 9.742e-06, 3.868e-05; exponents 2.00, 1.99, 1.99 (registered (1.5, 2.5)): as registered
+
+== B1 (b) source prepared in (L + R)/sqrt2, no Alice: fringe visibility V of the source after the probe has passed, and D = how well the probe
+   states tell 'L' from 'R' (trace distance).  Quantum mechanics allows V^2 + D^2 <= 1.  U0 = 0.01 ==
+   R0       : V = 0.310717728, D = 5.519e-02, V^2 + D^2 - 1 = -9.00e-01
+   R1a      : V = 1.000000000, D = 5.519e-17, V^2 + D^2 - 1 = +6.22e-15
+   R1b      : V = 1.000000000, D = 5.519e-17, V^2 + D^2 - 1 = +6.22e-15
+   R2       : V = 0.998465580, D = 5.538e-02, V^2 + D^2 - 1 = +8.44e-15
+   R3       : V = 0.367314959, D = 5.538e-02, V^2 + D^2 - 1 = -8.62e-01
+   R4       : V = 1.000000000, D = 5.538e-02, V^2 + D^2 - 1 = +3.07e-03
+   R5a      : V = 1.000000000, D = 0.000e+00, V^2 + D^2 - 1 = +1.02e-14
+   R5b_far  : V = 1.000000000, D = 0.000e+00, V^2 + D^2 - 1 = +1.02e-14
+   R5b_near : V = 1.000000000, D = 0.000e+00, V^2 + D^2 - 1 = +1.02e-14
+   R6a      : V = 0.998677309, D = 5.142e-02, V^2 + D^2 - 1 = -7.77e-16
+   R6a_cond : V = 0.998677309, D = 5.142e-02, V^2 + D^2 - 1 = -7.77e-16
+   R6b      : V = 0.000000000, D = 5.538e-02, V^2 + D^2 - 1 = -9.97e-01
+   mine: R2: V^2 + D^2 = 1: as registered
+   mine: R1a, R1b, R5a: V = 1 and D = 0: as registered
+   mine: R3: V = exp(-lambda T) V(R2) = 0.367314959: as registered
+   mine: R0: V = overlap of the two branches' burn records = 0.310717728: as registered
+   mine: R4: V = 1 with D > 0, bound broken by 3.07e-03: as registered
+   R6b: V = 0.0e+00 (registered <= 1e-9): as registered
+
+== B1 (c) two superposed masses (BMV / QGEM toy).  Source: places (400.0, 480.0); second mass: two rest packets at (560.0, 640.0) (m 1.5, sigma 12); T 2000, U0 0.01, ring 1024 ==
+   R2   : negativity 0.309069   (smallest eigenvalue of the partial transpose -3.09e-01; trace 1.000000000)
+   R1a  : negativity -0.000000   (smallest eigenvalue of the partial transpose +0.00e+00; trace 1.000000000)
+   R1b  : negativity -0.000000   (smallest eigenvalue of the partial transpose +0.00e+00; trace 1.000000000)
+   R3   : negativity 0.087153   (smallest eigenvalue of the partial transpose -8.72e-02; trace 1.000000000)
+   R4   : negativity 0.000000   (smallest eigenvalue of the partial transpose -3.64e-17; trace 1.000000000)
+   R5a  : negativity -0.000000   (smallest eigenvalue of the partial transpose +0.00e+00; trace 1.000000000)
+   R0   : negativity -0.000000   (smallest eigenvalue of the partial transpose +7.68e-22; trace 1.000000000)
+   R6a  : negativity 0.102927   (smallest eigenvalue of the partial transpose -1.03e-01; trace 1.000000000)
+   R6b  : negativity 0.000000   (smallest eigenvalue of the partial transpose -6.94e-18; trace 1.000000000)
+   two-path estimate for R2: entangling phase -1.0481 rad -> 0.5 |sin(dphi/2)| = 0.250189; kernel / estimate = 1.2353 (registered 1 +- 0.1): NOT as registered
+   R1a, R1b, R4, R5a, R0, R6b: largest negativity 3.6e-17 (registered <= 1e-09): as registered
+   R3: negativity / R2 = 0.28199; exp(-lambda T) = 0.36788 (registered within 1%): NOT as registered
+   R6a (eps = 0.1 U0; the versions differ by more than eps at the second mass): negativity / R2 = 0.3330
+   R6a, negativity / R2 against eps / U0: 0.001: 1.0000, 0.01: 1.1020, 0.03: 1.1377, 0.06: 0.7941, 0.1: 0.3330, 0.3: 0.0390, 1.01: -0.0000   (largest version difference at the second mass: 0.0434 U0)
+   arithmetic check, Bose et al. phases +0.439 / -0.126 rad: negativity 0.0779 (registered 0.0779 +- 0.001): as registered
+
+b1_theater: 23 of 25 registered comparisons as registered; not: R2 entangles the two masses (negativity = two-path estimate) [mine]; R3 entanglement decays as exp(-lambda T) [mine]   (runtime 2 s)

@@ -1,0 +1,228 @@
+{
+ "rows": [
+  {
+   "world": "A",
+   "n": 0,
+   "E_b": 0.35097625903913915,
+   "B": 0.04110321028356295,
+   "beta": 0.11711108436818607,
+   "a_wave": 0.8641007620163987,
+   "a_wave_raw": 0.8641756107364329,
+   "a_eik": 0.8699270467105225,
+   "rel": -0.0066974405683267735,
+   "R": 0.95188359588084,
+   "R_eik": 0.9583017649984397,
+   "bound_share": 0.9997514754359826,
+   "norm": 2.0650148258027912e-14,
+   "a_free": 0.9077798648444928,
+   "band_symmetry": 4.3298697960381105e-15,
+   "weight_r0": 0.13805250955973536,
+   "M_inertial": 0.454768821490932,
+   "weight": 0.39530992535508064
+  },
+  {
+   "world": "A",
+   "n": 1,
+   "E_b": 0.3522941287780271,
+   "B": 0.039785340544674974,
+   "beta": 0.11293217029382528,
+   "a_wave": 0.7215390837156375,
+   "a_wave_raw": 0.7216116418909927,
+   "a_eik": 0.7271484716011509,
+   "rel": -0.0077142263300943315,
+   "R": 0.7948392684819471,
+   "R_eik": 0.8010185065359596,
+   "bound_share": 0.9997517969254626,
+   "norm": 1.2656542480726785e-14,
+   "a_free": 0.9077798648444928,
+   "band_symmetry": 8.326672684688674e-16,
+   "weight_r0": 0.1360178952266048,
+   "M_inertial": 0.4548045346626062,
+   "weight": 0.3305309422579894
+  },
+  {
+   "world": "A",
+   "n": 2,
+   "E_b": 0.35357147462422456,
+   "B": 0.03850799469847754,
+   "beta": 0.10891148597155301,
+   "a_wave": 0.5877290309345868,
+   "a_wave_raw": 0.5877993925988383,
+   "a_eik": 0.5933508569855572,
+   "rel": -0.009474707898007195,
+   "R": 0.6474356324650005,
+   "R_eik": 0.6536285722609646,
+   "bound_share": 0.9997518935451317,
+   "norm": 1.354472090042691e-14,
+   "a_free": 0.9077798648444928,
+   "band_symmetry": 2.220446049250313e-16,
+   "weight_r0": 0.13401260843501214,
+   "M_inertial": 0.4548132708582745,
+   "weight": 0.26979578970076634
+  },
+  {
+   "world": "coin",
+   "n": 0,
+   "E_b": 0.3600853277850652,
+   "B": 0.03199414153763691,
+   "beta": 0.08885155564220656,
+   "a_wave": 0.8851365086180364,
+   "a_wave_raw": 0.8852097092130637,
+   "a_eik": 0.885493845844001,
+   "rel": -0.0004035456910760349,
+   "R": 0.8967516557893458,
+   "R_eik": 0.8971136821501828,
+   "bound_share": 0.9997233963218699,
+   "norm": 1.176836406102666e-14,
+   "a_free": 0.9870475319489815,
+   "band_symmetry": 2.275957200481571e-15,
+   "weight_r0": 0.08444465822732389,
+   "M_inertial": 0.3960477029309329,
+   "weight": 0.3510554948848998
+  },
+  {
+   "world": "coin",
+   "n": 1,
+   "E_b": 0.3610831923980158,
+   "B": 0.030996276924686317,
+   "beta": 0.08584248056198543,
+   "a_wave": 0.7633291631212529,
+   "a_wave_raw": 0.7634000872995367,
+   "a_eik": 0.7636820678152151,
+   "rel": -0.00046210944165780976,
+   "R": 0.7733459011989179,
+   "R_eik": 0.773703436862135,
+   "bound_share": 0.9997248792129114,
+   "norm": 6.217248937900877e-15,
+   "a_free": 0.9870475319489815,
+   "band_symmetry": 1.2212453270876722e-15,
+   "weight_r0": 0.08353325115452127,
+   "M_inertial": 0.39661523651780395,
+   "weight": 0.30316745381342436
+  },
+  {
+   "world": "coin",
+   "n": 2,
+   "E_b": 0.36205073714968544,
+   "B": 0.03002873217301666,
+   "beta": 0.08294067403210852,
+   "a_wave": 0.6493418443809965,
+   "a_wave_raw": 0.6494104145727686,
+   "a_eik": 0.6496903764977524,
+   "rel": -0.0005364587953953226,
+   "R": 0.6578627911655217,
+   "R_eik": 0.6582158968726681,
+   "bound_share": 0.9997251969175143,
+   "norm": 6.661338147750939e-15,
+   "a_free": 0.9870475319489815,
+   "band_symmetry": 3.608224830031759e-15,
+   "weight_r0": 0.08263096370996258,
+   "M_inertial": 0.39715270962068644,
+   "weight": 0.25823114953305026
+  }
+ ],
+ "summary": {
+  "A": {
+   "R": {
+    "0": 0.95188359588084,
+    "1": 0.7948392684819471,
+    "2": 0.6474356324650005
+   },
+   "beta": {
+    "0": 0.11711108436818607,
+    "1": 0.11293217029382528,
+    "2": 0.10891148597155301
+   },
+   "plan_excess": 1.749545592520832,
+   "slopes": {
+    "0": 4.3176038468345075,
+    "1": 2.0904410026710347
+   }
+  },
+  "coin": {
+   "R": {
+    "0": 0.8967516557893458,
+    "1": 0.7733459011989179,
+    "2": 0.6578627911655217
+   },
+   "beta": {
+    "0": 0.08885155564220656,
+    "1": 0.08584248056198543,
+    "2": 0.08294067403210852
+   },
+   "plan_excess": 1.8589142861602337,
+   "slopes": {
+    "1": -1.5488101594385435,
+    "2": -2.998186767984129
+   }
+  }
+ },
+ "checks": [
+  {
+   "label": "K4 wave = composite eikonal",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K4 pair stays bound",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K4 norm",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K4 plan: f-scaled composite falls like a free packet, world A",
+   "as_registered": false,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K4 plan: unscaled excess = beta, world A",
+   "as_registered": false,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K4 mine: universal power n = 2, world A",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K4 mine: slope n = 0, world A",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K4 mine: slope n = 1, world A",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K4 plan: f-scaled composite falls like a free packet, world coin",
+   "as_registered": false,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K4 plan: unscaled excess = beta, world coin",
+   "as_registered": false,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K4 mine: universal power n = 0, world coin",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K4 mine: slope n = 1, world coin",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K4 mine: slope n = 2, world coin",
+   "as_registered": false,
+   "registered_by": "mine"
+  }
+ ],
+ "runtime_s": 61.24311017990112
+}

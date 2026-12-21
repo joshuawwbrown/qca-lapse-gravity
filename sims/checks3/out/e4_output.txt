@@ -1,0 +1,22 @@
+reference: Earth warmed by 1000 K at c_p = 1000 J/kg/K: E_th/(M c^2) = 1.113e-11
+
+Monte Carlo, 4000000 iron atoms at 1000 K (classical): fractional change of the body's T spending, for four cost rules
+                                         harmonic solid                      monatomic ideal gas
+   thermal energy / M c^2 (GR needs this)   +4.9675e-12                         +2.4862e-12
+   A. Compton ticks, time-dilated (m/gamma)   -2.4830e-12  = -0.500 x GR      -2.4862e-12  = -1.000 x GR
+   B. rest + kinetic energy of packets (gamma m) +2.4830e-12  = +0.500 x GR      +2.4862e-12  = +1.000 x GR
+   C. total energy incl. interaction energy    +4.9675e-12  = +1.000 x GR      +2.4862e-12  = +1.000 x GR
+   analytic for the solid: 3 kB T/(m c^2) = 4.9697e-12, half kinetic and half potential (equipartition)
+
+scaled to the Earth +1000 K reference (1.11e-11 if GR): rule A -5.56e-12, rule B +5.56e-12, rule C +1.11e-11
+
+D. one T unit per hop as well as per Compton tick, cell = Planck length: hops per tick = (v/c)(lambda_C/cell)
+   iron atom: lambda_C = 2.38e-17 m, thermal speed 668 m/s -> 3.3e+12 hops per tick; at 370 km/s (CMB frame) 1.8e+15
+   so hopping must cost essentially nothing, or the pull depends on absolute speed by a factor ~1e12-1e15
+
+rule B (no interaction energy) and composition: nuclear binding per nucleon Al-27 8.3316 MeV, Fe-56 8.7903 MeV
+   -> active mass per unit inertial mass would differ between Al and Fe by 4.9e-04
+   lunar-laser-ranging bound on that difference (Bartlett & Van Buren 1986): 4e-12; a 2023 reanalysis quotes 3.9e-14  [values from memory]
+
+uniform sphere: integral(rho Phi) dV = -1.2000 G M^2/R = 2.000 x the gravitational binding energy (-3/5 G M^2/R)
+   Earth: binding energy / M c^2 = 4.18e-10; a rate-throttled sink loses twice that, GR loses once

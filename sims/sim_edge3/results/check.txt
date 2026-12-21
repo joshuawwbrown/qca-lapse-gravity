@@ -1,0 +1,46 @@
+== B1. real-space quadrature of J (blurred potential erf(r / sqrt(2) R0) / r), cylinder coordinates ==
+   dx/R0 =  0.1000: quadrature 0.023627, closed form 0.023627, ratio 1.000000 (far-field tail 4.4e-03 of the total);  J / (4 pi dx) = 0.0188
+   dx/R0 =  1.0000: quadrature 2.306229, closed form 2.306229, ratio 1.000000 (far-field tail 4.5e-03 of the total);  J / (4 pi dx) = 0.1835
+   dx/R0 =  5.9285: quadrature 50.379765, closed form 50.379765, ratio 1.000000 (far-field tail 1.2e-03 of the total);  J / (4 pi dx) = 0.6762
+   dx/R0 = 30.0000: quadrature 349.469615, closed form 349.469615, ratio 1.000000 (far-field tail 9.0e-04 of the total);  J / (4 pi dx) = 0.9270
+   within 1%: PASS
+
+== B2. lattice of blur cells with Bernoulli burns (the engine's rule: mhat = (hit - b)/s, w = 1/max(r, 1)) ==
+   257^3 cells; sum of (1/r1 - 1/r2)^2 plus dipole tail outside the cube (cube/sphere tail factor 0.831):
+     dx = 8: 85.62, 16: 185.69, 32: 386.49, 64: 788.00;   4 pi dx = 100.53, 201.06, 402.12, 804.25
+     increments per unit dx: 12.5087, 12.5502, 12.5471;  4 pi = 12.5664;  last / 4 pi = 0.9985  (within 2%: PASS)
+   21^3 cells, dx = 6, floor b = 0.3, signal s = 0.05, coupling g m = 0.012, 8 ticks:
+     exponents from the formulas: back-action 0.02283, gravity noise 2.36086  ->  visibility 0.09221
+     exact record average (characteristic function of every cell): 0.09188   (noise alone, exact: 0.09428; formula 0.09434)
+     Monte Carlo over 20000 records (1.5e+09 burn draws): 0.09515 +- 0.00704   (0.5 sigma from exact)
+     exact vs formula within 2%: PASS;  Monte Carlo within 3 sigma: PASS
+     (back-action exponent per tick for a mass moved to another cell) x (variance of one cell's mass estimate per tick), in units of m^2:
+       b=0.3, s=0.05: 0.2398, b=0.1, s=0.005: 0.2446, b=0.01, s=0.0002: 0.2476, b=0.001, s=1e-05: 0.2488   -> 1/4, i.e. S_rho V lambda / m0^2 = 1/4 as used
+
+== B3. the experiment table by a second route (mpmath; G cancels: Gamma_max = 5 R_LPF ASD^2 m^2 J / (64 pi hbar^2)) ==
+   coefficient 5 R ASD^2 / (16 hbar^2) = 2.42469e+36 per kg^2 m s   (audit.py: 2 pi G^2 S_rho,max / hbar^2)
+   experiment     exponent at the LISA Pathfinder edge (R0 = 4.22e-09 m): route B | audit.py | ratio
+   KDTL             7.4949e-18 | 7.4941e-18 | 1.00010
+   NaCluster        2.3762e-16 | 2.3759e-16 | 1.00014
+   Kovachy           2.842e-14 | 2.8417e-14 | 1.00010
+   Panda            1.5651e-17 | 1.5649e-17 | 1.00009
+   Overstreet       1.2651e-14 | 1.2650e-14 | 1.00010
+   Neutron          3.4011e-23 | 3.4007e-23 | 1.00010
+   Cat16ug          1.8105e-16 | 1.8104e-16 | 1.00006   (route B: analytic field energy of a uniform sphere, dx^2 8 pi / 5R)
+   BMV mass at R0 = 42.17 um: noise x lambda = 8.77833e-27 (item D: 8.77833e-27), ratio 1.00000
+   all rows within 0.5% and the item D number within 0.2%: PASS
+
+== B4. mode-by-mode minimum of (back-action + noise) against the published decoherence-diffusion floor ==
+   dx/R0 = 10000: numeric floor 3.569822e+01 /s; published G m^2/(sqrt(pi) hbar R0) = 3.570454e+01; ratio 0.99982   (my closed form for any dx: 3.569822e+01);  white-noise rule / floor = 66.6
+   dx/R0 = 0.01: numeric floor 2.975356e-04 /s; published G m^2 dx^2/(12 sqrt(pi) hbar R0^3) = 2.975379e-04; ratio 0.99999   (my closed form for any dx: 2.975356e-04);  white-noise rule / floor = 1.73
+   ratio to the published floor within 0.001: PASS   (source: arXiv:2611.38148, looked up)
+   BMV mass, R0 = 42.2 um: rule as it stands (white record noise) 1.128 /s -> loss 0.940;  floor for ANY record spectrum 0.594 /s -> loss 0.773
+   BMV mass, R0 = 52.0 um: rule as it stands (white record noise) 0.786 /s -> loss 0.860;  floor for ANY record spectrum 0.434 /s -> loss 0.662
+
+== B5. the same record noise as acceleration noise on one nucleon (heating), at the window's lower edge ==
+   R0 = 4.2e-09 m: S_a = 7.24e-24 (m/s^2)^2/Hz -> heating 3.6e-24 W/kg;  back-action (CSL) heating at the same point 3.7e-17 W/kg
+   R0 = 1.0e-07 m: S_a = 3.04e-25 (m/s^2)^2/Hz -> heating 1.5e-25 W/kg;  back-action (CSL) heating at the same point 4.9e-24 W/kg
+   R0 = 4.2e-05 m: S_a = 7.24e-28 (m/s^2)^2/Hz -> heating 3.6e-28 W/kg;  back-action (CSL) heating at the same point 3.7e-37 W/kg
+   both are far below any heating limit I know of (order 1e-11 W/kg, recalled, not looked up): no constraint.
+
+runtime 11 s

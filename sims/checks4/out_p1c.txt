@@ -1,0 +1,24 @@
+1. gravitational redshift: tick counts of two cell clocks at r1 = 5a, r2 = 50a over 4e8 updates (binomial draw)
+   measured rate ratio 0.835249;  exp(-a/r1 + a/r2) = 0.835270;  first-order 1 - a/r1 + a/r2 = 0.820000   (weak field: z = GM/rc^2, as GR)
+
+2. light bending and Shapiro delay, continuum limit of the rules, generic 3D geometry
+      b/a        deflection x b/(4a)     one-way delay / [2a ln(4X^2/b^2)]   (X = 1e6 a)
+        150        1.02149                 1.00339
+       1000        1.00315                 1.00062
+      10000        1.00026                 1.00009
+   (PPN: deflection = (1+gamma)/2 x 4a/b, delay = (1+gamma)/2 x 2a ln(...) -> gamma = 1;  Cassini: gamma - 1 = (2.1 +- 2.3)e-5)
+
+3. the rules on a 3D cubic lattice with random funding (a = 2.0 cells, b = 300 cells, path 2 x 15000 cells, oblique to the axes, 3000 photons)
+   deflection: 0.02718 +- 0.00000 rad;  4a/b (finite path) = 0.02666;  ratio 1.0195
+   delay (updates - cells travelled), minus the same for a no-mass run (0.00): 37.09 +- 0.08 updates;  2a ln(...) = 36.84;  ratio 1.0066
+   control, nudge without the (1 + v^2/c^2) weight: deflection ratio 0.5044  (half: the Newtonian value)
+   control, hop funded by own cell only: delay ratio 0.5121  (half: gamma = 0 in the delay)
+
+4. perihelion advance per orbit / (6 pi a / p), test body, inclined 3D orbit (r_p = 3000 a, e = 0.3)
+   f = exp(-a/r)  (tally read exponentially): 1.0010    (out-of-plane drift 1.3e-12)
+   f = 1 - a/r    (level read linearly)     : 1.1684    (out-of-plane drift 2.3e-12)
+   PPN: (2 + 2 gamma - beta)/3 -> beta = 1 (exp), beta = 1/2 (linear).  Bound: beta - 1 = (-2.7 +- 3.9)e-5 (MESSENGER, Park et al. 2017; recalled)
+
+real	0m23.461s
+user	0m23.314s
+sys	0m0.036s

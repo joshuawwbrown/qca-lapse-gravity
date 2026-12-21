@@ -1,0 +1,19 @@
+mode 0 v 0 gam/D 0 T 4800 grid 2462 x 2461
+mode 0 v 0.05 gam/D 0 T 4800 grid 2702 x 2461
+mode 0 v 0.15 gam/D 0 T 4800 grid 3182 x 2461
+mode 0 v 0.3 gam/D 0 T 4800 grid 3902 x 2461
+mode 0 v 0.15 gam/D 0.001 T 4800 grid 3182 x 2461
+mode 0 v 0.15 gam/D 0.003 T 4800 grid 3182 x 2461
+mode 0 v 0.15 gam/D 0.01 T 4800 grid 3182 x 2461
+mode 0 v 0.15 gam/D 0.03 T 4800 grid 3182 x 2461
+mode 0 v 0.15 gam/D 0.1 T 4800 grid 3182 x 2461
+mode 0 v 0 gam/D 0.01 T 4800 grid 2462 x 2461
+mode 0 v 0.05 gam/D 0.01 T 4800 grid 2702 x 2461
+mode 0 v 0.3 gam/D 0.01 T 4800 grid 3902 x 2461
+mode 0 v 0.15 gam/D 1.25 T 4800 grid 3182 x 2461
+mode 1 v 0 gam/D 0.2 T 4800 grid 522 x 521
+mode 1 v 0.05 gam/D 0.2 T 4800 grid 762 x 521
+mode 1 v 0.15 gam/D 0.2 T 4800 grid 1242 x 521
+mode 1 v 0.3 gam/D 0.2 T 4800 grid 1962 x 521
+mode 0 v 0 gam/D 0 T 4800 grid 2482 x 2461
+done

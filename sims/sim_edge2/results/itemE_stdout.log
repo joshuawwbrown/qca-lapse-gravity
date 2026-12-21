@@ -1,0 +1,23 @@
+== E0. regression: no core -> FrozenEngine must be the plain engine ==
+   4 worlds x 3 rules: largest difference in any outcome probability 0.0e+00 (needed <= 1e-12): PASS
+
+== E1. interferometer arm held for 4 ticks in a core, then released (other arm 4 hops longer) ==
+   rule                                        | P(DE) at phi = 0, 60, 90, 120, 180 deg              | visibility (pre-registered) | max |P - cos^2(phi/2)| | verdict
+   baseline: clear when every copy has read    | 1.000000, 0.750000, 0.500000, 0.250000, 0.000000 | 1.000000000 (1)              | 1.1e-16               | as predicted
+   (i) conditioned and cleared at posting      | 1.000000, 0.750000, 0.500000, 0.250000, 0.000000 | 1.000000000 (1)              | 1.1e-16               | as predicted
+   (ii) settled on entry                       | 0.500000, 0.500000, 0.500000, 0.500000, 0.500000 | 0.000000000 (0)              | 5.0e-01               | as predicted
+   controls (plain engine): equal arms, no core, phi = 60 deg: P(DE) = 0.750000 (cos^2 = 0.75); detour without the core, phi = 0: P(DE) = 0.500000 (0.5: arms unequal)
+
+== E2. Bell pair, Alice's photon meets the core at (9,6); Bob analyses at 22.5 or -22.5 deg ==
+   rule                                        | Bob's distribution: largest total variation between any two conditions/settings, and from (1/2, 1/2) | CHSH after release (pre-registered) | verdict
+   baseline: clear when every copy has read    | 0.0e+00, 0.0e+00 (needed <= 1e-09): PASS                                           | 2.828427 (2.828427)     | as predicted   [control, no core: 2.828427; copy already inside when the cell stops: 2.828427]
+   (i) conditioned and cleared at posting      | 0.0e+00, 0.0e+00 (needed <= 1e-09): PASS                                           | 2.828427 (2.828427)     | as predicted   [control, no core: 2.828427; copy already inside when the cell stops: 2.828427]
+   (ii) settled on entry                       | 0.0e+00, 0.0e+00 (needed <= 1e-09): PASS                                           | 1.414214 (1.414214)     | as predicted   [control, no core: 2.828427; copy already inside when the cell stops: 2.828427]
+
+== E3. stream of 6 pairs, every Alice photon swallowed for good, every Bob photon detected ==
+   rule                                        | at the end: entries still on the board, open questions (>1 amplitude), stale copies, questions kept | per swallowed packet (pre-registered) | growth per packet
+   baseline: clear when every copy has read    | 9, 6, 0, 6                                                                                       | 1.5, 1.0 (1, 1): NOT as predicted | with 3 pairs: 5, 3, 0, 3
+   (i) conditioned and cleared at posting      | 0, 6, 0, 6                                                                                       | 0.0, 1.0 (0, 1): as predicted | with 3 pairs: 0, 3, 0, 3
+   (ii) settled on entry                       | 0, 0, 0, 6                                                                                       | 0.0, 0.0 (0, 0): as predicted | with 3 pairs: 0, 0, 0, 3
+
+runtime 0 s

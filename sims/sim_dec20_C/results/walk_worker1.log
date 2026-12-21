@@ -1,0 +1,12 @@
+fall_th0.1_d10_none 12.4 s
+fall_th0.1_d01_none 13.5 s
+fall_th0.1_d11_none 11.2 s
+fall_th0.1_d21_none 9.5 s
+fall_th0.05_d10_none 10.4 s
+fall_th0.05_d01_none 10.8 s
+fall_th0.05_d11_none 10.0 s
+fall_th0.05_d21_none 11.4 s
+grav_d10_none 17.6 s
+grav_d11_none 22.2 s
+mesh1d_none 2.7 s
+mesh1d_posthoc_none 2.7 s

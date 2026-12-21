@@ -1,0 +1,9 @@
+== L5 wave cross-check, coin world: N = 512, m = 0.2, phi = 0.6, U = 0.02 + g (x - N/2), g = 2e-05, T = 1000, centre-of-mass packet sigma = 40 ==
+   free walker (band): a/g = 0.98715
+   n = 0: a_wave/g = 0.99133 (raw 0.99134);  band, packet-averaged 0.99059 (at K = 0: 0.99277);  wave/band - 1 = +7.4e-04;  R_wave = 1.00423, R_band = 1.00348;  bound share 0.999703, |norm^2 - 1| = 1e-14
+   n = 1: a_wave/g = 0.91548 (raw 0.91550);  band, packet-averaged 0.91480 (at K = 0: 0.91680);  wave/band - 1 = +7.5e-04;  R_wave = 0.92740, R_band = 0.92671;  bound share 0.999695, |norm^2 - 1| = 7e-15
+
+   wave against band derivatives: largest |ratio - 1| = 7.5e-04 (<= 0.003): as registered
+   smallest bound share 0.999695 (>= 0.99): as registered;  largest |norm^2 - 1| = 1e-14 (<= 1e-10): as registered
+
+l3: 3 of 3 registered comparisons as registered; not: none   (runtime 5 s)

@@ -1,0 +1,12 @@
+== K3 light: deflection x b / a and one-way delay / [a ln(4 X^2 / b^2)], X = 1e6 a (delay = elapsed time minus path length) ==
+   unslowed, weight E               b = 150: 2.0212 / 0.0000;  b = 1000: 2.0031 / 0.0000;  b = 1e4: 2.0002 / 0.0000   registered 2.00 / 0.00 at b = 1000 [plan]: bending as registered, delay as registered
+   unslowed, weight 2E              b = 150: 4.0860 / 0.0000;  b = 1000: 4.0126 / 0.0000;  b = 1e4: 4.0010 / 0.0000   registered 4.00 / 0.00 at b = 1000 [plan]: bending as registered, delay as registered
+   rule A (hop f^2)                 b = 150: 4.0860 / 2.0068;  b = 1000: 4.0126 / 2.0012;  b = 1e4: 4.0010 / 2.0002   registered 4.00 / 2.00 at b = 1000 [plan]: bending as registered, delay as registered
+   clock on rotation only (hop f)   b = 150: 2.0212 / 1.0017;  b = 1000: 2.0031 / 1.0003;  b = 1e4: 2.0002 / 1.0000   registered 2.00 / 1.00 at b = 1000 [mine]: bending as registered, delay as registered
+   largest |carried U - a/r| at the end of a ray: 8.6e-13
+   -> a steering tilt with unslowed hops bends light (2 or 4, by the weight chosen) but gives no Shapiro delay at any weight; both numbers come out
+      together only when the hop itself is slowed by f^2 (rule A), and then the 'weight 2E' is not a choice: it is the gradient of that same hop rate
+
+   perihelion advance / (6 pi a / p), r_p = 3000 a, e = 0.3, H = f sqrt(m^2 + f^2 P^2): first orbit 1.0010, second 1.0010 (plan 1.001 +- 0.001; rerun of the stored 1.0010): as registered
+
+k3: 9 of 9 registered comparisons as registered; not: none   (runtime 0 s)

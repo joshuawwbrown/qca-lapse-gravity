@@ -1,0 +1,33 @@
+== 4. pull of a ball of held packets (radius 20 cells, level T0 = 1 far away) against its content; far flux read at r = 150, averaged over t = 1700..2700 ==
+   load = bill per volume / (2 T0 / a^2); the registered prediction: above load 1 the level at the centre falls to zero and the inside stops
+   load | rule       | pull / content | pre-registered      | T spent / bill | lowest level ever in the core | shell-ticks refused | mean tally at centre (static value = load)
+    0.5 | debt       | 1.0000         | 1.0000 +- 1%: ok  | 1.0000         | +0.9567                       |      0              | 0.500
+    0.5 | payg       | 1.0000         | 1.0000 +- 10%: ok  | 1.0000         | +0.9567                       |      0              | 0.500
+    1.0 | debt       | 1.0000         | 1.0000 +- 1%: ok  | 1.0000         | +0.9133                       |      0              | 1.000
+    1.0 | payg       | 1.0000         | 1.0000 +- 10%: ok  | 1.0000         | +0.9133                       |      0              | 1.000
+    2.0 | debt       | 1.0000         | 1.0000 +- 1%: ok  | 1.0000         | +0.8267                       |      0              | 2.001
+    2.0 | payg       | 1.0000         | 0.6464 +- 10%: NOT | 1.0000         | +0.8267                       |      0              | 2.001
+    4.0 | debt       | 1.0000         | 1.0000 +- 1%: ok  | 1.0000         | +0.6533                       |      0              | 4.001
+    4.0 | payg       | 1.0000         | 0.3505 +- 10%: NOT | 1.0000         | +0.6533                       |      0              | 4.001
+    8.0 | debt       | 1.0000         | 1.0000 +- 1%: ok  | 1.0000         | +0.3066                       |      0              | 8.002
+    8.0 | payg       | 1.0000         | 0.1815 +- 10%: NOT | 1.0000         | +0.3066                       |      0              | 8.002
+   debt rule: pull / content = 1 within 1% at every load (pre-registered): as registered
+   true stop on the T level, pay as you go: pull / content = 1 - (1 - 1/load)^1.5 within 10% (pre-registered): NOT as registered
+   why my prediction failed: it used the level profile of a DIFFUSIVE layer (T0 - S/4 pi D r).  In the wave layer a steady inflow needs no level gradient: the level
+   dips only while the bill is changing and then returns to T0.  So for a steady body 'T below the cost of the next operation' never happens, whatever its mass:
+   the level-based stop of the Dec 14 decisions does not occur, and the pull stays equal to the content.  What does grow with mass is the tally.
+
+   POST-HOC variant: the shell stops when its TALLY reaches U* = 1 (the clock reading with a true zero of test 3), and a stopped shell spends nothing
+   load | pull / content | obstacle formula 1 - (1 - 1/load)^1.5 | ratio | T spent / bill | mean tally at centre | largest mean tally | shells that tick, inner to outer (duty)
+    0.5 | 1.0000         | 1.0000                                | 1.000 | 1.0000         | 0.500                | 0.500              | 1.00 1.00 1.00 1.00 1.00
+    1.0 | 0.9999         | 1.0000                                | 1.000 | 0.9999         | 0.999                | 0.999              | 0.58 1.00 1.00 1.00 1.00
+    2.0 | 0.6463         | 0.6464                                | 1.000 | 0.6464         | 1.028                | 1.028              | 0.34 0.05 0.04 0.92 1.00
+    4.0 | 0.3505         | 0.3505                                | 1.000 | 0.3506         | 1.083                | 1.083              | 0.34 0.10 0.04 0.06 1.00
+    8.0 | 0.1819         | 0.1815                                | 1.002 | 0.1813         | 1.181                | 1.181              | 0.32 0.10 0.05 0.03 0.83
+   at load 8 the pull is 0.970 x 4 pi c^2 U* a: it is set by the core's RADIUS (G M_pull / c^2 a -> U*); packets added inside change nothing.
+   consequence if a stopped core sits at a fixed largest density (the jam of test 2: one packet per cell), so radius ~ content^(1/3): two cores pulling as 36 and 29
+   solar masses would merge into one pulling as (36^3 + 29^3)^(1/3) = 41.4; GW150914 found 62 [recalled, Abbott et al. 2016].  With the debt rule the sum is 65 before radiation.
+   reading: a tally-based true stop plus 'T is spent only by doing' hides the content of a stopped core from gravity.  Proportionality needs the bill to run
+            while the cell is stopped (the stored debt rule), i.e. T is owed for holding, not only for doing.
+
+(runtime 1 s)

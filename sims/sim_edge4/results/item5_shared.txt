@@ -1,0 +1,31 @@
+== S. per-cell clocks on the board engine: Bob's P(+) when a far cell on Alice's side skips ticks ==
+   Alice's photon is in two successive time bins, entangled with Bob's polarisation.
+   merge | no skipped tick                        | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   merge | cell (9,6) skips one tick (t = 2)      | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.853553391, 1.000000000
+   merge | cell (9,6) skips six ticks (t = 1..6)  | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.853553391, 1.000000000
+   merge: Bob's largest shift 0.500000 (pre-registered: 0.5 -> 1.0 at 45 deg): signals, as predicted
+   queue | no skipped tick                        | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   queue | cell (9,6) skips one tick (t = 2)      | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   queue | cell (9,6) skips six ticks (t = 1..6)  | P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   queue: Bob's largest shift 0.0e+00 (needed <= 1e-09): PASS
+   plain engine, no frozen cells, 45 deg: P(+) = 0.500000000
+
+== S. one photon in two time bins (no partner): norm^2 before renormalising, and where the copies end ==
+   merge | in phase  | cell (9,6) skips one tick (t = 2)      | norm^2 at the end 2.000000000000; live copies left at tick 59: 0; pre-registered 2.0: as predicted
+   merge | in phase  | cell (9,6) skips six ticks (t = 1..6)  | norm^2 at the end 2.000000000000; live copies left at tick 59: 0; pre-registered 2.0: as predicted
+   merge | antiphase | cell (9,6) skips one tick (t = 2)      | norm^2 at the end 0.000000000000; live copies left at tick 59: 0; pre-registered 0.0: as predicted
+   merge | antiphase | cell (9,6) skips six ticks (t = 1..6)  | norm^2 at the end 0.000000000000; live copies left at tick 59: 0; pre-registered 0.0: as predicted
+   queue | in phase  | cell (9,6) skips one tick (t = 2)      | norm^2 at the end 1.000000000000; live copies left at tick 59: 0; needed 1 within 1e-12, none stuck: PASS
+   queue | in phase  | cell (9,6) skips six ticks (t = 1..6)  | norm^2 at the end 1.000000000000; live copies left at tick 59: 0; needed 1 within 1e-12, none stuck: PASS
+   queue | antiphase | cell (9,6) skips one tick (t = 2)      | norm^2 at the end 1.000000000000; live copies left at tick 59: 0; needed 1 within 1e-12, none stuck: PASS
+   queue | antiphase | cell (9,6) skips six ticks (t = 1..6)  | norm^2 at the end 1.000000000000; live copies left at tick 59: 0; needed 1 within 1e-12, none stuck: PASS
+   queue: distinct time bins held at once in the cell that skipped six ticks (two-bin photon): 2
+
+== S. found during this run (not pre-registered): the absorbing lattice edge of sim_quantum merges time bins ==
+   Same pair, no cell skips a tick, Bob analyses AFTER both of Alice's time bins have left through the West edge.
+   sim_quantum Engine                   | Bob P(+) at 0, 22.5, 45 deg: 0.500000000, 0.853553391, 1.000000000
+   QueueEngine, edge record with tick   | Bob P(+) at 0, 22.5, 45 deg: 0.500000000, 0.500000000, 0.500000000
+   edge record with tick: Bob's largest shift from 1/2 0.0e+00 (needed <= 1e-09): PASS
+   regression, one-tick packets, 6 round-0 worlds (Bell, Mach-Zehnder with and without a marker, HOM, GHZ): QueueEngine vs Engine, largest difference 0.0e+00 (needed <= 1e-12): PASS
+
+SHARED overall: PASS

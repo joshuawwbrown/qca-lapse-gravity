@@ -1,0 +1,446 @@
+{
+ "inputs": [
+  {
+   "name": "GRB_Z",
+   "value": 0.903,
+   "unit": "",
+   "what": "GRB 090510 redshift 0.903 +- 0.003",
+   "status": "looked up",
+   "source": "https://www.openu.ac.il/personal_sites/yoni-granot/papers/GRB090510_Nature.pdf"
+  },
+  {
+   "name": "GRB_E",
+   "value": 31000000000.0,
+   "unit": "eV",
+   "what": "highest-energy photon, 31 GeV (1 sigma 27.97-36.32 GeV), detected 0.829 s after the trigger",
+   "status": "looked up",
+   "source": "https://www.openu.ac.il/personal_sites/yoni-granot/papers/GRB090510_Nature.pdf"
+  },
+  {
+   "name": "GRB_LAG",
+   "value": 0.859,
+   "unit": "s",
+   "what": "the 31 GeV photon is at most 859 ms after the onset of any emission (most conservative row of the paper; gives M_QG > 1.19 M_Planck)",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/1002.2863"
+  },
+  {
+   "name": "GRB_LAG_SLOPE",
+   "value": 0.03,
+   "unit": "s/GeV",
+   "what": "lag analysis: |dt/dE| < 30 ms/GeV (gives M_QG > 1.22 M_Planck)",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/1002.2863"
+  },
+  {
+   "name": "GRB_MEV_WIDTH",
+   "value": 0.1,
+   "unit": "s",
+   "what": "width used for the keV-MeV structure: seven GBM pulses inside a main episode that starts ~0.5 s and ends ~1 s after the trigger; 0.1 s is my reading of that (pulse widths themselves were not looked up)",
+   "status": "looked up (pulses), my reading (0.1 s)",
+   "source": "https://arxiv.org/pdf/1002.3377"
+  },
+  {
+   "name": "FIRAS_Y",
+   "value": 1.5e-05,
+   "unit": "",
+   "what": "FIRAS |y| < 15e-6 (95% CL)",
+   "status": "looked up",
+   "source": "https://www.arxiv.org/abs/astro-ph/9605054"
+  },
+  {
+   "name": "FIRAS_MU",
+   "value": 9e-05,
+   "unit": "",
+   "what": "FIRAS |mu| < 9e-5 (95% CL)",
+   "status": "looked up",
+   "source": "https://www.arxiv.org/abs/astro-ph/9605054"
+  },
+  {
+   "name": "FIRAS_RMS",
+   "value": 5e-05,
+   "unit": "",
+   "what": "FIRAS rms deviation from a blackbody < 50 ppm of the peak brightness",
+   "status": "looked up",
+   "source": "https://www.arxiv.org/abs/astro-ph/9605054"
+  },
+  {
+   "name": "FIRAS_BAND",
+   "value": [
+    2.27,
+    21.33
+   ],
+   "unit": "1/cm",
+   "what": "FIRAS low-frequency channel range used for the rms",
+   "status": "recalled",
+   "source": ""
+  },
+  {
+   "name": "QSO_Z",
+   "value": 7.084,
+   "unit": "",
+   "what": "ULAS J1120+0641, z = 7.084; Chandra finds a point-like source within 0.5 arcsec of the quasar, 1 sigma position uncertainty 0.4 arcsec",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/1311.1686"
+  },
+  {
+   "name": "QSO_RES",
+   "value": 0.5,
+   "unit": "arcsec",
+   "what": "radius used for \"still a point source at the quasar position\" (same paper)",
+   "status": "looked up",
+   "source": "https://arxiv.org/pdf/1311.1686"
+  },
+  {
+   "name": "QSO_SPEC",
+   "value": 150,
+   "unit": "counts",
+   "what": "XMM-Newton: 150 counts, 0.3-10 keV observed; spectrum indistinguishable from lower-redshift quasars",
+   "status": "looked up",
+   "source": "https://arxiv.org/abs/1401.7223v2"
+  },
+  {
+   "name": "ISL_MIN",
+   "value": 5.2e-05,
+   "unit": "m",
+   "what": "upper end of the blur length used in Plan D (Newton 1/r^2 verified down to 52 um)",
+   "status": "from sim_burns/window.py (looked up there)",
+   "source": "https://arxiv.org/pdf/2002.11761"
+  }
+ ],
+ "delay_mc": {
+  "rows": [
+   {
+    "n": 1,
+    "mean": 0.05574894145460528,
+    "pred": 0.05555555555555555,
+    "ratio": 1.003480946182895,
+    "se_ratio": 0.015147375886598483,
+    "sd_over_mean": 1.1692406272524742,
+    "offset2_mean": 0.2211205259969144,
+    "offset2_pred": 0.2222222222222222
+   },
+   {
+    "n": 10,
+    "mean": 0.5577849097740378,
+    "pred": 0.5555555555555555,
+    "ratio": 1.0040128375932682,
+    "se_ratio": 0.009119071344319177,
+    "sd_over_mean": 0.7035370490697449,
+    "offset2_mean": 2.240646505535422,
+    "offset2_pred": 2.222222222222222
+   },
+   {
+    "n": 200,
+    "mean": 11.185343936621859,
+    "pred": 11.111111111111109,
+    "ratio": 1.0066809542959674,
+    "se_ratio": 0.016907278684417743,
+    "sd_over_mean": 0.6504703252306268,
+    "offset2_mean": 43.784601397860634,
+    "offset2_pred": 44.444444444444436
+   }
+  ],
+  "ok": true
+ },
+ "kicks_per_unit_rate": {
+  "P": {
+   "grb_1MeV": 351289602940603.8,
+   "grb_31GeV": 1.0889977691158718e+19,
+   "qso_2keV": 1986805416585.614
+  },
+  "G": {
+   "grb_1MeV": 532842917939.5644,
+   "grb_31GeV": 5.120620441399214e+20,
+   "qso_2keV": 13096891.039687626
+  },
+  "chi_grb_s": 3.272241574015548e+17,
+  "chi_qso_s": 9.253486623585e+17
+ },
+ "chromatic": {
+  "K_s": 4.623377131482414e+17,
+  "dv_over_c": 1.8579492340149527e-18,
+  "E_scale_eV": 1.6685062989051785e+28,
+  "E_scale_planck": 1.3666199515973287
+ },
+ "regime_P": {
+  "rows": [
+   {
+    "R0": 1e-09,
+    "planD_lo": 5.710439630472095e-12,
+    "planD_hi": 2.9702685527704315e-11,
+    "planD_lo_other": 9.426021568915439e-16,
+    "lim_31GeV": 1e-18,
+    "lim_MeV": 2.3713737056616553e-15,
+    "lim_quasar": 4.2169650342858226e-13,
+    "lim_cmb": 2.4197051611616555e-11,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 1.4590663336669545e-09,
+     "CMB energy diffusion (y)": Infinity,
+     "energy injected at 1100 < z < 5e4 (y)": 2.4197051611616555e-11,
+     "energy injected at 5e4 < z < 2e6 (mu)": 3.426735835044127e-08
+    },
+    "allowed": null,
+    "allowed_wider": null
+   },
+   {
+    "R0": 1e-08,
+    "planD_lo": 5.710439630472095e-12,
+    "planD_hi": 8.699999999999995e-08,
+    "planD_lo_other": 9.426021568915439e-16,
+    "lim_31GeV": 7.498942093324558e-17,
+    "lim_MeV": 2.3713737056616553e-15,
+    "lim_quasar": 4.2169650342858226e-13,
+    "lim_cmb": 2.427667292129246e-10,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 1.4590663336669545e-09,
+     "CMB energy diffusion (y)": Infinity,
+     "energy injected at 1100 < z < 5e4 (y)": 2.427667292129246e-10,
+     "energy injected at 5e4 < z < 2e6 (mu)": 1.983772597481659e-06
+    },
+    "allowed": null,
+    "allowed_wider": null
+   },
+   {
+    "R0": 1e-07,
+    "planD_lo": 5.710439630472095e-12,
+    "planD_hi": 8.699999999999995e-06,
+    "planD_lo_other": 9.426021568915439e-16,
+    "lim_31GeV": 7.498942093324559e-15,
+    "lim_MeV": 2.3713737056616553e-15,
+    "lim_quasar": 4.2169650342858226e-13,
+    "lim_cmb": 1.4600917809648817e-09,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 1.4600917809648817e-09,
+     "CMB energy diffusion (y)": 4.6945809154708306e-09,
+     "energy injected at 1100 < z < 5e4 (y)": 3.2986392144368815e-09,
+     "energy injected at 5e4 < z < 2e6 (mu)": 0.0002346581634807171
+    },
+    "allowed": null,
+    "allowed_wider": [
+     1e-15,
+     1.7782794100389227e-15
+    ]
+   },
+   {
+    "R0": 1e-06,
+    "planD_lo": 5.710439630472095e-12,
+    "planD_hi": 0.0008700000000000003,
+    "planD_lo_other": 9.426021568915439e-16,
+    "lim_31GeV": 7.498942093324558e-13,
+    "lim_MeV": 2.3713737056616553e-15,
+    "lim_quasar": 5.62341325190349e-13,
+    "lim_cmb": 8.353210248357019e-10,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 1.9280508347171326e-09,
+     "CMB energy diffusion (y)": 8.353210248357019e-10,
+     "energy injected at 1100 < z < 5e4 (y)": 3.848103204702433e-07,
+     "energy injected at 5e4 < z < 2e6 (mu)": 0.02354268248742792
+    },
+    "allowed": null,
+    "allowed_wider": [
+     1e-15,
+     1.7782794100389227e-15
+    ]
+   },
+   {
+    "R0": 1e-05,
+    "planD_lo": 5.710439630472095e-12,
+    "planD_hi": 0.01149425287356322,
+    "planD_lo_other": 9.426021568915439e-16,
+    "lim_31GeV": 7.498942093324558e-11,
+    "lim_MeV": 2.3713737056616553e-15,
+    "lim_quasar": 1.333521432163324e-12,
+    "lim_cmb": 2.609825205967754e-10,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 2.3435580985469927e-09,
+     "CMB energy diffusion (y)": 2.609825205967754e-10,
+     "energy injected at 1100 < z < 5e4 (y)": 4.0490467385169826e-05,
+     "energy injected at 5e4 < z < 2e6 (mu)": 2.354350511154053
+    },
+    "allowed": null,
+    "allowed_wider": [
+     1e-15,
+     1.7782794100389227e-15
+    ]
+   },
+   {
+    "R0": 4.216965034285822e-05,
+    "planD_lo": 5.710439630472095e-12,
+    "planD_hi": 0.01149425287356322,
+    "planD_lo_other": 9.426021568915439e-16,
+    "lim_31GeV": 1.333521432163324e-09,
+    "lim_MeV": 4.2169650342858226e-15,
+    "lim_quasar": 1e-11,
+    "lim_cmb": 1.3817579599190592e-10,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 9.218212363556138e-10,
+     "CMB energy diffusion (y)": 1.3817579599190592e-10,
+     "energy injected at 1100 < z < 5e4 (y)": 0.0007204945008382225,
+     "energy injected at 5e4 < z < 2e6 (mu)": 41.86693858452426
+    },
+    "allowed": null,
+    "allowed_wider": [
+     1e-15,
+     3.1622776601683794e-15
+    ]
+   }
+  ],
+  "area_planD": 30.515625,
+  "area_left": 0.0,
+  "area_planD_wider": 50.671875,
+  "area_left_wider": 1.203125,
+  "removed": {
+   "GRB 090510, 31 GeV photon late": 29.109375,
+   "GRB 090510, MeV pulses smeared": 30.515625,
+   "z = 7.08 quasar not a point source": 30.5,
+   "CMB spectrum (FIRAS)": 22.125
+  },
+  "area_left_strict_pulse_reading": [
+   0.0,
+   0.296875
+  ]
+ },
+ "regime_G": {
+  "rows": [
+   {
+    "R0": 1e-09,
+    "planD_lo": 1.6060041466326957e-17,
+    "planD_hi": 5.200000000000004e-17,
+    "planD_lo_other": null,
+    "lim_31GeV": 2.3713737056616554e-20,
+    "lim_MeV": 1.333521432163324e-12,
+    "lim_quasar": Infinity,
+    "lim_cmb": 0.010449755285677808,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 4.657261435665991,
+     "CMB energy diffusion (y)": Infinity,
+     "energy injected at 1100 < z < 5e4 (y)": 0.010449755285677808,
+     "energy injected at 5e4 < z < 2e6 (mu)": 0.443560418555516
+    },
+    "allowed": null,
+    "allowed_wider": null
+   },
+   {
+    "R0": 1e-08,
+    "planD_lo": 1.6060041466326958e-20,
+    "planD_hi": 5.200000000000003e-15,
+    "planD_lo_other": null,
+    "lim_31GeV": 1.778279410038923e-18,
+    "lim_MeV": 1.333521432163324e-12,
+    "lim_quasar": Infinity,
+    "lim_cmb": 0.10975490991608122,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 4.657261435665991,
+     "CMB energy diffusion (y)": Infinity,
+     "energy injected at 1100 < z < 5e4 (y)": 0.10975490991608122,
+     "energy injected at 5e4 < z < 2e6 (mu)": 43.23092582786604
+    },
+    "allowed": [
+     1.7782794100389228e-20,
+     1.3335214321633241e-18
+    ],
+    "allowed_wider": null
+   },
+   {
+    "R0": 1e-07,
+    "planD_lo": 1.606004146632696e-23,
+    "planD_hi": 5.200000000000003e-13,
+    "planD_lo_other": null,
+    "lim_31GeV": 1.7782794100389228e-16,
+    "lim_MeV": 1.333521432163324e-12,
+    "lim_quasar": Infinity,
+    "lim_cmb": 1.8729127658267786,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 4.759475315048662,
+     "CMB energy diffusion (y)": 1.8729127658267786,
+     "energy injected at 1100 < z < 5e4 (y)": 2.3782291430213616,
+     "energy injected at 5e4 < z < 2e6 (mu)": 4600.383645210596
+    },
+    "allowed": [
+     1.7782794100389228e-23,
+     1.3335214321633241e-16
+    ],
+    "allowed_wider": null
+   },
+   {
+    "R0": 1e-06,
+    "planD_lo": 1.606004146632696e-26,
+    "planD_hi": 3.326538931075022e-11,
+    "planD_lo_other": null,
+    "lim_31GeV": 1.7782794100389227e-14,
+    "lim_MeV": 1.333521432163324e-12,
+    "lim_quasar": Infinity,
+    "lim_cmb": 2.420624858508907,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 21.650941084242806,
+     "CMB energy diffusion (y)": 2.420624858508907,
+     "energy injected at 1100 < z < 5e4 (y)": 339.98395813524456,
+     "energy injected at 5e4 < z < 2e6 (mu)": 460090.8138874075
+    },
+    "allowed": [
+     1.778279410038923e-26,
+     1.333521432163324e-14
+    ],
+    "allowed_wider": null
+   },
+   {
+    "R0": 1e-05,
+    "planD_lo": 1.6060041466326958e-29,
+    "planD_hi": 3.3265389310750087e-13,
+    "planD_lo_other": null,
+    "lim_31GeV": 1.7782794100389228e-12,
+    "lim_MeV": 1.7782794100389228e-12,
+    "lim_quasar": Infinity,
+    "lim_cmb": 7.389031766722379,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 109.35997497135523,
+     "CMB energy diffusion (y)": 7.389031766722379,
+     "energy injected at 1100 < z < 5e4 (y)": 34266.223954150046,
+     "energy injected at 5e4 < z < 2e6 (mu)": 46009086.93521515
+    },
+    "allowed": [
+     1.7782794100389227e-29,
+     3.162277660168379e-13
+    ],
+    "allowed_wider": null
+   },
+   {
+    "R0": 4.216965034285822e-05,
+    "planD_lo": 2.1416409496778695e-31,
+    "planD_hi": 1.8706503107980077e-14,
+    "planD_lo_other": null,
+    "lim_31GeV": 3.1622776601683794e-11,
+    "lim_MeV": 2.3713737056616554e-12,
+    "lim_quasar": Infinity,
+    "lim_cmb": 16.098652791170437,
+    "cmb_detail": {
+     "CMB photons knocked out (FIRAS rms)": 767.4458251971658,
+     "CMB energy diffusion (y)": 16.098652791170437,
+     "energy injected at 1100 < z < 5e4 (y)": 609355.2970630821,
+     "energy injected at 5e4 < z < 2e6 (mu)": 818170119.7663304
+    },
+    "allowed": [
+     2.371373705661655e-31,
+     1.7782794100389227e-14
+    ],
+    "allowed_wider": null
+   }
+  ],
+  "area_planD": 51.375,
+  "area_left": 40.328125,
+  "area_planD_wider": null,
+  "area_left_wider": null,
+  "removed": {
+   "GRB 090510, 31 GeV photon late": 11.046875,
+   "GRB 090510, MeV pulses smeared": 1.203125,
+   "z = 7.08 quasar not a point source": 0.0,
+   "CMB spectrum (FIRAS)": 0.0
+  },
+  "area_left_strict_pulse_reading": [
+   39.46875,
+   null
+  ]
+ },
+ "runtime_s": 44.18114614486694
+}

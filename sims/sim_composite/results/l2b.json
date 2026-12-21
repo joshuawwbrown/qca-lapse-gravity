@@ -1,0 +1,330 @@
+{
+ "rows": [
+  {
+   "E": 0.3753571669992642,
+   "Epp": 2.4120002179738482,
+   "inertia": 0.41459366070871656,
+   "weight": 0.3648151984218806,
+   "s": 0.08583012252264967,
+   "sym": 0.0,
+   "Epp_h": 2.417274092068044,
+   "world": "S2",
+   "rule": "cross",
+   "n": 0,
+   "m": 0.2,
+   "phi": 0.6,
+   "U": 0.02,
+   "f": 0.9801986733067553,
+   "L": 128,
+   "Phi0": 0.6,
+   "e": 0.9573497119032403,
+   "beta": 0.04265028809675975,
+   "lorentz": 1.0196107040344353,
+   "w_over_E": 0.9719148333794723,
+   "a": 0.8799343381137487,
+   "a_free": 0.9137675161305076,
+   "R": 0.9629739759626925,
+   "R_by_n": {
+    "0": 0.9629739759626925,
+    "1": 0.8779334235352655,
+    "2": 0.7928928711078385
+   },
+   "nstar": -0.4353925624942903,
+   "box_lengths": 7.546073876203612,
+   "tail": 0.0003790840124280172,
+   "ss": 0.9985995243287267,
+   "min_overlap": 0.993841968912147,
+   "score": 0.25340883647929924,
+   "primary": true
+  },
+  {
+   "E": 0.18752967319526812,
+   "Epp": 4.999251319616388,
+   "inertia": 0.20002995170019458,
+   "weight": 0.18685425252358556,
+   "s": 0.08861432796411825,
+   "sym": 2.7755575615628914e-17,
+   "Epp_h": 4.94749667801164,
+   "world": "S2",
+   "rule": "cross",
+   "n": 0,
+   "m": 0.1,
+   "phi": 0.6,
+   "U": 0.02,
+   "f": 0.9801986733067553,
+   "L": 256,
+   "Phi0": 0.6,
+   "e": 0.9565901194429607,
+   "beta": 0.043409880557039315,
+   "lorentz": 0.9846490693187966,
+   "w_over_E": 0.9963983264078999,
+   "a": 0.9341313685044689,
+   "a_free": 0.9218294234474559,
+   "R": 1.013345142543841,
+   "R_by_n": {
+    "0": 1.013345142543841,
+    "1": 0.923223655561871,
+    "2": 0.8331021685799013
+   },
+   "nstar": 0.14807947572492663,
+   "box_lengths": 7.611496962716231,
+   "tail": 0.0001534893407819381,
+   "ss": 0.9994054224451179,
+   "min_overlap": 0.9884698204156543,
+   "score": 0.1382587965534146,
+   "primary": true
+  },
+  {
+   "E": 0.19091627984531306,
+   "Epp": 6.631637821272737,
+   "inertia": 0.15079231208800858,
+   "weight": 0.1904507101533337,
+   "s": 0.08869934566369805,
+   "sym": 0.0,
+   "Epp_h": 5.123430025031348,
+   "world": "S2",
+   "rule": "cross",
+   "n": 0,
+   "m": 0.1,
+   "phi": 0.6,
+   "U": 0.002,
+   "f": 0.9980019986673331,
+   "L": 256,
+   "Phi0": 0.6,
+   "e": 0.9564924724612287,
+   "beta": 0.043507527538771296,
+   "lorentz": 0.7835412790600069,
+   "w_over_E": 0.997561393442421,
+   "a": 1.2630001325410996,
+   "a_free": 0.9889123139536781,
+   "R": 1.2771608915371035,
+   "R_by_n": {
+    "0": 1.2771608915371035,
+    "1": 1.1636006273455592,
+    "2": 1.0500403631540152
+   },
+   "nstar": 2.4406502882875567,
+   "box_lengths": 7.483932241543102,
+   "tail": 0.00027691019016371914,
+   "ss": 0.9980940845236206,
+   "min_overlap": 0.07907639496305208,
+   "score": 0.1359093973262169,
+   "primary": true
+  }
+ ],
+ "extended_in_gap": [
+  {
+   "rule": "cross",
+   "phi": 0.6,
+   "m": 0.2,
+   "U": 0.02,
+   "n": 38
+  },
+  {
+   "rule": "cross",
+   "phi": 0.6,
+   "m": 0.1,
+   "U": 0.02,
+   "n": 38
+  },
+  {
+   "rule": "cross",
+   "phi": 0.6,
+   "m": 0.05,
+   "U": 0.02,
+   "n": 33
+  },
+  {
+   "rule": "cross",
+   "phi": 0.6,
+   "m": 0.025,
+   "U": 0.02,
+   "n": 31
+  },
+  {
+   "rule": "cross",
+   "phi": 0.9,
+   "m": 0.2,
+   "U": 0.02,
+   "n": 39
+  },
+  {
+   "rule": "cross",
+   "phi": 0.9,
+   "m": 0.1,
+   "U": 0.02,
+   "n": 39
+  },
+  {
+   "rule": "cross",
+   "phi": 0.9,
+   "m": 0.05,
+   "U": 0.02,
+   "n": 36
+  },
+  {
+   "rule": "cross",
+   "phi": 0.9,
+   "m": 0.025,
+   "U": 0.02,
+   "n": 30
+  },
+  {
+   "rule": "tick",
+   "phi": 1.2,
+   "m": 0.2,
+   "U": 0.02,
+   "n": 39
+  },
+  {
+   "rule": "tick",
+   "phi": 1.2,
+   "m": 0.1,
+   "U": 0.02,
+   "n": 39
+  },
+  {
+   "rule": "tick",
+   "phi": 1.2,
+   "m": 0.05,
+   "U": 0.02,
+   "n": 33
+  },
+  {
+   "rule": "tick",
+   "phi": 1.8,
+   "m": 0.2,
+   "U": 0.02,
+   "n": 39
+  },
+  {
+   "rule": "tick",
+   "phi": 1.8,
+   "m": 0.1,
+   "U": 0.02,
+   "n": 39
+  },
+  {
+   "rule": "tick",
+   "phi": 1.8,
+   "m": 0.05,
+   "U": 0.02,
+   "n": 38
+  },
+  {
+   "rule": "cross",
+   "phi": 0.6,
+   "m": 0.1,
+   "U": 0.002,
+   "n": 39
+  },
+  {
+   "rule": "cross",
+   "phi": 0.9,
+   "m": 0.1,
+   "U": 0.002,
+   "n": 39
+  },
+  {
+   "rule": "tick",
+   "phi": 1.2,
+   "m": 0.1,
+   "U": 0.002,
+   "n": 40
+  },
+  {
+   "rule": "tick",
+   "phi": 1.8,
+   "m": 0.1,
+   "U": 0.002,
+   "n": 39
+  }
+ ],
+ "census": {
+  "systems": 18,
+  "with_bound_state": 3,
+  "followed_reliably": 2,
+  "lorentz_within_2pc": 2,
+  "bound_states": 3,
+  "unbound_in_gap": 668
+ },
+ "cross_passes": false,
+ "tick_passes": false,
+ "fixes_world_A": {
+  "cross": false,
+  "tick": false
+ },
+ "checks": [
+  {
+   "label": "L4 free walker falls at f0^4, m 0.2",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 free walker falls at f0^4, m 0.05",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 cross n = 0 universal, phi 0.6",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 cross n = 0 universal, phi 0.9",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 tick n = 2 universal, phi 1.2",
+   "as_registered": false,
+   "registered_by": "plan"
+  },
+  {
+   "label": "L4 tick n = 2 universal, phi 1.8",
+   "as_registered": false,
+   "registered_by": "plan"
+  },
+  {
+   "label": "L4 cross n = 1: R = 1 - s, phi 0.6",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 cross n = 1: R = 1 - s, phi 0.9",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 mine: tick n = 2 fails beyond Born level",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 weak field cross, phi 0.6 m 0.1",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 weak field cross, phi 0.9 m 0.1",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 weak field tick, phi 1.2 m 0.1",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 weak field tick, phi 1.8 m 0.1",
+   "as_registered": false,
+   "registered_by": "mine"
+  },
+  {
+   "label": "L4 box >= 7 decay lengths",
+   "as_registered": true,
+   "registered_by": "plan"
+  }
+ ],
+ "runtime_s": 28.470171689987183
+}

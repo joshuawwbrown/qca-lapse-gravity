@@ -1,0 +1,35 @@
+== 5a. one parity slip in uniform f, 1D: share of a light packet turned back ==
+   f = 0.999: 1 - f^4 = 3.9940e-03; turned back at k0 = 0.1, 0.05, 0.025: 4.0341e-03, 4.0040e-03, 3.9965e-03  (ratio to 1 - f^4: 1.0100, 1.0025, 1.0006; without the slip 1.2e-12): as registered
+   f = 0.99: 1 - f^4 = 3.9404e-02; turned back at k0 = 0.1, 0.05, 0.025: 3.9785e-02, 3.9499e-02, 3.9428e-02  (ratio to 1 - f^4: 1.0097, 1.0024, 1.0006; without the slip 1.3e-12): as registered
+   f = 0.9: 1 - f^4 = 3.4390e-01; turned back at k0 = 0.1, 0.05, 0.025: 3.4617e-01, 3.4447e-01, 3.4404e-01  (ratio to 1 - f^4: 1.0066, 1.0016, 1.0004; without the slip 1.3e-12): as registered
+   pre-registered: 1 - f^4 within 10% at k0 = 0.025: as registered;  no fall with wavelength (ratio at k0 = 0.1 within 15% of that at 0.025): as registered
+   size in a real field: 1 - f^4 = 4U for weak fields.  At the Earth's surface U = 6.96e-10 [recalled], so each slip turns back 2.8e-09 of the light, at every wavelength.
+   with one slip per two cells (every cell has inserted once) light would be turned back within about 7.2e+08 cells = 1.2e-26 m for Planck cells.
+
+== 5b. 40 slips at random places in a 4000-cell stretch, f = 0.99, k0 = 0.05 ==
+   after 12000 steps: transmitted 0.4415, turned back 0.5100, still inside 0.0485;  (f^4)^40 = 0.2003 (pre-registered: transmitted within x3 of it): as registered
+
+== 5c. every cell doubled, child copies its parent's sign (+ + - -): exact Bloch group speed at long wavelength ==
+   f = 0.999: + - pattern 0.998001 (f^2 = 0.998001);  + + - - pattern 0.996006;  my guess 2 f^4 - 1 = 0.992012: as registered;  slowing (1 - speed) is 1.998 x that of the + - pattern
+   f = 0.99: + - pattern 0.980100 (f^2 = 0.980100);  + + - - pattern 0.960596;  my guess 2 f^4 - 1 = 0.921192: NOT as registered;  slowing (1 - speed) is 1.980 x that of the + - pattern
+   f = 0.9: + - pattern 0.810000 (f^2 = 0.810000);  + + - - pattern 0.656099;  my guess 2 f^4 - 1 = 0.312200: NOT as registered;  slowing (1 - speed) is 1.810 x that of the + - pattern
+   f = 0.7: + - pattern 0.490000 (f^2 = 0.490000);  + + - - pattern 0.240100;  my guess 2 f^4 - 1 = -0.519800: NOT as registered;  slowing (1 - speed) is 1.490 x that of the + - pattern
+   pre-registered guess 2 f^4 - 1 within 0.005: NOT as registered (f = 0.999 only passes because the tolerance is wider than the difference there)
+   what the Bloch matrix gives instead (POST-HOC reading): speed = f^4, largest deviation 7.5e-07.  For weak fields the slowing of light doubles,
+   so light bending and Shapiro delay would double once every cell has inserted a same-sign neighbour (stored rule A: 4.00 and 2.00, sim_c2 T2).
+
+== 5d. rescue: cells inserted in pairs (the + - order is never broken), 1D, f = 0.9, k0 = 0.05 ==
+   pattern still alternates everywhere: True; share turned back 1.3e-12 (pre-registered <= 1e-6): as registered
+
+== 5e. 2D checkerboard rule A, straight wall of slips (signs flipped for x >= 1000), light at normal incidence, k = 0.1 ==
+   f = 0.99: share left of the wall after 387 ticks 3.9788e-02 (no wall: 8.5e-10, packet centre then at x = 1358); 1 - f^4 = 3.9404e-02; ratio 1.010 (pre-registered within 15% of 1): as registered;  |norm^2 - 1| = 5.8e-15
+   f = 0.9: share left of the wall after 469 ticks 3.4618e-01 (no wall: 8.4e-10, packet centre then at x = 1358); 1 - f^4 = 3.4390e-01; ratio 1.007 (pre-registered within 15% of 1): as registered;  |norm^2 - 1| = 9.1e-15
+
+== 5f. tetrahedral meshes (not run) ==
+   Rule A needs every hop to join cells of opposite sign.  The cells of the adopted mesh are the vertices of tetrahedra, whose edges close in triangles,
+   and no triangle can be two-coloured.  So rule A as written does not exist on that mesh, with or without insertion.
+   Cheap mesh definition that would allow it (proposal, untested): let the walk live on vertices AND link midpoints, sign + on vertices and - on links, every hop
+   going vertex -> link -> vertex.  That graph is two-coloured by construction, and a bisection (new vertex on a link, new links to the opposite vertices) keeps it so.
+   Whether the walk on it is isotropic and still gives speed f^2 has not been tested.
+
+(runtime 81 s)

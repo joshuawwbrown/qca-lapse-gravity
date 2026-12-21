@@ -1,0 +1,112 @@
+| Rule / control | final N | T1 hop growth (ratio vs ideal) | T2 d_H abs (range) | T2 d_H vs static | T2 d_s (start -> end) | T3 stationary (deg sd, max) | T4 isotropy (median rms) | T5 long links | all |
+|---|---|---|---|---|---|---|---|---|---|
+| Pachner: births + valence flips (main rule) | 1280000 | FAIL (1.00 vs 4.00) | FAIL (3.13-4.63) | FAIL (+1.51) | FAIL (3.13 -> 2.53) | FAIL (sd 3.42 -> 8.85, max 29 -> 143) | PASS (0.025) | FAIL (D1 0.0%, D2 1.1%) | FAIL |
+| Pachner, every cell splits once per generation | 1280000 | FAIL (1.00 vs 4.00) | FAIL (3.13-4.63) | FAIL (+1.51) | FAIL (3.13 -> 2.89) | FAIL (sd 3.42 -> 9.82, max 29 -> 168) | PASS (0.031) | PASS (D1 0.0%, D2 0.8%) | FAIL |
+| Pachner, births only (no flips) | 1280000 | FAIL (1.00 vs 4.00) | FAIL (3.06-4.45) | FAIL (+1.33) | FAIL (3.11 -> 2.64) | FAIL (sd 3.32 -> 10.72, max 31 -> 275) | PASS (0.000) | FAIL (D1 0.0%, D2 38.3%) | FAIL |
+| Pachner variant: birth cuts a link, valence + degree flips | 1280000 | FAIL (1.10 vs 4.00) | FAIL (3.10-4.54) | FAIL (+1.42) | FAIL (3.11 -> 2.41) | FAIL (sd 2.90 -> 6.31, max 29 -> 160) | PASS (0.054) | PASS (D1 0.0%, D2 0.0%) | FAIL |
+| Pachner, births and deaths 3:2 (to 16 N0) | 320000 | FAIL (0.37 vs 2.52) | FAIL (3.13-6.52) | FAIL (+3.34) | FAIL (3.13 -> 3.34) | FAIL (sd 3.42 -> 14.93, max 29 -> 335) | FAIL (0.134) | FAIL (D1 0.0%, D2 1.2%) | FAIL |
+| Edge split (G2) | 1280000 | FAIL (1.09 vs 4.00) | FAIL (3.03-3.92) | FAIL (+0.84) | FAIL (2.90 -> 2.23) | FAIL (sd 1.50 -> 17.23, max 20 -> 787) | PASS (0.039) | PASS (D1 0.1%, D2 0.9%) | FAIL |
+| Edge split, once per generation | 1280000 | FAIL (1.13 vs 4.00) | FAIL (3.03-3.77) | FAIL (+0.69) | FAIL (2.90 -> 2.46) | FAIL (sd 1.50 -> 18.23, max 20 -> 460) | PASS (0.050) | PASS (D1 0.1%, D2 0.6%) | FAIL |
+| Edge split + degree cap (G2e) | 1280000 | FAIL (1.59 vs 4.00) | FAIL (3.03-4.58) | FAIL (+1.50) | FAIL (2.90 -> 1.76) | FAIL (sd 1.50 -> 3.58, max 20 -> 88) | PASS (0.085) | FAIL (D1 3.2%, D2 5.4%) | FAIL |
+| Control (a): kNN scaffold, random births | 1322932 | FAIL (3.35 vs 4.04) | FAIL (3.03-3.29) | FAIL (+0.21) | FAIL (2.90 -> 2.51) | PASS (sd 1.50 -> 1.91, max 20 -> 26) | PASS (0.060) | PASS (D1 0.0%, D2 0.0%) | FAIL |
+| Control (a): kNN scaffold, once per generation | 1280000 | FAIL (3.45 vs 4.00) | FAIL (3.03-3.21) | PASS (+0.13) | FAIL (2.90 -> 2.69) | PASS (sd 1.50 -> 1.74, max 20 -> 23) | PASS (0.050) | PASS (D1 0.0%, D2 0.0%) | FAIL |
+| Control (a): kNN scaffold, births and deaths 3:2 | 1296831 | FAIL (3.13 vs 4.02) | FAIL (3.03-3.42) | FAIL (+0.34) | FAIL (2.90 -> 2.38) | PASS (sd 1.50 -> 2.02, max 20 -> 26) | PASS (0.068) | PASS (D1 0.0%, D2 0.0%) | FAIL |
+| Control (b): fresh Poisson-Delaunay, no growth | 1280000 | PASS (3.68 vs 4.00) | PASS (3.08-3.13) | n/a | PASS (3.12 -> 3.12) | PASS (sd 3.32 -> 3.33, max 31 -> 35) | PASS (0.060) | PASS (D1 0.0%, D2 0.0%) | PASS |
+| Control (b): fresh Poisson kNN, no growth | 1280000 | PASS (3.77 vs 4.00) | PASS (3.03-3.09) | n/a | PASS (2.90 -> 2.89) | PASS (sd 1.50 -> 1.49, max 20 -> 23) | PASS (0.041) | PASS (D1 0.0%, D2 0.0%) | PASS |
+
+per-snapshot detail
+Pachner: births + valence flips (main rule)
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.13 ecc 17.1 deg 14.13 sd 3.42 max 29 iso 0.000 pairCV 0.000 ballCV 0.101 D2long 0.000 encl 0.001 d_s 3.13+-0.02 [static d_H 3.08 d_s 3.12] val 5.15 sd 0.95 max 10 N3/N 6.06 dual: hop 1.00 d_H 3.11 regionCV 0.000 (branching 0.000)
+  j=1 N=40000    hop 0.997 (ideal 1.260, -21%) d_H 3.32 ecc 17.7 deg 13.14 sd 6.54 max 44 iso 0.012 pairCV 0.027 ballCV 0.194 D2long 0.005 encl 0.082 val 5.09 sd 1.11 max 10 N3/N 5.57 regionCV 0.078 (branching 0.078)
+  j=2 N=80000    hop 0.998 (ideal 1.587, -37%) d_H 3.57 ecc 18.6 deg 12.61 sd 7.70 max 56 iso 0.013 pairCV 0.027 ballCV 0.376 D2long 0.008 encl 0.095 val 5.05 sd 1.13 max 10 N3/N 5.31 regionCV 0.097 (branching 0.096)
+  j=3 N=160000   hop 0.998 (ideal 2.000, -50%) d_H 3.88 ecc 19.5 deg 12.32 sd 8.28 max 72 iso 0.000 pairCV 0.026 ballCV 0.446 D2long 0.010 encl 0.097 d_s 3.15+-0.01 [static d_H 3.13 d_s 3.10] val 5.03 sd 1.12 max 10 N3/N 5.16 dual: hop 1.24 d_H 3.83 regionCV 0.110 (branching 0.103)
+  j=4 N=320000   hop 0.998 (ideal 2.520, -60%) d_H 4.17 ecc 20.2 deg 12.16 sd 8.58 max 94 iso 0.013 pairCV 0.026 ballCV 0.511 D2long 0.009 encl 0.095 val 5.01 sd 1.12 max 11 N3/N 5.08 regionCV 0.111 (branching 0.107)
+  j=5 N=640000   hop 0.998 (ideal 3.175, -69%) d_H 4.40 ecc 20.9 deg 12.08 sd 8.75 max 121 iso 0.025 pairCV 0.028 ballCV 0.558 D2long 0.011 encl 0.097 val 5.01 sd 1.11 max 11 N3/N 5.04 regionCV 0.114 (branching 0.109)
+  j=6 N=1280000  hop 0.998 (ideal 4.000, -75%) d_H 4.63 ecc 21.7 deg 12.03 sd 8.85 max 143 iso 0.025 pairCV 0.028 ballCV 0.839 D2long 0.010 encl 0.101 d_s 2.53+-0.01 [static d_H 3.12 d_s 3.12] val 5.00 sd 1.11 max 11 N3/N 5.02 dual: hop 1.44 d_H 4.62 regionCV 0.114 (branching 0.110)
+Pachner, every cell splits once per generation
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.13 ecc 17.1 deg 14.13 sd 3.42 max 29 iso 0.000 pairCV 0.000 ballCV 0.101 D2long 0.000 encl 0.001 d_s 3.13+-0.02 [static d_H 3.08 d_s 3.12] val 5.15 sd 0.95 max 10 N3/N 6.06 dual: hop 1.00 d_H 3.11 regionCV 0.000 (branching 0.000)
+  j=1 N=40000    hop 0.999 (ideal 1.260, -21%) d_H 3.33 ecc 17.8 deg 13.27 sd 6.73 max 42 iso 0.000 pairCV 0.031 ballCV 0.160 D2long 0.002 encl 0.081 val 5.10 sd 1.12 max 10 N3/N 5.64 regionCV 0.000 (branching 0.000)
+  j=2 N=80000    hop 1.000 (ideal 1.587, -37%) d_H 3.58 ecc 18.4 deg 12.81 sd 8.10 max 57 iso 0.031 pairCV 0.036 ballCV 0.317 D2long 0.008 encl 0.089 val 5.06 sd 1.14 max 10 N3/N 5.41 regionCV 0.000 (branching 0.000)
+  j=3 N=160000   hop 1.001 (ideal 2.000, -50%) d_H 3.82 ecc 19.1 deg 12.54 sd 8.88 max 75 iso 0.015 pairCV 0.034 ballCV 0.337 D2long 0.008 encl 0.093 d_s 3.54+-0.01 [static d_H 3.13 d_s 3.10] val 5.04 sd 1.14 max 11 N3/N 5.27 dual: hop 1.29 d_H 3.67 regionCV 0.000 (branching 0.000)
+  j=4 N=320000   hop 1.001 (ideal 2.520, -60%) d_H 4.02 ecc 19.6 deg 12.38 sd 9.34 max 98 iso 0.031 pairCV 0.035 ballCV 0.463 D2long 0.008 encl 0.093 val 5.03 sd 1.13 max 11 N3/N 5.19 regionCV 0.000 (branching 0.000)
+  j=5 N=640000   hop 1.001 (ideal 3.175, -68%) d_H 4.37 ecc 20.5 deg 12.31 sd 9.63 max 130 iso 0.031 pairCV 0.035 ballCV 0.519 D2long 0.007 encl 0.095 val 5.02 sd 1.13 max 11 N3/N 5.15 regionCV 0.000 (branching 0.000)
+  j=6 N=1280000  hop 1.002 (ideal 4.000, -75%) d_H 4.63 ecc 20.9 deg 12.26 sd 9.82 max 168 iso 0.031 pairCV 0.035 ballCV 0.690 D2long 0.008 encl 0.093 d_s 2.89+-0.00 [static d_H 3.12 d_s 3.12] val 5.02 sd 1.13 max 11 N3/N 5.13 dual: hop 1.55 d_H 4.38 regionCV 0.000 (branching 0.000)
+Pachner, births only (no flips)
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.06 ecc 16.9 deg 15.52 sd 3.32 max 31 iso 0.000 pairCV 0.000 ballCV 0.111 D2long 0.000 encl 0.001 d_s 3.11+-0.02 [static d_H 3.08 d_s 3.12] val 5.23 sd 1.57 max 14 N3/N 6.76 dual: hop 1.00 d_H 3.17 regionCV 0.000 (branching 0.000)
+  j=1 N=40000    hop 1.000 (ideal 1.260, -21%) d_H 3.42 ecc 17.6 deg 11.76 sd 7.95 max 42 iso 0.000 pairCV 0.000 ballCV 0.234 D2long 0.046 encl 0.297 val 4.98 sd 2.01 max 18 N3/N 4.88 regionCV 0.078 (branching 0.078)
+  j=2 N=80000    hop 1.000 (ideal 1.587, -37%) d_H 3.73 ecc 18.5 deg 9.88 sd 9.00 max 67 iso 0.000 pairCV 0.000 ballCV 0.373 D2long 0.146 encl 0.459 val 4.79 sd 2.21 max 25 N3/N 3.94 regionCV 0.097 (branching 0.096)
+  j=3 N=160000   hop 1.000 (ideal 2.000, -50%) d_H 3.81 ecc 19.0 deg 8.94 sd 9.51 max 92 iso 0.000 pairCV 0.000 ballCV 0.391 D2long 0.251 encl 0.531 d_s 3.49+-0.01 [static d_H 3.13 d_s 3.10] val 4.66 sd 2.30 max 33 N3/N 3.47 dual: hop 1.19 d_H 3.66 regionCV 0.110 (branching 0.103)
+  j=4 N=320000   hop 1.000 (ideal 2.520, -60%) d_H 4.17 ecc 19.9 deg 8.47 sd 9.92 max 135 iso 0.000 pairCV 0.000 ballCV 0.491 D2long 0.315 encl 0.570 val 4.58 sd 2.33 max 39 N3/N 3.23 regionCV 0.111 (branching 0.107)
+  j=5 N=640000   hop 1.000 (ideal 3.175, -69%) d_H 4.37 ecc 20.5 deg 8.23 sd 10.32 max 190 iso 0.000 pairCV 0.000 ballCV 0.580 D2long 0.362 encl 0.581 val 4.54 sd 2.34 max 43 N3/N 3.12 regionCV 0.114 (branching 0.109)
+  j=6 N=1280000  hop 1.000 (ideal 4.000, -75%) d_H 4.45 ecc 21.1 deg 8.12 sd 10.72 max 275 iso 0.000 pairCV 0.000 ballCV 0.646 D2long 0.383 encl 0.587 d_s 2.64+-0.00 [static d_H 3.12 d_s 3.12] val 4.52 sd 2.34 max 48 N3/N 3.06 dual: hop 1.35 d_H 4.54 regionCV 0.114 (branching 0.110)
+Pachner variant: birth cuts a link, valence + degree flips
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.10 ecc 17.2 deg 14.39 sd 2.90 max 29 iso 0.000 pairCV 0.000 ballCV 0.125 D2long 0.000 encl 0.000 d_s 3.11+-0.02 [static d_H 3.08 d_s 3.12] val 5.17 sd 1.00 max 10 N3/N 6.20 dual: hop 1.00 d_H 3.12 regionCV 0.000 (branching 0.000)
+  j=1 N=40000    hop 1.021 (ideal 1.260, -19%) d_H 3.34 ecc 18.2 deg 14.96 sd 4.12 max 44 iso 0.039 pairCV 0.042 ballCV 0.151 D2long 0.000 encl 0.001 val 5.20 sd 1.19 max 13 N3/N 6.48 regionCV 0.085 (branching 0.078)
+  j=2 N=80000    hop 1.045 (ideal 1.587, -34%) d_H 3.55 ecc 19.3 deg 15.11 sd 4.95 max 58 iso 0.045 pairCV 0.054 ballCV 0.295 D2long 0.000 encl 0.001 val 5.21 sd 1.26 max 15 N3/N 6.56 regionCV 0.105 (branching 0.096)
+  j=3 N=160000   hop 1.065 (ideal 2.000, -47%) d_H 3.82 ecc 20.3 deg 15.15 sd 5.51 max 75 iso 0.048 pairCV 0.062 ballCV 0.420 D2long 0.000 encl 0.001 d_s 2.75+-0.01 [static d_H 3.13 d_s 3.10] val 5.21 sd 1.29 max 18 N3/N 6.57 dual: hop 1.36 d_H 3.73 regionCV 0.108 (branching 0.103)
+  j=4 N=320000   hop 1.081 (ideal 2.520, -57%) d_H 4.15 ecc 21.3 deg 15.15 sd 5.88 max 96 iso 0.049 pairCV 0.062 ballCV 0.494 D2long 0.000 encl 0.001 val 5.21 sd 1.31 max 19 N3/N 6.58 regionCV 0.114 (branching 0.107)
+  j=5 N=640000   hop 1.092 (ideal 3.175, -66%) d_H 4.36 ecc 22.2 deg 15.16 sd 6.13 max 123 iso 0.054 pairCV 0.065 ballCV 0.627 D2long 0.000 encl 0.001 val 5.21 sd 1.31 max 22 N3/N 6.58 regionCV 0.115 (branching 0.109)
+  j=6 N=1280000  hop 1.100 (ideal 4.000, -73%) d_H 4.54 ecc 23.3 deg 15.16 sd 6.31 max 160 iso 0.054 pairCV 0.064 ballCV 0.829 D2long 0.000 encl 0.001 d_s 2.41+-0.01 [static d_H 3.12 d_s 3.12] val 5.21 sd 1.32 max 24 N3/N 6.58 dual: hop 1.71 d_H 4.15 regionCV 0.114 (branching 0.110)
+Pachner, births and deaths 3:2 (to 16 N0)
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.13 ecc 17.1 deg 14.13 sd 3.42 max 29 iso 0.000 pairCV 0.000 ballCV 0.101 D2long 0.000 encl 0.001 d_s 3.13+-0.02 [static d_H 3.08 d_s 3.12] val 5.15 sd 0.95 max 10 N3/N 6.06 dual: hop 1.00 d_H 3.11 regionCV 0.000 (branching 0.000)
+  j=1 N=40000    hop 0.509 (ideal 1.260, -60%) d_H 4.52 ecc 10.2 deg 14.04 sd 11.56 max 152 iso 0.124 pairCV 0.161 ballCV 0.458 D2long 0.009 encl 0.082 val 5.15 sd 1.24 max 12 N3/N 6.02 regionCV 0.174 (branching 0.175) deaths 37679 failed 561
+  j=2 N=80000    hop 0.428 (ideal 1.587, -73%) d_H 5.71 ecc 9.7 deg 14.04 sd 13.72 max 202 iso 0.132 pairCV 0.171 ballCV 0.733 D2long 0.011 encl 0.088 val 5.15 sd 1.26 max 13 N3/N 6.02 regionCV 0.196 (branching 0.214) deaths 109711 failed 3324
+  j=3 N=160000   hop 0.394 (ideal 2.000, -80%) d_H 6.47 ecc 9.7 deg 13.93 sd 14.61 max 274 iso 0.139 pairCV 0.173 ballCV 0.765 D2long 0.012 encl 0.094 d_s 3.62+-0.01 [static d_H 3.13 d_s 3.10] val 5.14 sd 1.25 max 13 N3/N 5.97 dual: hop 0.82 d_H 4.86 regionCV 0.203 (branching 0.231) deaths 250764 failed 10139
+  j=4 N=320000   hop 0.370 (ideal 2.520, -85%) d_H 6.52 ecc 9.9 deg 13.83 sd 14.93 max 335 iso 0.134 pairCV 0.172 ballCV 1.090 D2long 0.012 encl 0.090 d_s 3.34+-0.01 val 5.13 sd 1.25 max 15 N3/N 5.91 dual: hop 0.83 d_H 5.42 regionCV 0.212 (branching 0.239) deaths 529778 failed 24799
+Edge split (G2)
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.03 ecc 21.6 deg 11.47 sd 1.50 max 20 iso 0.000 pairCV 0.000 ballCV 0.069 D2long 0.000 encl 0.005 d_s 2.90+-0.01 [static d_H 3.03 d_s 2.90] regionCV 0.000 (branching 0.000)
+  j=1 N=40000    hop 1.022 (ideal 1.260, -19%) d_H 3.23 ecc 22.7 deg 11.64 sd 5.08 max 37 iso 0.033 pairCV 0.037 ballCV 0.143 D2long 0.006 encl 0.081 regionCV 0.078 (branching 0.078)
+  j=2 N=80000    hop 1.042 (ideal 1.587, -34%) d_H 3.40 ecc 24.7 deg 12.27 sd 7.41 max 72 iso 0.038 pairCV 0.043 ballCV 0.218 D2long 0.009 encl 0.082 regionCV 0.090 (branching 0.096)
+  j=3 N=160000   hop 1.054 (ideal 2.000, -47%) d_H 3.57 ecc 31.7 deg 13.08 sd 9.70 max 136 iso 0.039 pairCV 0.048 ballCV 0.192 D2long 0.008 encl 0.066 d_s 2.20+-0.01 [static d_H 3.09 d_s 2.90] regionCV 0.095 (branching 0.103)
+  j=4 N=320000   hop 1.069 (ideal 2.520, -58%) d_H 3.68 ecc 45.2 deg 13.87 sd 12.10 max 274 iso 0.040 pairCV 0.053 ballCV 0.387 D2long 0.007 encl 0.049 regionCV 0.100 (branching 0.107)
+  j=5 N=640000   hop 1.079 (ideal 3.175, -66%) d_H 3.82 ecc 70.8 deg 14.54 sd 14.60 max 444 iso 0.037 pairCV 0.056 ballCV 0.394 D2long 0.006 encl 0.037 regionCV 0.105 (branching 0.109)
+  j=6 N=1280000  hop 1.087 (ideal 4.000, -73%) d_H 3.92 ecc 126.7 deg 15.09 sd 17.23 max 787 iso 0.039 pairCV 0.060 ballCV 0.417 D2long 0.004 encl 0.028 d_s 2.23+-0.01 [static d_H 3.08 d_s 2.89] regionCV 0.107 (branching 0.110)
+Edge split, once per generation
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.03 ecc 21.6 deg 11.47 sd 1.50 max 20 iso 0.000 pairCV 0.000 ballCV 0.069 D2long 0.000 encl 0.005 d_s 2.90+-0.01 [static d_H 3.03 d_s 2.90] regionCV 0.000 (branching 0.000)
+  j=1 N=40000    hop 1.041 (ideal 1.260, -17%) d_H 3.21 ecc 22.9 deg 11.78 sd 4.91 max 35 iso 0.041 pairCV 0.048 ballCV 0.139 D2long 0.004 encl 0.070 regionCV 0.000 (branching 0.000)
+  j=2 N=80000    hop 1.065 (ideal 1.587, -33%) d_H 3.39 ecc 23.9 deg 12.54 sd 7.28 max 64 iso 0.044 pairCV 0.051 ballCV 0.163 D2long 0.006 encl 0.071 regionCV 0.000 (branching 0.000)
+  j=3 N=160000   hop 1.086 (ideal 2.000, -46%) d_H 3.50 ecc 25.1 deg 13.52 sd 9.72 max 107 iso 0.043 pairCV 0.054 ballCV 0.182 D2long 0.006 encl 0.056 d_s 2.25+-0.01 [static d_H 3.09 d_s 2.90] regionCV 0.000 (branching 0.000)
+  j=4 N=320000   hop 1.100 (ideal 2.520, -56%) d_H 3.64 ecc 28.5 deg 14.48 sd 12.35 max 174 iso 0.045 pairCV 0.055 ballCV 0.294 D2long 0.006 encl 0.041 regionCV 0.000 (branching 0.000)
+  j=5 N=640000   hop 1.117 (ideal 3.175, -65%) d_H 3.69 ecc 38.5 deg 15.32 sd 15.18 max 284 iso 0.049 pairCV 0.061 ballCV 0.280 D2long 0.004 encl 0.032 regionCV 0.000 (branching 0.000)
+  j=6 N=1280000  hop 1.128 (ideal 4.000, -72%) d_H 3.77 ecc 58.6 deg 15.98 sd 18.23 max 460 iso 0.050 pairCV 0.063 ballCV 0.500 D2long 0.004 encl 0.026 d_s 2.46+-0.01 [static d_H 3.08 d_s 2.89] regionCV 0.000 (branching 0.000)
+Edge split + degree cap (G2e)
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.03 ecc 21.6 deg 11.47 sd 1.50 max 20 iso 0.000 pairCV 0.000 ballCV 0.069 D2long 0.000 encl 0.005 d_s 2.90+-0.01 [static d_H 3.03 d_s 2.90] regionCV 0.000 (branching 0.000)
+  j=1 N=40000    hop 1.091 (ideal 1.260, -13%) d_H 3.28 ecc 24.0 deg 9.63 sd 3.58 max 15 iso 0.045 pairCV 0.056 ballCV 0.221 D2long 0.005 encl 0.074 regionCV 0.078 (branching 0.078)
+  j=2 N=80000    hop 1.207 (ideal 1.587, -24%) d_H 3.53 ecc 28.1 deg 8.15 sd 3.75 max 24 iso 0.059 pairCV 0.074 ballCV 0.274 D2long 0.010 encl 0.072 regionCV 0.090 (branching 0.096)
+  j=3 N=160000   hop 1.311 (ideal 2.000, -34%) d_H 3.78 ecc 36.4 deg 7.22 sd 3.67 max 29 iso 0.063 pairCV 0.083 ballCV 0.311 D2long 0.018 encl 0.067 d_s 2.12+-0.01 [static d_H 3.09 d_s 2.90] regionCV 0.095 (branching 0.103)
+  j=4 N=320000   hop 1.415 (ideal 2.520, -44%) d_H 4.04 ecc 53.0 deg 6.65 sd 3.60 max 43 iso 0.069 pairCV 0.087 ballCV 0.471 D2long 0.035 encl 0.061 regionCV 0.100 (branching 0.107)
+  j=5 N=640000   hop 1.507 (ideal 3.175, -53%) d_H 4.29 ecc 84.4 deg 6.29 sd 3.57 max 60 iso 0.069 pairCV 0.088 ballCV 0.600 D2long 0.046 encl 0.053 regionCV 0.105 (branching 0.109)
+  j=6 N=1280000  hop 1.592 (ideal 4.000, -60%) d_H 4.58 ecc 149.1 deg 6.06 sd 3.58 max 88 iso 0.085 pairCV 0.099 ballCV 0.878 D2long 0.054 encl 0.046 d_s 1.76+-0.01 [static d_H 3.08 d_s 2.89] regionCV 0.107 (branching 0.110)
+Control (a): kNN scaffold, random births
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.03 ecc 21.6 deg 11.47 sd 1.50 max 20 iso 0.000 pairCV 0.000 ballCV 0.069 D2long 0.000 encl 0.005 d_s 2.90+-0.01 [static d_H 3.03 d_s 2.90] regionCV 0.000 (branching 0.000) excess count rms 0.045
+  j=1 N=41678    hop 1.260 (ideal 1.277, -1%) d_H 3.08 ecc 27.1 deg 11.81 sd 1.74 max 22 iso 0.057 pairCV 0.065 ballCV 0.084 D2long 0.000 encl 0.007 regionCV 0.078 (branching 0.076) excess count rms 0.134
+  j=2 N=82438    hop 1.534 (ideal 1.603, -4%) d_H 3.16 ecc 33.1 deg 12.00 sd 1.84 max 25 iso 0.052 pairCV 0.068 ballCV 0.087 D2long 0.000 encl 0.008 regionCV 0.094 (branching 0.092) excess count rms 0.159
+  j=3 N=163129   hop 1.875 (ideal 2.013, -7%) d_H 3.18 ecc 40.6 deg 12.12 sd 1.87 max 24 iso 0.054 pairCV 0.067 ballCV 0.111 D2long 0.000 encl 0.009 d_s 2.55+-0.01 [static d_H 3.09 d_s 2.90] regionCV 0.105 (branching 0.098) excess count rms 0.170
+  j=4 N=321753   hop 2.263 (ideal 2.524, -10%) d_H 3.22 ecc 49.0 deg 12.20 sd 1.89 max 24 iso 0.051 pairCV 0.064 ballCV 0.168 D2long 0.000 encl 0.009 regionCV 0.105 (branching 0.102) excess count rms 0.178
+  j=5 N=668168   hop 2.770 (ideal 3.221, -14%) d_H 3.27 ecc 60.1 deg 12.26 sd 1.90 max 25 iso 0.057 pairCV 0.068 ballCV 0.181 D2long 0.000 encl 0.007 regionCV 0.104 (branching 0.104) excess count rms 0.180
+  j=6 N=1322932  hop 3.350 (ideal 4.044, -17%) d_H 3.29 ecc 72.8 deg 12.29 sd 1.91 max 26 iso 0.060 pairCV 0.067 ballCV 0.169 D2long 0.000 encl 0.007 d_s 2.51+-0.01 [static d_H 3.08 d_s 2.89] regionCV 0.104 (branching 0.104) excess count rms 0.182
+Control (a): kNN scaffold, once per generation
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.03 ecc 21.6 deg 11.47 sd 1.50 max 20 iso 0.000 pairCV 0.000 ballCV 0.069 D2long 0.000 encl 0.005 d_s 2.90+-0.01 [static d_H 3.03 d_s 2.90] regionCV 0.000 (branching 0.000) excess count rms 0.045
+  j=1 N=40000    hop 1.245 (ideal 1.260, -1%) d_H 3.07 ecc 27.0 deg 11.66 sd 1.63 max 23 iso 0.051 pairCV 0.065 ballCV 0.074 D2long 0.000 encl 0.006 regionCV 0.000 (branching 0.000) excess count rms 0.104
+  j=2 N=80000    hop 1.532 (ideal 1.587, -3%) d_H 3.12 ecc 33.1 deg 11.80 sd 1.70 max 23 iso 0.053 pairCV 0.062 ballCV 0.091 D2long 0.000 encl 0.007 regionCV 0.000 (branching 0.000) excess count rms 0.123
+  j=3 N=160000   hop 1.885 (ideal 2.000, -6%) d_H 3.15 ecc 40.9 deg 11.88 sd 1.72 max 22 iso 0.049 pairCV 0.063 ballCV 0.092 D2long 0.000 encl 0.007 d_s 2.70+-0.01 [static d_H 3.09 d_s 2.90] regionCV 0.000 (branching 0.000) excess count rms 0.131
+  j=4 N=320000   hop 2.311 (ideal 2.520, -8%) d_H 3.17 ecc 50.2 deg 11.94 sd 1.74 max 24 iso 0.051 pairCV 0.060 ballCV 0.096 D2long 0.000 encl 0.007 regionCV 0.000 (branching 0.000) excess count rms 0.135
+  j=5 N=640000   hop 2.819 (ideal 3.175, -11%) d_H 3.19 ecc 61.4 deg 11.97 sd 1.74 max 23 iso 0.052 pairCV 0.063 ballCV 0.118 D2long 0.000 encl 0.006 regionCV 0.000 (branching 0.000) excess count rms 0.137
+  j=6 N=1280000  hop 3.453 (ideal 4.000, -14%) d_H 3.21 ecc 75.0 deg 12.00 sd 1.74 max 23 iso 0.050 pairCV 0.063 ballCV 0.120 D2long 0.000 encl 0.006 d_s 2.69+-0.01 [static d_H 3.08 d_s 2.89] regionCV 0.000 (branching 0.000) excess count rms 0.138
+Control (a): kNN scaffold, births and deaths 3:2
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.03 ecc 21.6 deg 11.47 sd 1.50 max 20 iso 0.000 pairCV 0.000 ballCV 0.069 D2long 0.000 encl 0.005 d_s 2.90+-0.01 [static d_H 3.03 d_s 2.90] regionCV 0.000 (branching 0.000) excess count rms 0.045
+  j=1 N=40389    hop 1.229 (ideal 1.264, -3%) d_H 3.13 ecc 26.4 deg 12.11 sd 1.92 max 23 iso 0.068 pairCV 0.083 ballCV 0.107 D2long 0.000 encl 0.008 regionCV 0.188 (branching 0.199) excess count rms 0.230
+  j=2 N=80270    hop 1.477 (ideal 1.589, -7%) d_H 3.22 ecc 32.0 deg 12.29 sd 1.98 max 25 iso 0.074 pairCV 0.089 ballCV 0.127 D2long 0.000 encl 0.010 regionCV 0.228 (branching 0.243) excess count rms 0.286
+  j=3 N=164774   hop 1.811 (ideal 2.020, -10%) d_H 3.29 ecc 39.3 deg 12.37 sd 2.00 max 26 iso 0.076 pairCV 0.085 ballCV 0.174 D2long 0.000 encl 0.010 d_s 2.40+-0.01 [static d_H 3.09 d_s 2.90] regionCV 0.251 (branching 0.263) excess count rms 0.303
+  j=4 N=326891   hop 2.178 (ideal 2.538, -14%) d_H 3.33 ecc 47.4 deg 12.43 sd 2.01 max 25 iso 0.068 pairCV 0.082 ballCV 0.205 D2long 0.000 encl 0.009 regionCV 0.265 (branching 0.272) excess count rms 0.316
+  j=5 N=652512   hop 2.613 (ideal 3.195, -18%) d_H 3.39 ecc 56.9 deg 12.46 sd 2.01 max 25 iso 0.065 pairCV 0.080 ballCV 0.191 D2long 0.000 encl 0.009 regionCV 0.271 (branching 0.276) excess count rms 0.319
+  j=6 N=1296831  hop 3.131 (ideal 4.017, -22%) d_H 3.42 ecc 68.3 deg 12.49 sd 2.02 max 26 iso 0.068 pairCV 0.083 ballCV 0.210 D2long 0.000 encl 0.009 d_s 2.38+-0.00 [static d_H 3.08 d_s 2.89] regionCV 0.270 (branching 0.279) excess count rms 0.321
+Control (b): fresh Poisson-Delaunay, no growth
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.08 ecc 16.7 deg 15.52 sd 3.32 max 31 iso 0.000 pairCV 0.000 ballCV 0.092 D2long 0.000 encl 0.000 d_s 3.12+-0.02
+  j=3 N=160000   hop 1.900 (ideal 2.000, -5%) d_H 3.13 ecc 32.6 deg 15.53 sd 3.34 max 32 iso 0.061 pairCV 0.075 ballCV 0.081 D2long 0.000 encl 0.000 d_s 3.10+-0.02
+  j=6 N=1280000  hop 3.676 (ideal 4.000, -8%) d_H 3.12 ecc 63.8 deg 15.53 sd 3.33 max 35 iso 0.060 pairCV 0.072 ballCV 0.100 D2long 0.000 encl 0.001 d_s 3.12+-0.02
+Control (b): fresh Poisson kNN, no growth
+  j=0 N=20000    hop 1.000 (ideal 1.000, +0%) d_H 3.03 ecc 21.6 deg 11.47 sd 1.50 max 20 iso 0.000 pairCV 0.000 ballCV 0.069 D2long 0.000 encl 0.005 d_s 2.90+-0.01
+  j=3 N=160000   hop 1.938 (ideal 2.000, -3%) d_H 3.09 ecc 42.6 deg 11.46 sd 1.48 max 21 iso 0.056 pairCV 0.065 ballCV 0.061 D2long 0.000 encl 0.007 d_s 2.90+-0.01
+  j=6 N=1280000  hop 3.771 (ideal 4.000, -6%) d_H 3.08 ecc 83.9 deg 11.46 sd 1.49 max 23 iso 0.041 pairCV 0.057 ballCV 0.070 D2long 0.000 encl 0.008 d_s 2.89+-0.00
+plots: part1_distance_vs_size.png, part1_dimension_vs_size.png, part1_max_degree_vs_size.png, part1_balls_and_spectral.png

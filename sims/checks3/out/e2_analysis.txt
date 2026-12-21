@@ -1,0 +1,97 @@
+ALL RUNS (final state).  depth = packets in one cell; r_zero: area with time-mean T < 0.5; r_frozen: cells whose packets tick < 10% of the time;
+r_half: area with T < T0/2; ejected = packets that left the box (and, in brackets, those that had been refused a hop before)
+run                    rule        T0     D  c kappa  feed |     fed    held maxdepth /(D T0/c) meandepth /(D T0/c) | r_zero  r_frz r_half | T burn/sweep ticking | ejected
+D_0.05                 afford    2000  0.05  1  0.05  1.00 |   31112   30972       80      0.80      27.4      0.27 |  17.62  18.21  30.95 |        638.2   0.021 | 140 (87)
+D_0.1                  afford    2000  0.10  1  0.05  1.00 |   36100   36065      159      0.80      65.6      0.33 |  11.45  12.58  25.93 |        921.7   0.026 | 35 (18)
+N145                   afford    2000  0.20  1  0.05  1.00 |   37268   36195      274      0.69      95.3      0.24 |   8.33  10.36  28.72 |       1241.6   0.035 | 1073 (1022)
+T0_1000                afford    1000  0.20  1  0.05  1.00 |   18999   18687      121      0.60      58.7      0.29 |   7.67   9.36  22.81 |        757.1   0.041 | 312 (292)
+T0_4000                afford    4000  0.20  1  0.05  1.00 |   79574    8087      593      0.74     433.7      0.54 |   0.00   1.38  13.84 |       2027.6   0.227 | 71487 (71406)
+T0_500                 afford     500  0.20  1  0.05  1.00 |    9171    9014       61      0.61      19.0      0.19 |  10.12  11.41  25.29 |        442.2   0.049 | 157 (157)
+T0_8000                afford    8000  0.20  1  0.05  1.00 |  159341   15505     1576      0.98     794.8      0.50 |   0.00   0.80  10.95 |       3700.4   0.223 | 143836 (143671)
+c_2                    afford    2000  0.20  2  0.05  1.00 |   35474   35182      145      0.72      53.3      0.27 |   0.00  13.72  27.01 |       1870.6   0.027 | 292 (275)
+c_4                    afford    2000  0.20  4  0.05  1.00 |   29521   28811       70      0.70      21.6      0.22 |   0.00  19.72  32.04 |       2537.4   0.022 | 710 (703)
+feed_0.25              afford    2000  0.20  1  0.05  0.25 |   39877    2608      414      1.03       nan       nan |   0.00   0.00  10.82 |        860.3   0.303 | 37269 (37198)
+feed_4                 afford    2000  0.20  1  0.05  4.00 |   37158   35054      296      0.74      82.2      0.21 |   8.74  10.78  24.78 |       1714.1   0.049 | 2104 (1985)
+kappa0.5               afford    2000  0.20  1  0.50  1.00 |   37960   37746      243      0.61     125.0      0.31 |   7.02   9.13  21.99 |       1422.3   0.038 | 214 (0)
+kappa1_T0_8000         afford    8000  0.20  1  1.00  1.00 |  153549  153050     1345      0.84     629.8      0.39 |   5.17   8.18  20.75 |       5246.5   0.035 | 499 (0)
+kappa1_mode0           literal   2000  0.20  1  1.00  1.00 |   39986   39963    12298     30.75    9947.7     24.87 |   0.00   1.13   6.84 |        615.9   0.015 | 23 (0)
+kappa1_seed1           afford    2000  0.20  1  1.00  1.00 |   38118   38096      292      0.73     134.2      0.34 |   6.72   8.85  21.65 |       1396.5   0.037 | 22 (0)
+kappa1_seed2           afford    2000  0.20  1  1.00  1.00 |   38324   38240      395      0.99     142.6      0.36 |   6.43   8.59  21.40 |       1379.4   0.036 | 84 (1)
+kappa1_seed3           afford    2000  0.20  1  1.00  1.00 |   38155   38078      351      0.88     137.4      0.34 |   6.58   8.76  21.54 |       1389.6   0.037 | 77 (0)
+kappa1_stopfeed        afford    2000  0.20  1  1.00  1.00 |   19600   19578      292      0.73     161.8      0.40 |   3.34   5.67  17.35 |       1091.1   0.056 | 22 (0)
+kappa_0.02             afford    2000  0.20  1  0.02  1.00 |   37809   36344      259      0.65     119.3      0.30 |   6.98   9.15  22.45 |       1458.4   0.041 | 1465 (1380)
+kappa_0.1              afford    2000  0.20  1  0.10  1.00 |   39455   20943      290      0.72     142.3      0.36 |   3.87   6.05  18.41 |       1191.5   0.059 | 18512 (18339)
+mode0                  literal   2000  0.20  1  0.05  1.00 |   39990   39811    12736     31.84    7858.3     19.65 |   0.00   1.26  16.77 |       1084.7   0.025 | 179 (129)
+mode1                  fund      2000  0.20  1  0.05  1.00 |   39987   39798     9917     24.79    7851.7     19.63 |   0.00   1.26  17.04 |       1100.0   0.025 | 189 (137)
+mode2                  afford    2000  0.20  1  0.05  1.00 |   37812   36501      254      0.64     117.6      0.29 |   7.05   9.22  22.38 |       1446.3   0.040 | 1311 (1196)
+mode2_seed2            afford    2000  0.20  1  0.05  1.00 |   39906    2735      329      0.82     278.0      0.69 |   0.00   1.38  21.68 |       1486.2   0.442 | 37171 (36863)
+mode2_seed3            afford    2000  0.20  1  0.05  1.00 |   37842   36602      366      0.92     119.5      0.30 |   6.91   9.10  22.27 |       1443.5   0.040 | 1240 (1114)
+mode2_seed4            afford    2000  0.20  1  0.05  1.00 |   39923    2485      308      0.77     247.7      0.62 |   0.00   0.56  20.05 |       1326.9   0.432 | 37438 (37239)
+mode2_seed5            afford    2000  0.20  1  0.05  1.00 |   37903   36637      368      0.92     122.4      0.31 |   6.86   9.04  22.15 |       1434.1   0.040 | 1266 (1175)
+mode2_seed6            afford    2000  0.20  1  0.05  1.00 |   39954    2483      434      1.08     366.2      0.92 |   0.00   1.13  21.19 |       1405.6   0.455 | 37471 (37339)
+stopfeed               afford    2000  0.20  1  0.05  1.00 |   19443   18134      254      0.64     114.8      0.29 |   3.95   6.13  18.14 |       1136.7   0.063 | 1309 (1196)
+stopfeed_mode0         literal   2000  0.20  1  0.05  1.00 |   19994   19810     5800     14.50    3878.4      9.70 |   0.00   1.26  14.28 |        960.8   0.044 | 184 (129)
+stopfeed_seed3         afford    2000  0.20  1  0.05  1.00 |   19487   18247      366      0.92     118.5      0.30 |   3.91   6.10  17.99 |       1127.8   0.062 | 1240 (1114)
+
+maximum depth ever reached, 'afford' rule: power-law exponents from one-parameter scans (kappa = 0.05)
+   versus ambient level T0 [61, 121, 254, 593, 1576]: exponent 1.17
+   versus sharing rate D   [80, 159, 254]: exponent 0.83
+   versus cost per packet  [254, 145, 70]: exponent -0.93
+   versus feed rate        [414, 254, 296]: exponent -0.12
+   six seeds at the base point: [254, 329, 366, 308, 368, 434]
+   all 27 'afford' runs: max depth / (D T0 / c) = 0.79 +- 0.13 (range 0.60..1.08)
+   'literal' and 'fund' rules: max depth grows with the amount fed, no ceiling: kappa1_mode0: 12298 of 39963 held (r_zero 0.0), mode0: 12736 of 39811 held (r_zero 0.0), mode1: 9917 of 39798 held (r_zero 0.0), stopfeed_mode0: 5800 of 19810 held (r_zero 0.0)
+      mode0 max depth vs packets fed: 7822:3054, 15820:4230, 23814:7268, 31813:10134, 39811:12736
+
+outcomes with the 'afford' rule:
+   D_0.05                 kappa 0.05 T0  2000: extended frozen core                 ejected   0.4% of feed; of those previously refused at the edge: 87
+   D_0.1                  kappa 0.05 T0  2000: extended frozen core                 ejected   0.1% of feed; of those previously refused at the edge: 18
+   N145                   kappa 0.05 T0  2000: extended frozen core                 ejected   2.9% of feed; of those previously refused at the edge: 1022
+   T0_1000                kappa 0.05 T0  1000: extended frozen core                 ejected   1.6% of feed; of those previously refused at the edge: 292
+   T0_4000                kappa 0.05 T0  4000: compact clump (a few deep cells)     ejected  89.8% of feed; of those previously refused at the edge: 71406
+   T0_500                 kappa 0.05 T0   500: extended frozen core                 ejected   1.7% of feed; of those previously refused at the edge: 157
+   T0_8000                kappa 0.05 T0  8000: compact clump (a few deep cells)     ejected  90.3% of feed; of those previously refused at the edge: 143671
+   c_2                    kappa 0.05 T0  2000: extended frozen core                 ejected   0.8% of feed; of those previously refused at the edge: 275
+   c_4                    kappa 0.05 T0  2000: extended frozen core                 ejected   2.4% of feed; of those previously refused at the edge: 703
+   feed_0.25              kappa 0.05 T0  2000: compact clump (a few deep cells)     ejected  93.5% of feed; of those previously refused at the edge: 37198
+   feed_4                 kappa 0.05 T0  2000: extended frozen core                 ejected   5.7% of feed; of those previously refused at the edge: 1985
+   kappa0.5               kappa 0.50 T0  2000: extended frozen core                 ejected   0.6% of feed; of those previously refused at the edge: 0
+   kappa1_T0_8000         kappa 1.00 T0  8000: extended frozen core                 ejected   0.3% of feed; of those previously refused at the edge: 0
+   kappa1_seed1           kappa 1.00 T0  2000: extended frozen core                 ejected   0.1% of feed; of those previously refused at the edge: 0
+   kappa1_seed2           kappa 1.00 T0  2000: extended frozen core                 ejected   0.2% of feed; of those previously refused at the edge: 1
+   kappa1_seed3           kappa 1.00 T0  2000: extended frozen core                 ejected   0.2% of feed; of those previously refused at the edge: 0
+   kappa1_stopfeed        kappa 1.00 T0  2000: extended frozen core                 ejected   0.1% of feed; of those previously refused at the edge: 0
+   kappa_0.02             kappa 0.02 T0  2000: extended frozen core                 ejected   3.9% of feed; of those previously refused at the edge: 1380
+   kappa_0.1              kappa 0.10 T0  2000: extended frozen core                 ejected  46.9% of feed; of those previously refused at the edge: 18339
+   mode2                  kappa 0.05 T0  2000: extended frozen core                 ejected   3.5% of feed; of those previously refused at the edge: 1196
+   mode2_seed2            kappa 0.05 T0  2000: compact clump (a few deep cells)     ejected  93.1% of feed; of those previously refused at the edge: 36863
+   mode2_seed3            kappa 0.05 T0  2000: extended frozen core                 ejected   3.3% of feed; of those previously refused at the edge: 1114
+   mode2_seed4            kappa 0.05 T0  2000: compact clump (a few deep cells)     ejected  93.8% of feed; of those previously refused at the edge: 37239
+   mode2_seed5            kappa 0.05 T0  2000: extended frozen core                 ejected   3.3% of feed; of those previously refused at the edge: 1175
+   mode2_seed6            kappa 0.05 T0  2000: compact clump (a few deep cells)     ejected  93.8% of feed; of those previously refused at the edge: 37339
+   stopfeed               kappa 0.05 T0  2000: extended frozen core                 ejected   6.7% of feed; of those previously refused at the edge: 1196
+   stopfeed_seed3         kappa 0.05 T0  2000: extended frozen core                 ejected   6.4% of feed; of those previously refused at the edge: 1114
+   stopfeed: at feed stop (sweep 20000) held 18135, ejected so far 1308, r_frozen 5.92; 60000 sweeps later held 18134, ejected 1309, r_frozen 6.13, r_zero 3.95, T burn 1137/sweep
+   stopfeed_seed3: at feed stop (sweep 20000) held 18247, ejected so far 1240, r_frozen 5.86; 60000 sweeps later held 18247, ejected 1240, r_frozen 6.10, r_zero 3.91, T burn 1128/sweep
+   kappa1_stopfeed: at feed stop (sweep 20000) held 19578, ejected so far 22, r_frozen 5.11; 60000 sweeps later held 19578, ejected 22, r_frozen 5.67, r_zero 3.34, T burn 1091/sweep
+   stopfeed_mode0: at feed stop (sweep 20000) held 19817, ejected so far 177, r_frozen 1.26; 60000 sweeps later held 19810, ejected 184, r_frozen 1.26, r_zero 0.00, T burn 961/sweep
+
+sink strength of the jammed object (T burned per sweep = T drawn from the reservoir) against the number of packets it holds:
+   mode2: 8570 -> 1143, 18135 -> 1223, 27478 -> 1339, 36501 -> 1446
+   kappa1_seed1: 9888 -> 946, 19578 -> 1129, 28971 -> 1267, 38096 -> 1397
+   kappa1_T0_8000: 39230 -> 3416, 78132 -> 4167, 116057 -> 4765, 153050 -> 5246
+
+T profile outside the core against the 2D Laplace form A ln(r / r_a):
+   mode2            box radius 48: r_a =  9.58 (r_zero 7.05, r_frozen 9.22); rms misfit 0.16% of T0; T = T0/2 at r = 22.3 by the fit, 22.4 measured; r_half/r_frozen = 2.43
+   kappa1_seed1     box radius 48: r_a =  9.12 (r_zero 6.72, r_frozen 8.85); rms misfit 0.09% of T0; T = T0/2 at r = 21.6 by the fit, 21.6 measured; r_half/r_frozen = 2.45
+   N145             box radius 72: r_a = 10.70 (r_zero 8.33, r_frozen 10.36); rms misfit 0.11% of T0; T = T0/2 at r = 28.6 by the fit, 28.7 measured; r_half/r_frozen = 2.77
+   D_0.05           box radius 48: r_a = 18.68 (r_zero 17.62, r_frozen 18.21); rms misfit 0.07% of T0; T = T0/2 at r = 30.9 by the fit, 30.9 measured; r_half/r_frozen = 1.70
+   kappa1_T0_8000   box radius 48: r_a =  8.38 (r_zero 5.17, r_frozen 8.18); rms misfit 0.08% of T0; T = T0/2 at r = 20.8 by the fit, 20.8 measured; r_half/r_frozen = 2.54
+
+escape test in the measured T profile (rule 3, top speed 1 cell per update):
+   kappa1_seed1     kappa 1.00: escapes only from r >= 25.25 cells (T there = 0.589 T0; energy argument gives exp(-1/(2 kappa)) = 0.607 of the edge level 0.958 T0);  r_zero 6.72, r_frozen 8.85, box edge 48
+   kappa1_T0_8000   kappa 1.00: escapes only from r >= 24.50 cells (T there = 0.591 T0; energy argument gives exp(-1/(2 kappa)) = 0.607 of the edge level 0.960 T0);  r_zero 5.17, r_frozen 8.18, box edge 48
+   kappa0.5         kappa 0.50: escapes only from r >= 17.50 cells (T there = 0.367 T0; energy argument gives exp(-1/(2 kappa)) = 0.368 of the edge level 0.957 T0);  r_zero 7.02, r_frozen 9.13, box edge 48
+   mode2            kappa 0.05: escapes only from r >= 1.00 cells (T there = 0.000 T0; energy argument gives exp(-1/(2 kappa)) = 0.000 of the edge level 0.956 T0);  r_zero 7.05, r_frozen 9.22, box edge 48
+
+plots: e2_core_profiles.png, e2_maps.png, e2_depth_scaling.png

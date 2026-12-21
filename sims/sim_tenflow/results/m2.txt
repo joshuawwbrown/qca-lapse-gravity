@@ -1,0 +1,161 @@
+== M2 packets across a dislocated sector of the 2D graded mesh: 79 runs; total stepping + analysis time 21.9 core-minutes ==
+   kappa = loss per radian of bend = cells of cross-section per column start.  lobe: the scratch's reading; tr: transport (momentum-weighted) reading.
+
+== regression against the critique scratch (rule reflect, golden, c = 0.1) ==
+   q 0.4 theta 0.0: heading +0.09866 (scratch +0.09866), lobe loss / bend 1.459 (scratch 1.459)
+   q 0.8 theta 0.0: heading +0.09971 (scratch +0.09971), lobe loss / bend 1.513 (scratch 1.513)
+   q 0.23 theta 0.2: heading +0.09946 (scratch +0.09946), lobe loss / bend 0.527 (scratch 0.527)
+   largest differences 3.0e-06, 2.6e-04 (<= (0.0002, 0.005)): as registered
+   largest |norm - 1| over all runs 5.2e-13 (<= 1e-10): as registered
+
+== massless packets (coin angle 0), c = 0.1 (47 column starts), golden arrangement, packet sigma 36 ==
+   rule     q     heading/c  kappa_lobe  kappa_tr   | not in the far block: back in the near block / still in the sector
+   reflect  0.80   0.9971      1.513      1.329    | 0.0156 / 0.0958
+   reflect  0.40   0.9866      1.459      1.369    | 0.0341 / 0.0466
+   reflect  0.20   0.9754      1.191      1.126    | 0.0256 / 0.0381
+   reflect  0.10   0.6606      1.492      1.593    | 0.0248 / 0.0342
+   Y        0.80   0.9971      1.274      1.059    | 0.0105 / 0.0811
+   Y        0.40   0.9869      0.556      0.311    | 0.0066 / 0.0117
+   Y        0.20   0.9785      0.152      0.128    | 0.0026 / 0.0048
+   Y        0.10   0.6505      0.108      0.150    | 0.0015 / 0.0029
+   T8       0.80   0.9971      1.097      1.217    | 0.0297 / 0.0411
+   T8       0.40   0.9862      0.895      0.815    | 0.0200 / 0.0231
+   T8       0.20   0.9731      0.739      0.721    | 0.0154 / 0.0247
+   T8       0.10   0.6632      0.985      1.073    | 0.0139 / 0.0245
+   T24      0.80   0.9972      0.205      0.261    | 0.0075 / 0.0012
+   T24      0.40   0.9871      0.467      0.423    | 0.0107 / 0.0063
+   T24      0.20   0.9734      0.403      0.461    | 0.0104 / 0.0133
+   T24      0.10   0.6574      0.621      0.731    | 0.0086 / 0.0171
+
+   registered comparisons (massless)
+   heading = cell count within 5% for every rule and k: largest misfit 0.350: NOT as registered;  outside: reflect q 0.1: 0.661; Y q 0.1: 0.650; T8 q 0.1: 0.663; T24 q 0.1: 0.657
+      at the plan's three k (0.8, 0.4, 0.2): largest misfit 0.0269.  q = 0.1 has only 0.57 wavelengths per packet sigma; the same q with sigma 72 (below) gives heading/c within 2%.
+   critic's conjecture, lobe reading, band (0.3, 2.0):
+      reflect  kappa_lobe = 1.513, 1.459, 1.191, 1.492 over q = (0.8, 0.4, 0.2, 0.1);  in the band at q = 0.8, 0.4: True; at all four: True
+      Y        kappa_lobe = 1.274, 0.556, 0.152, 0.108 over q = (0.8, 0.4, 0.2, 0.1);  in the band at q = 0.8, 0.4: True; at all four: False
+      T8       kappa_lobe = 1.097, 0.895, 0.739, 0.985 over q = (0.8, 0.4, 0.2, 0.1);  in the band at q = 0.8, 0.4: True; at all four: True
+      T24      kappa_lobe = 0.205, 0.467, 0.403, 0.621 over q = (0.8, 0.4, 0.2, 0.1);  in the band at q = 0.8, 0.4: False; at all four: False
+      conjecture as stated (every rule, q = 0.8, 0.4, 0.2 inside the band): does NOT hold
+   mine: kappa_lobe(T24) <= 0.3 at q = 0.4 and 0.8: 0.467, 0.205: NOT as registered
+   transport reading: log-slope of kappa_tr in q over 0.2 -> 0.8 and over 0.1 -> 0.4:  reflect: +0.12, -0.11;  Y: +1.53, +0.53;  T8: +0.38, -0.20;  T24: -0.41, -0.39
+      mine: reflect slope 0.2 -> 0.8 in (0.6, 1.5): +0.12: NOT as registered
+      mine: Y slope 0.2 -> 0.8 in (0.6, 1.5): +1.53: NOT as registered
+      rules that fall like k^2 (both slopes >= 1.7): none (mine: none): as registered
+      kappa_tr / [2 sin^2(q/2)/q] (phase-step floor) at q = 0.2, 0.4, 0.8:  reflect 11.30, 6.94, 3.50;  Y 1.28, 1.58, 2.79  (mine: all >= 0.7): as registered
+      kappa_tr / q:  reflect 5.63, 3.42, 1.66;  Y 0.64, 0.78, 1.32  (mine: all in (0.5, 2.5)): NOT as registered
+   mine: kappa_tr(T24) / kappa_tr(reflect) at q = 0.4, 0.8: 0.31, 0.20 (<= 0.5): as registered;  T24 flatter than reflect (slope -0.41 < +0.12): as registered;  T24 <= T8 at q = 0.4, 0.8: as registered
+   requirement kappa < 5e-06: smallest registered kappa_tr at any simulated k = 0.128 (('Y', 0.2)): requirement met at simulated k: False (registered: not met): as registered
+
+== one column start in mid-beam (c = 1/240): sigma_tr = (L - L_ref) sqrt(2 pi) sigma, cells ==
+   reflect  sigma_tr = 1.256, 1.301, 1.000 at q = 0.8, 0.4, 0.2;  / phase-step value 2 sin^2(q/2)/q: 3.31, 6.59, 10.03
+   T24      sigma_tr = 0.253, 0.398, 0.421 at q = 0.8, 0.4, 0.2;  / phase-step value 2 sin^2(q/2)/q: 0.67, 2.01, 4.22
+   mine: reflect / phase-step value in (1.0, 4.0): NOT as registered;  T24 / reflect at q = 0.4, 0.8: 0.31, 0.20 (<= 0.6): as registered
+
+== massive packets (coin angle 0.2; v = 0.45 c at q = 0.23), c = 0.1, golden ==
+   rule     q      v(cells/tick)  heading/c  kappa_lobe  kappa_tr
+   reflect  0.460  1.390          0.9889      1.101      0.906
+   reflect  0.230  0.909          0.9946      0.527      0.483
+   reflect  0.115  0.500          0.7672      0.339      0.344
+   Y        0.460  1.390          0.9886      0.589      0.312
+   Y        0.230  0.909          0.9951      0.263      0.200
+   Y        0.115  0.500          0.7664      0.427      0.416
+   T8       0.460  1.390          0.9892      0.810      0.735
+   T8       0.230  0.909          0.9949      0.530      0.520
+   T8       0.115  0.500          0.7614      0.483      0.513
+   T24      0.460  1.390          0.9931      0.463      0.510
+   T24      0.230  0.909          0.9915      0.397      0.464
+   T24      0.115  0.500          0.7609      0.458      0.519
+   heading = cell count within 5%: NOT as registered;  outside: reflect q 0.115: 0.767; Y q 0.115: 0.766; T8 q 0.115: 0.761; T24 q 0.115: 0.761  (q = 0.115: 0.66 wavelengths per sigma; the undislocated run already has L_ref = 0.0106)
+   mine: reflect log-slope of kappa_tr over q = 0.115 -> 0.46: +0.70 (>= 0.5): as registered;  T24 <= reflect at q = 0.46, 0.23: 0.510 vs 0.906, 0.464 vs 0.483: as registered
+
+== rest state (uniform positive-energy state at coin angle 0.2 on a small mesh with 3 column starts): residual after one tick ==
+   reflect: 1.6e-16;  Y: 2.0e-01;  T8: 2.5e-16;  T24: 2.5e-16
+   mine: reflect, T8, T24 exact (<= 1e-12): as registered;  Y not (>= 0.05): as registered
+
+== robustness (registered as checks, not pass/fail) ==
+   reflect  q 0.4: kappa_tr golden 1.369, random 1.226 (heading/c 1.050), dilute c = 0.025 1.406 (heading/c 1.000); factors 1.12, 1.03 (< 2.0): as registered
+            dilute, q = 0.2, 0.1: kappa_tr 1.207, 1.398
+   T24      q 0.4: kappa_tr golden 0.423, random 0.385 (heading/c 1.054), dilute c = 0.025 0.445 (heading/c 1.008); factors 1.10, 1.05 (< 2.0): as registered
+            dilute, q = 0.2, 0.1: kappa_tr 0.487, 0.643
+   everything x 2 (sigma 72, mesh 2600 x 960, c = 0.05, 48 starts):
+      reflect  q 0.2: heading/c 0.9943, kappa_lobe 1.298, kappa_tr 1.255   (sigma 36: 1.126)
+      reflect  q 0.1: heading/c 0.9831, kappa_lobe 1.160, kappa_tr 1.198   (sigma 36: 1.593)
+      T24      q 0.1: heading/c 0.9829, kappa_lobe 0.498, kappa_tr 0.550   (sigma 36: 0.731)
+
+== heating arithmetic (plan: 1.0e19 x kappa W against ~47 TW) ==
+   M v^2 x Omega x (v/c)^2 for the Earth = 1.040e+19 W per unit kappa (the plan's 1.0e19).  With f^-2 cells per axis the cell gradient is 2 g/c^2, which doubles it: 2.08e+19 W.
+   47 TW / 1.04e+19 W = 4.5e-06  (the plan's ~5e-6);  with the factor 2: 2.3e-06.
+
+====================================================================================================
+POST-HOC (designed after the registered runs above were seen; nothing below was registered)
+====================================================================================================
+Why: 'reflect' stays near 1.2-1.4 down to q = 0.1 while 'Y' falls (1.06, 0.31, 0.13) and my registered rule T does not beat Y at long waves.
+Reading: the walk has eight Dirac valleys (two x, two y substeps per tick).  A column start shifts the mesh by one cell = a phase K_x
+for a valley at wavevector K: flux 1/2 for the K_x = pi valleys, 1/4 for K_x = +-pi/2, 0 for K_x = 0.  A start rule that is sharp on the
+cell scale converts long waves into those valleys.  Rule 'W<M>' (wide splice) re-divides M columns into M + 1 at the starting row with a
+smooth isometry (not a unit-hop rule: see the sideways shares below); 'W<M>r' adds the rotation that keeps the rest state exact.
+
+== core scan: one column start, wave running along the columns (no phase step), sigma_y = 3/q, mesh at least 4 wavelengths wide ==
+   rule      sigma_tot (cells) at q = 0.4, 0.2, 0.1, 0.05, 0.025    | log-slope of the last halving | share of the scattered part outside the Gamma valley (lowest q)
+   reflect   0.9922, 0.9922, 0.9961, 0.9980, 0.9990   | -0.00 | 0.989
+   Y         0.1633, 0.0993, 0.0665, 0.0471, 0.0349   | +0.43 | 0.913
+   T24       0.4701, 0.3310, 0.3824, 0.4332, 0.4476   | -0.05 | 0.985
+   W16       0.0251, 0.0189, 0.0109, 0.0057, 0.0029   | +0.99 | 0.010
+   W16r      0.0352, 0.0330, 0.0211, 0.0113, 0.0057   | +0.98 | 0.012
+   transport-weighted sigma_tr:  reflect: 0.7803, 0.8633, 0.9223, 0.9578, 0.9777;  Y: 0.1096, 0.0738, 0.0539, 0.0409, 0.0318;  T24: 0.1214, 0.1784, 0.3235, 0.4114, 0.4392;  W16: 0.0080, 0.0090, 0.0057, 0.0030, 0.0015;  W16r: 0.0336, 0.0317, 0.0207, 0.0112, 0.0057
+   Y, part outside the Gamma valley: 0.1018, 0.0724, 0.0537, 0.0409, 0.0318;  log-slopes per halving +0.49, +0.43, +0.39, +0.36  (flux-1/4 valleys would give +0.5)
+   W16, part outside the Gamma valley: 5.07e-04, 3.04e-04, 1.34e-04, 6.13e-05, 2.95e-05
+   largest |norm - 1| 3.3e-16;  scan time 3.3 core-minutes
+
+== sector runs, massless, c = 0.1, golden (same readings as the registered table) ==
+   rule     q     heading/c  kappa_lobe  kappa_tr
+   W8       0.80   0.9971      0.875      0.634
+   W8       0.40   0.9870      0.348      0.067
+   W8       0.20   0.9786      0.051      0.031
+   W8       0.10   0.6510      0.016      0.063
+   W16      0.80   0.9971      0.748      0.503
+   W16      0.40   0.9869      0.331      0.050
+   W16      0.20   0.9785      0.047      0.028
+   W16      0.10   0.6510      0.015      0.062
+   W16r     0.80   0.9971      0.749      0.503
+   W16r     0.40   0.9868      0.326      0.046
+   W16r     0.20   0.9789      0.053      0.033
+   W16r     0.10   0.6520      0.025      0.073
+   W32r     0.80   0.9971      0.630      0.380
+   W32r     0.40   0.9867      0.305      0.032
+   W32r     0.20   0.9781      0.034      0.017
+   W32r     0.10   0.6512      0.016      0.065
+   T96      0.80   0.9961      0.045      0.062
+   T96      0.40   1.0037      0.051      0.057
+   W8: log-slope of kappa_tr over 0.2 -> 0.8: +2.18, over 0.1 -> 0.4: +0.04;  kappa_tr / q = 0.793, 0.168, 0.155, 0.631;  kappa_tr / reflect = 0.477, 0.049, 0.028, 0.040
+   W16: log-slope of kappa_tr over 0.2 -> 0.8: +2.09, over 0.1 -> 0.4: -0.17;  kappa_tr / q = 0.629, 0.124, 0.139, 0.625;  kappa_tr / reflect = 0.378, 0.036, 0.025, 0.039
+   W16r: log-slope of kappa_tr over 0.2 -> 0.8: +1.97, over 0.1 -> 0.4: -0.33;  kappa_tr / q = 0.629, 0.115, 0.164, 0.726;  kappa_tr / reflect = 0.379, 0.034, 0.029, 0.046
+   W32r: log-slope of kappa_tr over 0.2 -> 0.8: +2.24, over 0.1 -> 0.4: -0.51;  kappa_tr / q = 0.475, 0.081, 0.085, 0.653;  kappa_tr / reflect = 0.286, 0.024, 0.015, 0.041
+   taper length: kappa_tr at q = 0.4: T8 0.815, T24 0.423, T96 0.057;  at q = 0.8: 1.217, 0.261, 0.062
+   everything x 2 (sigma 72, c = 0.05):
+      Y        q 0.2: heading/c 0.9939, kappa_lobe 0.295, kappa_tr 0.129
+      Y        q 0.1: heading/c 0.9853, kappa_lobe 0.078, kappa_tr 0.064
+      W16r     q 0.1: heading/c 0.9857, kappa_lobe 0.035, kappa_tr 0.022
+
+== sector runs, massive (coin angle 0.2), c = 0.1 ==
+   W16      q 0.46: heading/c 0.9890, kappa_lobe 0.348, kappa_tr 0.067   (reflect 0.906, Y 0.312)
+   W16      q 0.23: heading/c 0.9950, kappa_lobe 0.090, kappa_tr 0.042   (reflect 0.483, Y 0.200)
+   W16r     q 0.46: heading/c 0.9891, kappa_lobe 0.343, kappa_tr 0.062   (reflect 0.906, Y 0.312)
+   W16r     q 0.23: heading/c 0.9949, kappa_lobe 0.088, kappa_tr 0.042   (reflect 0.483, Y 0.200)
+   rest-state residual: W8: 5.6e-02;  W16: 2.9e-02;  W16r: 1.5e-15;  W32r: 1.4e-15
+   W8: share of an up-mover's probability sent to a child that is not one of its two nearest: largest 3.69e-02, mean 1.06e-02 (zero would be a unit-hop rule)
+   W16: share of an up-mover's probability sent to a child that is not one of its two nearest: largest 7.61e-02, mean 1.56e-02 (zero would be a unit-hop rule)
+   W32: share of an up-mover's probability sent to a child that is not one of its two nearest: largest 1.14e-01, mean 1.98e-02 (zero would be a unit-hop rule)
+
+== what the post-hoc runs say (written after them) ==
+   reflect: sigma_tot -> 0.999 cell at q = 0.025 and 98.9% of it leaves the Gamma valley: the conjecture holds for the sharp rule, and its mechanism is valley conversion.
+   W16 / W16r: sigma_tot = 0.0029 / 0.0057 cell at q = 0.025, halving with q (last slopes +0.99 / +0.98): 348x / 174x below reflect and still falling like q^1.
+   Sector runs (wave across the columns), W16r: kappa_tr = 0.046 at q 0.4, 0.033 at q 0.2, 0.022 at q 0.1 (the last with sigma 72): log-slopes +0.49, +0.55: it falls,
+   but about like sqrt(q), not like q; my hand estimate of a phase-step floor 2 sin^2(q/2)/q is not confirmed either (W16r is at 0.23, 0.33, 0.45 of it).
+   Extrapolations (not measurements): kappa = 0.23 q (scan) reaches 5e-06 at q = 2e-05;  kappa = 0.071 sqrt(q) (sector) at q = 5e-09.
+   Either needs the measured law to hold for 3 to 7 more decades of q, and the cell to be that much smaller than every wavelength that matters.
+   Smallest kappa_tr actually measured in a sector run: 0.0171; smallest sigma_tot in the scan: 0.0029 cell.  Neither is below 5e-06.
+   Caveats: W is not a unit-hop rule; Y and W8/W16 do not keep the rest state (W..r and reflect/T do); slow massive packets below q = 0.115 were not run;
+   the massive q = 0.115 headings (0.76-0.77 of the cell count) were not rechecked with a wider packet.
+
+m2: 15 of 23 registered comparisons as registered; not: M2 heading = cell count (massless, every rule and k) [plan]; M2 critic: every registered rule keeps kappa_lobe within 0.3-2 at the plan's three k [critic]; M2 T24 leaves the band downwards (lobe) [mine]; M2 reflect: kappa_tr falls about like q [mine]; M2 Y: kappa_tr falls about like q [mine]; M2 kappa_tr / q of order one for reflect and Y [mine]; M2 single start: reflect = phase step + a core of the same order [mine]; M2 heading = cell count (massive, every rule and k) [plan]   (runtime 0 s)

@@ -1,0 +1,47 @@
+== A1. radial chain with discrete births: a bound body while its surroundings grow by a factor 2 ==
+   400 cells -> about 800; body width 4.0 cells; read at r = (40, 80, 160) cells; growth rates 4x apart (T0 = 20000, 80000 ticks)
+   rule            rate | at a = 2: pull from current, from tally (r = 40 / 80 / 160)        | mean tally/true, a in [1.5,2] | d ln G_tally/d ln a (r = 80) | mean tally/current - 1 (r = 80)
+   copy all        fast | current 1.0003 / 0.9974 / 0.9978   tally 0.0795 / -0.0166 / -0.1374 | 0.2391 / 0.0651 / 0.0597      | -1.139e+00                | -9.352e-01
+   shared+copied   fast | current 1.0000 / 1.0000 / 1.0000   tally 2.0075 / 2.0019 / 1.9998 | 1.8169 / 1.6988 / 1.7689      | +2.360e+00                | +6.987e-01
+   relax           fast | current 1.0000 / 0.9986 / 0.9992   tally 1.0001 / 0.9981 / 0.9988 | 1.0002 / 1.0001 / 1.0000      | +5.729e-04 +- 7.8e-04      | +4.333e-05 +- 2.8e-05 (12 seeds)
+   relax           slow | current 0.9999 / 0.9999 / 0.9999   tally 0.9999 / 0.9999 / 0.9998 | 1.0000 / 1.0000 / 1.0000      | +3.458e-04 +- 1.6e-04      | -6.946e-07 +- 5.8e-06 (12 seeds)
+   fixed           fast | current 1.0000 / 1.0000 / 1.0000   tally 1.0032 / 1.0006 / 1.0001 | 1.0027 / 1.0009 / 0.9978      | -9.978e-03                | +7.980e-04
+   diffuse         fast | current 1.0000 / 1.0000 / 1.0000   tally 1.0182 / 1.0593 / 1.2151 | 1.0153 / 1.0680 / 1.2428      | -1.869e-01 +- 7.6e-02      | +6.453e-02 +- 1.7e-03 (4 seeds)
+   diffuse         slow | current 1.0000 / 1.0000 / 1.0000   tally 1.0028 / 1.0154 / 1.0505 | 1.0038 / 1.0169 / 1.0626      | -5.468e-02 +- 2.6e-02      | +1.578e-02 +- 9.8e-04 (4 seeds)
+
+   pre-registered ablations (no relaxation), tally-read G at a = 2, r = 80:
+     copy all       : -0.017 (predicted 0.0) -> as predicted: FAILS;  d G/d ln a = -1.14
+     shared+copied  : 2.002 (predicted 2.0) -> as predicted: FAILS;  d G/d ln a = +2.36
+
+== A2. how drift and mismatch scale; extrapolation to the Moon's orbit (H0 r/c = 2.8e-18) ==
+   limits: |d ln G/d ln a| <= 3.5e-04 (lunar ranging, 2 sigma), |tally/current - 1| <= 2.5e-05 (Galileo redshift test)
+   (a) on the chain (discrete births, 12 seeds): mismatch at r = 80: fast +4.33e-05 +- 2.8e-05, slow -6.95e-07 +- 5.8e-06; paper value H/kappa: +2.88e-05, +7.20e-06
+       drift at r = 80: fast +5.73e-04 +- 7.8e-04, slow +3.46e-04 +- 1.6e-04;  rms fluctuation of the tally-read pull: fast 1.7e-02, slow 1.0e-02
+       the seed noise is too large to measure a power of H on the chain; the power is measured below with smooth creation
+   (c) on the chain: mismatch at r = 80: fast +6.45e-02, slow +1.58e-02: power of H 1.02, power of r 2.02 -> at the Moon (Planck cells): 1 (saturated): G within 3%: NO; FAIL
+   (a) with smooth creation (shells of sim_edge item 3 + relaxation), bound body, read 10 body radii out, a = 1 -> 2:
+       inheritance        cells per Hubble length | mean tally/true | mismatch (a in [1.5,2])  paper H/kappa | drift d G/d ln a
+       shared current, copied tally fast:     4500       | 1.00080         | +2.531e-04             +3.360e-04  | -3.663e-04
+       shared current, copied tally slow:    18000       | 1.00022         | +6.327e-05             +8.399e-05  | -1.061e-04
+       copy everything              fast:     4500       | 1.00013         | -2.529e-04             -3.360e-04  | -2.837e-05
+       copy everything              slow:    18000       | 1.00005         | -6.326e-05             -8.399e-05  | -2.164e-05
+       shared current, copied tally: power of H: mismatch 1.00, drift 0.89 (needed >= 0.7); extrapolated to H0 x Planck tick = 1.2e-61: mismatch 3.6e-61, drift 5.5e-55 -> PASS
+       copy everything: power of H: mismatch 1.00, drift 0.20 (needed >= 0.7); extrapolated to H0 x Planck tick = 1.2e-61: mismatch 3.7e-61, drift 2.2e-16 -> FAIL
+
+== A3. relaxation time of a tally that starts twice too large, static chain ==
+   relax         : half-way times at r = 20, 40, 80: [12.5, 29.5, 67.5] ticks -> exponent 1.22 (pre-registered 1.0 +- 0.3): as predicted; needed <= 1.3: PASS
+   diffuse       : half-way times at r = 20, 40, 80: [143.0, 642.5, 2655.5] ticks -> exponent 2.11 (pre-registered 2.0 +- 0.3): as predicted; needed <= 1.3: FAIL
+   shared+copied : never relaxes within 60000 ticks (the mismatch is remembered)
+
+== A4. rule (b), fixed 2^(-1/3) per bisection ==
+   smooth version (exact by construction): tally-read G at a = 2: 1.0006; drift -9.98e-03
+   per-cell clocks with phases (constructed, not simulated): rms spurious pull / Newtonian pull at r = 60..100: 12.2 (pre-registered >= 1): as predicted: FAILS as a local rule
+
+== A5. rerun of Test 3 (sim_edge item 3 shells, subclassed): lump growth read from the tally gradient ==
+   (a) copy everything + relaxation                                     | growth x  6.0292 (linear theory x6.0128; ratio 1.0027) | exponent +1.0022 | PASS
+   (a) shared current + copied tally + relaxation                       | growth x  6.0338 (linear theory x6.0128; ratio 1.0035) | exponent +1.0025 | PASS
+   (a) shared current + copied tally + relaxation, pull from current    | growth x  6.0315 (linear theory x6.0128; ratio 1.0031) | exponent +1.0024 | PASS
+   copy everything, no relaxation                                       | growth x -1.2665 (linear theory x6.0128; ratio -0.2106) | exponent -1.4997 (pre-registered -1.50) | as predicted: FAILS
+   shared current + copied tally, no relaxation                         | growth x 15.4271 (linear theory x6.0128; ratio 2.5657) | exponent +1.6311 (pre-registered +1.63) | as predicted: FAILS
+
+runtime 117 s

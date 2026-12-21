@@ -1,0 +1,2 @@
+tau Omega = 1e-04: (dP/dt)/P / (Omega^2 tau) = 1.441   (expected 1.5 for equal masses)
+tau Omega = 3e-04: (dP/dt)/P / (Omega^2 tau) = 1.342   (expected 1.5 for equal masses)

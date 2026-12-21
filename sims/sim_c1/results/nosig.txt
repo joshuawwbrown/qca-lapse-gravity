@@ -1,0 +1,15 @@
+== no-signalling with the breathing (conserved) record, exact, ring of 12 cells ==
+   record covariance C = sigma^2 L L^T: rank 11 of 12 (null space = total mass on a ring; in open 3D space also the dipole); C restricted to Bob's cells: smallest eigenvalue 6.072e-02 (non-singular)
+   Alice: nothing              Bob record TV <= 0.0e+00;  Bob reduced state change after 1 tick 0.0e+00, 3 ticks 0.0e+00;  ablation (Bob reads the potential record) TV = 0.000
+   Alice: unitary H            Bob record TV <= 8.3e-17;  Bob reduced state change after 1 tick 1.1e-16, 3 ticks 1.1e-16;  ablation (Bob reads the potential record) TV = 0.065
+   Alice: unitary rot          Bob record TV <= 0.0e+00;  Bob reduced state change after 1 tick 1.4e-17, 3 ticks 6.9e-18;  ablation (Bob reads the potential record) TV = 0.054
+   Alice: move mass (swap)     Bob record TV <= 0.0e+00;  Bob reduced state change after 1 tick 0.0e+00, 3 ticks 0.0e+00;  ablation (Bob reads the potential record) TV = 0.130
+   Alice: measure position     Bob record TV <= 0.0e+00;  Bob reduced state change after 1 tick 0.0e+00, 3 ticks 0.0e+00;  ablation (Bob reads the potential record) TV = 0.000
+   Alice: measure in H basis   Bob record TV <= 1.7e-16;  Bob reduced state change after 1 tick 2.2e-16, 3 ticks 2.2e-16;  ablation (Bob reads the potential record) TV = 0.065
+   Bob-region record for Alice's mass on cell 1 vs 2: component means differ by 0.0e+00; sampled records with common noise differ by 0.0e+00 (the stencil is local)
+   pre-registered: every difference <= 1e-09: PASS  (largest: record 1.7e-16, reduced state 2.2e-16)
+   pre-registered ablation must differ by >= 0.05: FAILS (as predicted)  (largest TV 0.130)
+== what changed in the Kraus operators ==
+   exponent per tick: Alice's superposition alone 0.2533, Bob's alone 0.2533, both together 0.2480; cross term -0.2586 (old per-cell rule: exactly 0).  The update factor is a pair sum over the whole configuration; kernel C^+ at separations 1, 3, 6 cells: +4.222, -0.313, -4.458
+   branches of different total mass are in range(L): False -> coherence killed in one tick (the record carries the total mass without noise)
+   decoherence x record noise for a unit difference in each Fourier mode: 0.125000 .. 0.125000 (Plan D bound 1/8 = 0.125, saturated)

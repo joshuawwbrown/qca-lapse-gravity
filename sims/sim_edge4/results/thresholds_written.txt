@@ -1,0 +1,2 @@
+2026-12-13T14:32:17Z 5b8fea58bdb907c110709c0704898a42  thresholds.py
+2026-12-13T15:11:03Z 040724fb4f11aa56f8bbe0f20b1ba030  thresholds.py (amendments A1-A4 appended; nothing above AMENDMENTS edited)

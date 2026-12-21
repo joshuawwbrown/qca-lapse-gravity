@@ -1,0 +1,7 @@
+Run notes (kept as they happened)
+15:35:47Z  both workers started; each began with a q = 0.0125 core scan (2048 x 3840 mesh).
+~15:41Z    worker 1 disappeared without a traceback while both workers were in the Fourier analysis of those scans (most likely the 8 GB memory limit; not verified);
+           it had written nothing.  Worker 0 was not affected (its scan finished: S-cos-16, q 0.0125).  About 7 core-minutes lost.
+15:43:54Z  worker 1 restarted with the same job list (no job list or code path of the physics changed; s_runs.py got claim files and a 'rev' helper mode).
+15:55:52Z  worker 0 finished its list; a helper process (s_runs.py 1 rev) started on worker 1's list from its cheap end.
+15:59:38Z  all registered runs finished (151 scans, 61 sector runs). POST-HOC runs (s_posthoc.py) started after this line.

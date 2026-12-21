@@ -1,0 +1,85 @@
+[    8.4s] T1        beam splitter T=0.5 exact                               PASS                         eng=P(T)=0.500000000000 ref=0.500000000000 maxdiff=1.1e-16
+[    8.4s] T1        beam splitter T=0.5 sampled N=100000                    PASS                         eng=f(T)=0.5002 ref=0.5000 worst z=0.13
+[    8.4s] T1        beam splitter T=0.9 exact                               PASS                         eng=P(T)=0.900000000000 ref=0.900000000000 maxdiff=1.1e-16
+[    8.4s] T1        beam splitter T=0.9 sampled N=100000                    PASS                         eng=f(T)=0.9005 ref=0.9000 worst z=0.55
+[   35.5s] T2        MZ phase sweep (17 phases) exact P(DE)=cos^2(phi/2)     PASS                         eng=maxdiff=4.4e-16 ref=cos^2 
+[   35.5s] T2        MZ phase sweep sampled N=20000/phase                    PASS                         eng=worst z=2.52 ref=- 
+[   35.5s] T2        MZ visibility, no marker (exact)                        PASS                         eng=1.000000000000 ref=1 
+[  113.7s] T2        which-path marker chi=0.000pi (none) V exact            PASS                         eng=V=1.0000000000 ref=cos(chi)=1.0000000000 (ref 1.0000000000) fringe maxdiff=4.4e-16
+[  113.7s] T2        which-path marker chi=0.000pi V sampled                 PASS                         eng=1.0000+-0.0000 ref=1.0000 
+[  113.7s] T2        which-path marker chi=0.125pi (partial) V exact         PASS                         eng=V=0.9238795325 ref=cos(chi)=0.9238795325 (ref 0.9238795325) fringe maxdiff=3.3e-16
+[  113.7s] T2        which-path marker chi=0.125pi V sampled                 PASS                         eng=0.9231+-0.0019 ref=0.9239 
+[  113.7s] T2        which-path marker chi=0.250pi (partial) V exact         PASS                         eng=V=0.7071067812 ref=cos(chi)=0.7071067812 (ref 0.7071067812) fringe maxdiff=4.4e-16
+[  113.7s] T2        which-path marker chi=0.250pi V sampled                 PASS                         eng=0.7024+-0.0036 ref=0.7071 
+[  113.7s] T2        which-path marker chi=0.375pi (partial) V exact         PASS                         eng=V=0.3826834324 ref=cos(chi)=0.3826834324 (ref 0.3826834324) fringe maxdiff=3.3e-16
+[  113.7s] T2        which-path marker chi=0.375pi V sampled                 PASS                         eng=0.3780+-0.0046 ref=0.3827 
+[  113.7s] T2        which-path marker chi=0.500pi (full) V exact            PASS                         eng=V=0.0000000000 ref=cos(chi)=0.0000000000 (ref 0.0000000000) fringe maxdiff=2.2e-16
+[  113.7s] T2        which-path marker chi=0.500pi V sampled                 PASS                         eng=-0.0032+-0.0050 ref=0.0000 
+[  143.9s] T2        eraser diag readout, cond. on m+: V                     PASS                         eng=exact 1.0000000000 / samp 1.0000+-0.0000 ref=1.0000 joint maxdiff=2.2e-16
+[  143.9s] T2        eraser diag readout, cond. on m-: V                     PASS                         eng=exact 1.0000000000 / samp 1.0000+-0.0000 ref=1.0000 joint maxdiff=2.2e-16
+[  143.9s] T2        eraser diag-delayed readout, cond. on m+: V             PASS                         eng=exact 1.0000000000 / samp 1.0000+-0.0000 ref=1.0000 joint maxdiff=2.2e-16
+[  143.9s] T2        eraser diag-delayed readout, cond. on m-: V             PASS                         eng=exact 1.0000000000 / samp 1.0000+-0.0000 ref=1.0000 joint maxdiff=2.2e-16
+[  143.9s] T2        eraser Z readout, cond. on m+: V                        PASS                         eng=exact 0.0000000000 / samp 0.0046+-0.0071 ref=0.0000 joint maxdiff=1.1e-16
+[  143.9s] T2        eraser Z readout, cond. on m-: V                        PASS                         eng=exact 0.0000000000 / samp 0.0072+-0.0070 ref=0.0000 joint maxdiff=1.1e-16
+[  143.9s] T2        eraser Z-delayed readout, cond. on m+: V                PASS                         eng=exact 0.0000000000 / samp 0.0006+-0.0071 ref=0.0000 joint maxdiff=1.1e-16
+[  143.9s] T2        eraser Z-delayed readout, cond. on m-: V                PASS                         eng=exact 0.0000000000 / samp 0.0002+-0.0071 ref=0.0000 joint maxdiff=1.1e-16
+[  143.9s] T2        decoherence: 0 weak markers chi=pi/6, V                 PASS                         eng=1.0000000000 ref=cos^n=1.0000000000 
+[  143.9s] T2        decoherence: 1 weak markers chi=pi/6, V                 PASS                         eng=0.8660254038 ref=cos^n=0.8660254038 
+[  143.9s] T2        decoherence: 2 weak markers chi=pi/6, V                 PASS                         eng=0.7500000000 ref=cos^n=0.7500000000 
+[  143.9s] T2        decoherence: 3 weak markers chi=pi/6, V                 PASS                         eng=0.6495190528 ref=cos^n=0.6495190528 
+[  143.9s] T2        decoherence: 4 weak markers chi=pi/6, V                 PASS                         eng=0.5625000000 ref=cos^n=0.5625000000 
+[  284.7s] T3        CHSH A-first(2,6) exact                                 PASS                         eng=S=2.828427124746 ref=2sqrt2=2.828427124746 maxdiff=1.7e-16
+[  284.7s] T3        CHSH A-first(2,6) sampled 4x100000                      PASS                         eng=S=2.8263+-0.0045 ref=2.8284 worst outcome z=2.19
+[  284.7s] T3        CHSH B-first(6,2) exact                                 PASS                         eng=S=2.828427124746 ref=2sqrt2=2.828427124746 maxdiff=1.7e-16
+[  284.7s] T3        CHSH B-first(6,2) sampled 4x100000                      PASS                         eng=S=2.8215+-0.0045 ref=2.8284 worst outcome z=2.93
+[  284.7s] T3        CHSH equal(4,4) order AB exact                          PASS                         eng=S=2.828427124746 ref=2sqrt2=2.828427124746 maxdiff=1.7e-16
+[  284.7s] T3        CHSH equal(4,4) order AB sampled 4x100000               PASS                         eng=S=2.8292+-0.0045 ref=2.8284 worst outcome z=2.12
+[  284.7s] T3        CHSH equal(4,4) order BA exact                          PASS                         eng=S=2.828427124746 ref=2sqrt2=2.828427124746 maxdiff=1.7e-16
+[  284.7s] T3        CHSH equal(4,4) order BA sampled 4x100000               PASS                         eng=S=2.8338+-0.0045 ref=2.8284 worst outcome z=1.58
+[  284.7s] T3        joint dist. independent of resolution order/timing (exact) PASS                         eng=max diff=5.6e-17 ref=0 
+[  499.9s] T3b       no-signalling, Bob pol b=pi/8: exact over 7 Alice conds PASS                         eng=max dP_Bob=0.0e+00 ref=0 (Bob vs ref 1.7e-16) 
+[  499.9s] T3b       no-signalling, Bob pol b=pi/8: sampled 7x100000         PASS                         eng=chi2 p=0.132 ref=- 
+[  499.9s] T3b       no-signalling, Bob pol b'=3pi/8: exact over 7 Alice conds PASS                         eng=max dP_Bob=5.6e-17 ref=0 (Bob vs ref 1.1e-16) 
+[  499.9s] T3b       no-signalling, Bob pol b'=3pi/8: sampled 7x100000       PASS                         eng=chi2 p=0.504 ref=- 
+[  499.9s] T3b       no-signalling, Bob Bob MZ phi=1.0: exact over 7 Alice conds PASS                         eng=max dP_Bob=1.1e-16 ref=0 (Bob vs ref 3.3e-16) 
+[  499.9s] T3b       no-signalling, Bob Bob MZ phi=1.0: sampled 7x100000     PASS                         eng=chi2 p=0.549 ref=- 
+[  579.7s] T4        GHZ Mermin, resolution order 1>2>3 (2, 5, 8)            PASS                         eng=exact 4.0000000000 / samp 4.0000+-0.0000 ref=4 maxdiff=1.7e-16
+[  579.7s] T4        GHZ Mermin, resolution order 1>3>2 (2, 8, 5)            PASS                         eng=exact 4.0000000000 / samp 4.0000+-0.0000 ref=4 maxdiff=1.7e-16
+[  579.7s] T4        GHZ Mermin, resolution order 2>1>3 (5, 2, 8)            PASS                         eng=exact 4.0000000000 / samp 4.0000+-0.0000 ref=4 maxdiff=1.7e-16
+[  579.7s] T4        GHZ Mermin, resolution order 3>1>2 (5, 8, 2)            PASS                         eng=exact 4.0000000000 / samp 4.0000+-0.0000 ref=4 maxdiff=1.7e-16
+[  579.7s] T4        GHZ Mermin, resolution order 2>3>1 (8, 2, 5)            PASS                         eng=exact 4.0000000000 / samp 4.0000+-0.0000 ref=4 maxdiff=1.7e-16
+[  579.7s] T4        GHZ Mermin, resolution order 3>2>1 (8, 5, 2)            PASS                         eng=exact 4.0000000000 / samp 4.0000+-0.0000 ref=4 maxdiff=1.7e-16
+[  579.7s] T4        GHZ Mermin, resolution order all equal (5, 5, 5)        PASS                         eng=exact 4.0000000000 / samp 4.0000+-0.0000 ref=4 maxdiff=1.7e-16
+[  584.3s] T5        nested interferometer (theta=pi/2, 9 outer phases) exact PASS                         eng=maxdiff=5.6e-16 ref=- 
+[  584.3s] T5        nested interferometer sampled N=20000 x2                PASS                         eng=worst z=1.80 ref=- 
+[  588.4s] T6        unequal arms (delta=4 ticks): V, exact                  PASS                         eng=V=0.00e+00, maxdiff=2.8e-16 ref=V=0 (time-bin modes) 
+[  588.4s] T6        unequal arms sampled N=20000 x2                         PASS                         eng=worst z=3.14 ref=- 
+[  597.4s] T7        HOM same pol, same tick: distinguishable packets (design as specified) FAIL (expected)              eng=P(coinc)=0.500000 (samp 0.4975) ref=0.000000 maxdiff=0.500
+[  597.4s] T7        HOM same pol, same tick: bosonic extension              PASS                         eng=P(coinc)=0.000000 (samp 0.0000) ref=0.000000 maxdiff=1.1e-16 z=0.59
+[  597.4s] T7        HOM orthogonal pol: distinguishable packets (design as specified) PASS                         eng=P(coinc)=0.500000 (samp 0.5014) ref=0.500000 maxdiff=1.1e-16 z=0.46
+[  597.4s] T7        HOM orthogonal pol: bosonic extension                   PASS                         eng=P(coinc)=0.500000 (samp 0.4994) ref=0.500000 maxdiff=1.1e-16 z=0.24
+[  597.4s] T7        HOM delayed 2 ticks: distinguishable packets (design as specified) PASS                         eng=P(coinc)=0.500000 (samp 0.4987) ref=0.500000 maxdiff=1.1e-16 z=1.09
+[  597.4s] T7        HOM delayed 2 ticks: bosonic extension                  PASS                         eng=P(coinc)=0.500000 (samp 0.4997) ref=0.500000 maxdiff=1.1e-16 z=0.78
+[  612.9s] T8        entanglement swapping (CNOT-cell BSM) exact, 4 settings PASS                         eng=maxdiff=4.2e-17; S|class={'Phi+': 2.8284271247461903, 'Phi-': 2.8284271247461903, 'Psi+': 2.8284271247461903, 'Psi-': 2.8284271247461903} ref=2sqrt2 per class 
+[  612.9s] T8        entanglement swapping (CNOT-cell) sampled 4x20000       PASS                         eng=worst z=2.43; S|class=Phi+:2.819,Phi-:2.823,Psi+:2.829,Psi-:2.818 ref=- 
+[  613.0s] T8        entanglement swapping, linear-optics BSM, distinguishable packets FAIL (expected)              eng=maxdiff=0.107; S|psi-=1.414214 ref=2sqrt2 
+[  613.0s] T8        entanglement swapping, linear-optics BSM, bosonic ext. exact PASS                         eng=maxdiff=4.2e-17; S|psi-=2.828427 ref=2sqrt2 
+[  613.0s] ABL       no board: 50/50 splitter                                FAILS (as predicted)         eng=P(double click)=0.250, P(none)=0.250 ref=0, 0 maxdiff=0.250
+[  613.0s] ABL       no board: CHSH A-first                                  FAILS (as predicted)         eng=S=0.7071 ref=2.8284 
+[  613.0s] ABL       no board: CHSH equal                                    FAILS (as predicted)         eng=S=0.7071 ref=2.8284 
+[  613.0s] ABL       per-packet scalars: CHSH A-first                        FAILS (as predicted)         eng=S=1.4142 ref=2.8284 
+[  613.0s] ABL       per-packet scalars: CHSH equal                          FAILS (as predicted)         eng=S=1.4142 ref=2.8284 
+[  613.0s] ABL       per-packet scalars: GHZ Mermin                          FAILS (as predicted)         eng=M=0.0000 ref=4 
+[  613.1s] ABL       literal resolver: nested interferometer                 FAILS (as predicted)         eng=maxdiff=0.354 ref=0 
+[  613.1s] ABL       literal resolver: plain MZ (control; should still pass) PASS                         eng=maxdiff=4.4e-16 ref=0 
+[  613.1s] ABL       literal resolver: Bob MZ stats vs Alice measures/not    FAILS (as predicted)         eng=P_B1: a=0.5000, none=0.7702 ref=equal dP=0.270
+[  613.1s] ABL       literal resolver: CHSH A-first                          FAILS (as predicted)         eng=S=1.4142 ref=2.8284 
+[  613.1s] ABL       loose merge: full which-path marker                     FAILS (as predicted)         eng=V=1.0000 ref=0 
+[  613.1s] ABL       loose merge: CHSH A-first                               FAILS (as predicted)         eng=S=1.4142, maxdiff=0.780 ref=2.8284 
+[  613.1s] ABL       same-tick resolver ignores board: 50/50 splitter        FAILS (as predicted)         eng=P(inconsistent)=0.500 ref=0 
+[  613.1s] ABL       same-tick resolver ignores board: CHSH A-first          FAILS (as predicted)         eng=S=1.4142, P(inconsistent)=0.625 ref=2.8284 A-first still has same-tick +/- detectors
+[  613.1s] ABL       same-tick resolver ignores board: CHSH equal            FAILS (as predicted)         eng=S=0.0000, P(inconsistent)=0.750 ref=2.8284 Alice and Bob on the same tick
+[  613.1s] ABL       marker resolves (POVM): partial-marker visibility       does NOT fail                eng=max|V-cos chi|=1.1e-16 ref=0 visibility alone cannot detect it
+[  613.1s] ABL       marker resolves: delayed eraser, V given m+             FAILS (as predicted)         eng=V=0.0000 ref=1 
+
+82/83 rows as required.  runtime 613s

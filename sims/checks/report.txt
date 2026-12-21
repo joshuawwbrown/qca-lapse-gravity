@@ -1,0 +1,35 @@
+**1. Verdicts**
+- Gravity-as-flow: fixable. Steady diffusion into a sink gives n = n∞(1 − a/r) and 1/r² flux in 3D (lattice solve, residual 1.5e-3), so inverse-square force and first-order redshift arrive together. It is not the river model: a conserved current has drift speed ∝ 1/r², while Gullstrand–Painlevé needs √(2GM/r), not a conserved flow.
+- Gravitational time dilation: works at first order (rate ∝ n). Second order fails: orbits integrated with rate 1 − a/r gave perihelion advance 1.168× GR (7/6; Mercury excludes it); exp(−a/r) gave 1.001×.
+- Zigzag dilation: fixable, exact under the part 2 rule.
+- Propagation at c: ruled out as stated. A heading-preserving walk's front moves at c, but its share decays as e^(−t/τ); the bulk is diffusive (3D sim, τ = 20: rms 277 at t = 2000). GW170817 pins gravity's speed to c within about 1e-15, and a scalar density cannot carry spin-2 waves.
+- Falling by nudges: ruled out. The T bath has a rest frame, so a mover meets more T head-on (Le Sage drag). In my 1D sim a walker reversed by T hits has no inertia: it forgets its velocity as exp(−2qt) and settles to the bath's drift. My estimate (not simulated) puts drag far above gravity; orbits would decay.
+
+**2. Errors in the spec**
+- "Speed set by reversal rate": wrong. One reversal probability gives mean v = 0 (sim). Two rates are needed, q_R = a/k and q_L = a·k; then v = (k²−1)/(k²+1) and tick rate = a√(1−v²) (sim: 0.3849 vs 0.3852 at v = 0.923). Raising one rate alone makes moving clocks tick faster (1.82× at v = 0.82).
+- "Velocity is not stored": k is stored momentum. Without it there is no first law.
+- Consequence: moving matter burns T ∝ m/γ and photons none, so the source is the stress-energy trace (Nordström scalar gravity). Radiation gravitates (BBN, CMB).
+- Yukawa: correct only if injection goes into empty cells, source p(1−n): fitted range 4.99 vs √(D/p) = 5.00. The vacuum then sits jammed at n = 1. Occupancy-blind injection has no steady state.
+- "Random graph": a generic one has no dimension (20,000-node Erdős–Rényi: everything within 7 hops). Use a random geometric graph of spectral dimension 3. In 2D the potential is ln r (40,000 nodes: log-fit residual 9× smaller than 1/r), so 2D runs cannot test 1/r.
+- Light slowed by clock rate alone bends 2.00 GM/c²b (ray trace); observation needs 4.
+
+**3. Rule changes before simulating**
+1. A particle is two amplitudes (right, left) per cell. Each funded update mixes them by angle θ = m × local funding fraction f, then shifts. Momentum lives in the phase gradient. Delete the nudge rule: in my quantum-walk sim a packet at rest in a gradient g of f accelerated at −g for three masses (within 1.3%), giving free fall and equivalence together.
+2. A hop needs source and target cells both funded (rate ∝ f²); a tick needs one (∝ f). Ray trace: 4.006 GM/c²b.
+3. Feed T from the boundary only; each matter event burns T with small probability, so the sink scales with mass; make T's hop rate ∝ 1/n, so ln n is harmonic and rate = exp(−a/r).
+Caveat: rules 2 and 3 were checked as continuum equations only; whether 0/1 occupancy permits hop rate ∝ 1/n is untested.
+
+**4. Predictions**
+- Source strength tracks event rate, not energy: composition- and temperature-dependent active gravitational mass. Kreuzer-type experiments and lunar laser ranging already bound this.
+- Free fall is −g·θ/tanθ (seen: 0.987 at θ = 0.2), so heavier particles fall slower by roughly (m/m_cell)²/3: about 1e-39 for a proton with Planck cells, untestable today.
+
+**5. Reading**
+- Hamilton and Lisle, "The river model of black holes" (2008).
+- Feynman and Hibbs (checkerboard); Gaveau, Jacobson, Kac, Schulman (1984).
+- Bialynicki-Birula (1994); D'Ariano and Perinotti (2014): Dirac cellular automata.
+- Bell, "How to teach special relativity" (reciprocity).
+- Edwards (ed.), "Pushing Gravity"; Carlip, "Aberration and the speed of gravity" (2000).
+- Collins et al. (2004), Planck-scale preferred frames; Bombelli, Henson, Sorkin (2009).
+- Will, "The Confrontation between General Relativity and Experiment".
+
+Unverified: the Fermi/GRB dispersion bounds. Inconclusive: my small Monte Carlo of the literal 0/1 rule. Scripts: /home/claude/checks/ (cloud workspace only).

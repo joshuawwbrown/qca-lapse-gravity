@@ -1,0 +1,27 @@
+(a) fcc lattice of spheres with nearest-neighbour springs: three acoustic branches (speeds in units a*sqrt(K/m))
+  k along [100]: speeds 0.7071 0.7071 1.0000
+      speed 0.7071: e.k = 0.000;  strain content  plus 0.0e+00  cross 0.0e+00  breathing 0.0e+00  longitudinal 0.000  vector 1.000
+      speed 0.7071: e.k = 0.000;  strain content  plus 0.0e+00  cross 0.0e+00  breathing 0.0e+00  longitudinal 0.000  vector 1.000
+      speed 1.0000: e.k = 1.000;  strain content  plus 0.0e+00  cross 0.0e+00  breathing 0.0e+00  longitudinal 1.000  vector 0.000
+  k along [110]: speeds 0.5000 0.7071 1.1180
+      speed 0.5000: e.k = 0.000;  strain content  plus 0.0e+00  cross 0.0e+00  breathing 0.0e+00  longitudinal 0.000  vector 1.000
+      speed 0.7071: e.k = 0.000;  strain content  plus 0.0e+00  cross 0.0e+00  breathing 0.0e+00  longitudinal 0.000  vector 1.000
+      speed 1.1180: e.k = 1.000;  strain content  plus 0.0e+00  cross 0.0e+00  breathing 0.0e+00  longitudinal 1.000  vector 0.000
+  k along [111]: speeds 0.5774 0.5774 1.1547
+      speed 0.5774: e.k = 0.000;  strain content  plus 7.7e-34  cross 0.0e+00  breathing 3.1e-33  longitudinal 0.000  vector 1.000
+      speed 0.5774: e.k = 0.000;  strain content  plus 6.9e-33  cross 3.1e-33  breathing 7.7e-34  longitudinal 0.000  vector 1.000
+      speed 1.1547: e.k = 1.000;  strain content  plus 3.9e-34  cross 3.5e-33  breathing 3.5e-33  longitudinal 1.000  vector 0.000
+  4000 random directions: slow shear 0.5000..0.7071, fast shear 0.5810..0.7071, compression 1.0000..1.1546
+  largest plus+cross+breathing strain fraction in any mode, any direction: 2.94e-30   (identically zero: a displacement wave has strain only in components containing k)
+  shear speed varies with direction by a factor 1.414; compression by 1.155
+(b) with second-neighbour springs K2 = 0.250 K the lattice is isotropic at long wavelength (speed spread 1.7e-08):
+      shear 0.7071, compression 1.2247, ratio 1.7321  (sqrt(3) = 1.7321: central forces force lambda = mu)
+    dispersion, shear wave along [100]:  wavelength (in a)  speed/speed(long wave)
+          1000   0.999999
+           100   0.999918
+            30   0.999086
+            10   0.991796
+             5   0.967424
+(c) sphere-shape (tensor) waves, L1 = 1, L2 = 0: speeds  plus 1.0000  cross 1.0000  vector 1.0000 1.0000  scalar 1.0000   (off-diagonal 0.0e+00)
+(c) sphere-shape (tensor) waves, L1 = 1, L2 = 1: speeds  plus 1.0000  cross 1.0000  vector 1.2247 1.2247  scalar 1.2910   (off-diagonal 0.0e+00)
+    analytic: plus/cross sqrt(L1); vector sqrt(L1 + L2/2); scalar sqrt(L1 + 2 L2/3)

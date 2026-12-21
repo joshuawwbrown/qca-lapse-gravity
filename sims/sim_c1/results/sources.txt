@@ -1,0 +1,38 @@
+box runs: 42 runs, wall 553 s, summed run time 1104 s; rates are energy left in free waves after switch-off / driving time, in box units (G = c = 1, S = 1 unless stated)
+rate = 2 pi S n_k is the reviewer's estimate; n_k is the box mode sum (continuum value differs by < 1%)
+
+== (i) T00-only record (the rule as written) ==
+   du/dt / (2 pi S n_k) = 0.9866 +- 0.0034 (3 seeds: 0.9926, 0.9808, 0.9863);  slope estimator 0.980 +- 0.006;  expected 1.00 +- 0.03: PASS
+   scatter expected from the mode count: 0.020 per run, 0.012 for the mean (the +- above is the seed scatter of only 3 runs and is too small); deviation from 1: -1.2 sigma
+   box n_k / continuum 1/(8 pi^1.5 R0^3) = 0.9994
+   tensor (TT) share of the energy: 0.0e+00 (limit 1e-10): PASS   [zero by construction: only hb00 is driven]
+   constraint residual: rms |d_mu hb^(mu nu)| / rms |d_t hb| = 1.00 at the end; grows as t^0.504 (+- 0.002; expected 0.5 +- 0.1): PASS
+   positive-sum and GR-like energies are identical here (ratio 1.000000)
+== (ii) conserved record, white M_ij ==
+   tensor rate / hb00 rate (same run) = 3.807 +- 0.045  (my analytic value 4; plan: within 10x): PASS
+   tensor rate / (8 pi S_M <k^4>_box) = 0.948 +- 0.002   (<k^4>_box = mode sum of k^4 exp(-k^2 R0^2); continuum 15/(4 R0^4) x n_k)
+   GR-like energy / tensor energy = 0.9753;  positive-sum energy / tensor energy = 5.316
+   constraint residual / rms |d_t hb| = 3.7e-15 (limit 1e-13): PASS
+   slope estimator / free-wave estimator (tensor): 0.985
+== (iii) conserved breathing record, M_ij = delta_ij m ==
+   constraint residual / rms |d_t hb| = 3.6e-15 (limit 1e-13): PASS
+   tensor energy rate: 8.7e-17 of its own hb00 rate, 6.5e-17 of the source-(i) rate at equal S (limit 1e-10): PASS
+   positive-sum rate / hb00 rate = 10.615 +- 0.000 (analytic 11 +- 0.5): PASS
+   positive-sum rate / (22 pi S_m <k^4>_box) = 0.955   -> in the continuum 11 x 15/4 = 41 x the source-(i) rate when S_m = S R0^4
+   GR-like rate / positive-sum rate = +8.95e-03 +- 1.0e-05 (limit 0.02): PASS
+   time-step dependence (N = 32): GR-like / positive at dt = 0.25: +8.995e-03, at dt = 0.125: +2.239e-03, ratio 4.02 (expected 4 +- 1.5 for a dt^2 error): PASS
+== (iv) time-averaged record (boxcar over tau) ==
+   tau = 2: rate / (2 pi S n_k(tau)) = 1.000 +- 0.000 (seed scatter; mode count gives +- 0.016; expected 1.00 +- 0.06): PASS;  rate / un-averaged rate = 0.8201 (n_k ratio 0.8088; large-tau form 4 R0^2/(c tau)^2 = 2.2500)
+   tau = 4: rate / (2 pi S n_k(tau)) = 1.008 +- 0.018 (seed scatter; mode count gives +- 0.021; expected 1.00 +- 0.06): PASS;  rate / un-averaged rate = 0.4774 (n_k ratio 0.4670; large-tau form 4 R0^2/(c tau)^2 = 0.5625)
+   tau = 8: rate / (2 pi S n_k(tau)) = 0.958 +- 0.003 (seed scatter; mode count gives +- 0.039; expected 1.00 +- 0.06): PASS;  rate / un-averaged rate = 0.1359 (n_k ratio 0.1400; large-tau form 4 R0^2/(c tau)^2 = 0.1406)
+== scalings of source (i): rate / (2 pi S n_k) ==
+   scale_R0=1      N = 48, R0 = 1.0, S = 1: 1.0081 +- 0.0169 (1 seeds; absolute rate 1.4213e-01): PASS
+   scale_R0=2      N = 64, R0 = 2.0, S = 1: 0.9990 +- 0.0179 (3 seeds; absolute rate 1.7590e-02): PASS
+   scale_N=32      N = 32, R0 = 1.5, S = 1: 0.9955 +- 0.0232 (6 seeds; absolute rate 4.1413e-02): PASS
+   scale_N=48      N = 48, R0 = 1.5, S = 1: 0.9978 +- 0.0179 (3 seeds; absolute rate 4.1645e-02): PASS
+   scale_S=4       N = 48, R0 = 1.5, S = 4: 0.9754 +- 0.0179 (3 seeds; absolute rate 1.6284e-01): PASS
+   poisson_empty   N = 48, R0 = 1.5, S = 1: 0.9800 +- 0.0179 (3 seeds; absolute rate 4.0902e-02): PASS
+   poisson_b=4x    N = 48, R0 = 1.5, S = 4: 0.9957 +- 0.0179 (3 seeds; absolute rate 1.6623e-01): PASS
+   (+- here is the scatter expected from the mode count)
+   all within 5%: PASS   (rate follows S, R0^-3 through n_k, and is independent of box size)
+   click record with uniform matter (s1 n = 0.01 b) / empty: 1.0419 +- 0.0264 (expected 1.01 +- 0.04): PASS

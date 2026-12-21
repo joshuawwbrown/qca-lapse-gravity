@@ -1,0 +1,17 @@
+== T2 rays of each rule's own 2D dispersion, f = exp(-a/r), a = 1.0 cell, k = 0.05, heading 27.0 deg, path -X..+X with X = 1e+06 a ==
+   deflection x b / a (after dividing by the straight-line factor X/sqrt(X^2+b^2)); needed 4.0 within 1%
+   one-way delay / [a ln((X+h)/(-X+h))]; needed 2.0 within 1%
+   A  b/a =    1000: bending 4.01544, Shapiro factor 1.99645   (2429 ODE steps)
+   A  b/a =   10000: bending 4.00421, Shapiro factor 1.99535   (2651 ODE steps)
+   A: PASS; by k at b/a = 1000: k = 0.025: 4.0133 / 2.0000, k = 0.1: 4.0237 / 1.9819, k = 0.2: 4.0537 / 1.9214; by heading at k = 0.05: 0 deg: 4.0026 / 2.0063, 45 deg: 4.0226 / 1.9912, 63 deg: 4.0159 / 1.9964, 152 deg: 4.0166 / 1.9959
+   B  b/a =    1000: bending 0.00000, Shapiro factor 0.00000   (18 ODE steps)
+   B  b/a =   10000: bending 0.00000, Shapiro factor 0.00000   (18 ODE steps)
+   B: FAIL
+   C  b/a =    1000: bending 2.00462, Shapiro factor 0.99790   (3090 ODE steps)
+   C  b/a =   10000: bending 2.00180, Shapiro factor 0.99763   (3224 ODE steps)
+   C: FAIL
+   D  b/a =    1000: bending 4.01373, Shapiro factor -0.00000   (148 ODE steps)
+   D  b/a =   10000: bending 4.00802, Shapiro factor -0.00000   (105 ODE steps)
+   D: FAIL; by k at b/a = 1000: k = 0.025: 8.0290 / -0.0000, k = 0.1: 2.0164 / -0.0000, k = 0.2: 1.0300 / -0.0000; by heading at k = 0.05: 0 deg: 3.9929 / 0.0000, 45 deg: 4.0248 / -0.0000, 63 deg: 4.0137 / -0.0000, 152 deg: 4.0148 / -0.0000
+
+(runtime 4 s)

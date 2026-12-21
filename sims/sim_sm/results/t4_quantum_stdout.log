@@ -1,0 +1,46 @@
+== 4.1 timer variants on the two-time-bin pair (sleep cell 9, timer 3; rescue: coin 0.3 in cells 5..9) ==
+   label timers (per copy; stored queue)    | pol side P(+) with the cell present, 0 / 22.5 / 45 deg: 0.500000000, 0.500000000, 0.500000000 (absent: 0.5 at all three: 5.6e-17); shift 0 (registered 0.0): as registered
+                                            | bin side final cell, pol analyser 0 deg: {2: 0.5, 3: 0.5}, 45 deg: {2: 0.5, 3: 0.5}
+                                            | bin-side shift 0 (registered 0.0): as registered; norm^2 in phase / antiphase 1.000000000000 / 1.000000000000 (registered 1.0, 1.0): as registered -> PASS (registered pass): as registered
+   occupancy-keyed cell state A/B           | pol side P(+) with the cell present, 0 / 22.5 / 45 deg: 0.500000000, 0.500000000, 0.500000000 (absent: 0.5 at all three: 5.6e-17); shift 0 (registered 0.0): as registered
+                                            | bin side final cell, pol analyser 0 deg: {2: 0.5, 3: 0.5}, 45 deg: {2: 0.5, 6: 0.5}
+                                            | bin-side shift 0.5 (registered 0.5): as registered; norm^2 in phase / antiphase 1.000000000000 / 1.000000000000 (registered 1.0, 1.0): as registered -> FAIL (registered fail): as registered
+   whole-tick timer register per cell       | pol side P(+) with the cell present, 0 / 22.5 / 45 deg: 0.500000000, 0.853553391, 1.000000000 (absent: 0.5 at all three: 5.6e-17); shift 0.5 (registered 0.5): as registered
+                                            | bin side final cell, pol analyser 0 deg: {2: 0.5, 3: 0.5}, 45 deg: {3: 1.0}
+                                            | bin-side shift 0.5 (not registered: the norm fails first); norm^2 in phase / antiphase 2.000000000000 / 0.000000000000 (registered 2.0, 0.0): as registered -> FAIL (registered fail): as registered
+   stay amplitude (rule A coin; rescue)     | pol side P(+) with the cell present, 0 / 22.5 / 45 deg: 0.500000000, 0.500000000, 0.500000000 (absent: 0.5 at all three: 5.6e-17); shift 5.55e-17 (registered 0.0): as registered
+                                            | bin side: 24 (cell, direction) outcomes
+                                            | bin-side shift 5.69e-17 (registered 0.0): as registered; norm^2 in phase / antiphase 1.000000000000 / 1.000000000000 (registered 1.0, 1.0): as registered -> PASS (registered pass): as registered
+
+== 4.2 interference ==
+   label timers, two arms (H, V) through a sleep cell, recombined on a 45-deg analyser with a phase scan:
+      arm timers 3 and 3: visibility 1.000000000 (registered >= 1 - 1e-9): as registered
+      arm timers 3 and 4: visibility 0.000000000 (plan < 0.2; mine 0): as registered   -> a whole-tick timer is a which-path record (stored, gravimeter with whole ticks kept unitary: 0.1247)
+   stay amplitude, arms with coin 0.2 and 0.2 x (1 - 0.001), 1500 ticks: visibility 0.999994 (>= 0.99), phase +0.16211 rad, (E0 - E1) T = +0.16206, ratio 1.00029 (within 1%): as registered
+   stay amplitude, arms with coin 0.2 and 0.2 x (1 - 0.01), 1500 ticks: visibility 0.999421 (>= 0.99), phase +1.61597 rad, (E0 - E1) T = +1.61550, ratio 1.00030 (within 1%): as registered
+      -> a slower clock written as a smaller stay amplitude gives a phase and keeps the fringe; written as skipped whole ticks it gives a record
+
+== 4.3 CHSH with both packets passing sleeping cells ==
+   label timers (per copy; stored queue)   : S = 2.828427125 (2 sqrt 2 = 2.828427125): as registered
+   occupancy-keyed cell state A/B          : S = 2.828427125 (2 sqrt 2 = 2.828427125): reported (no time-bin superposition here, so the flag never differs between settings)
+   stay amplitude (rule A coin; rescue)    : S = 2.828427125 (2 sqrt 2 = 2.828427125): as registered
+
+== 4.4 two identical photons on a splitter cell (symmetrised table): coincidence ==
+   T = 0.5: no acceptance rule 0.000000 (registered 0.0): as registered;  'armed' cell takes one at a time 0.500000 (registered 0.5): as registered
+   T = 0.6: no acceptance rule 0.040000 (registered 0.04): as registered;  'armed' cell takes one at a time 0.520000 (registered 0.52): as registered
+   T = 0.8: no acceptance rule 0.360000 (registered 0.36): as registered;  'armed' cell takes one at a time 0.680000 (registered 0.68): as registered
+      -> occupancy-keyed acceptance destroys bunching; 'armed' must not block a second boson
+
+== 4.5 where a superposed packet's T demand is drawn (demand cell 9 on Bob's side; Alice sets her analyser at tick 0; stop threshold 0.75, burn s = 0.5) ==
+   amplitude form (cost = phase, no record)     : largest shift of Bob's (cell, direction) distribution 0.000000000 (registered 0.0): as registered -> no signalling.
+   expectation-sourced, stop = wait one tick    : largest shift of Bob's (cell, direction) distribution 0.500000000 (registered 0.5): as registered -> SIGNALS.
+   expectation-sourced, stop = reflect          : largest shift of Bob's (cell, direction) distribution 1.000000000 (registered 1.0): as registered -> SIGNALS.
+   record-sourced (burn + amplitude update)     : largest shift of Bob's (cell, direction) distribution 0.000000000 (registered 0.0): as registered -> no signalling. P(reflected | none) = 0.500000000; P(reflected | 0 deg) = 0.500000000; P(reflected | 45 deg) = 0.500000000;
+   ablation: burn on the expectation, no update : largest shift of Bob's (cell, direction) distribution 0.250000000 (registered 0.25): as registered -> SIGNALS.
+   record-sourced: P(reflected) = 0.5 whatever Alice does (registered): as registered
+   plan: expectation-sourced demand with a stop threshold shifts Bob by up to 0.5: as registered (it signals; with reflection the shift is 1.0, larger than the plan's figure)
+
+== 4.6 a stopped cell under the coin rule (rule A, f = 0: th = pi/2) ==
+   share turned back 1.000000000000 (registered >= 1 - 1e-12; stored 1.000000000): as registered -> a stopped cell is a mirror in every branch; it holds nothing
+
+t4: 35 of 35 registered comparisons as registered; not: none   (runtime 0 s)

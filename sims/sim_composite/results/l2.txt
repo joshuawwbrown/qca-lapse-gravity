@@ -1,0 +1,116 @@
+== L4 world S: go/wait flag per mover, go amplitude f (speed f^2), mover label kept;  U_off = 0.02 ==
+   free walker:  m 0.2: a/g = 0.90979, / f0^4 = 0.98557;  m 0.1: a/g = 0.91979, / f0^4 = 0.99640;  m 0.05: a/g = 0.92228, / f0^4 = 0.99910;  m 0.025: a/g = 0.92291, / f0^4 = 0.99977
+      |a_free / (g f0^4) - 1| at m = 0.2: 1.44e-02 (<= 0.02): as registered
+      |a_free / (g f0^4) - 1| at m = 0.05: 9.02e-04 (<= 0.002): as registered
+
+   bond 'cross', phi 0.6, run at n = 0 (* = primary state):
+      m 0.200  E/2mf 0.87639   low-band share 0.261: R = -0.23174, inertia f^4/E 99.2967, weight/E -22.6787, s 0.1789, power for R = 1: -673.898; lengths 12.6, overlap 0.9865
+      m 0.200  E/2mf 0.93021   low-band share 0.042: R = 1.67826, inertia f^4/E -8.9546, weight/E -14.8113, s 0.0958, power for R = 1: -62.496; lengths 9.6, overlap 0.9860
+      m 0.200  E/2mf 0.94773   low-band share 0.008: R = 0.03448, inertia f^4/E 5.5860, weight/E 0.1898, s 0.0981, power for R = 1: -54.209; lengths 8.3, overlap 0.9952
+      m 0.200  E/2mf 0.95715 * low-band share 0.997: R = 0.93427, inertia f^4/E 1.0181, weight/E 0.9374, s 0.0865, power for R = 1: -0.762; lengths 7.6, overlap 0.9951
+      m 0.200  E/2mf 0.96307   low-band share 0.034: R = -0.00581, inertia f^4/E 239.8389, weight/E -1.3731, s 0.0432, power for R = 1: -5508.125; lengths 7.0, overlap 0.9618
+      m 0.200  [5 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 2 s]
+      m 0.100  E/2mf 0.95212   low-band share 0.497: R = 0.21036, inertia f^4/E 3.7155, weight/E 0.7788, s 0.0989, power for R = 1: -29.545; lengths 8.0, overlap 0.9986
+      m 0.100  E/2mf 0.95511   low-band share 0.001: R = 0.20768, inertia f^4/E 4.1952, weight/E 0.8681, s 0.0903, power for R = 1: -36.697; lengths 7.7, overlap 0.9997
+      m 0.100  E/2mf 0.95680 * low-band share 0.959: R = 0.92844, inertia f^4/E 1.0637, weight/E 0.9840, s 0.0877, power for R = 1: -0.865; lengths 7.6, overlap 0.9983
+      m 0.100  [3 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 4 s]
+      m 0.050  E/2mf 0.95476   low-band share 0.587: R = 0.07376, inertia f^4/E 2.4713, weight/E 0.1821, s 0.0939, power for R = 1: -24.361; lengths 7.8, overlap 0.0092
+      m 0.050  E/2mf 0.95592   low-band share 0.000: R = 0.25570, inertia f^4/E 3.7915, weight/E 0.9686, s 0.0902, power for R = 1: -31.260; lengths 7.7, overlap 0.9998
+      m 0.050  E/2mf 0.95629 * low-band share 0.885: R = 0.25964, inertia f^4/E 0.7010, weight/E 0.1818, s 0.0895, power for R = 1: -5.791; lengths 7.6, overlap 0.0101
+      m 0.050  E/2mf 0.96579   low-band share 0.028: R = 0.02215, inertia f^4/E 61.3299, weight/E 1.3575, s 0.0611, power for R = 1: -981.011; lengths 6.8, overlap 0.9997
+      m 0.050  [4 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 11 s]
+      m 0.025  E/2mf 0.95521   low-band share 0.654: R = 0.31133, inertia f^4/E 2.0599, weight/E 0.6412, s 0.0930, power for R = 1: -15.244; lengths 7.7, overlap 0.0049
+      m 0.025  E/2mf 0.95580   low-band share 0.000: R = 0.26716, inertia f^4/E 3.7148, weight/E 0.9922, s 0.0911, power for R = 1: -29.867; lengths 7.7, overlap 0.9998
+      m 0.025  E/2mf 0.95589 * low-band share 0.822: R = 0.71829, inertia f^4/E 0.8922, weight/E 0.6407, s 0.0909, power for R = 1: -2.763; lengths 7.7, overlap 0.0055
+      m 0.025  E/2mf 0.96193   low-band share 0.024: R = 0.01824, inertia f^4/E 69.4314, weight/E 1.2662, s 0.0724, power for R = 1: -940.947; lengths 7.1, overlap 0.9997
+      m 0.025  [4 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 17 s]
+
+   bond 'cross', phi 0.9, run at n = 0 (* = primary state):
+      m 0.200  E/2mf 0.79541   low-band share 0.282: R = -0.41636, inertia f^4/E 52.7976, weight/E -21.6655, s 0.3148, power for R = 1: -234.149; lengths 15.8, overlap 0.9941
+      m 0.200  E/2mf 0.88356   low-band share 0.047: R = 7.16114, inertia f^4/E -2.1945, weight/E -15.4885, s 0.1650, power for R = 1: -80.739; lengths 12.2, overlap 0.9751
+      m 0.200  E/2mf 0.89389   low-band share 0.013: R = -0.14358, inertia f^4/E 1.7464, weight/E -0.2471, s 0.2034, power for R = 1: -9.677; lengths 11.7, overlap 0.9745
+      m 0.200  E/2mf 0.90692 * low-band share 0.994: R = 0.78528, inertia f^4/E 1.0183, weight/E 0.7881, s 0.1939, power for R = 1: -1.112; lengths 11.0, overlap 0.9993
+      m 0.200  E/2mf 0.94171   low-band share 0.027: R = -0.00208, inertia f^4/E 391.7938, weight/E -0.8044, s 0.0701, power for R = 1: -5520.930; lengths 8.8, overlap 0.9822
+      m 0.200  E/2mf 0.98472   low-band share 0.340: R = -0.15183, inertia f^4/E 31.6812, weight/E -4.7407, s 0.0328, power for R = 1: -1097.304; lengths 4.5, overlap 0.0494
+      m 0.200  [6 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 29 s]
+      m 0.100  E/2mf 0.89421   low-band share 0.529: R = 0.16625, inertia f^4/E 3.1976, weight/E 0.5297, s 0.2294, power for R = 1: -11.581; lengths 11.7, overlap 0.9993
+      m 0.100  E/2mf 0.90302   low-band share 0.003: R = 0.18250, inertia f^4/E 4.0950, weight/E 0.7447, s 0.2015, power for R = 1: -16.556; lengths 11.2, overlap 0.9997
+      m 0.100  E/2mf 0.90579 * low-band share 0.928: R = 0.84203, inertia f^4/E 1.1125, weight/E 0.9334, s 0.1975, power for R = 1: -0.887; lengths 11.1, overlap 0.9989
+      m 0.100  E/2mf 0.94327   low-band share 0.035: R = 0.03654, inertia f^4/E 54.2259, weight/E 1.9743, s 0.0889, power for R = 1: -585.684; lengths 8.7, overlap 0.9997
+      m 0.100  [4 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 5 s]
+      m 0.050  E/2mf 0.89934   low-band share 0.627: R = 0.43548, inertia f^4/E 2.1512, weight/E 0.9360, s 0.2195, power for R = 1: -5.526; lengths 11.4, overlap 0.9955
+      m 0.050  E/2mf 0.90313   low-band share 0.001: R = 0.24859, inertia f^4/E 3.7631, weight/E 0.9346, s 0.2064, power for R = 1: -13.688; lengths 11.2, overlap 0.9998
+      m 0.050  E/2mf 0.90387 * low-band share 0.846: R = 0.76604, inertia f^4/E 1.2753, weight/E 0.9761, s 0.2047, power for R = 1: -1.456; lengths 11.2, overlap 0.9953
+      m 0.050  E/2mf 0.93233   low-band share 0.026: R = 0.03149, inertia f^4/E 63.2567, weight/E 1.9901, s 0.1188, power for R = 1: -515.190; lengths 9.4, overlap 0.9997
+      m 0.050  [4 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 10 s]
+      m 0.025  E/2mf 0.90021   low-band share 0.680: R = 0.53455, inertia f^4/E 1.8483, weight/E 0.9878, s 0.2179, power for R = 1: -3.948; lengths 11.4, overlap 0.9816
+      m 0.025  E/2mf 0.90217   low-band share 0.000: R = 0.26551, inertia f^4/E 3.7047, weight/E 0.9834, s 0.2109, power for R = 1: -12.896; lengths 11.3, overlap 0.9998
+      m 0.025  E/2mf 0.90239 * low-band share 0.797: R = 0.71213, inertia f^4/E 1.3961, weight/E 0.9940, s 0.2103, power for R = 1: -1.911; lengths 11.3, overlap 0.9814
+      m 0.025  E/2mf 0.92117   low-band share 0.023: R = 0.02584, inertia f^4/E 69.6759, weight/E 1.8000, s 0.1503, power for R = 1: -451.512; lengths 10.2, overlap 0.9997
+      m 0.025  [4 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 22 s]
+
+   bond 'tick', phi 1.2, run at n = 2 (* = primary state):
+      m 0.200  E/2mf 0.67444   low-band share 0.068: R = 1.27417, inertia f^4/E -9.5574, weight/E -12.0020, s 0.5141, power for R = 1: -3.024; lengths 19.3, overlap 0.9987
+      m 0.200  E/2mf 0.80176 * low-band share 0.562: R = -4.69434, inertia f^4/E 2.7008, weight/E -12.4953, s 0.3328, power for R = 1: -43.539; lengths 15.6, overlap 0.9945
+      m 0.200  E/2mf 0.81931   low-band share 0.018: R = -0.43487, inertia f^4/E 3.4804, weight/E -1.4917, s 0.3835, power for R = 1: -10.834; lengths 15.0, overlap 0.9988
+      m 0.200  E/2mf 0.96700   low-band share 0.290: R = 0.02637, inertia f^4/E 5.9882, weight/E 0.1556, s 0.0642, power for R = 1: -87.434; lengths 6.7, overlap 0.0047
+      m 0.200  [4 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 46 s]
+      m 0.100  E/2mf 0.80715   low-band share 0.041: R = 0.35928, inertia f^4/E -14.2296, weight/E -5.0940, s 0.4644, power for R = 1: +21.562; lengths 15.4, overlap 0.9978
+      m 0.100  E/2mf 0.83586   low-band share 0.005: R = -0.06929, inertia f^4/E 2.9438, weight/E -0.2032, s 0.3703, power for R = 1: -6.471; lengths 14.3, overlap 0.9976
+      m 0.100  E/2mf 0.84647 * low-band share 0.742: R = 0.01393, inertia f^4/E 1.5893, weight/E 0.0221, s 0.3335, power for R = 1: -2.683; lengths 13.9, overlap 0.9994
+      m 0.100  [3 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 5 s]
+      m 0.050  E/2mf 0.83893   low-band share 0.002: R = 0.02799, inertia f^4/E 4.0789, weight/E 0.1141, s 0.3690, power for R = 1: -8.736; lengths 14.2, overlap 0.9989
+      m 0.050  E/2mf 0.84456 * low-band share 0.748: R = 0.17700, inertia f^4/E 1.5478, weight/E 0.2737, s 0.3482, power for R = 1: -1.655; lengths 14.0, overlap 0.9994
+      m 0.050  E/2mf 0.85812   low-band share 0.029: R = -0.13776, inertia f^4/E 25.9894, weight/E -3.5770, s 0.4101, power for R = 1: -70.043; lengths 13.4, overlap 0.9991
+      m 0.050  [3 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 10 s]
+
+   bond 'tick', phi 1.8, run at n = 2 (* = primary state):
+      m 0.200  E/2mf 0.64097   low-band share 0.027: R = -1.46729, inertia f^4/E 2.3693, weight/E -3.4263, s 0.9166, power for R = 1: -4.286; lengths 20.0, overlap 0.9983
+      m 0.200  E/2mf 0.66216 * low-band share 0.626: R = -4.90095, inertia f^4/E 2.0168, weight/E -9.7415, s 0.6503, power for R = 1: -16.036; lengths 19.6, overlap 0.9984
+      m 0.200  E/2mf 0.93134   low-band share 0.225: R = -2.34072, inertia f^4/E 8.3600, weight/E -19.2859, s 0.1301, power for R = 1: -209.560; lengths 9.5, overlap 0.9850
+      m 0.200  [3 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 77 s]
+      m 0.100  E/2mf 0.60036   low-band share 0.049: R = 0.39420, inertia f^4/E -18.0691, weight/E -7.0972, s 1.1154, power for R = 1: +11.778; lengths 20.9, overlap 0.9986
+      m 0.100  E/2mf 0.65378   low-band share 0.010: R = -0.66573, inertia f^4/E 2.8213, weight/E -1.8715, s 0.9441, power for R = 1: -2.960; lengths 19.8, overlap 0.9982
+      m 0.100  E/2mf 0.68475 * low-band share 0.744: R = -0.65321, inertia f^4/E 1.4958, weight/E -0.9736, s 0.7790, power for R = 1: -1.163; lengths 19.0, overlap 0.9991
+      m 0.100  [3 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 12 s]
+      m 0.050  E/2mf 0.65245   low-band share 0.034: R = 2.08432, inertia f^4/E -2.6304, weight/E -5.4776, s 1.0634, power for R = 1: -0.680; lengths 19.8, overlap 0.9191
+      m 0.050  E/2mf 0.65425   low-band share 0.004: R = -0.89605, inertia f^4/E 1.4826, weight/E -1.3272, s 0.9691, power for R = 1: -0.898; lengths 19.8, overlap 0.9188
+      m 0.050  E/2mf 0.67173 * low-band share 0.751: R = -0.47934, inertia f^4/E 1.4871, weight/E -0.7122, s 0.8695, power for R = 1: -0.528; lengths 19.3, overlap 0.9991
+      m 0.050  [3 bound state(s); 0 unbound (box-wide) states met in the gap 0.5 < E/2mf < 0.999; 20 s]
+
+   weaker field, U_off = 0.002:
+      'cross' phi 0.6 m 0.100  [0 bound state(s); 37 unbound states met in the gap]
+      'cross' phi 0.9 m 0.100  E/2mf 0.84440 * low-band share 0.053: R = 0.08203, inertia f^4/E -6.5424, weight/E -0.5349, s 0.2371, power for R = 1: +25.242; lengths 13.7, overlap 0.0000
+      'cross' phi 0.9 m 0.100  [1 bound state(s); 37 unbound states met in the gap]
+      'tick' phi 1.2 m 0.100  E/2mf 0.76191 * low-band share 0.048: R = 2.28019, inertia f^4/E 1.2525, weight/E 2.8464, s 0.4408, power for R = 1: +5.625; lengths 16.6, overlap 0.0000
+      'tick' phi 1.2 m 0.100  [1 bound state(s); 37 unbound states met in the gap]
+      'tick' phi 1.8 m 0.100  E/2mf 0.57060 * low-band share 0.043: R = 7.01888, inertia f^4/E 1.3713, weight/E 9.5926, s 1.1174, power for R = 1: +9.362; lengths 21.1, overlap 0.0000
+      'tick' phi 1.8 m 0.100  [1 bound state(s); 37 unbound states met in the gap]
+
+== census: 18 systems; a bound state found in 17; primary state followed reliably (overlap >= 0.98) in 12; of those, inertia f^4/E within 2% of 1 in 2;  56 bound states in all, 148 unbound states met inside the gap ==
+
+== registered comparisons (primary state) ==
+   'cross' phi 0.6: no reliably followed bound state at m = [0.05, 0.025]: NOT as registered;  where there is one: m 0.2: R = 0.9343, inertia f^4/E = 1.0181, m 0.1: R = 0.9284, inertia f^4/E = 1.0637
+   'cross' phi 0.9, n = 0: |R - 1| = 2.15e-01, 1.58e-01, 2.34e-01, 2.88e-01 over m = [0.2, 0.1, 0.05, 0.025] (limits {0.1: 0.01, 0.025: 0.005}): NOT as registered; decreasing: NOT as registered; local exponents 0.44, -0.57, -0.30
+      |inertia f0^4 / E - 1| = 1.83e-02, 1.13e-01, 2.75e-01, 3.96e-01 (<= 0.01 at m = 0.1): NOT as registered; decreasing: NOT as registered
+      power that would give R = 1: -1.112, -0.887, -1.456, -1.911;  E/2mf: 0.9069, 0.9058, 0.9039, 0.9024
+   'tick' phi 1.2, n = 2: |R - 1| = 5.69e+00, 9.86e-01, 8.23e-01 over m = [0.2, 0.1, 0.05] (limits {0.1: 0.01, 0.025: 0.005}): NOT as registered; decreasing: as registered; local exponents 2.53, 0.26
+      |inertia f0^4 / E - 1| = 1.70e+00, 5.89e-01, 5.48e-01 (<= 0.01 at m = 0.1): NOT as registered; decreasing: as registered
+      power that would give R = 1: -43.539, -2.683, -1.655;  E/2mf: 0.8018, 0.8465, 0.8446
+   'tick' phi 1.8, n = 2: |R - 1| = 5.90e+00, 1.65e+00, 1.48e+00 over m = [0.2, 0.1, 0.05] (limits {0.1: 0.01, 0.025: 0.005}): NOT as registered; decreasing: as registered; local exponents 1.84, 0.16
+      |inertia f0^4 / E - 1| = 1.02e+00, 4.96e-01, 4.87e-01 (<= 0.01 at m = 0.1): NOT as registered; decreasing: as registered
+      power that would give R = 1: -16.036, -1.163, -0.528;  E/2mf: 0.6622, 0.6848, 0.6717
+   'cross' phi 0.6, n = 1: not evaluated (no reliably followed state at some m): NOT as registered
+   'cross' phi 0.9, n = 1 (by the identity): |R - (1 - s)| = 0.2140, 0.1386, 0.1899 (<= 0.015): NOT as registered
+   weak field at m = 0.05: not run (time); those registered comparisons are not evaluated
+   'tick' slopes in n: not a test any more (R_n is now derived from the identity; registered check dropped, counted as not evaluated)
+   'tick': power that would give R = 1 at m = 0.05: phi 1.2: -1.655, phi 1.8: -0.528; split 1.127 (>= 0.05): as registered
+   'tick' n = 2 passes the plan's criterion at both phi: False  (mine: expected to fail: as registered)
+   weak field 'cross' phi 0.6 m 0.1: no reliably followed bound state in one of the two fields: NOT as registered
+   weak field 'cross' phi 0.9 m 0.1: no reliably followed bound state in one of the two fields: NOT as registered
+   weak field 'tick' phi 1.2 m 0.1: no reliably followed bound state in one of the two fields: NOT as registered
+   weak field 'tick' phi 1.8 m 0.1: no reliably followed bound state in one of the two fields: NOT as registered
+   box (primary states): smallest half-width in decay lengths 7.6 (>= 7.0): as registered;  smallest overlap while following 0.0000; largest tail 2e-06; largest |E(K) - E(-K)| 6e-17
+   other bound states at U_off 0.02: 39;  |R - 1| at the candidate power between 0.274 and 6.161;  |inertia f^4/E - 1| between 0.483 and 390.794
+
+l2: 9 of 24 registered comparisons as registered; not: L4 cross n = 0 universal, phi 0.6 [mine]; L4 cross n = 0 universal, phi 0.9 [mine]; L4 cross n = 0 residual decreases with m, phi 0.9 [mine]; L4 cross Lorentz check at m = 0.1, phi 0.9 [mine]; L4 cross Lorentz residual decreases with m, phi 0.9 [mine]; L4 tick n = 2 universal, phi 1.2 [plan]; L4 tick Lorentz check at m = 0.1, phi 1.2 [mine]; L4 tick n = 2 universal, phi 1.8 [plan]; L4 tick Lorentz check at m = 0.1, phi 1.8 [mine]; L4 cross n = 1: R = 1 - s, phi 0.6 [mine]; L4 cross n = 1: R = 1 - s, phi 0.9 [mine]; L4 weak field cross, phi 0.6 m 0.1 [mine]; L4 weak field cross, phi 0.9 m 0.1 [mine]; L4 weak field tick, phi 1.2 m 0.1 [mine]; L4 weak field tick, phi 1.8 m 0.1 [mine]   (runtime 278 s)

@@ -1,0 +1,51 @@
+== 1. geometric delay from random kicks: Monte Carlo against D theta^2 / 12 c ==
+      1 kicks, flat space: mean delay / (D theta_tot^2/12c) = 1.003 +- 0.015;  sd/mean of the delay = 1.17;  mean image offset^2 / (theta_tot^2/3) = 0.995
+     10 kicks, flat space: mean delay / (D theta_tot^2/12c) = 1.004 +- 0.009;  sd/mean of the delay = 0.70;  mean image offset^2 / (theta_tot^2/3) = 1.008
+    200 kicks, flat space: mean delay / (D theta_tot^2/12c) = 1.007 +- 0.017;  sd/mean of the delay = 0.65;  mean image offset^2 / (theta_tot^2/3) = 0.985
+   pre-registered check (within 5%): PASS.  The plan's D theta^2/6c is twice the mean for paths pinned at both ends.
+
+== 2. numbers of kicks (regime P; multiply s1) ==
+   GRB 090510 (z = 0.903): comoving distance/c = 3.272e+17 s;  kicks = s1 x 3.513e+14 (1 MeV), s1 x 1.089e+19 (31 GeV)
+   quasar (z = 7.084): comoving distance/c = 9.253e+17 s;  kicks = s1 x 1.987e+12 (2 keV observed)
+   at s1 = 5.71e-12 /s (Plan D lower edge, own-burn noise): 2 keV quasar photon 11.3 kicks (unkicked share 1.18e-05); 31 GeV photon 6.22e+07 kicks; 1 MeV photon 2.01e+03 kicks
+   at s1 = 9.43e-16 /s (Plan D lower edge, other mass only): 2 keV quasar photon 0.00187 kicks (unkicked share 0.998); 31 GeV photon 1.03e+04 kicks; 1 MeV photon 0.331 kicks
+
+== 3. chromatic delay (if a photon waits for T in proportion to its cost) ==
+   lag <= 0.859 s over Int (1+z) dt = 4.623e+17 s  ->  |dv/c| <= 1.86e-18 at 31 GeV (plan value 4e-18);  energy scale >= 1.669e+28 eV = 1.37 E_Planck (paper, its own cosmology: 1.19)
+   lag-analysis row (30 ms/GeV): |dv/c| <= 2.01e-18 would follow if it applied at 31 GeV; the paper quotes 1.22 E_Planck for it
+   with the photon's 1-sigma lower energy 27.97 GeV instead of 31 GeV: 1.23 E_Planck
+   reading for the model: if the share of unfunded ticks is E / E_T, the T supplied to a cell per tick must be worth at least 1.37 Planck energies
+
+== 4a. regime P: allowed s1 against blur length R0 ==
+   area of the Plan D window on this grid: 30.5 square decades; left after the photon data: 0.0;  with the weaker lower edge (other mass only): 50.7 -> 1.2
+   GRB 090510, 31 GeV photon late      : removes   29.1 square decades of the Plan D window (  40.9 of the wider one)
+   GRB 090510, MeV pulses smeared      : removes   30.5 square decades of the Plan D window (  48.5 of the wider one)
+   z = 7.08 quasar not a point source  : removes   30.5 square decades of the Plan D window (  35.8 of the wider one)
+   CMB spectrum (FIRAS)                : removes   22.1 square decades of the Plan D window (  22.1 of the wider one)
+   R0 [m]     Plan D window s1 [1/s]        upper limits from photons: 31 GeV | MeV pulses | quasar | CMB        -> allowed range after this round
+   (stricter reading of the pulse criterion, worst of 0.1, 1 and 10 MeV: would leave 0.0 square decades, 0.3 with the wider edge)
+     1e-09   5.7e-12 .. 3.0e-11 (or from 9.4e-16)   1.0e-18 | 2.4e-15 | 4.2e-13 | 2.4e-11   -> CLOSED | wider edge: CLOSED
+     1e-08   5.7e-12 .. 8.7e-08 (or from 9.4e-16)   7.5e-17 | 2.4e-15 | 4.2e-13 | 2.4e-10   -> CLOSED | wider edge: CLOSED
+     1e-07   5.7e-12 .. 8.7e-06 (or from 9.4e-16)   7.5e-15 | 2.4e-15 | 4.2e-13 | 1.5e-09   -> CLOSED | wider edge: 1.0e-15 .. 1.8e-15 (0.4 decades)
+     1e-06   5.7e-12 .. 8.7e-04 (or from 9.4e-16)   7.5e-13 | 2.4e-15 | 5.6e-13 | 8.4e-10   -> CLOSED | wider edge: 1.0e-15 .. 1.8e-15 (0.4 decades)
+     1e-05   5.7e-12 .. 1.1e-02 (or from 9.4e-16)   7.5e-11 | 2.4e-15 | 1.3e-12 | 2.6e-10   -> CLOSED | wider edge: 1.0e-15 .. 1.8e-15 (0.4 decades)
+     4e-05   5.7e-12 .. 1.1e-02 (or from 9.4e-16)   1.3e-09 | 4.2e-15 | 1.0e-11 | 1.4e-10   -> CLOSED | wider edge: 1.0e-15 .. 3.2e-15 (0.6 decades)
+
+== 4b. regime G: allowed lambda against blur length R0 ==
+   area of the Plan D window on this grid: 51.4 square decades; left after the photon data: 40.3
+   GRB 090510, 31 GeV photon late      : removes   11.0 square decades of the Plan D window
+   GRB 090510, MeV pulses smeared      : removes    1.2 square decades of the Plan D window
+   z = 7.08 quasar not a point source  : removes    0.0 square decades of the Plan D window
+   CMB spectrum (FIRAS)                : removes    0.0 square decades of the Plan D window
+   R0 [m]     Plan D window lambda [1/s]        upper limits from photons: 31 GeV | MeV pulses | quasar | CMB        -> allowed range after this round
+   (stricter reading of the pulse criterion, worst of 0.1, 1 and 10 MeV: would leave 39.5 square decades)
+     1e-09   1.6e-17 .. 5.2e-17                  2.4e-20 | 1.3e-12 | inf | 1.0e-02   -> CLOSED
+     1e-08   1.6e-20 .. 5.2e-15                  1.8e-18 | 1.3e-12 | inf | 1.1e-01   -> 1.8e-20 .. 1.3e-18 (2.0 decades)
+     1e-07   1.6e-23 .. 5.2e-13                  1.8e-16 | 1.3e-12 | inf | 1.9e+00   -> 1.8e-23 .. 1.3e-16 (7.0 decades)
+     1e-06   1.6e-26 .. 3.3e-11                  1.8e-14 | 1.3e-12 | inf | 2.4e+00   -> 1.8e-26 .. 1.3e-14 (12.0 decades)
+     1e-05   1.6e-29 .. 3.3e-13                  1.8e-12 | 1.8e-12 | inf | 7.4e+00   -> 1.8e-29 .. 3.2e-13 (16.4 decades)
+     4e-05   2.1e-31 .. 1.9e-14                  3.2e-11 | 2.4e-12 | inf | 1.6e+01   -> 2.4e-31 .. 1.8e-14 (17.0 decades)
+   CMB limits at R0 = 1e-7 m, regime P: CMB photons knocked out (FIRAS rms) 1.46e-09; CMB energy diffusion (y) 4.69e-09; energy injected at 1100 < z < 5e4 (y) 3.30e-09; energy injected at 5e4 < z < 2e6 (mu) 2.35e-04
+   CMB limits at R0 = 1e-7 m, regime G: CMB photons knocked out (FIRAS rms) 4.76e+00; CMB energy diffusion (y) 1.87e+00; energy injected at 1100 < z < 5e4 (y) 2.38e+00; energy injected at 5e4 < z < 2e6 (mu) 4.60e+03
+
+runtime 44 s

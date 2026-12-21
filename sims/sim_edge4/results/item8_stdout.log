@@ -1,0 +1,21 @@
+== 8.1 rule (a), fractional gates: gravity phase against the lattice eikonal ==
+   theta0 = 0.05: kappa = 0.0015, g = 3.000e-07; phase sim -2.876642 rad, eikonal -2.876376, sim/eikonal - 1 = +9.28e-05 (needed <= 1e-03); standard kappa g T^2 = 2.8800: |sim|/standard - 1 = -1.17e-03 (paper -theta^2/3 = -8.33e-04); visibility 0.99957 (>= 0.99); |norm^2 - 1| = 9.2e-14; mean fall -1438 cells (eikonal -1437); share within 200 cells of the seam 1.9e-22: PASS  [81 s]
+   theta0 = 0.1: kappa = 0.0030, g = 1.500e-07; phase sim -2.869275 rad, eikonal -2.869378, sim/eikonal - 1 = -3.59e-05 (needed <= 1e-03); standard kappa g T^2 = 2.8800: |sim|/standard - 1 = -3.72e-03 (paper -theta^2/3 = -3.33e-03); visibility 0.99951 (>= 0.99); |norm^2 - 1| = 1.8e-13; mean fall +478 cells (eikonal +478); share within 200 cells of the seam 4.2e-30: PASS  [83 s]
+   theta0 = 0.2: kappa = 0.0060, g = 7.500e-08; phase sim -2.840386 rad, eikonal -2.840419, sim/eikonal - 1 = -1.18e-05 (needed <= 1e-03); standard kappa g T^2 = 2.8800: |sim|/standard - 1 = -1.38e-02 (paper -theta^2/3 = -1.33e-02); visibility 0.99967 (>= 0.99); |norm^2 - 1| = 3.4e-14; mean fall +1419 cells (eikonal +1420); share within 200 cells of the seam 4.3e-30: PASS  [84 s]
+
+== 8.2 other ways the tick rate can enter (theta0 = 0.05, same geometry, eikonal phase -2.8764) ==
+   (b) whole ticks, arrivals merged: norm^2 after 2000 ticks 7.363; first outside [0.95, 1.05] at tick 50; fails as predicted (interferometer not run to the end: the norm is not conserved)
+   (b2) phase -2.8949 rad (sim/eikonal - 1 = +6.45e-03), visibility 0.1247, -ln V = 2.0819, |norm^2 - 1| = 1.5e-13  [50 s]
+   (c) phase -2.8680 rad (sim/eikonal - 1 = -2.90e-03), visibility 0.1145, -ln V = 2.1673, |norm^2 - 1| = 1.5e-13; predicted -ln V = 2.1694, ratio 0.999 (needed within 0.1): PASS  [54 s]
+   (c) extrapolated, eps = GM/Rc^2 = 6.96e-10 (Earth surface), Planck ticks [constants recalled]:
+       Rb-87: decay rate 0.567 /s -> exponent 40 over the 70 s caesium hold (Panda et al. 2024); excluded if > 5.0
+       Cs-133: decay rate 1.327 /s -> exponent 93 over the 70 s caesium hold (Panda et al. 2024); excluded if > 5.0
+       verdict: (c) excluded by the caesium hold; largest eps allowed at exponent 5: 3.7e-11
+
+== 8.3 motion + gravity + burns: exact density-matrix block, 1024 cells, theta0 = 0.3, kappa = 0.06, T = 400, g = 0.0001 ==
+   pure state, no burns: gravity phase -0.92706 rad, eikonal -0.91576, sim/eikonal - 1 = +1.23e-02 (needed <= 0.01): FAIL; visibility 0.9739; largest arm separation 76.4 cells
+   density-matrix code with burns off vs the pure-state run: |difference of the fringe amplitude| = 1.2e-16 (needed <= 1e-10): PASS  [20 s]
+   blurred kernel, R0 = 3 cells: per-tick factor at full separation 0.998321; -ln(V_burn/V_noburn) = 1.26319, predicted from the eikonal separation 1.24822, ratio 1.0120; fringe phase moved by -1.3e-02 rad; needed within 0.02 and |shift| <= 0.002: FAIL  [20 s]
+   point kernel (one cell): per-tick factor at full separation 0.987385; -ln(V_burn/V_noburn) = 4.37511, predicted from the eikonal separation 10.07964, ratio 0.4341; fringe phase moved by -2.2e+00 rad; reported (no tolerance registered)  [20 s]
+
+ITEM 8 overall: FAIL   (runtime 411 s)

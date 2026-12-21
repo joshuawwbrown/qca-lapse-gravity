@@ -1,0 +1,47 @@
+== 5b.0 the copy of grow.c reproduces round C ==
+   variant A on kuhn6_ph, u = 6.5: region cv 0.21395 (round C table: 0.214); every snapshot field equal to the original binary's: True: PASS
+
+== 5b.1 cv of the cell count per block, Kuhn torus 12^3 cubes = 10368 lineages, pre-registered instants u = (7.5, 8.5, 9.5) and 40 instants over u = 8.5-9.5 ==
+   block = 1 tetrahedron, then cubes of side 1, 2, 3, 4, 6  (tetrahedra per block: 1, 6, 48, 162, 384, 1296)
+   independent phases | A inherited phase      | pre-registered instants, rms: 2.36e-01, 1.13e-01, 4.27e-02, 2.06e-02, 1.37e-02, 7.44e-03 | slope -0.49
+                      |                        | whole period u = 8.5-9.5, rms: 2.15e-01, 1.09e-01, 3.99e-02, 2.00e-02, 1.23e-02, 6.12e-03 | slope -0.50 | max over time: 3.05e-01, 1.61e-01, 5.78e-02, 2.95e-02, 2.02e-02, 1.06e-02 | largest one-tick jump of N x1.084 | 40 s
+   independent phases | B second child +0.618  | pre-registered instants, rms: 8.81e-03, 4.14e-03, 1.50e-03, 8.26e-04, 5.60e-04, 2.79e-04 | slope -0.48
+                      |                        | whole period u = 8.5-9.5, rms: 8.27e-02, 3.97e-02, 1.36e-02, 7.07e-03, 4.46e-03, 2.43e-03 | slope -0.50 | max over time: 2.09e-01, 1.02e-01, 3.38e-02, 1.87e-02, 1.15e-02, 7.25e-03 | largest one-tick jump of N x1.107 | 56 s
+   independent phases | C reset at birth       | pre-registered instants, rms: 1.58e-01, 1.43e-01, 1.07e-01, 7.94e-02, 5.91e-02, 2.80e-02 | slope -0.22
+                      |                        | whole period u = 8.5-9.5, rms: 8.49e-03, 6.86e-03, 4.37e-03, 2.93e-03, 1.80e-03, 1.11e-03 | slope -0.28 | max over time: 5.36e-02, 4.33e-02, 2.77e-02, 1.85e-02, 1.14e-02, 6.98e-03 | largest one-tick jump of N x1.718 | 21 s
+   independent phases | D halved phases        | pre-registered instants, rms: 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00 | slope +nan
+                      |                        | whole period u = 8.5-9.5, rms: 1.74e-03, 7.66e-04, 2.70e-04, 1.35e-04, 8.71e-05, 4.14e-05 | slope -0.52 | max over time: 9.12e-03, 3.78e-03, 1.32e-03, 6.51e-04, 4.01e-04, 1.72e-04 | largest one-tick jump of N x1.111 | 43 s
+   one long wave      | A inherited phase      | pre-registered instants, rms: 3.28e-01, 3.27e-01, 3.27e-01, 3.27e-01, 2.68e-01, 3.27e-01 | slope -0.01
+                      |                        | whole period u = 8.5-9.5, rms: 2.83e-01, 2.83e-01, 2.56e-01, 2.22e-01, 2.02e-01, 2.22e-01 | slope -0.05 | max over time: 3.54e-01, 3.54e-01, 3.33e-01, 3.33e-01, 2.72e-01, 3.33e-01 | largest one-tick jump of N x1.222 | 32 s
+   one long wave      | B second child +0.618  | pre-registered instants, rms: 1.87e-02, 1.85e-02, 1.80e-02, 6.86e-03, 1.09e-02, 6.81e-03 | slope -0.15
+                      |                        | whole period u = 8.5-9.5, rms: 7.81e-02, 7.81e-02, 6.36e-02, 1.79e-02, 3.12e-02, 1.79e-02 | slope -0.23 | max over time: 2.34e-01, 2.34e-01, 2.05e-01, 5.84e-02, 8.54e-02, 5.84e-02 | largest one-tick jump of N x1.278 | 42 s
+   one long wave      | C reset at birth       | pre-registered instants, rms: 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00 | slope +nan
+                      |                        | whole period u = 8.5-9.5, rms: 1.70e-01, 1.67e-01, 1.54e-01, 1.38e-01, 1.25e-01, 1.38e-01 | slope -0.04 | max over time: 3.38e-01, 3.33e-01, 3.21e-01, 3.21e-01, 2.66e-01, 3.21e-01 | largest one-tick jump of N x1.306 | 20 s
+   one long wave      | D halved phases        | pre-registered instants, rms: 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00, 0.00e+00 | slope +nan
+                      |                        | whole period u = 8.5-9.5, rms: 1.83e-03, 1.83e-03, 1.70e-03, 1.66e-03, 1.40e-03, 1.66e-03 | slope -0.03 | max over time: 9.35e-03, 9.35e-03, 9.35e-03, 9.35e-03, 7.63e-03, 9.35e-03 | largest one-tick jump of N x1.167 | 32 s
+
+== 5b.2 against the pre-registration (statistic: pre-registered instants; in brackets: whole period, amendment A3) ==
+   A, independent phases: single-lineage cv 0.236 [0.215], slope -0.49 [-0.50] (declines if <= -0.4): declines, as predicted
+   A, one long wave: slope -0.01 [-0.05], cv at the largest block 0.327 [0.222]: does not decline, as predicted
+   C: largest cv at any size, pre-registered instants 1.6e-01; whole period: rms independent phases: 8.5e-03, one long wave: 1.7e-01, max independent phases: 5.4e-02, one long wave: 3.4e-01 (pre-registered <= 0.003): NOT as predicted; one-tick jump of N x1.72
+   D (hypothesis): single-lineage cv at u = 9.5: independent phases: 0.0000, one long wave: 0.0000; largest over the whole period: independent phases: 0.0091, one long wave: 0.0093 (needed <= 0.01 for both): holds
+      (at exactly mid-period every lineage of D has split the same number of cells, so the pre-registered instants read zero by construction)
+   D, independent phases: single-lineage cv by generation 5..9 (rms, max over its ticks): 5: 1.4e-02, 5.4e-02; 6: 8.0e-03, 3.1e-02; 7: 3.4e-03, 1.1e-02; 8: 2.1e-03, 9.8e-03; 9: 1.7e-03, 5.2e-03
+   D, one long wave: single-lineage cv by generation 5..9 (rms, max over its ticks): 5: 2.0e-02, 7.5e-02; 6: 8.9e-03, 3.2e-02; 7: 4.0e-03, 1.4e-02; 8: 2.7e-03, 1.3e-02; 9: 1.8e-03, 5.3e-03
+      fitted: max cv changes by a factor 2^(-0.85) per generation
+   B, independent phases: single-lineage cv rms 0.0827, max 0.209; largest block rms 2.43e-03; slope -0.50
+   B, one long wave: single-lineage cv rms 0.0781, max 0.234; largest block rms 1.79e-02; slope -0.23
+
+== 5b.3 against the Planck isocurvature limits (cell-count contrast read as an isocurvature contrast; mapping not derived) ==
+   uses the whole-period rms; "pattern" = the scale over which start phases are coherent, in Mpc today
+   independent phases | A inherited phase      | k = 0.002/Mpc: needs pattern <= 1.7 Mpc; k = 0.1/Mpc: needs pattern <= 0.11 Mpc
+   independent phases | B second child +0.618  | k = 0.002/Mpc: needs pattern <= 3.1 Mpc; k = 0.1/Mpc: needs pattern <= 0.2 Mpc
+   independent phases | C reset at birth       | k = 0.002/Mpc: needs pattern <= 0.4 Mpc; k = 0.1/Mpc: needs pattern <= 0.064 Mpc
+   independent phases | D halved phases        | k = 0.002/Mpc: needs pattern <= 47 Mpc; k = 0.1/Mpc: needs pattern <= 2.9 Mpc
+   one long wave      | A inherited phase      | k = 0.002/Mpc: FAILS, pattern-scale cv 2.2e-01 vs 7.3e-06; k = 0.1/Mpc: FAILS, pattern-scale cv 2.2e-01 vs 4.3e-05
+   one long wave      | B second child +0.618  | k = 0.002/Mpc: FAILS, pattern-scale cv 1.8e-02 vs 7.3e-06; k = 0.1/Mpc: FAILS, pattern-scale cv 1.8e-02 vs 4.3e-05
+   one long wave      | C reset at birth       | k = 0.002/Mpc: FAILS, pattern-scale cv 1.4e-01 vs 7.3e-06; k = 0.1/Mpc: FAILS, pattern-scale cv 1.4e-01 vs 4.3e-05
+   one long wave      | D halved phases        | k = 0.002/Mpc: FAILS, pattern-scale cv 1.7e-03 vs 7.3e-06; k = 0.1/Mpc: FAILS, pattern-scale cv 1.7e-03 vs 4.3e-05
+   D: max single-lineage cv 5.2e-03 at generation 9; at the fitted rate it is under the limits after about 20 generations (k = 0.002/Mpc), 17 generations (k = 0.1/Mpc) from the moment the phases were set, whatever the pattern size
+
+ITEM 5b: copy reproduces round C: True; pre-registered expectations: A as predicted, C NOT as predicted; hypothesis for D: holds   (runtime 151 s)

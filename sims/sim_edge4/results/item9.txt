@@ -1,0 +1,41 @@
+== T9.0 regression: every new switch off -> the engine it extends ==
+   StatEngine vs Engine, 3 HOM worlds x (packets, bosonic): largest difference 0.0e+00; BosonBurnEngine vs BurnEngine, 2 round-D burn worlds: 0.0e+00 (needed <= 1e-12): PASS
+   HOM same pol same tick: coincidence 0.000000 bosonic (reference 0), 0.500000 distinguishable packets (0.5)
+
+== T9.1 Hong-Ou-Mandel, bosons (occupation-number table, no cap) ==
+   T = 0.5: P(1,1) = 0.000000000 (pre-registered 0.0); P(2,0) = 0.500000, P(0,2) = 0.500000; engine vs wavefunction 1.1e-16, wavefunction vs permanent 1.1e-16; |norm^2 - 1| <= 4.4e-16: PASS
+   T = 0.6: P(1,1) = 0.040000000 (pre-registered 0.04); P(2,0) = 0.480000, P(0,2) = 0.480000; engine vs wavefunction 5.6e-17, wavefunction vs permanent 1.1e-16; |norm^2 - 1| <= 2.2e-16: PASS
+   T = 0.8: P(1,1) = 0.360000000 (pre-registered 0.36); P(2,0) = 0.320000, P(0,2) = 0.320000; engine vs wavefunction 2.2e-16, wavefunction vs permanent 1.1e-16; |norm^2 - 1| <= 2.2e-16: PASS
+
+== T9.2 tritter, bosons ==
+   three in, one per input: one per port 0.333333333 (1/3); all three in one port 0.222222222, 0.222222222, 0.222222222 (2/9 each); all 2+1 patterns together 0.0e+00 (0); engine vs wavefunction 2.2e-16, vs permanent 5.6e-17; |norm^2 - 1| <= 4.4e-16: PASS
+   two in (inputs 0, 1): {PE+PE: 0.222222, PE+PN: 0.111111, PE+PW: 0.111111, PN+PN: 0.222222, PN+PW: 0.111111, PW+PW: 0.222222}; engine vs wavefunction 6.9e-17, vs permanent 8.3e-17: PASS
+
+== T9.3 fermion mode (sorted labels with the sign of the sorting permutation) ==
+   pair at a splitter, T = 0.5: {DE+DN: 1.000000} (pre-registered P('DE', 'DN') = 1.000000); engine vs wavefunction 2.2e-16, vs determinant 2.2e-16; separate vs joint source 0.0e+00; vs antisymmetrised distinguishable packets 0.0e+00; |norm^2 - 1| <= 4.4e-16: PASS
+   pair at a splitter, T = 0.6: {DE+DN: 1.000000} (pre-registered P('DE', 'DN') = 1.000000); engine vs wavefunction 2.2e-16, vs determinant 6.7e-16; separate vs joint source 0.0e+00; vs antisymmetrised distinguishable packets 0.0e+00; |norm^2 - 1| <= 0.0e+00: PASS
+   three at the tritter: {PE+PN+PW: 1.000000} (pre-registered P('PE', 'PN', 'PW') = 1.000000); engine vs wavefunction 6.7e-16, vs determinant 2.2e-16; separate vs joint source 0.0e+00; vs antisymmetrised distinguishable packets 1.1e-16; |norm^2 - 1| <= 4.4e-16: PASS
+   two into tritter inputs 0, 1: {PE+PN: 0.333333, PE+PW: 0.333333, PN+PW: 0.333333} (pre-registered P('PE', 'PN') = 0.333333); engine vs wavefunction 1.7e-16, vs determinant 1.1e-16; separate vs joint source 0.0e+00; vs antisymmetrised distinguishable packets 1.1e-16; |norm^2 - 1| <= 4.4e-16: PASS
+   for contrast, distinguishable packets at T = 0.5: {DE+DE: 0.250000, DE+DN: 0.500000, DN+DN: 0.250000}
+
+== T9.4 identical massive bosons under burns (burn probability from the occupation number) ==
+   T1 = 0.5, s m = 0.2: P(no arm burn) = 0.600000000, P(coincidence) = 0.800000000 (pre-registered 0.6, 0.8); without burns 1.000000; engine vs Fock reference 3.3e-16 over 7 outcomes (7 leaves)
+        ablation, distinguishable massive packets: coincidence 0.900000 (its own reference: 5.6e-16); differs from bosons by 0.100 (needed >= 0.05): PASS
+   T1 = 0.6, s m = 0.2: P(no arm burn) = 0.601600000, P(coincidence) = 0.768000000; without burns 0.960000; engine vs Fock reference 5.6e-17 over 11 outcomes (11 leaves)
+        ablation, distinguishable massive packets: coincidence 0.884000 (its own reference: 3.3e-16); differs from bosons by 0.116 (needed >= 0.05): PASS
+   round-D BurnEngine on the same world with bosonic packets: AssertionError "massive packets must be non-bosonic"
+
+== T9.5 the cap "one packet per mode" ==
+   'delete', T = 0.5: surviving norm^2 0.0e+00 (pre-registered 0.0); engine outcome {INCONSISTENT: 1.000000}: fails as predicted
+   'delete', T = 0.6: coincidence 1.000000 (pre-registered 1.0; correct 0.04); surviving norm^2 0.040000: fails as predicted
+   'hold', one-tick packets, HOM T = 0.5: per-detector counts vs permanent 1.1e-16; |norm^2 - 1| <= 4.4e-16: passes as predicted
+   'hold', one-tick packets, HOM T = 0.6: per-detector counts vs permanent 5.6e-17; |norm^2 - 1| <= 2.2e-16: passes as predicted
+   'hold', one-tick packets, tritter, three in: per-detector counts vs permanent 1.7e-16; |norm^2 - 1| <= 4.4e-16: passes as predicted
+   2-tick packets, T = 0.5: cap off: counts vs permanent 2.2e-16, with arrival ticks 1.1e-16, |norm^2 - 1| <= 4.4e-16: PASS;  'hold': largest error in a count probability 0.0000, norm^2 before renormalising off by up to 0.7071 (coincidence 0.0000 vs 0.0000): fails as predicted
+   2-tick packets, T = 0.6: cap off: counts vs permanent 1.7e-16, with arrival ticks 8.3e-17, |norm^2 - 1| <= 2.2e-16: PASS;  'hold': largest error in a count probability 0.0162, norm^2 before renormalising off by up to 0.6788 (coincidence 0.0238 vs 0.0400): fails as predicted
+   2-tick packets, T = 0.6, 'delete': coincidence 0.0769 (correct 0.0400)
+   3-tick packets, T = 0.5: cap off: counts vs permanent 1.1e-16, with arrival ticks 2.1e-17, |norm^2 - 1| <= 6.7e-16: PASS;  'hold': largest error in a count probability 0.0000, norm^2 before renormalising off by up to 0.6285 (coincidence 0.0000 vs 0.0000): fails as predicted
+   3-tick packets, T = 0.6: cap off: counts vs permanent 5.6e-17, with arrival ticks 2.8e-17, |norm^2 - 1| <= 2.2e-16: PASS;  'hold': largest error in a count probability 0.0151, norm^2 before renormalising off by up to 0.6034 (coincidence 0.0249 vs 0.0400): fails as predicted
+   3-tick packets, T = 0.6, 'delete': coincidence 0.0588 (correct 0.0400)
+
+ITEM 9 overall: PASS   (runtime 4.1 s)

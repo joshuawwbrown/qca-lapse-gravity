@@ -1,0 +1,8 @@
+
+== V2 addendum: the +5.9 % case again ==
+   S-cos-8   N  260 (M 4.125) q 0.0997,   61 frequencies | left the incident channel: time 1.18359e-04 / frequency 1.11816e-04 (+5.85%) | |k_x| > pi/4: 1.65358e-07 / 1.65128e-07 (+0.14%)
+   S-cos-8   N  260 (M 4.125) q 0.0997, 2001 frequencies | left the incident channel: time 1.18359e-04 / frequency 1.18047e-04 (+0.26%) | |k_x| > pi/4: 1.65358e-07 / 1.65217e-07 (+0.09%)
+   S-cos-8   N  284 (M 4.5) q 0.0996,   61 frequencies | left the incident channel: time 6.98858e-05 / frequency 6.99200e-05 (-0.05%) | |k_x| > pi/4: 1.33104e-07 / 1.33103e-07 (+0.00%)
+   S-cos-8   N  284 (M 4.5) q 0.0996, 2001 frequencies | left the incident channel: time 6.98858e-05 / frequency 6.99244e-05 (-0.06%) | |k_x| > pi/4: 1.33104e-07 / 1.33132e-07 (-0.02%)
+   reflect   N  284 (M 4.5) q 0.0996,   61 frequencies | left the incident channel: time 3.50877e-03 / frequency 3.50877e-03 (+0.00%) | |k_x| > pi/4: 3.37025e-03 / 3.37018e-03 (+0.00%)
+   largest relative difference without the under-resolved first line: 0.26%   (runtime 110 s)

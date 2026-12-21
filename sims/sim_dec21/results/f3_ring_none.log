@@ -1,0 +1,8 @@
+   none mode 0 (q = 0) done, 2 s
+   none mode 1 (q = 0.0003835) done, 3 s
+   none mode 4 (q = 0.001534) done, 5 s
+   none mode 16 (q = 0.006136) done, 7 s
+   none mode 64 (q = 0.02454) done, 8 s
+   none mode 256 (q = 0.09817) done, 10 s
+   none mode 1024 (q = 0.3927) done, 12 s
+   none coin-angle scan done, 14 s

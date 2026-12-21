@@ -1,0 +1,290 @@
+{
+ "timers": {
+  "label": {
+   "pol_side": {
+    "False_0": 0.5,
+    "False_22.5": 0.49999999999999994,
+    "False_45": 0.5,
+    "True_0": 0.5,
+    "True_22.5": 0.49999999999999994,
+    "True_45": 0.5
+   },
+   "pol_shift": 0.0,
+   "bin_shift": 0.0,
+   "norm": [
+    0.9999999999999998,
+    0.9999999999999998
+   ],
+   "passes": true
+  },
+  "occ": {
+   "pol_side": {
+    "False_0": 0.5,
+    "False_22.5": 0.49999999999999994,
+    "False_45": 0.5,
+    "True_0": 0.5,
+    "True_22.5": 0.49999999999999994,
+    "True_45": 0.5
+   },
+   "pol_shift": 0.0,
+   "bin_shift": 0.5,
+   "norm": [
+    0.9999999999999998,
+    0.9999999999999998
+   ],
+   "passes": false
+  },
+  "whole": {
+   "pol_side": {
+    "False_0": 0.5,
+    "False_22.5": 0.49999999999999994,
+    "False_45": 0.5,
+    "True_0": 0.5,
+    "True_22.5": 0.8535533905932737,
+    "True_45": 1.0
+   },
+   "pol_shift": 0.5,
+   "bin_shift": 0.5,
+   "norm": [
+    1.9999999999999996,
+    0.0
+   ],
+   "passes": false
+  },
+  "stay": {
+   "pol_side": {
+    "False_0": 0.5,
+    "False_22.5": 0.49999999999999994,
+    "False_45": 0.5,
+    "True_0": 0.5,
+    "True_22.5": 0.5,
+    "True_45": 0.5
+   },
+   "pol_shift": 5.551115123125783e-17,
+   "bin_shift": 5.688673273759881e-17,
+   "norm": [
+    0.9999999999999994,
+    0.9999999999999994
+   ],
+   "passes": true
+  }
+ },
+ "interference": {
+  "label_equal": 1.0,
+  "label_unequal": 1.1102230246251565e-16,
+  "walk": [
+   {
+    "eps": 0.001,
+    "visibility": 0.9999941984791053,
+    "phase": 0.1621085703010344,
+    "predicted": 0.16206109954908232
+   },
+   {
+    "eps": 0.01,
+    "visibility": 0.9994206295017537,
+    "phase": 1.6159748690692948,
+    "predicted": 1.6154982198214873
+   }
+  ]
+ },
+ "chsh": {
+  "label": 2.8284271247461903,
+  "occ": 2.8284271247461903,
+  "stay": 2.82842712474619
+ },
+ "hom": {
+  "0.5": {
+   "free": 2.4651903288156624e-32,
+   "one": 0.5000000000000001
+  },
+  "0.6": {
+   "free": 0.040000000000000084,
+   "one": 0.52
+  },
+  "0.8": {
+   "free": 0.35999999999999976,
+   "one": 0.6799999999999999
+  }
+ },
+ "demand": {
+  "norm_amp": {
+   "none": 1.0,
+   "0 deg": 1.0,
+   "45 deg": 1.0
+  },
+  "amp": 0.0,
+  "norm_expect_wait": {
+   "none": 1.0,
+   "0 deg": 1.0,
+   "45 deg": 1.0
+  },
+  "expect_wait": 0.5,
+  "norm_expect_reflect": {
+   "none": 1.0,
+   "0 deg": 1.0,
+   "45 deg": 1.0
+  },
+  "expect_reflect": 1.0,
+  "record_p_reflect": {
+   "none": 0.5000000000000001,
+   "0 deg": 0.5000000000000001,
+   "45 deg": 0.5000000000000001
+  },
+  "norm_record": {
+   "none": 1.0000000000000002,
+   "0 deg": 1.0000000000000002,
+   "45 deg": 1.0000000000000002
+  },
+  "record": 2.7755575615628914e-17,
+  "norm_record_noupdate": {
+   "none": 1.0,
+   "0 deg": 1.0,
+   "45 deg": 1.0
+  },
+  "record_noupdate": 0.25
+ },
+ "mirror": 1.0,
+ "checks": [
+  {
+   "label": "4.1 label pol-side shift",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 label bin-side shift",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 label norm",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 label verdict",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 occ pol-side shift",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 occ bin-side shift",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 occ norm",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 occ verdict",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 whole pol-side shift",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 whole norm",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 whole verdict",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 stay pol-side shift",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 stay bin-side shift",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 stay norm",
+   "as_registered": true
+  },
+  {
+   "label": "4.1 stay verdict",
+   "as_registered": true
+  },
+  {
+   "label": "4.2 equal timers",
+   "as_registered": true
+  },
+  {
+   "label": "4.2 unequal timers",
+   "as_registered": true
+  },
+  {
+   "label": "4.2 walk eps=0.001",
+   "as_registered": true
+  },
+  {
+   "label": "4.2 walk eps=0.01",
+   "as_registered": true
+  },
+  {
+   "label": "4.3 CHSH label",
+   "as_registered": true
+  },
+  {
+   "label": "4.3 CHSH stay",
+   "as_registered": true
+  },
+  {
+   "label": "4.4 HOM free T=0.5",
+   "as_registered": true
+  },
+  {
+   "label": "4.4 HOM one-at-a-time T=0.5",
+   "as_registered": true
+  },
+  {
+   "label": "4.4 HOM free T=0.6",
+   "as_registered": true
+  },
+  {
+   "label": "4.4 HOM one-at-a-time T=0.6",
+   "as_registered": true
+  },
+  {
+   "label": "4.4 HOM free T=0.8",
+   "as_registered": true
+  },
+  {
+   "label": "4.4 HOM one-at-a-time T=0.8",
+   "as_registered": true
+  },
+  {
+   "label": "4.5 demand amp",
+   "as_registered": true
+  },
+  {
+   "label": "4.5 demand expect_wait",
+   "as_registered": true
+  },
+  {
+   "label": "4.5 demand expect_reflect",
+   "as_registered": true
+  },
+  {
+   "label": "4.5 demand record",
+   "as_registered": true
+  },
+  {
+   "label": "4.5 demand record_noupdate",
+   "as_registered": true
+  },
+  {
+   "label": "4.5 record P(reflect)",
+   "as_registered": true
+  },
+  {
+   "label": "4.5 plan: expectation-sourced signals",
+   "as_registered": true
+  },
+  {
+   "label": "4.6 mirror",
+   "as_registered": true
+  }
+ ],
+ "runtime_s": 0.2800323963165283
+}

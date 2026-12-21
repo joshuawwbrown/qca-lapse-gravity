@@ -1,0 +1,104 @@
+{
+ "mesh": {
+  "9": {
+   "cells": 13824,
+   "links": 96768,
+   "tets": 82944
+  },
+  "10": {
+   "cells": 27648,
+   "links": 193536,
+   "tets": 165888
+  },
+  "11": {
+   "cells": 69120,
+   "links": 400896,
+   "tets": 331776
+  },
+  "12": {
+   "cells": 110592,
+   "links": 774144,
+   "tets": 663552
+  },
+  "13": {
+   "cells": 221184,
+   "links": 1548288,
+   "tets": 1327104
+  },
+  "14": {
+   "cells": 552960,
+   "links": 3207168,
+   "tets": 2654208
+  },
+  "15": {
+   "cells": 884736,
+   "links": 6193152,
+   "tets": 5308416
+  }
+ },
+ "static_check": {},
+ "runs": {
+  "(a) relaxation, 100 ticks per level": {
+   "12": {
+    "G_tally": 0.8533759874531031,
+    "G_current": 0.9110894796707831,
+    "mismatch_rms": 0.31697881497608565,
+    "cells_in_band": 56754,
+    "links_in_band": 370864,
+    "resid_tally": 0.11483260200923295
+   },
+   "15": {
+    "G_tally": 0.9974509929193144,
+    "G_current": 1.0071029861496723,
+    "mismatch_rms": 0.20865623377937648,
+    "cells_in_band": 56754,
+    "links_in_band": 370864,
+    "resid_tally": 0.02897049440931428
+   },
+   "seconds": 9.301510095596313
+  },
+  "(a) relaxation, 400 ticks per level": {
+   "12": {
+    "G_tally": 0.9969648872416387,
+    "G_current": 1.002375375696609,
+    "mismatch_rms": 0.011313545882972507,
+    "cells_in_band": 56754,
+    "links_in_band": 370864,
+    "resid_tally": 0.008883893487058531
+   },
+   "15": {
+    "G_tally": 1.0005834918867311,
+    "G_current": 0.9995474955362812,
+    "mismatch_rms": 0.0061412054488225185,
+    "cells_in_band": 56754,
+    "links_in_band": 370864,
+    "resid_tally": 0.0017997395291113236
+   },
+   "seconds": 29.99024772644043
+  },
+  "no relaxation (ablation), 100 ticks per level": {
+   "12": {
+    "G_tally": 1.9985661186084156,
+    "G_current": 1.021483790216643,
+    "mismatch_rms": 1.000087490414795,
+    "cells_in_band": 56754,
+    "links_in_band": 370864,
+    "resid_tally": 0.0829966212628982
+   },
+   "15": {
+    "G_tally": 3.980265485832386,
+    "G_current": 1.039891026965798,
+    "mismatch_rms": 1.219986358561818,
+    "cells_in_band": 56754,
+    "links_in_band": 370864,
+    "resid_tally": 0.17679609049456088
+   },
+   "seconds": 9.273716688156128
+  }
+ },
+ "verdict": {
+  "rule_a_pass": true,
+  "ablation_as_predicted": true
+ },
+ "runtime_s": 67.00996780395508
+}

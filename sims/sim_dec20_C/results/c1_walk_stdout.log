@@ -1,0 +1,52 @@
+== W1 kernel walk2d.c against the Bloch tick: 3.0e-15; norm after 200 ticks with random coin angles: 1.5e-13 (<= 1e-12): as registered ==
+
+== W2 free fall of a packet at rest (torus 768^2, sigma 48, g 2e-05, 320 ticks; a = 2 x quadratic coefficient of the centroid along the field) ==
+   th     direction   gadgets   a_wave/(g c^2)   band rays (bundle)   wave/rays - 1   band factor at k = 0   |norm - 1|
+   0.1    (1, 0)      none      0.971113         0.971085             +2.79e-05       0.976393               5e-15
+   0.1    (1, 0)      both      1.026984         1.026958             +2.46e-05       1.032858               2e-13
+   0.1    (0, 1)      none      0.971087         0.971085             +2.05e-06       0.976393               5e-15
+   0.1    (0, 1)      both      1.026957         1.026958             -1.11e-06       1.032858               2e-13
+   0.1    (1, 1)      none      0.971098         0.971082             +1.71e-05       0.976393               6e-15
+   0.1    (1, 1)      both      1.026968         1.026954             +1.33e-05       1.032858               2e-13
+   0.1    (2, 1)      none      0.971107         0.971083             +2.45e-05       0.976393               3e-15
+   0.1    (2, 1)      both      1.026976         1.026954             +2.07e-05       1.032858               2e-13
+   0.05   (1, 0)      none      0.973717         0.973390             +3.36e-04       0.994150               8e-15
+   0.05   (1, 0)      both      1.000856         1.000501             +3.54e-04       1.022382               2e-13
+   0.05   (0, 1)      none      0.973696         0.973390             +3.15e-04       0.994150               8e-15
+   0.05   (0, 1)      both      1.000833         1.000501             +3.32e-04       1.022382               2e-13
+   0.05   (1, 1)      none      0.973727         0.973389             +3.47e-04       0.994150               1e-15
+   0.05   (1, 1)      both      1.000862         1.000500             +3.61e-04       1.022382               2e-13
+   0.05   (2, 1)      none      0.973728         0.973389             +3.48e-04       0.994150               5e-15
+   0.05   (2, 1)      both      1.000863         1.000500             +3.63e-04       1.022382               2e-13
+   wave against its own band rays: largest |ratio - 1| = 3.6e-04 (<= 0.003): as registered
+   th 0.1: spread of a_wave over the 4 directions with both gadgets 2.6e-05
+   th 0.05: spread of a_wave over the 4 directions with both gadgets 3.0e-05
+   shift a(both)/a(none) - 1:  th 0.1 (1, 0): wave +0.05753 = +0.575 th, rays +0.05754;  th 0.1 (0, 1): wave +0.05753 = +0.575 th, rays +0.05754;  th 0.1 (1, 1): wave +0.05753 = +0.575 th, rays +0.05754;  th 0.1 (2, 1): wave +0.05753 = +0.575 th, rays +0.05754;  th 0.05 (1, 0): wave +0.02787 = +0.557 th, rays +0.02785;  th 0.05 (0, 1): wave +0.02787 = +0.557 th, rays +0.02785;  th 0.05 (1, 1): wave +0.02787 = +0.557 th, rays +0.02785;  th 0.05 (2, 1): wave +0.02787 = +0.557 th, rays +0.02785
+   wave shift = ray shift within 5%: as registered;   isotropic to 0.003: as registered
+   (the packets have a momentum spread, so the shift per th of a packet is below the k = 0 value 0.565)
+
+== W3 gravimeter: two packets at rest 200 cells apart along the field (torus 768^2, sigma 48, th 0.05, g 2e-05, 200 ticks) ==
+   (1, 0) none : relative phase -0.1583051 rad; first-order band theory -0.1583074 (ratio - 1 = -1.5e-05); -E0 (f1 - f2) T = -0.1600001 (ratio 0.98941); overlaps 0.99915, 0.99915; norm 4e-15
+   (1, 0) both : relative phase -0.1583068 rad; first-order band theory -0.1583093 (ratio - 1 = -1.5e-05); -E0 (f1 - f2) T = -0.1600001 (ratio 0.98942); overlaps 0.99914, 0.99915; norm 1e-13
+   (1, 1) none : relative phase -0.1589532 rad; first-order band theory -0.1589551 (ratio - 1 = -1.2e-05); -E0 (f1 - f2) T = -0.1606548 (ratio 0.98941); overlaps 0.99915, 0.99916; norm 6e-15
+   (1, 1) both : relative phase -0.1589551 rad; first-order band theory -0.1589570 (ratio - 1 = -1.2e-05); -E0 (f1 - f2) T = -0.1606548 (ratio 0.98942); overlaps 0.99914, 0.99915; norm 2e-13
+   against band theory: largest |ratio - 1| = 1.5e-05 (<= 0.001): as registered
+   (1, 0): phase(both)/phase(none) - 1 = +1.10e-05 (band +1.20e-05); phase / naive = 0.98941 (none), 0.98942 (both);  (1, 1): phase(both)/phase(none) - 1 = +1.16e-05 (band +1.20e-05); phase / naive = 0.98941 (none), 0.98942 (both)
+   gadget shift of the phase as the band predicts (to 0.0001): as registered;   deficit against -E0 (f1 - f2) T in (0.97, 1.0) and equal for both: as registered
+
+== W4 1D graded mesh (cells per coordinate length exp(2U), coin angle th exp(-U)), U = 0.004 / (1 + ((x - 2000)/30)^2) ==
+   none  light: moved 1000.0000 cells in 500 ticks (speed/2 - 1 = +4.4e-16); cells between x = 1500 and 2500: 1000.7267; delay / integral of U = 2.0042; turned back 3.7e-138
+   both  light: moved 1000.0097 cells in 500 ticks (speed/2 - 1 = +9.7e-06); cells between x = 1500 and 2500: 1000.7267; delay / integral of U = 2.0042; turned back 3.5e-07
+   light speed 2 cells per tick to 1e-05: as registered;   Shapiro 2.0042 within 1%: as registered
+   none  massive (th 0.025, k 0.025, sigma 150, 1550 ticks): lag behind the flat mesh -0.6311 coordinate cells; band rays -0.7657; ratio 0.8243
+   both  massive (th 0.025, k 0.025, sigma 150, 1550 ticks): lag behind the flat mesh -0.6084 coordinate cells; band rays -0.7428; ratio 0.8192
+   lag = rays within 3%: NOT as registered
+   POST-HOC: the registered packet has wavelength 251 cells against a bump 30 wide; ~1e-4 of it is reflected and sits ~1400 cells behind, which drags the centroid.
+      registered packet, none : reflected 9.7e-05; lag of what passed the bump -0.7489, rays -0.7657, ratio 0.9780; all of it 0.8243
+      registered packet, both : reflected 9.6e-05; lag of what passed the bump -0.7286, rays -0.7428, ratio 0.9809; all of it 0.8192
+      gadget shift of the lag: wave (passed part) -0.0271, rays -0.0300
+      m1's ratio of wavelength to bump (th 0.05, k 0.05), none : reflected 1.7e-05; lag of what passed the bump -0.7031, rays -0.7136, ratio 0.9853; all of it 0.9536
+      m1's ratio of wavelength to bump (th 0.05, k 0.05), both : reflected 1.6e-05; lag of what passed the bump -0.6594, rays -0.6694, ratio 0.9851; all of it 0.9509
+      gadget shift of the lag: wave (passed part) -0.0621, rays -0.0619
+
+c1_walk: 9 of 10 registered comparisons as registered; not: W4 massive lag = band rays [plan]   (runtime 0 s)

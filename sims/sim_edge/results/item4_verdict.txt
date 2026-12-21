@@ -1,0 +1,24 @@
+== keV photons from the z = 7.084 quasar ULAS J1120+0641 (Chandra: point-like within 0.5 arcsec, https://arxiv.org/pdf/1311.1686) ==
+   regime P: s1 [1/s]   E_obs   kicks on the way   share never kicked | per-kick deflection at the kick, R0 = 1e-7 m / 1e-5 m [arcsec] | rms image blur, R0 = 1e-7 / 1e-5 m [arcsec]
+   Plan D lower edge, own-burn noise                          5.71e-12  1 keV   5.673e+00         3.438e-03       |       407 /      4.07                              |       318 /      3.18
+   Plan D lower edge, own-burn noise                          5.71e-12  2 keV   1.135e+01         1.182e-05       |       204 /      2.04                              |       225 /      2.25
+   Plan D lower edge, own-burn noise                          5.71e-12  5 keV   2.836e+01         4.806e-13       |      81.4 /     0.814                              |       142 /      1.42
+   Plan D lower edge, other mass only                         9.43e-16  1 keV   9.364e-04         9.991e-01       |       407 /      4.07                              |      4.09 /    0.0409
+   Plan D lower edge, other mass only                         9.43e-16  2 keV   1.873e-03         9.981e-01       |       204 /      2.04                              |      2.89 /    0.0289
+   Plan D lower edge, other mass only                         9.43e-16  5 keV   4.682e-03         9.953e-01       |      81.4 /     0.814                              |      1.83 /    0.0183
+   largest s1 left after item 1 (wider edge), R0 = 1e-7 m     1.80e-15  1 keV   1.788e-03         9.982e-01       |       407 /      4.07                              |      5.65 /    0.0565
+   largest s1 left after item 1 (wider edge), R0 = 1e-7 m     1.80e-15  2 keV   3.576e-03         9.964e-01       |       204 /      2.04                              |         4 /      0.04
+   largest s1 left after item 1 (wider edge), R0 = 1e-7 m     1.80e-15  5 keV   8.941e-03         9.911e-01       |      81.4 /     0.814                              |      2.53 /    0.0253
+   regime G: lambda [1/s]   E_obs   kicks on the way   share never kicked | per-kick deflection at the kick, R0 = 1e-7 m / 1e-5 m [arcsec] | rms image blur, R0 = 1e-7 / 1e-5 m [arcsec]
+   largest lambda left after item 1 at R0 = 1e-7 m            1.33e-16  1 keV   4.366e-10         1.000e+00       |       407 /      4.07                              |   0.00187 /  1.87e-05
+   largest lambda left after item 1 at R0 = 1e-7 m            1.33e-16  2 keV   1.746e-09         1.000e+00       |       204 /      2.04                              |   0.00187 /  1.87e-05
+   largest lambda left after item 1 at R0 = 1e-7 m            1.33e-16  5 keV   1.092e-08         1.000e+00       |      81.4 /     0.814                              |   0.00187 /  1.87e-05
+   Plan D upper edge at R0 = 1e-7 m (bulk X-ray)              5.20e-13  1 keV   1.703e-06         1.000e+00       |       407 /      4.07                              |     0.117 /   0.00117
+   Plan D upper edge at R0 = 1e-7 m (bulk X-ray)              5.20e-13  2 keV   6.810e-06         1.000e+00       |       204 /      2.04                              |     0.117 /   0.00117
+   Plan D upper edge at R0 = 1e-7 m (bulk X-ray)              5.20e-13  5 keV   4.256e-05         1.000e+00       |      81.4 /     0.814                              |     0.117 /   0.00117
+
+== Test 2: the three variants against the three checks ==
+   no photon burns (rule so far)                                    | gravity of light: FAIL: pull of light on a static body 0.0 x dust (needs 2) | no signalling: pass (nothing to read) | distant light: pass (no kicks) | all three: no
+   mean-share sourcing                                              | gravity of light: pass: 2.000 x dust | no signalling: FAIL: Bob's reading shifts, total variation 1.00 (limit 1e-9) | distant light: pass (no kicks) | all three: no
+   burns in proportion to energy, informative at the regime-P rate  | gravity of light: pass: 2.000 x dust; parallel beams 0.0 | no signalling: pass: shift 7e-16 | distant light: FAIL inside the Plan D window: 0.0 of 30.5 square decades left (1.2 of 50.7 with the weaker lower edge) | all three: no
+   burns in proportion to energy, informative at the regime-G rate  | gravity of light: pass (floor run: 1.00 +- 0.02 of the prediction) | no signalling: pass: shift 1e-16 | distant light: pass in 40.3 of 51.4 square decades | all three: YES

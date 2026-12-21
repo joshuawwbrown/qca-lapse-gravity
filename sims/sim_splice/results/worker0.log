@@ -1,0 +1,107 @@
+worker 0: 105 jobs, estimated 17.7 min
+scan S-cos-16_q0.0125_th0: mesh 2048 x 3840, T 960, sigma_tot 2.879e-03, inter 3.334e-08, gamma 2.540e-03, |norm-1| 2.2e-16, 294 s
+sector B_c0_q0.1_th0_reflect: T 840, head +0.00003, L_tr 0.00235, P_out 1.901e-07, |norm-1| 2.2e-16, 79 s
+sector B_c0.05_q0.1_th0_S-gauss-128: T 852, head +0.04944, L_tr 0.00335, P_out 1.001e-05, |norm-1| 1.1e-15, 87 s
+scan reflect_q0.025_th0: mesh 1024 x 1920, T 480, sigma_tot 9.990e-01, inter 9.875e-01, gamma 1.012e-02, |norm-1| 0.0e+00, 41 s
+scan S-lin-8_q0.025_th0: mesh 1024 x 1920, T 480, sigma_tot 6.014e-03, inter 2.625e-04, gamma 5.075e-03, |norm-1| 2.2e-16, 40 s
+scan S-lin-128_q0.025_th0: mesh 1024 x 1920, T 480, sigma_tot 3.591e-03, inter 1.066e-06, gamma 3.331e-03, |norm-1| 1.1e-16, 42 s
+scan S-cos-16_q0.025_th0: mesh 1024 x 1920, T 480, sigma_tot 5.745e-03, inter 5.633e-08, gamma 5.069e-03, |norm-1| 0.0e+00, 42 s
+scan S-cos-32_q0.025_th0: mesh 1024 x 1920, T 480, sigma_tot 5.690e-03, inter 9.146e-10, gamma 5.026e-03, |norm-1| 0.0e+00, 39 s
+scan S-gauss-16_q0.025_th0: mesh 1024 x 1920, T 480, sigma_tot 5.803e-03, inter 4.474e-05, gamma 5.080e-03, |norm-1| 2.2e-16, 37 s
+scan S-gauss-32_q0.025_th0: mesh 1024 x 1920, T 480, sigma_tot 5.741e-03, inter 4.234e-10, gamma 5.066e-03, |norm-1| 2.2e-16, 34 s
+scan reflect_q0.0575_th0.2: mesh 512 x 836, T 1627, sigma_tot 1.084e-01, inter 9.369e-02, gamma 1.172e-02, |norm-1| 4.9e-13, 12 s
+scan S-cos-16_q0.0575_th0.2: mesh 512 x 836, T 1627, sigma_tot 1.312e-02, inter 3.661e-07, gamma 1.139e-02, |norm-1| 4.9e-13, 13 s
+scan S-gauss-16_q0.0575_th0.2: mesh 512 x 836, T 1627, sigma_tot 1.335e-02, inter 6.920e-05, gamma 1.152e-02, |norm-1| 4.9e-13, 14 s
+scan S-lin-32_q0.0575_th0.2: mesh 512 x 836, T 1627, sigma_tot 1.131e-02, inter 1.851e-05, gamma 9.926e-03, |norm-1| 4.9e-13, 14 s
+sector A_c0.1_q0.23_th0.2_S-cos-8: T 951, head +0.09945, L_tr 0.00807, P_out 3.059e-04, |norm-1| 2.9e-13, 13 s
+sector A_c0.1_q0.23_th0.2_S-cos-128: T 951, head +0.09967, L_tr 0.00224, P_out 1.440e-04, |norm-1| 2.7e-13, 17 s
+scan reflect_q0.0575_th0.1: mesh 512 x 836, T 774, sigma_tot 2.400e-01, inter 2.256e-01, gamma 1.239e-02, |norm-1| 3.2e-13, 8 s
+scan S-cos-16_q0.0575_th0.1: mesh 512 x 836, T 774, sigma_tot 1.313e-02, inter 3.185e-07, gamma 1.143e-02, |norm-1| 3.2e-13, 8 s
+scan S-gauss-16_q0.0575_th0.1: mesh 512 x 836, T 774, sigma_tot 1.332e-02, inter 3.423e-05, gamma 1.156e-02, |norm-1| 3.2e-13, 6 s
+scan S-lin-32_q0.0575_th0.1: mesh 512 x 836, T 774, sigma_tot 1.132e-02, inter 1.627e-05, gamma 9.970e-03, |norm-1| 3.2e-13, 8 s
+sector A_c0.1_q0.46_th0.2_reflect: T 622, head +0.09965, L_tr 0.06988, P_out 3.274e-02, |norm-1| 1.9e-13, 9 s
+sector A_c0.1_q0.46_th0.2_S-cos-32: T 622, head +0.09935, L_tr 0.00390, P_out 8.909e-04, |norm-1| 1.9e-13, 8 s
+sector A_c0.1_q0.46_th0.2_S-gauss-32: T 622, head +0.09956, L_tr 0.00611, P_out 1.013e-03, |norm-1| 1.9e-13, 10 s
+sector A_c0.1_q0.4_th0_reflect: T 432, head +0.09882, L_tr 0.12384, P_out 6.191e-02, |norm-1| 0.0e+00, 8 s
+sector OLD_c0.1_q0.4_th0_W16r: T 432, head +0.09868, L_tr 0.00490, P_out 6.066e-04, |norm-1| 6.7e-16, 8 s
+sector A_c0.1_q0.4_th0_S-lin-4: T 432, head +0.09902, L_tr 0.01705, P_out 3.433e-03, |norm-1| 4.4e-16, 7 s
+sector A_c0.1_q0.4_th0_S-lin-16: T 432, head +0.09905, L_tr 0.00662, P_out 8.017e-04, |norm-1| 2.2e-15, 10 s
+sector A_c0.1_q0.4_th0_S-lin-64: T 432, head +0.09922, L_tr 0.00127, P_out 4.643e-04, |norm-1| 3.2e-15, 9 s
+sector A_c0.1_q0.4_th0_S-cos-4: T 432, head +0.09901, L_tr 0.02647, P_out 7.798e-03, |norm-1| 6.7e-16, 8 s
+sector A_c0.1_q0.4_th0_S-cos-16: T 432, head +0.09904, L_tr 0.00840, P_out 8.097e-04, |norm-1| 6.7e-16, 9 s
+sector A_c0.1_q0.4_th0_S-cos-64: T 432, head +0.09916, L_tr 0.00179, P_out 4.945e-04, |norm-1| 2.2e-15, 7 s
+sector A_c0.1_q0.4_th0_S-gauss-4: T 432, head +0.09899, L_tr 0.03561, P_out 1.262e-02, |norm-1| 4.4e-16, 6 s
+sector A_c0.1_q0.4_th0_S-gauss-16: T 432, head +0.09902, L_tr 0.01275, P_out 1.895e-03, |norm-1| 6.7e-16, 9 s
+sector A_c0.1_q0.4_th0_S-gauss-64: T 432, head +0.09908, L_tr 0.00499, P_out 6.625e-04, |norm-1| 1.8e-15, 7 s
+sector A_c0.1_q0.4_th0_S-gauss-12: T 432, head +0.09902, L_tr 0.01692, P_out 3.444e-03, |norm-1| 2.2e-16, 7 s
+sector A_c0.1_q0.4_th0_S-gauss-24: T 432, head +0.09903, L_tr 0.00941, P_out 9.581e-04, |norm-1| 2.4e-15, 9 s
+sector A_c0.1_q0.2_th0_S-cos-8: T 432, head +0.09839, L_tr 0.00974, P_out 2.384e-04, |norm-1| 5.6e-16, 9 s
+sector A_c0.1_q0.2_th0_S-cos-32: T 432, head +0.09836, L_tr 0.00692, P_out 1.552e-04, |norm-1| 6.8e-15, 8 s
+sector A_c0.1_q0.2_th0_S-cos-128: T 432, head +0.09826, L_tr 0.00269, P_out 1.071e-04, |norm-1| 5.6e-15, 9 s
+sector A_c0.1_q0.2_th0_S-gauss-32: T 432, head +0.09838, L_tr 0.00850, P_out 1.609e-04, |norm-1| 3.6e-15, 8 s
+sector A_c0.1_q0.2_th0_S-gauss-128: T 432, head +0.09833, L_tr 0.00462, P_out 1.325e-04, |norm-1| 4.4e-15, 11 s
+sector A_c0.1_q0.2_th0_S-lin-128: T 432, head +0.09820, L_tr 0.00249, P_out 1.041e-04, |norm-1| 1.4e-14, 18 s
+sector A_c0.1_q0.8_th0_S-lin-128: T 432, head +0.09970, L_tr 0.01747, P_out 8.924e-01, |norm-1| 3.6e-15, 10 s
+sector A_c0.1_q0.8_th0_S-gauss-128: T 432, head +0.09969, L_tr 0.03237, P_out 8.839e-01, |norm-1| 4.2e-15, 8 s
+sector A_c0.1_q0.8_th0_S-cos-32: T 432, head +0.09969, L_tr 0.04524, P_out 8.753e-01, |norm-1| 1.6e-15, 9 s
+scan reflect_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 9.980e-01, inter 9.752e-01, gamma 2.015e-02, |norm-1| 0.0e+00, 4 s
+scan W16r_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 1.129e-02, inter 1.694e-05, gamma 9.964e-03, |norm-1| 0.0e+00, 4 s
+scan S-lin-8_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 1.175e-02, inter 3.148e-04, gamma 1.010e-02, |norm-1| 0.0e+00, 4 s
+scan S-lin-32_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 1.018e-02, inter 2.188e-05, gamma 9.079e-03, |norm-1| 2.2e-16, 3 s
+scan S-lin-128_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 2.870e-03, inter 1.765e-06, gamma 2.838e-03, |norm-1| 4.4e-16, 4 s
+scan S-cos-8_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 1.152e-02, inter 1.739e-05, gamma 1.014e-02, |norm-1| 2.2e-16, 4 s
+scan S-cos-32_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 1.096e-02, inter 2.892e-09, gamma 9.718e-03, |norm-1| 0.0e+00, 4 s
+scan S-cos-128_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 5.850e-03, inter 9.285e-13, gamma 5.529e-03, |norm-1| 2.2e-16, 4 s
+scan S-gauss-8_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 2.046e-02, inter 8.917e-03, gamma 1.018e-02, |norm-1| 2.2e-16, 4 s
+scan S-gauss-32_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 1.135e-02, inter 6.291e-10, gamma 1.003e-02, |norm-1| 0.0e+00, 5 s
+scan S-gauss-128_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 9.154e-03, inter 3.681e-16, gamma 8.271e-03, |norm-1| 2.2e-16, 5 s
+scan S-gauss-20_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 1.147e-02, inter 3.012e-06, gamma 1.012e-02, |norm-1| 0.0e+00, 5 s
+scan S-cos-12_q0.05_th0: mesh 512 x 960, T 240, sigma_tot 1.145e-02, inter 8.186e-07, gamma 1.010e-02, |norm-1| 2.2e-16, 4 s
+scan reflect_q0.115_th0.2: mesh 256 x 420, T 420, sigma_tot 2.099e-01, inter 1.798e-01, gamma 2.433e-02, |norm-1| 1.3e-13, 1 s
+scan S-cos-16_q0.115_th0.2: mesh 256 x 420, T 420, sigma_tot 2.500e-02, inter 7.372e-07, gamma 2.184e-02, |norm-1| 1.3e-13, 1 s
+scan S-gauss-16_q0.115_th0.2: mesh 256 x 420, T 420, sigma_tot 2.643e-02, inter 1.933e-04, gamma 2.283e-02, |norm-1| 1.3e-13, 1 s
+scan S-lin-32_q0.115_th0.2: mesh 256 x 420, T 420, sigma_tot 1.447e-02, inter 4.421e-05, gamma 1.323e-02, |norm-1| 1.2e-13, 1 s
+scan S-cos-128_q0.1_th0: mesh 512 x 480, T 120, sigma_tot 5.181e-03, inter 2.084e-12, gamma 5.166e-03, |norm-1| 3.3e-16, 1 s
+scan reflect_q0.115_th0.1: mesh 256 x 420, T 215, sigma_tot 4.013e-01, inter 3.695e-01, gamma 2.741e-02, |norm-1| 8.9e-14, 1 s
+scan S-cos-16_q0.115_th0.1: mesh 256 x 420, T 215, sigma_tot 2.502e-02, inter 7.334e-07, gamma 2.202e-02, |norm-1| 8.9e-14, 1 s
+scan S-gauss-16_q0.115_th0.1: mesh 256 x 420, T 215, sigma_tot 2.633e-02, inter 7.159e-05, gamma 2.301e-02, |norm-1| 8.9e-14, 1 s
+scan S-lin-32_q0.115_th0.1: mesh 256 x 420, T 215, sigma_tot 1.451e-02, inter 3.887e-05, gamma 1.339e-02, |norm-1| 8.9e-14, 1 s
+scan W16r_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 2.114e-02, inter 3.784e-05, gamma 1.877e-02, |norm-1| 2.2e-16, 1 s
+scan S-lin-8_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 2.285e-02, inter 4.846e-04, gamma 1.977e-02, |norm-1| 2.2e-16, 1 s
+scan S-lin-32_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 1.433e-02, inter 6.772e-05, gamma 1.323e-02, |norm-1| 2.2e-16, 1 s
+scan S-cos-4_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 3.755e-02, inter 1.442e-02, gamma 2.037e-02, |norm-1| 2.2e-16, 1 s
+scan S-cos-16_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 2.193e-02, inter 4.165e-07, gamma 1.942e-02, |norm-1| 0.0e+00, 1 s
+scan S-cos-64_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 1.164e-02, inter 1.242e-10, gamma 1.100e-02, |norm-1| 0.0e+00, 1 s
+scan S-gauss-8_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 3.492e-02, inter 1.181e-02, gamma 2.035e-02, |norm-1| 2.2e-16, 1 s
+scan S-gauss-32_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 2.170e-02, inter 1.088e-09, gamma 1.923e-02, |norm-1| 1.1e-16, 1 s
+scan S-gauss-12_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 2.431e-02, inter 1.365e-03, gamma 2.022e-02, |norm-1| 0.0e+00, 1 s
+scan S-gauss-24_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 2.230e-02, inter 2.753e-07, gamma 1.971e-02, |norm-1| 0.0e+00, 1 s
+scan S-cos-24_q0.1_th0: mesh 256 x 480, T 120, sigma_tot 2.061e-02, inter 4.913e-08, gamma 1.837e-02, |norm-1| 2.2e-16, 1 s
+scan S-gauss-128_q0.2_th0: mesh 512 x 240, T 60, sigma_tot 1.052e-02, inter 1.653e-15, gamma 1.048e-02, |norm-1| 2.2e-16, 1 s
+scan S-gauss-64_q0.2_th0: mesh 256 x 240, T 60, sigma_tot 2.317e-02, inter 5.935e-15, gamma 2.205e-02, |norm-1| 1.1e-16, 0 s
+scan S-cos-16_q0.23_th0.2: mesh 128 x 212, T 117, sigma_tot 4.139e-02, inter 1.585e-06, gamma 3.677e-02, |norm-1| 3.5e-14, 0 s
+scan S-gauss-16_q0.23_th0.2: mesh 128 x 212, T 117, sigma_tot 5.017e-02, inter 5.028e-04, gamma 4.337e-02, |norm-1| 3.4e-14, 0 s
+scan S-lin-32_q0.23_th0.2: mesh 128 x 212, T 117, sigma_tot 1.134e-02, inter 1.040e-04, gamma 1.089e-02, |norm-1| 3.4e-14, 0 s
+scan W16r_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 3.300e-02, inter 1.188e-04, gamma 2.989e-02, |norm-1| 2.2e-16, 0 s
+scan S-lin-8_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 4.207e-02, inter 1.242e-03, gamma 3.624e-02, |norm-1| 0.0e+00, 0 s
+scan S-lin-32_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 1.146e-02, inter 1.131e-04, gamma 1.120e-02, |norm-1| 2.2e-16, 0 s
+scan S-cos-4_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 6.712e-02, inter 2.077e-02, gamma 4.060e-02, |norm-1| 0.0e+00, 0 s
+scan S-cos-16_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 3.796e-02, inter 1.936e-06, gamma 3.397e-02, |norm-1| 1.1e-16, 0 s
+scan S-cos-128_q0.4_th0: mesh 512 x 120, T 30, sigma_tot 4.865e-03, inter 1.938e-11, gamma 4.860e-03, |norm-1| 1.1e-16, 0 s
+scan S-gauss-8_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 6.335e-02, inter 1.716e-02, gamma 4.047e-02, |norm-1| 2.2e-16, 0 s
+scan S-gauss-32_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 3.655e-02, inter 3.629e-09, gamma 3.283e-02, |norm-1| 3.3e-16, 0 s
+scan S-gauss-12_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 4.744e-02, inter 2.358e-03, gamma 3.958e-02, |norm-1| 1.1e-16, 0 s
+scan S-gauss-24_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 4.043e-02, inter 9.296e-07, gamma 3.592e-02, |norm-1| 0.0e+00, 0 s
+scan S-cos-24_q0.2_th0: mesh 128 x 240, T 60, sigma_tot 3.031e-02, inter 1.473e-07, gamma 2.779e-02, |norm-1| 0.0e+00, 0 s
+scan S-cos-64_q0.4_th0: mesh 256 x 120, T 30, sigma_tot 9.778e-03, inter 1.253e-09, gamma 9.760e-03, |norm-1| 0.0e+00, 0 s
+scan reflect_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 9.922e-01, inter 8.027e-01, gamma 1.643e-01, |norm-1| 2.2e-16, 0 s
+scan S-lin-4_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 1.015e-01, inter 1.137e-02, gamma 7.856e-02, |norm-1| 2.2e-16, 0 s
+scan S-lin-16_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 2.748e-02, inter 9.643e-04, gamma 2.606e-02, |norm-1| 4.4e-16, 0 s
+scan S-cos-4_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 1.342e-01, inter 3.741e-02, gamma 8.374e-02, |norm-1| 2.2e-16, 0 s
+scan S-cos-16_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 5.033e-02, inter 5.498e-06, gamma 4.713e-02, |norm-1| 2.2e-16, 0 s
+scan S-gauss-4_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 1.819e-01, inter 8.198e-02, gamma 8.640e-02, |norm-1| 2.2e-16, 0 s
+scan S-gauss-16_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 8.058e-02, inter 1.163e-03, gamma 7.030e-02, |norm-1| 3.3e-16, 0 s
+scan S-gauss-12_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 9.532e-02, inter 7.059e-03, gamma 7.713e-02, |norm-1| 3.3e-16, 0 s
+scan S-gauss-24_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 6.151e-02, inter 1.539e-05, gamma 5.617e-02, |norm-1| 1.1e-16, 0 s
+scan S-cos-24_q0.4_th0: mesh 128 x 120, T 30, sigma_tot 3.017e-02, inter 5.497e-07, gamma 2.956e-02, |norm-1| 3.3e-16, 0 s
+worker 0 done

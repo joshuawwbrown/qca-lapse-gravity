@@ -1,0 +1,54 @@
+A. symbolic PPN matching, sources S00 = rho*(1 + v^2/2 + kappa U) + a|grad U|^2/8pi, S_ij = rho* v v + b t_ij(+)
+   g00 = Phi2*a - Phi2*b + 2*Phi2*kappa - U**2*a/2 + U**2*b/2 - 2*U**2 + 2*U - 1
+   beta = a/4 - b/4 + 1,  gamma = 1,  zeta2 = a - b + kappa + 1;  S00 conserved (monopole = M + T + W) iff a = -1 - 2 kappa
+   all ten PPN parameters (gamma = 1): alpha1 = 8*lambda - 8, alpha2 = 0, alpha3 = 0, xi = 0, zeta1 = 0, zeta2 = a - b + kappa + 1, zeta3 = 0, zeta4 = 0
+   variant                                              kappa  a   b  | beta   zeta2  alpha1(links on/off)  | pre-registered beta, zeta2 | perihelion (2+2g-b)/3 | Nordtvedt eta (links on)
+   matter only (checks4 ten tallies)                     -1   0   0  | 1.000  +0.00  +0 / -8              |  1.00, +0  same   | 1.0000                | +0.000
+   shape stress only, plus sign (plan Test 1 fix)        -1   0   1  | 0.750  -1.00  +0 / -8              |  0.75, -1  same   | 1.0833                | -0.667
+   shape stress only, wrong sign                         -1   0  -1  | 1.250  +1.00  +0 / -8              |  1.25, +1  same   | 0.9167                | +0.667
+   full scalar-field stress-energy (a = b = +1)          -1   1   1  | 1.000  +0.00  +0 / -8              |  1.00, +0  same   | 1.0000                | +0.000
+   Newtonian field energy -|grad phi|^2/8pi, kappa=0      0  -1   1  | 0.500  -1.00  +0 / -8              |  0.50, -1  same   | 1.1667                | -1.667
+
+B. radial numerical solve (uniform ball, Rs = 500 M) and a test-body orbit in the solved metric (a = 20000 M, e = 0.4)
+   variant                                              | M_eff/M     beta(fit)  gamma(fit) | perihelion advance/(6 pi M/p)   (2+2g-b)/3 | within tolerance
+   matter only (checks4 ten tallies)                    |  0.997603    1.00000    1.00000   |  0.99986                         1.0000    | beta PASS, gamma PASS, perihelion PASS
+   shape stress only, plus sign (plan Test 1 fix)       |  0.996404    0.74819    1.00160   |  1.08491                         1.0833    | beta PASS, gamma PASS, perihelion PASS
+   shape stress only, wrong sign                        |  0.998801    1.25060    0.99840   |  0.91522                         0.9167    | beta PASS, gamma PASS, perihelion PASS
+   full scalar-field stress-energy (a = b = +1)         |  0.997603    1.00000    1.00160   |  1.00090                         1.0000    | beta PASS, gamma PASS, perihelion PASS
+   Newtonian field energy -|grad phi|^2/8pi, kappa=0    |  0.997603    0.49759    1.00160   |  1.16852                         1.1667    | beta PASS, gamma PASS, perihelion PASS
+
+C. N-body on geodesics of the model's own 1PN metric
+   validation, GR / model + link tallies (C = -7/2)  : max |a_geodesic - a_Lagrangian(p1b)| / max |1PN part| = 7.40e-03   (required <= 1e-06): FAIL
+   validation, scalar T layer only (C = +1/2)        : max |a_geodesic - a_Lagrangian(p1b)| / max |1PN part| = 5.61e-04   (required <= 1e-06): FAIL
+   post-hoc scaling check (positions x s, speeds / sqrt s): relative difference of the 1PN parts, [C=-7/2, C=+1/2]: s=1: 7.4e-03, 5.6e-04; s=4: 1.9e-03, 1.4e-04; s=16: 4.7e-04, 3.6e-05; s=64: 1.2e-04, 9.0e-06
+   fitted power of s: -1.00, -1.00  (a second-order difference gives -1; a wrong 1PN term would give 0)
+
+   periastron advance per orbit / (6 pi M / p), a = 2000, e = 0.4; 'base' = same code with beta = 1, zeta2 = 0
+   variant (link tallies on)                            mass ratio | measured  minus base  | PPN formula minus 1: (1-beta)/3 + zeta2 nu/3 | match | CM drift per orbit / a
+   matter only (checks4 ten tallies)                     1.0e-07   |  0.9946   +0.0000    | +0.0000                                      | PASS  | 1.55e-10
+   matter only (checks4 ten tallies)                     2.5e-01   |  0.9944   +0.0000    | +0.0000                                      | PASS  | 1.84e-04
+   matter only (checks4 ten tallies)                     1.0e+00   |  0.9923   +0.0000    | +0.0000                                      | PASS  | 0.00e+00
+   shape stress only, plus sign (plan Test 1 fix)        1.0e-07   |  1.0784   +0.0839    | +0.0833                                      | PASS  | 2.74e-09
+   shape stress only, plus sign (plan Test 1 fix)        2.5e-01   |  1.0247   +0.0302    | +0.0300                                      | PASS  | 3.29e-03
+   shape stress only, plus sign (plan Test 1 fix)        1.0e+00   |  0.9923   +0.0000    | +0.0000                                      | PASS  | 0.00e+00
+   shape stress only, wrong sign                         1.0e-07   |  0.9107   -0.0838    | -0.0833                                      | PASS  | 2.80e-09
+   shape stress only, wrong sign                         2.5e-01   |  0.9642   -0.0302    | -0.0300                                      | PASS  | 3.37e-03
+   shape stress only, wrong sign                         1.0e+00   |  0.9923   +0.0000    | +0.0000                                      | PASS  | 0.00e+00
+   full scalar-field stress-energy (a = b = +1)          1.0e-07   |  0.9946   +0.0000    | +0.0000                                      | PASS  | 1.55e-10
+   full scalar-field stress-energy (a = b = +1)          2.5e-01   |  0.9944   +0.0000    | +0.0000                                      | PASS  | 1.84e-04
+   full scalar-field stress-energy (a = b = +1)          1.0e+00   |  0.9923   +0.0000    | +0.0000                                      | PASS  | 0.00e+00
+   Newtonian field energy -|grad phi|^2/8pi, kappa=0     1.0e-07   |  1.1623   +0.1677    | +0.1667                                      | PASS  | 2.74e-09
+   Newtonian field energy -|grad phi|^2/8pi, kappa=0     2.5e-01   |  1.1088   +0.1144    | +0.1133                                      | PASS  | 3.28e-03
+   Newtonian field energy -|grad phi|^2/8pi, kappa=0     1.0e+00   |  1.0770   +0.0847    | +0.0833                                      | PASS  | 0.00e+00
+
+   Nordtvedt test (binary m = 1e-3 each, d = 0.5, falling toward a unit mass 1000 away), link tallies on
+   variant                                              | accel(binary)/accel(single body of 2m) - 1 | eta = -(that)/(m/2d) | PPN: 4 beta - gamma - 3 - alpha1 - zeta2/3
+   matter only (checks4 ten tallies)                    | +1.7600e-05                                |  -0.018              |  +0.000
+      post-hoc, same variant: plane containing the pull predicts +0.000 (measured -0.018); plane normal predicts +0.000 (measured -0.009); average over three orientations -0.015 (isotropic formula +0.000)
+   shape stress only, plus sign (plan Test 1 fix)       | +5.0010e-04                                |  -0.500              |  -0.667
+      post-hoc, same variant: plane containing the pull predicts -0.500 (measured -0.500); plane normal predicts -1.000 (measured -0.980); average over three orientations -0.660 (isotropic formula -0.667)
+   shape stress only, wrong sign                        | -4.6538e-04                                |  +0.465              |  +0.667
+   full scalar-field stress-energy (a = b = +1)         | +1.7600e-05                                |  -0.018              |  +0.000
+   Newtonian field energy -|grad phi|^2/8pi, kappa=0    | +1.4797e-03                                |  -1.480              |  -1.667
+
+runtime 133 s

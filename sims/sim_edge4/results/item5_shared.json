@@ -1,0 +1,93 @@
+{
+ "merge": {
+  "table": {
+   "no skipped tick | 0": 0.5,
+   "no skipped tick | 22.5": 0.5,
+   "no skipped tick | 45": 0.5,
+   "cell (9,6) skips one tick (t = 2) | 0": 0.5,
+   "cell (9,6) skips one tick (t = 2) | 22.5": 0.8535533905932737,
+   "cell (9,6) skips one tick (t = 2) | 45": 1.0,
+   "cell (9,6) skips six ticks (t = 1..6) | 0": 0.5,
+   "cell (9,6) skips six ticks (t = 1..6) | 22.5": 0.8535533905932737,
+   "cell (9,6) skips six ticks (t = 1..6) | 45": 1.0
+  },
+  "worst_shift": 0.5,
+  "ok": true
+ },
+ "queue": {
+  "table": {
+   "no skipped tick | 0": 0.5,
+   "no skipped tick | 22.5": 0.5,
+   "no skipped tick | 45": 0.5,
+   "cell (9,6) skips one tick (t = 2) | 0": 0.5,
+   "cell (9,6) skips one tick (t = 2) | 22.5": 0.5,
+   "cell (9,6) skips one tick (t = 2) | 45": 0.5,
+   "cell (9,6) skips six ticks (t = 1..6) | 0": 0.5,
+   "cell (9,6) skips six ticks (t = 1..6) | 22.5": 0.5,
+   "cell (9,6) skips six ticks (t = 1..6) | 45": 0.5
+  },
+  "worst_shift": 0.0,
+  "ok": true
+ },
+ "single": {
+  "merge | in phase | cell (9,6) skips one tick (t = 2)": {
+   "norm2": 2.0000000000000004,
+   "stuck": 0,
+   "ok": true
+  },
+  "merge | in phase | cell (9,6) skips six ticks (t = 1..6)": {
+   "norm2": 2.0000000000000004,
+   "stuck": 0,
+   "ok": true
+  },
+  "merge | antiphase | cell (9,6) skips one tick (t = 2)": {
+   "norm2": 0.0,
+   "stuck": 0,
+   "ok": true
+  },
+  "merge | antiphase | cell (9,6) skips six ticks (t = 1..6)": {
+   "norm2": 0.0,
+   "stuck": 0,
+   "ok": true
+  },
+  "queue | in phase | cell (9,6) skips one tick (t = 2)": {
+   "norm2": 1.0000000000000002,
+   "stuck": 0,
+   "ok": true
+  },
+  "queue | in phase | cell (9,6) skips six ticks (t = 1..6)": {
+   "norm2": 1.0000000000000002,
+   "stuck": 0,
+   "ok": true
+  },
+  "queue | antiphase | cell (9,6) skips one tick (t = 2)": {
+   "norm2": 1.0000000000000002,
+   "stuck": 0,
+   "ok": true
+  },
+  "queue | antiphase | cell (9,6) skips six ticks (t = 1..6)": {
+   "norm2": 1.0000000000000002,
+   "stuck": 0,
+   "ok": true
+  }
+ },
+ "queue_peak_bins": 2,
+ "edge": {
+  "sim_quantum Engine": [
+   0.5,
+   0.8535533905932737,
+   1.0
+  ],
+  "QueueEngine, edge record with tick": [
+   0.5,
+   0.5,
+   0.5
+  ],
+  "ok": true
+ },
+ "regression": {
+  "worst": 0.0,
+  "ok": true
+ },
+ "pass": true
+}

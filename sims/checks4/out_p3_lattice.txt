@@ -1,0 +1,10 @@
+step   39 (t =  17.5): max |constraint| = 3.664e-15,  max |d_t hb| = 1.643e+00,  ratio 2.2e-15
+step   79 (t =  37.5): max |constraint| = 4.441e-14,  max |d_t hb| = 1.308e+01,  ratio 3.4e-15
+step  119 (t =  57.5): max |constraint| = 6.306e-14,  max |d_t hb| = 1.432e+01,  ratio 4.4e-15
+step  159 (t =  77.5): max |constraint| = 8.171e-14,  max |d_t hb| = 1.373e+01,  ratio 6.0e-15
+step  199 (t =  97.5): max |constraint| = 7.283e-14,  max |d_t hb| = 1.204e+01,  ratio 6.0e-15
+step  239 (t = 117.5): max |constraint| = 3.807e-06,  max |d_t hb| = 9.433e+00,  ratio 4.0e-07
+
+real	0m30.051s
+user	0m52.135s
+sys	0m6.191s

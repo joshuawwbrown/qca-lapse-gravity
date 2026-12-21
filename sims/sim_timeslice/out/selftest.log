@@ -1,0 +1,13 @@
+PASS  grow.c = numpy bisection, kuhn3, levels 0-9  (final 82944 tets, 13824 vertices, hanging edges 0, max closure depth 0)
+PASS  grow.c = numpy bisection, poisson, levels 0-5  (final 1536768 tets, 321360 vertices, hanging edges 0, max closure depth 0)
+PASS  staggered mesh at generation boundaries = uniform mesh (A offset 0, falling rate)  (mid-period: 35924 tets, generations 4-5, forced share 0.83, depth 0)
+PASS  staggered mesh at generation boundaries = uniform mesh (B offset 0.618, falling rate)  (mid-period: 41004 tets, generations 4-5, forced share 0.83, depth 0)
+PASS  staggered mesh at generation boundaries = uniform mesh (A offset 0, constant rate)  (mid-period: 35924 tets, generations 4-5, forced share 0.83, depth 0)
+PASS  staggered mesh at generation boundaries = uniform mesh (B2 offset 0.1, falling rate)  (mid-period: 37864 tets, generations 4-5, forced share 0.83, depth 0)
+PASS  reset-at-birth clock runs and stays a valid mesh  (82944 tets at nominal generation 6; uniform would have 82944)
+PASS  random-edge ablation keeps a valid mesh  (384194 tets, largest ring 36, worst shape 0.0036)
+INFO  rule 2 (Bey red refinement) equals 3 levels of rule 1?  type 0: (False, False), type 1: (False, False), type 2: (False, False) (Kuhn simplex, generic simplex).  The recorded prediction said equal for type 0.
+PASS  red refinement (numpy): Kuhn torus -> Kuhn torus of half spacing, conforming  (1296 tets)
+PASS  wave rule: potential recurrence = link-pulse transport; sum a^2 conserved  (max difference 1.0e-17, energy drift 2.9e-16)
+PASS  fronts.c on a cubic lattice: wave speed 1/sqrt(3), hop sphere max/min sqrt(3)  (speed 0.5741 vs 0.5774; hop sphere 1.730 vs 1.732)
+ALL PASS

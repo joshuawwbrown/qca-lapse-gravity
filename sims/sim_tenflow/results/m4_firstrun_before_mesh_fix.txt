@@ -1,0 +1,33 @@
+== M4a mass in superposition of x = 800 (on the probe's path) and x = 1500 (off it); U = U0 / (1 + (d/20)^2); probe m 0.1, v 0.447 c ==
+   Alice holds the qubit entangled with the mass's place.  Z: she learns the place.  X (or nothing): the mass stays superposed.
+   U0 0.020: probe centroid with the mass on its path - off it = +2.143 cells; expectation-sourced mesh: total-variation distance between Bob's distributions (Alice Z / Alice X) = 2.521e-03;  mesh per branch: 8.8e-17   [cells 1602/1602; |<probe_L|probe_R>| by cell index 0.9942]
+   U0 0.040: probe centroid with the mass on its path - off it = +2.625 cells; expectation-sourced mesh: total-variation distance between Bob's distributions (Alice Z / Alice X) = 7.574e-03;  mesh per branch: 1.2e-16   [cells 1605/1605; |<probe_L|probe_R>| by cell index 0.9800]
+   U0 0.080: probe centroid with the mass on its path - off it = +4.768 cells; expectation-sourced mesh: total-variation distance between Bob's distributions (Alice Z / Alice X) = 1.642e-02;  mesh per branch: 1.4e-16   [cells 1610/1610; |<probe_L|probe_R>| by cell index 0.9368]
+   expectation-sourced: shift at U0 = 0.04 is 7.57e-03 (>= 0.001: it signals): as registered;  growth exponents in U0: 1.59, 1.12 (registered (1.6, 2.4)): NOT as registered
+   mesh per branch: largest shift 1.4e-16 (<= 1e-12): as registered
+   Reading: a mesh set by the mean mass density (updated when a distant measurement collapses the mass) lets Alice shift Bob's
+   statistics at second order in U; only a mesh that is itself in superposition with the mass (cells as quantum records) is safe.
+   Then the two branches have different cell layouts; here they have the same cell count, and Bob's result needs no identification
+   of cells across branches because the mass's place stays recorded.  Recombining the mass would need one (not tested).
+
+== M4b a cell is inserted under a packet (1D coin world, m = 0.1, ring of 1024 cells, Gaussian sigma 40) ==
+   h = rise of sum_k |c_k|^2 E(k) (both bands counted with positive energy) / density at the new cell; neg = negative-band share / density
+   packet at rest: energy before 0.100764 (m = 0.1), density at the new cell 0.00986
+      sudden, empty cell:   h = +1.4685, neg = 0.4992
+      sudden, copy (Y map): h = +0.1434, neg = 0.0705
+      fractional cell coupled in over T ticks:  T 1: h = +1.469e+00, neg = 5.0e-01;  T 4: h = +4.764e-02, neg = 3.0e-02;  T 16: h = +2.014e-03, neg = 2.6e-03;  T 64: h = -1.122e-03, neg = 4.7e-06;  T 256: h = -1.073e-03, neg = 1.3e-08;  T 1024: h = -2.001e-04, neg = 2.0e-11
+   packet moving, k = 0.05: energy before 0.112196 (m = 0.1), density at the new cell 0.00991
+      sudden, empty cell:   h = +1.4425, neg = 0.4845
+      sudden, copy (Y map): h = +0.1251, neg = 0.0648
+      fractional cell coupled in over T ticks:  T 1: h = +1.442e+00, neg = 4.8e-01;  T 4: h = +2.875e-02, neg = 2.7e-02;  T 16: h = -1.747e-02, neg = 2.2e-03;  T 64: h = -1.928e-02, neg = 3.5e-06;  T 256: h = -5.395e-03, neg = 8.5e-10;  T 1024: h = -6.677e-05, neg = -1.5e-13
+   registered (packet at rest): sudden h = 1.469 (in (0.1, 3.0)): as registered;  neg = 0.499 (in (0.1, 1.0)): as registered
+      copy / empty = 0.098 (in (0.02, 1.0)): as registered;  ramp of one tick against empty: 2.9e-15 (<= 1e-09): as registered
+      |h(T)| / h(sudden): T = 64: 7.64e-04 (<= 0.01): as registered;  T = 1024: 1.36e-04 (<= 0.0001): NOT as registered;  log-slope 64 -> 1024: 0.62 (>= 1.5): NOT as registered
+   norm kept in every case: largest |norm - 1| = 5.6e-14
+
+   Scale (arithmetic, not simulated): a particle sees 2 dU of its own length in new cells when U changes by dU, so heat per particle = 2 dU h.
+   Earth, yearly swing of the Sun's potential dU = 3.30e-10: sudden insertion (h = 1.47, Planck tick) -> 1.89 J per particle per half-year;
+   47 TW over half a year is 2.1e-31 J per nucleon, so h must be below 1.6e-31: sudden insertion is excluded by ~9e+30.
+   Slow insertion: |h| = 1.1e-03 at T 64, 1.1e-03 at T 256, 2.0e-04 at T 1024; extrapolating the last slope (0.6) needs T >~ 4e+46 ticks per insertion (extrapolation over many decades; not a measurement).
+
+m4: 7 of 10 registered comparisons as registered; not: M4a shift grows as U0^2 [mine]; M4b ramp 1024 cuts the heat 1e4x [mine]; M4b heat falls at least as T^-1.5 [mine]   (runtime 0 s)

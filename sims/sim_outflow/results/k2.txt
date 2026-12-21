@@ -1,0 +1,23 @@
+== K2 radial flow run (a = GM/c^2 = 1, c = 1, dr = 0.05, t = 120, no friction); the tally D is kept only as the reference ==
+   identity: link current x dr / c^2 against the tally difference across the same link, faces r = 5..50: largest difference 3.1e-08 (registered <= 1e-6): as registered
+      (the outflow of the cell left IS the inflow of the cell entered: one link, one number; 'outflow' and 'inflow' readings differ only in sign convention)
+
+   signed running total: U(r = 50) = 0.02000000, hopped in to r = 5: U = 0.20000333;  rate ratio exp(-(U5 - U50)) = 0.835267 (plan 0.83527 within 1e-4): as registered
+      and back out to r = 50: |U - U50| = 1.7e-17 (registered <= 1e-6): as registered
+
+   rectified (outflow only): way in is the same sum, rate ratio 0.835267;  back out in the cell at r = 50: U - U50 = 0.17901 (cell centres 5.025 and 50.025: 1/r1 - 1/r2 = 0.17901) (registered 0.1800 +- 1e-3): as registered
+      -> a clock that visited r = 5 and came back runs exp(-0.179) = 0.8361 of its twin that stayed, for ever
+      one hop out and back across the face at r = 5 adds 0.002000 (registered a dr / r^2 = 0.002 within 2%): as registered
+      a massive packet hops to and fro every tick even at rest (K1), so its U climbs by |J| / 2 = 0.0200 per unit time at r = 5: its rate falls by e in 50 time units (1000 ticks).  The rectified total is not a potential.
+
+   current-read (no running total): reading at r = 5 = 0.002000 = 0.01000 x (a / r) (plan ~ cell / r = 0.0100 within 5%): as registered;  exponent against r, 5..50: -2.0000 (plan -2.00 +- 0.02): as registered
+      redshift it would show between 5 and 50: 0.00198 against 0.16473 (0.0120 of it here; the factor is cell / r, so ~1e-35 m / r for a Planck cell):
+      the local outflow is the force (1/r^2), not the potential (1/r); only the running total is a clock
+
+   clocks parked since before the source was switched on, in the cells at r = 5.025 and 50.025 (they never hop: only the level term reaches them)
+      with the level term: rate ratio 0.836095 against exp(-(1/r1 - 1/r2)) = 0.836093 (registered within 1e-4): as registered
+      without it: both totals stay 0.0, rate ratio 1: redshift 0 (plan): as registered
+      without it, a clock carried in from r = 50 holds U = 0.17901 beside the parked one's 0 in the same cell (registered 0.1800 +- 1e-3): as registered
+      (level deficit now: 4.5e-07; the level term is what a resting packet collects while the field is being set up or changes)
+
+k2: 10 of 10 registered comparisons as registered; not: none   (runtime 0 s)

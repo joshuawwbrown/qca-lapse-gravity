@@ -1,0 +1,26 @@
+scale dirac1_s0.5 {'shift_g': 0.03376, 'shift_0': 0.059889, 'grav_shift': -0.026129, 'grav_noburn': -0.91177, 'exp_g': 1.2956, 'exp_0': 1.2384, 'vis_noburn': 0.99956, 's': 0.5, 'n': 2048, 'runtime': 0.13804}
+scale lattice1_s0.5 {'shift_g': 0.031794, 'shift_0': 0.056291, 'grav_shift': -0.024497, 'grav_noburn': -0.88549, 'exp_g': 1.289, 'exp_0': 1.2371, 'vis_noburn': 0.9996, 's': 0.5, 'n': 2048, 'runtime': 0.13362}
+scale walk_s0.5 {'shift_g': 0.038601, 'shift_0': 0.078179, 'grav_shift': -0.039578, 'grav_noburn': -0.85934, 'exp_g': 1.3015, 'exp_0': 1.2397, 'vis_noburn': 0.95152, 's': 0.5, 'n': 2048, 'runtime': 1.0028}
+scale dirac1_s0.75 {'shift_g': -0.0022561, 'shift_0': 0.013167, 'grav_shift': -0.015423, 'grav_noburn': -0.93727, 'exp_g': 1.2643, 'exp_0': 1.2636, 'vis_noburn': 0.99989, 's': 0.75, 'n': 2048, 'runtime': 0.29836}
+scale lattice1_s0.75 {'shift_g': -0.0035269, 'shift_0': 0.011922, 'grav_shift': -0.015449, 'grav_noburn': -0.9096, 'exp_g': 1.2605, 'exp_0': 1.2623, 'vis_noburn': 0.9999, 's': 0.75, 'n': 2048, 'runtime': 0.30837}
+scale walk_s0.75 {'shift_g': -0.00038084, 'shift_0': 0.020309, 'grav_shift': -0.02069, 'grav_noburn': -0.9109, 'exp_g': 1.2656, 'exp_0': 1.2621, 'vis_noburn': 0.97346, 's': 0.75, 'n': 2048, 'runtime': 2.313}
+scale dirac1_s1.0 {'shift_g': 6.8326e-05, 'shift_0': 0.0093578, 'grav_shift': -0.0092895, 'grav_noburn': -0.94693, 'exp_g': 1.2611, 'exp_0': 1.2589, 'vis_noburn': 0.99996, 's': 1.0, 'n': 2048, 'runtime': 0.61389}
+scale lattice1_s1.0 {'shift_g': 0.00066319, 'shift_0': 0.0099886, 'grav_shift': -0.0093254, 'grav_noburn': -0.91872, 'exp_g': 1.2589, 'exp_0': 1.2559, 'vis_noburn': 0.99997, 's': 1.0, 'n': 2048, 'runtime': 0.57597}
+scale walk_s1.0 {'shift_g': 0.0022855, 'shift_0': 0.014478, 'grav_shift': -0.012193, 'grav_noburn': -0.93284, 'exp_g': 1.2621, 'exp_0': 1.2556, 'vis_noburn': 0.95959, 's': 1.0, 'n': 2048, 'runtime': 4.3563}
+scale dirac1_s1.5 {'shift_g': 0.001086, 'shift_0': 0.0040703, 'grav_shift': -0.0029843, 'grav_noburn': -0.9541, 'exp_g': 1.257, 'exp_0': 1.255, 'vis_noburn': 0.99999, 's': 1.5, 'n': 2048, 'runtime': 1.1614}
+scale lattice1_s1.5 {'shift_g': 0.0010934, 'shift_0': 0.0040603, 'grav_shift': -0.0029669, 'grav_noburn': -0.92547, 'exp_g': 1.2542, 'exp_0': 1.2523, 'vis_noburn': 0.99999, 's': 1.5, 'n': 2048, 'runtime': 1.1032}
+scale walk_s1.5 {'shift_g': 0.001998, 'shift_0': 0.0057309, 'grav_shift': -0.0037329, 'grav_noburn': -0.91927, 'exp_g': 1.2547, 'exp_0': 1.2514, 'vis_noburn': 0.99493, 's': 1.5, 'n': 2048, 'runtime': 8.7821}
+scale dirac1_s2.0 {'shift_g': 0.00078591, 'shift_0': 0.002282, 'grav_shift': -0.0014961, 'grav_noburn': -0.95666, 'exp_g': 1.2558, 'exp_0': 1.2546, 'vis_noburn': 1.0, 's': 2.0, 'n': 2048, 'runtime': 1.9467}
+scale lattice1_s2.0 {'shift_g': 0.00080326, 'shift_0': 0.0022916, 'grav_shift': -0.0014884, 'grav_noburn': -0.92788, 'exp_g': 1.253, 'exp_0': 1.2518, 'vis_noburn': 1.0, 's': 2.0, 'n': 2048, 'runtime': 1.9967}
+scale walk_s2.0 {'shift_g': 0.00074909, 'shift_0': 0.0027813, 'grav_shift': -0.0020322, 'grav_noburn': -0.92368, 'exp_g': 1.2529, 'exp_0': 1.2514, 'vis_noburn': 0.99856, 's': 2.0, 'n': 2048, 'runtime': 16.216}
+scale dirac1_s3.0 {'shift_g': 0.00040882, 'shift_0': 0.0010141, 'grav_shift': -0.00060532, 'grav_noburn': -0.95851, 'exp_g': 1.255, 'exp_0': 1.2544, 'vis_noburn': 1.0, 's': 3.0, 'n': 4096, 'runtime': 7.5835}
+scale lattice1_s3.0 {'shift_g': 0.00041409, 'shift_0': 0.001018, 'grav_shift': -0.00060389, 'grav_noburn': -0.92962, 'exp_g': 1.2522, 'exp_0': 1.2516, 'vis_noburn': 1.0, 's': 3.0, 'n': 4096, 'runtime': 7.5635}
+scale walk_s3.0 {'shift_g': 0.00035994, 'shift_0': 0.0012157, 'grav_shift': -0.00085576, 'grav_noburn': -0.92776, 'exp_g': 1.2521, 'exp_0': 1.2514, 'vis_noburn': 0.9993, 's': 3.0, 'n': 4096, 'runtime': 76.844}
+scale dirac1_s4.0 {'shift_g': 0.0002439, 'shift_0': 0.00057104, 'grav_shift': -0.00032714, 'grav_noburn': -0.95916, 'exp_g': 1.2547, 'exp_0': 1.2543, 'vis_noburn': 1.0, 's': 4.0, 'n': 4096, 'runtime': 13.123}
+scale lattice1_s4.0 {'shift_g': 0.00024616, 'shift_0': 0.0005731, 'grav_shift': -0.00032694, 'grav_noburn': -0.93024, 'exp_g': 1.2519, 'exp_0': 1.2515, 'vis_noburn': 1.0, 's': 4.0, 'n': 4096, 'runtime': 14.53}
+scale walk_s4.0 {'shift_g': 0.00031498, 'shift_0': 0.00082439, 'grav_shift': -0.00050941, 'grav_noburn': -0.93088, 'exp_g': 1.2521, 'exp_0': 1.2515, 'vis_noburn': 0.99749, 's': 4.0, 'n': 4096, 'runtime': 139.07}
+scale dirac1_s6.0 {'shift_g': 0.00011355, 'shift_0': 0.00025409, 'grav_shift': -0.00014054, 'grav_noburn': -0.95963, 'exp_g': 1.2545, 'exp_0': 1.2543, 'vis_noburn': 1.0, 's': 6.0, 'n': 8192, 'runtime': 63.839}
+scale lattice1_s6.0 {'shift_g': 0.00011426, 'shift_0': 0.00025497, 'grav_shift': -0.00014071, 'grav_noburn': -0.93067, 'exp_g': 1.2517, 'exp_0': 1.2515, 'vis_noburn': 1.0, 's': 6.0, 'n': 8192, 'runtime': 75.03}
+scale dirac1_s8.0 {'shift_g': 6.5005e-05, 'shift_0': 0.000143, 'grav_shift': -7.7994e-05, 'grav_noburn': -0.95979, 'exp_g': 1.2544, 'exp_0': 1.2543, 'vis_noburn': 1.0, 's': 8.0, 'n': 8192, 'runtime': 41.301}
+scale lattice1_s8.0 {'shift_g': 6.5334e-05, 'shift_0': 0.00014349, 'grav_shift': -7.8153e-05, 'grav_noburn': -0.93083, 'exp_g': 1.2516, 'exp_0': 1.2515, 'vis_noburn': 1.0, 's': 8.0, 'n': 8192, 'runtime': 52.543}
+done

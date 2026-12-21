@@ -1,0 +1,28 @@
+== control: sim_composite's tick (one coin, one hop per step, no gadget), contact on opposite movers ==
+   code check, Phi 0.6 m 0.2: E_b/2m = 0.959572 (sim_composite l1.txt 0.959572)
+   code check, Phi 0.6 m 0.1: E_b/2m = 0.957722 (sim_composite l1.txt 0.957722)
+   code check, Phi 0.6 m 0.05: E_b/2m = 0.956605 (sim_composite l1.txt 0.956605)
+   code check, Phi 0.6 m 0.025: E_b/2m = 0.955991 (sim_composite l1.txt 0.955991)
+   Phi 0.6 m 0.2: beta 0.04043  R = 1.00571  (R - 1)/beta +1.4116e-01
+   Phi 0.6 m 0.1: beta 0.04228  R = 1.00410  (R - 1)/beta +9.7087e-02
+   Phi 0.6 m 0.05: beta 0.04340  R = 1.00242  (R - 1)/beta +5.5699e-02
+   Phi 0.6 m 0.025: beta 0.04401  R = 1.00131  (R - 1)/beta +2.9722e-02
+   contact    beta 0.002  th 0.1      : Phi 0.1271  (W/w1 - 1)/beta +5.9349e-03  (I - 1)/beta -7.2957e-04  (R - 1)/beta +5.2053e-03  v_odd +0.00e+00  herm 0e+00  [0.8 s]
+   contact    beta 0.002  th 0.05     : Phi 0.1269  (W/w1 - 1)/beta +4.6466e-03  (I - 1)/beta +2.9814e-03  (R - 1)/beta +7.6280e-03  v_odd +0.00e+00  herm 0e+00  [0.8 s]
+   contact    beta 0.002  th 0.025    : Phi 0.1267  (W/w1 - 1)/beta +2.7455e-03  (I - 1)/beta +2.3291e-03  (R - 1)/beta +5.0745e-03  v_odd +0.00e+00  herm 0e+00  [0.8 s]
+   contact    beta 0.002  th 0.0125   : Phi 0.1266  (W/w1 - 1)/beta +1.4787e-03  (I - 1)/beta +1.3737e-03  (R - 1)/beta +2.8524e-03  v_odd +0.00e+00  herm 0e+00  [1.0 s]
+   contact    beta 0.002  th 0.00625  : Phi 0.1266  (W/w1 - 1)/beta +7.6593e-04  (I - 1)/beta +7.3934e-04  (R - 1)/beta +1.5053e-03  v_odd +0.00e+00  herm 0e+00  [0.9 s]
+   contact    beta 0.002  th 0.003125 : Phi 0.1265  (W/w1 - 1)/beta +3.8962e-04  (I - 1)/beta +3.8333e-04  (R - 1)/beta +7.7295e-04  v_odd +0.00e+00  herm 0e+00  [1.0 s]
+   contact    beta 0.002  th 0.001    : Phi 0.1265  (W/w1 - 1)/beta +1.2613e-04  (I - 1)/beta +1.2830e-04  (R - 1)/beta +2.5443e-04  v_odd +0.00e+00  herm 0e+00  [1.0 s]
+   contact    beta 0.002  th 0.0003   : Phi 0.1265  (W/w1 - 1)/beta +3.7977e-05  (I - 1)/beta +1.3628e-05  (R - 1)/beta +5.1605e-05  v_odd +0.00e+00  herm 0e+00  [1.3 s]
+   contact    beta 0.002  th 0.0001   : Phi 0.1265  (W/w1 - 1)/beta +1.2682e-05  (I - 1)/beta +2.3279e-06  (R - 1)/beta +1.5010e-05  v_odd +0.00e+00  herm 0e+00  [1.1 s]
+   contact    beta 0.01   th 0.1      : Phi 0.2866  (W/w1 - 1)/beta +2.1408e-02  (I - 1)/beta +1.4769e-02  (R - 1)/beta +3.6179e-02  v_odd +0.00e+00  herm 0e+00  [0.8 s]
+   contact    beta 0.01   th 0.05     : Phi 0.2850  (W/w1 - 1)/beta +1.2488e-02  (I - 1)/beta +1.0829e-02  (R - 1)/beta +2.3318e-02  v_odd +0.00e+00  herm 0e+00  [0.6 s]
+   contact    beta 0.01   th 0.025    : Phi 0.2841  (W/w1 - 1)/beta +6.6988e-03  (I - 1)/beta +6.2841e-03  (R - 1)/beta +1.2983e-02  v_odd +0.00e+00  herm 0e+00  [0.9 s]
+   contact    beta 0.01   th 0.0125   : Phi 0.2836  (W/w1 - 1)/beta +3.4644e-03  (I - 1)/beta +3.3608e-03  (R - 1)/beta +6.8253e-03  v_odd +0.00e+00  herm 0e+00  [0.8 s]
+   contact    beta 0.01   th 0.00625  : Phi 0.2833  (W/w1 - 1)/beta +1.7611e-03  (I - 1)/beta +1.7348e-03  (R - 1)/beta +3.4960e-03  v_odd +0.00e+00  herm 0e+00  [0.8 s]
+   contact    beta 0.01   th 0.003125 : Phi 0.2832  (W/w1 - 1)/beta +8.8781e-04  (I - 1)/beta +8.8161e-04  (R - 1)/beta +1.7694e-03  v_odd +0.00e+00  herm 0e+00  [0.9 s]
+   contact    beta 0.01   th 0.001    : Phi 0.2831  (W/w1 - 1)/beta +2.8568e-04  (I - 1)/beta +2.8243e-04  (R - 1)/beta +5.6811e-04  v_odd +0.00e+00  herm 0e+00  [1.0 s]
+   contact    beta 0.01   th 0.0003   : Phi 0.2831  (W/w1 - 1)/beta +8.5859e-05  (I - 1)/beta +8.8005e-05  (R - 1)/beta +1.7386e-04  v_odd +0.00e+00  herm 0e+00  [1.0 s]
+   contact    beta 0.01   th 0.0001   : Phi 0.2831  (W/w1 - 1)/beta +2.8637e-05  (I - 1)/beta +5.4259e-05  (R - 1)/beta +8.2896e-05  v_odd +0.00e+00  herm 0e+00  [1.1 s]
+done in 26 s

@@ -1,0 +1,58 @@
+== B3 (1) which-path information radiated as gravitons: N ~ (m/m_P)^2 (d w/c)^4 (order of magnitude, quadrupole) ==
+   1e-14 kg, 100 um, 1 /s: 2.6e-63
+   1 kg, 1 m, 1 /s: 2.6e-19
+   planetoid 1e20 kg, 1 m, 1 /s: 2.6e+21
+   mass at which the number reaches 1 for d = 1 m, w = 1 /s: 1.96e+09 kg
+   plan: 2.6e-63 and 2.6e21: as registered.  R2 does not make laboratory objects classical by radiation; a planetoid radiates its path at once.
+   A planetoid is recorded much sooner by ordinary matter: 1e20 kg in two places 1 m apart shifts the phase of ONE hydrogen atom 1000 km away by 1.1e+05 rad/s.
+
+== B3 (2) the version bubble of R2: where the two T versions differ, and by how much ==
+   The versions differ only by the field of the split thing itself, inside a sphere of radius c t around the split.  Far from a source of mass M in two places dx apart
+   the difference is a dipole, |dU| ~ G M dx / (c^2 r^2).  Radius inside which it exceeds a precision eps:  r_eps = sqrt(G M dx / (c^2 eps)).
+   electron, 1 um (classical radius as its surface): largest difference (at the surface, radius 2.8e-15 m) 2.42e-43;  r_eps = 2.98e-22 m for eps = 7.6e-21 (inside the body: the versions never differ by eps),  6.59e-02 m for eps = 2^-202
+   sodium cluster 2.8e-22 kg, 133 nm: largest difference (at the surface, radius 4e-09 m) 5.24e-41;  r_eps = 1.91e-18 m for eps = 7.6e-21 (inside the body: the versions never differ by eps),  4.23e+02 m for eps = 2^-202
+   QGEM mass 1e-14 kg, 250 um: largest difference (at the surface, radius 1e-06 m) 7.43e-36;  r_eps = 4.94e-13 m for eps = 7.6e-21 (inside the body: the versions never differ by eps),  1.09e+08 m for eps = 2^-202
+   1 kg, 1 m: largest difference (at the surface, radius 0.05 m) 1.49e-26;  r_eps = 3.13e-04 m for eps = 7.6e-21 (inside the body: the versions never differ by eps),  6.91e+16 m for eps = 2^-202
+   planetoid 1e20 kg, 1 m: largest difference (at the surface, radius 200000 m) 3.71e-13;  r_eps = 3.13e+06 m for eps = 7.6e-21,  6.91e+26 m for eps = 2^-202
+   plan: QGEM surface difference 7.4e-36 (7.43e-36), clocks 7.6e-21, one nucleon at the Earth's radius 2.0e-61 (1.95e-61): as registered
+   So with T stored to the precision clocks demand (7.6e-21) and equal-within-precision versions merged (R6a), no laboratory superposition ever needs a second
+   version; gravity-mediated entanglement of the QGEM masses needs eps below 7.4e-36 (117 bits).
+   Storage without merging: every cell inside c t holds ten tallies per live version, and the number of versions doubles with each independent split inside the bubble
+   (the same growth as the board's amplitude table, REVIEW.md conflict C7).  In the static limit a version is a FUNCTION of the branch label (the field of that
+   branch's matter), so it need not be stored separately from the table; only the outgoing difference pulses are new data.
+
+== B3 (3) does keeping two outcomes cost twice the T?  (reading of REVIEW.md rule 20 plus arithmetic; not a simulation) ==
+   Rule 20: a packet's T cost per tick is its energy, the same in every branch of a place superposition, charged once.  A split into two places changes WHERE the
+   deficit sits, not how much is spent: the T bill is not doubled under any rule.  What a second version adds is the difference field; its energy scale is E_G:
+   sodium cluster: E_G = 1.55e-45 J = 6.1e-41 of the object's own energy m c^2;  E_G/hbar = 1.47e-11 /s
+   QGEM mass: E_G = 7.98e-33 J = 8.9e-36 of the object's own energy m c^2;  E_G/hbar = 7.57e+01 /s
+   planetoid 1e20 kg split by 1 m: E_G = 4.17e+13 J = 4.6e-24 of the object's own energy m c^2;  E_G/hbar = 3.96e+47 /s
+
+== B3 (4) 1D check: do two T versions ever become identical again?  Wave equation, source stays / source makes a trip of 40 cells and returns ==
+   t =    600: largest |difference| 3.0014e+02 at |x| = 440; integral of |difference| 1.203e+05
+   t =   1200: largest |difference| 3.0015e+02 at |x| = 1040; integral of |difference| 1.203e+05
+   t =   2400: largest |difference| 3.0017e+02 at |x| = 2240; integral of |difference| 1.203e+05
+   t =   3200: largest |difference| 3.0018e+02 at |x| = 3040; integral of |difference| 1.203e+05
+   plan: the difference pulse does not decay in 1D: change between first and last mark 0.015% (registered <= 1%): as registered
+   So in 1D versions never re-merge on their own after the source recombines; in 3D the pulse falls as 1/r and drops below any fixed precision at a finite radius.
+
+== B3 (5) R6: a T register of fixed precision must carry, or small sources stop adding up ==
+   1000000 sources of 0.3 eps each: rounded one by one the register holds 0 eps; with a carried remainder 299999 eps (true sum 300000 eps)
+   mine: as registered.  Without carry N small masses do not gravitate N times as much (test A: 202 bits otherwise).
+
+== B3 (6) superpositions that differ in mass / energy rather than place (author's question: 'could mass be one of the possible splits?') ==
+   Yes: any superposition of two energy levels is a superposition of two masses, dM = dE/c^2, in the SAME place.  The branch fields then differ as a monopole,
+   dU(r) = G dM/(c^2 r), by the fraction dM/M of the object's own field.
+   Sr-87 optical clock superposition (1.78 eV): dM = 3.17e-36 kg = 2.2e-11 of the mass; field difference at 1 m: dU = 2.4e-63 (208 bits); phase it writes on a 1 kg mass 0.1 m away in 1 s: 2.0e-11 rad; G dM^2/(1e-10 m)/hbar = 6.3e-38 /s
+   Fe-57 nuclear level (14.4 keV): dM = 2.57e-32 kg = 2.7e-07 of the mass; field difference at 1 m: dU = 1.9e-59 (195 bits); phase it writes on a 1 kg mass 0.1 m away in 1 s: 1.6e-07 rad; G dM^2/(1e-10 m)/hbar = 4.2e-30 /s
+   neutrino flavour state: mass states m3 - m1 >= 0.05 eV (sqrt of 2.5e-3 eV^2, recalled): dM = 8.91e-38 kg; field difference at 1 m: dU = 6.6e-65 (213 bits); phase it writes on a 1 kg mass 0.1 m away in 1 s: 5.6e-13 rad; G dM^2/(1e-10 m)/hbar = 5.0e-41 /s
+   same neutrino at 1 MeV: energies of the mass states differ by dm^2/(2E): dM = 2.23e-45 kg; field difference at 1 m: dU = 1.7e-72 (238 bits); phase it writes on a 1 kg mass 0.1 m away in 1 s: 1.4e-20 rad; G dM^2/(1e-10 m)/hbar = 3.1e-56 /s
+   What IS measured is the other direction: the two branches of a clock superposition pick up phase in the Earth's field at rates differing by dE U/hbar = 1.88e+06 rad/s
+   (the gravitational redshift; Bothwell et al. 2022 resolve it across 1 mm).  So gravity ACTS on each mass branch separately, as it does on each place branch (COW 1975).
+   What each rule says about the field such a state SOURCES: R2 one field per mass branch (difference above); R1a/R1b the mean mass; R3 resolution at E_G/hbar (column
+   above: never); R0 the burn rate differs between the branches only by dM/M, so the record separates them (dM/M)^2 times slower than a place split (scaling argument, not run); R4/R5 a hidden or settled mass;
+   R6 merged (the difference is below any plausible eps).  No rule is distinguished by these states, and none is excluded by them.
+   Note for rule 20: 'the same T cost in every branch' is exact only for place splits; for an energy superposition the cost differs between branches by dM/M
+   (2e-11 for a clock atom).  Total energy is conserved, so the difference is balanced by the photon that was or was not absorbed: only its location differs.
+
+b3_cost: 4 of 4 registered comparisons as registered; not: none   (runtime 1 s)

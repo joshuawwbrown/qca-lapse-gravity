@@ -1,0 +1,23 @@
+== 5.1 ball of held packets (radius 20 cells), tally stop at U* = 1.6; load = bill per volume x a^2 / (2 U*); far flux at r = 150, mean over t = 1700..2700 ==
+   load | rule   | pull / content | registered        | T inflow through the core surface / bill | tick duty: centre, mid, edge shell | mean tally at centre / U*
+    0.5 | hold   | 1.0000         | 1.0000 +- 1%: as registered      | 1.0000   | 1.000, 1.000, 1.000 | 0.500
+    0.5 | doonly | 1.0000         | 1.0000 (not registered)          | 1.0000   | 1.000, 1.000, 1.000 | 0.500
+    1.0 | hold   | 1.0000         | 1.0000 +- 1%: as registered      | 1.0000   | 0.000, 1.000, 1.000 | 1.000
+    1.0 | doonly | 0.9999         | 1.0000 (not registered)          | 0.9999   | 0.582, 1.000, 1.000 | 0.999
+    2.0 | hold   | 1.0000         | 1.0000 +- 1%: as registered      | 1.0000   | 0.000, 0.000, 0.000 | 2.001
+    2.0 | doonly | 0.6463         | 0.6464 +- 10%: as registered     | 0.6462   | 0.338, 0.037, 1.000 | 1.028
+    4.0 | hold   | 1.0000         | 1.0000 +- 1%: as registered      | 1.0000   | 0.000, 0.000, 0.000 | 4.001
+    4.0 | doonly | 0.3505         | 0.3505 +- 10%: as registered     | 0.3505   | 0.336, 0.042, 1.000 | 1.083
+    8.0 | hold   | 1.0000         | 1.0000 +- 1%: as registered      | 1.0000   | 0.000, 0.000, 0.000 | 8.002
+    8.0 | doonly | 0.1819         | 0.1815 +- 10%: as registered     | 0.1815   | 0.322, 0.054, 0.827 | 1.181
+   'hold': inflow / bill = 1 within 1% at every load (registered): as registered;  centre shell duty <= 0.02 at loads >= 2 (registered): as registered
+   -> with demand running the pull stays equal to the content while the inside does not tick at all.  So 'a cell's tick rate equals its T inflow rate' cannot be kept:
+      a stopped cell has tick rate 0 and inflow = its full bill.  Resolution used below: two separate quantities.  DRAW = bill for everything held (sets the far pull);
+      TICK RATE = f(U) of the carried integral (sets clocks, hops, and the stop).  Without the draw while stopped the core's content is hidden from gravity (rows 'doonly').
+
+== 5.2 echo off a stopped core that reflects (mirror at r* = 1/U* = 0.6250; exponential reading, hop rate f^2) ==
+   round trip from the light ring r = 2: quadrature 18.096 GM/c^3;  hop by hop with the carried U 18.096 (carried U at the mirror 1.600000 = U*);  plan 18.1 within 1%: as registered;  = 5.35 ms for 60 solar masses [GM_sun/c^3 = 4.925e-6 s, recalled]
+   with the smooth zero f = exp(-U)[1 - (U/U*)^3] instead of an abrupt mirror: one-way time to r* + 0.01: 114.6 GM/c^3 (grows as 1/eps: no echo in finite time; reported, stored result)
+   with the smooth zero f = exp(-U)[1 - (U/U*)^3] instead of an abrupt mirror: one-way time to r* + 0.0001: 10662.2 GM/c^3 (grows as 1/eps: no echo in finite time; reported, stored result)
+
+t5: 11 of 11 registered comparisons as registered; not: none   (runtime 1 s)

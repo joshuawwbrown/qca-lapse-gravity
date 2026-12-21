@@ -1,0 +1,44 @@
+[   4.5s] R    13 existing sim_quantum / sim_burns worlds: PhotonBurnEngine vs Engine / BurnEngine (exact) PASS                   maxdiff=0.0e+00, same leaf counts: True  [<=1e-12] 
+[   4.6s] L    deterministic T cost: E per hop in every branch and every run (straight path; two-arm superposition) PASS                   1024 runs -> 1 ledger; superposed photon: 1 ledger  [one ledger, = E x hops] the cost carries no which-branch information
+[   4.6s] G    photon passing a static body: pull from the burn record / pull of dust of mass E on the same cells (exact mean, 64 runs) PASS                   2.000000000  [2 (4GEm/bc^3), rel 1e-9] single-run sd / mean = 0.82
+[   4.6s] G    pull on a test photon: parallel / across / antiparallel, in units of the pull of dust of the same energy on light PASS                   0.000000000 / 1.000000000 / 4.000000000  [0 / 1 / 4, 1e-9] 
+[   4.7s] G    same with the blur kernel (5 sites per tick, 1024 runs): mean pull vs reference PASS                   rel diff=1.8e-11  [<=1e-09] 
+[   4.7s] G    matter at rest read by the same meters (dust normalisation): mean pull / (m x ticks x weight) PASS                   1.000000000, on a photon 1.000000000  [1, 1] 
+[   4.7s] ABL  variant "no photon burns" (rule so far): pull of light on a static body        FAILS (as predicted)   0.000 x dust  [fails if not 2] light does not gravitate
+[   4.7s] G    variant "mean-share sourcing": pull of light on a static body (no record, no noise) PASS                   2.000000000 x dust in 1 run(s)  [2] right mean; see N for its signalling
+[   6.4s] G    floor-dominated burns (floor 0.05 per site and direction): mean pull after subtracting the floor, 20000 runs (sampled) PASS                   1.000 +- 0.017 of 2 x dust  [z<=4.0] single-run sd / mean = 2.4
+[   6.4s] G    lattice sum for a long straight beam at impact parameter b = 5 cells: pull x b / (energy per cell) PASS                   3.999997  [4] 
+[   6.5s] N    photon in two far arms, one-cell kernel, kick 0.5: Bob's burn record vs reference, 3 Alice conditions (exact) PASS                   maxdiff=6.9e-18  [<=1e-09] 256 records
+[   6.5s] N    photon in two far arms, one-cell kernel, kick 0.5: Bob's record, Alice detects early / late / never (exact) PASS                   max TV=1.6e-17  [<=1e-09] 
+[  46.2s] N    photon in two far arms, blur kernel, no kick: Bob's burn record vs reference, 3 Alice conditions (exact) PASS                   maxdiff=1.3e-15  [<=1e-09] 32768 records
+[  46.2s] N    photon in two far arms, blur kernel, no kick: Bob's record, Alice detects early / late / never (exact) PASS                   max TV=6.8e-16  [<=1e-09] 
+[ 106.4s] N    floor-dominated burns (floor 0.2, sE 0.1): Bob's one-cell record vs reference, 3 Alice conditions (exact) PASS                   maxdiff=1.4e-17  [<=1e-09] 4096 records
+[ 106.4s] N    floor-dominated burns: Bob's record, Alice detects early / late / never (exact) PASS                   max TV=1.0e-16  [<=1e-09] 
+[ 106.4s] ABL  burns without the amplitude update: Bob's record, Alice detects at tick 1 vs never (exact) FAILS (as predicted)   TV=0.105  [fail if >=0.05] 
+[ 106.4s] ABL  mean-share sourcing (gravity reads the shared average): Bob's reading, Alice detects vs never (exact) FAILS (as predicted)   TV=1.000  [fail if >=0.05] signals faster than light
+[ 195.4s] N    two far arms, blur kernel + kicks, 12 ticks: Bob's burn count, 3 Alice conditions x 50000 (sampled) PASS                   chi2 p=0.227  [p>=0.0001] 7 pooled bins
+[ 195.4s] N    two far arms: Bob's burn count vs reference, each condition (sampled)          PASS                   worst z=1.81  [z<=4.0] 
+[ 195.4s] ABL  no amplitude update: Bob's burn count, Alice detects at tick 1 vs never, 2 x 50000 (sampled) FAILS (as predicted)   chi2 p=0.0e+00  [fail if p<0.0001] 
+[ 195.5s] I    arms told apart by direction, 3 ticks, s=0.3, E=1.0 (sE=0.3): joint (record, detector) vs reference, 5 phases (exact) PASS                   maxdiff=2.2e-16  [<=1e-09] 
+[ 195.5s] I    s=0.3, E=1.0 (sE=0.3): fringe visibility vs predicted back-action (product of per-draw overlaps) PASS                   V=0.343000000, predicted 0.343000000  [|dV|<=1e-09] record overlap 0.343000000; D=0.6570, D^2+V^2=0.5493
+[ 195.5s] I    arms told apart by direction, 3 ticks, s=0.15, E=2.0 (sE=0.3): joint (record, detector) vs reference, 5 phases (exact) PASS                   maxdiff=2.2e-16  [<=1e-09] 
+[ 195.5s] I    s=0.15, E=2.0 (sE=0.3): fringe visibility vs predicted back-action (product of per-draw overlaps) PASS                   V=0.343000000, predicted 0.343000000  [|dV|<=1e-09] record overlap 0.343000000; D=0.6570, D^2+V^2=0.5493
+[ 195.5s] I    arms told apart by direction, 3 ticks, s=0.5, E=0.5 (sE=0.25): joint (record, detector) vs reference, 5 phases (exact) PASS                   maxdiff=2.2e-16  [<=1e-09] 
+[ 195.5s] I    s=0.5, E=0.5 (sE=0.25): fringe visibility vs predicted back-action (product of per-draw overlaps) PASS                   V=0.421875000, predicted 0.421875000  [|dV|<=1e-09] record overlap 0.421875000; D=0.5781, D^2+V^2=0.5122
+[ 195.6s] I    floor-dominated burns (floor 0.2, s=0.1, E=1.0), arms told apart by direction, 3 ticks: joint vs reference (exact) PASS                   maxdiff=8.3e-17; V=0.960354 (predicted 0.960354)  [<=1e-09] 
+[ 195.8s] I    floor-dominated burns (floor 0.2, s=0.1, E=2.0), arms told apart by direction, 3 ticks: joint vs reference (exact) PASS                   maxdiff=2.8e-17; V=0.862579 (predicted 0.862579)  [<=1e-09] 
+[ 195.8s] I    floor-dominated burns: fringe loss grows as energy squared (ln V at 2E / ln V at E) PASS                   3.654  [near 4 (exactly 4 only for sE << floor)] with no floor the same ratio is 2 (loss linear in E)
+[ 195.9s] I    parallel arms, blur kernel, arms 1 row apart, one tick of burns (sE=0.9): joint vs reference, 5 phases (exact) PASS                   maxdiff=8.3e-17; V=0.380926 (predicted 0.380926)  [<=1e-09] 8 sites
+[ 196.1s] I    parallel arms, blur kernel, arms 3 rows apart, one tick of burns (sE=0.9): joint vs reference, 5 phases (exact) PASS                   maxdiff=1.7e-16; V=0.315445 (predicted 0.315445)  [<=1e-09] 10 sites
+[ 196.1s] I    parallel arms, one-cell kernel, arms 1 row apart, one tick of burns (sE=0.9): joint vs reference, 5 phases (exact) PASS                   maxdiff=8.3e-17; V=0.100000 (predicted 0.100000)  [<=1e-09] 2 sites
+[ 196.1s] I    blurred update: arms inside the blur keep more fringe than arms outside it     PASS                   V(1 row)=0.380926 > V(3 rows)=0.315445  [V(near) > V(far), both = reference] 
+[ 196.2s] ABL  no amplitude update, arms told apart by direction: fringes untouched while the record tells the arms apart FAILS (as predicted)   V=1.0000, D=0.6570, D^2+V^2-1=0.432  [fail if >=0.05] 
+[ 252.6s] I    parallel arms 1 row(s) apart, blur kernel, 16 ticks, sE=0.12: P(DE) at 2 phases x 20000 (sampled) PASS                   worst z=1.04  [z<=4.0] V=0.204+-0.005 (predicted 0.206)
+[ 252.6s] I    parallel arms 4 row(s) apart, blur kernel, 16 ticks, sE=0.12: P(DE) at 2 phases x 20000 (sampled) PASS                   worst z=2.90  [z<=4.0] V=0.143+-0.005 (predicted 0.140)
+[ 252.7s] K    kicks deflect, one-cell kernel, 4 ticks, kick 0.5: joint (record, final cell and direction) vs Markov reference (exact) PASS                   maxdiff=0.0e+00  [<=1e-09] 256 runs, 256 outcomes; still on the straight line: 0.5220
+[ 262.0s] K    kicks deflect, blur kernel, 2 ticks, kick 1: joint (record, final cell and direction) vs Markov reference (exact) PASS                   maxdiff=5.2e-26  [<=1e-09] 59049 runs, 59049 outcomes; still on the straight line: 0.4434
+[ 262.1s] B    two bosonic photons, two arms, burns in the arms, s=0.2, E=1.0: joint (record, counts) vs Fock reference, 7 phases (exact) PASS                   maxdiff=3.9e-16  [<=1e-09] coincidence fringe (period pi) visibility 0.3600
+[ 262.1s] B    two bosonic photons, two arms, burns in the arms, s=0.1, E=3.0: joint (record, counts) vs Fock reference, 7 phases (exact) PASS                   maxdiff=1.1e-16  [<=1e-09] coincidence fringe (period pi) visibility 0.1600
+[ 262.1s] B    same interferometer without burns (bosonic engine as it was): counts vs Fock reference, 6 phases (exact) PASS                   maxdiff=7.8e-16  [<=1e-09] coincidence fringe visibility 1.0000
+
+42/42 rows as required.  runtime 262s

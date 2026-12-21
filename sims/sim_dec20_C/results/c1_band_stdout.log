@@ -1,0 +1,45 @@
+== B1 identities ==
+   on k_y = 0 the tick with both gadgets equals the x-gadget tick: largest |E difference| 4.4e-16 (<= 1e-12): as registered
+   E(k, 0) = E(0, k): 4.4e-16: as registered;   E(0) = 4 th: 5.6e-17: as registered
+   consequence: W7a-d of sim_wilson/results/reg1d.txt (free fall, composite, gravimeter, no signalling along one axis) hold unchanged with both gadgets, along x and along y.
+
+== B2 free-fall factor F = a / (g c^2) of a walker at rest, c = 2: shift against theta and direction ==
+   th          F(rho 0)     F(both)      [F(both) - F(0)] / th    c_eff/2 - 1 (both)   largest |F(phi)/F(0) - 1| over 8 directions (both)
+   0.1         0.97639344   1.03285769   +0.5646                  +1.630e-02           2.6e-10   (rho 0: 2.2e-10)
+   0.05        0.99414979   1.02238192   +0.5646                  +1.113e-02           1.5e-11   (rho 0: 1.4e-11)
+   0.025       0.99854062   1.01265668   +0.5646                  +6.308e-03           8.2e-13   (rho 0: 1.4e-12)
+   0.0125      0.99963535   1.00669338   +0.5646                  +3.341e-03           9.4e-13   (rho 0: 4.2e-13)
+   0.00625     0.99990885   1.00343787   +0.5646                  +1.717e-03           1.7e-12   (rho 0: 6.2e-13)
+   0.003125    0.99997721   1.00174172   +0.5646                  +8.705e-04           3.2e-13   (rho 0: 6.0e-13)
+   0.001       0.99999767   1.00056231   +0.5646                  +2.811e-04           2.8e-12   (rho 0: 1.3e-12)
+   0.0001      0.99999998   1.00005644   +0.5646                  +2.822e-05           1.0e-14   (rho 0: 5.4e-15)
+   shift / th = 0.564 +- 0.006 at every th: as registered;   same in 8 directions to 1e-05: as registered
+   small-th limit of the shift: +0.56464 th;  F(both) - 1 = +5.644e-05 at th = 0.0001 (F(0) - 1 = -2.3e-08: the ungapped walk has only a th^2 term)
+   reading: a = g c_eff^2(th), c_eff^2 = E0 E''(0): the 'free-fall shift' is the walker's own limiting speed, which grows with its coin angle.
+
+== B3 is the speed shift a small-k effect?  D = [E^2(k, th) - E^2(k, 0) - (4 th)^2] / (4 k^2 th) with both gadgets ==
+   th 0.003125, k = 0.01  (    3 th): D = +0.5573 along x, +0.5573 along the diagonal   (no gadgets: -7.3e-03)
+   th 0.003125, k = 0.03  (   10 th): D = +0.5568 along x, +0.5569 along the diagonal   (no gadgets: -7.3e-03)
+   th 0.003125, k = 0.1   (   32 th): D = +0.5517 along x, +0.5521 along the diagonal   (no gadgets: -7.3e-03)
+   th 0.003125, k = 0.3   (   96 th): D = +0.5062 along x, +0.5101 along the diagonal   (no gadgets: -7.4e-03)
+   D = 0.557 within 20% at k = 0.03 and 0.1: as registered
+
+== B4 light (th = 0): group speed / 2 - 1 = alpha k^2 ==
+   k = 0.02 : alpha along x: both gadgets +0.14940, none -5.9e-11;   along the diagonal: both -0.41050, none -0.50012
+   k = 0.05 : alpha along x: both gadgets +0.14912, none +1.1e-11;   along the diagonal: both -0.41139, none -0.50073
+   k = 0.1  : alpha along x: both gadgets +0.14814, none +2.9e-12;   along the diagonal: both -0.41458, none -0.50292
+   alpha on axis with both gadgets in (0.015, 0.06) (3 a^2 / 8 with a = 0.282 from the shift: 0.0299): NOT as registered
+   without gadgets light is exactly non-dispersive on axis and has alpha = -0.5001 on the diagonal (the walk's own k^2 anisotropy); with both gadgets -0.4105.
+
+== B5 arithmetic against tick length (not measurements; constants CODATA from memory as in sim_dec20_critique/arith.py) ==
+   Planck tick: nucleon coin angle th_N = 1.92e-20; free-fall shift 0.565 th_N = 1.08e-20; x 8.6e-4 (critique's composition estimate) -> eta(Ti, Pt) ~ 9.3e-24  (MICROSCOPE 2.7e-15: margin 2.9e+08);   limiting speed above light: c_eff/c - 1 = 5.4e-21
+   tick at the cell bound 8e-28 m: nucleon coin angle th_N = 9.51e-13; free-fall shift 0.565 th_N = 5.37e-13; x 8.6e-4 (critique's composition estimate) -> eta(Ti, Pt) ~ 4.6e-16  (MICROSCOPE 2.7e-15: margin 5.8e+00);   limiting speed above light: c_eff/c - 1 = 2.7e-13
+   plan V2 estimates 9e-24 and 4.6e-16 reproduced within 10%: as registered
+   eta grows in proportion to the tick: it reaches MICROSCOPE's 2.7e-15 at a tick of 2.9e+08 Planck times (cell 4.7e-27 m).
+   NOT REGISTERED (noticed while writing the pre-registration, arithmetic only): the same term makes a nucleon's limiting speed exceed the speed of light by
+   0.282 th_N = 5.4e-21 (Planck tick) to 2.7e-13 (cell bound).  A proton faster than light radiates in vacuum above E = m / sqrt(2 delta):
+      Planck tick: delta = 5.4e-21 -> threshold 9.0e+18 eV;  protons of 1e20 eV require delta < 4.4e-23
+      cell bound: delta = 2.7e-13 -> threshold 1.3e+15 eV;  protons of 1e20 eV require delta < 4.4e-23
+   (if the composite follows its constituents, C1-P, the angle that counts is the constituents' and the number changes by their mass ratio.)
+
+c1_band: 7 of 8 registered comparisons as registered; not: B4 light dispersion on axis [mine]   (runtime 0 s)

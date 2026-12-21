@@ -1,0 +1,27 @@
+A. static field: g00 = -F(phi)^2, gij = F(phi)^-2 delta_ij, phi = -U;  PPN: g00 = -1 + 2U - 2 beta U^2, gij = 1 + 2 gamma U
+   F = exp(phi)      : g00 = 4*U**3/3 - 2*U**2 + 2*U - 1,  gamma = 1, beta = 1, perihelion factor (2+2gamma-beta)/3 = 1
+   F = 1 + phi       : g00 = -U**2 + 2*U - 1,  gamma = 1, beta = 1/2, perihelion factor (2+2gamma-beta)/3 = 7/6
+   F = 1/(1 - phi)   : g00 = 4*U**3 - 3*U**2 + 2*U - 1,  gamma = 1, beta = 3/2, perihelion factor (2+2gamma-beta)/3 = 5/6
+   third order (2PN): exp map 4/3 U^3,  Schwarzschild (isotropic) 3/2 U^3  -> differ only beyond present solar-system accuracy
+
+B. time-dependent sources.  phi = -(retarded sink sum)/r = -U_sigma + (1/2) chi_,tt ;  g00 = -exp(2 phi) = -1 + 2 U_sigma - 2 U^2 - chi_,tt
+   gauge shift t -> t - (1/2) chi_,t removes chi_,tt from g00 and leaves g0i = +(1/2) chi_,ti = (1/2)(V_i - W_i)
+   matching to Will's standard PPN metric (gamma = beta = 1):
+      alpha1 = -8
+      alpha2 = 0
+      alpha3 = 2*k1 - 3
+      xi = 0
+      zeta1 = 0
+      zeta2 = k2 + 1
+      zeta3 = k3 - 1
+      zeta4 = k4/3 - 1
+   v3 as stated (energy held, per global time)     : alpha1 -8, alpha2 0, alpha3 -2, zeta1 0, zeta2 1, zeta3 0, zeta4 -1, xi 0;  Nordtvedt eta = 23/3;  check 6 zeta4 = 3 alpha3 + 2 zeta1 - 3 zeta3: True
+   energy held, per funded tick (x f)              : alpha1 -8, alpha2 0, alpha3 -2, zeta1 0, zeta2 0, zeta3 0, zeta4 -1, xi 0;  Nordtvedt eta = 8;  check 6 zeta4 = 3 alpha3 + 2 zeta1 - 3 zeta3: True
+   variational sink E(1+v^2/c^2) x f               : alpha1 -8, alpha2 0, alpha3 0, zeta1 0, zeta2 0, zeta3 0, zeta4 0, xi 0;  Nordtvedt eta = 8;  check 6 zeta4 = 3 alpha3 + 2 zeta1 - 3 zeta3: True
+   frame-dragging coefficient (1/2)(1 + gamma + alpha1/4): 0  (GR: 1)
+
+C. independent route: exact field of a mass moving at w through the substrate, boosted to the mass's rest frame
+   v3 as stated: sink = gamma m (energy), no vector tally          : g00 = -1 + 2U(1 + 3 w^2) [isotropic], g0x = 4 w U  ->  alpha1 = -8, alpha2 = 0, alpha3 = -2
+   variational sink gamma m (1 + w^2), no vector tally             : g00 = -1 + 2U(1 + 4 w^2) [isotropic], g0x = 4 w U  ->  alpha1 = -8, alpha2 = 0, alpha3 = 0
+   variational sink + vector tally (current sourced by 4 x momentum): g00 = -1 + 2U(1 + 0 w^2) [isotropic], g0x = 0 w U  ->  alpha1 = 0, alpha2 = 0, alpha3 = 0
+   (same values as route B.)  The whole 1PN difference from GR is the missing gravitomagnetic term: Delta L = 4 sum m_a m_b v_a.v_b / r_ab

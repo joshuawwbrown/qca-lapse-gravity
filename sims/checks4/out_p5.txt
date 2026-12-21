@@ -1,0 +1,28 @@
+circular speed (km/s) at            r =   8     20     50    100 kpc       v(50)/v(8)   (observed: ~230 at 8 kpc, roughly flat to tens of kpc)
+   baryons only (Newtonian T layer)                  169    122     77     55          0.46
+   unseen drain ~ baryon density (x 6.4)             427    307    195    138          0.46
+   unseen drain ~ |T current| (1/mu = 12 kpc)        205    229    507   2877          2.48
+   T-current energy gravitates                       169    122     77     55          0.46
+   screened pull (range 10 kpc)                      152     78     16      1          0.10
+   nonlinear flow law, a0 = 1.2e-10 m/s^2            216    203    191    187          0.88
+   cold dark packets / frozen clumps (NFW halo)      218    212    203    188          0.93
+
+T-current energy as a mass: extra pull at 50 kpc = 2.9e-07 of the baryonic pull  (order (v/c)^2 = 5.4e-07); needed: ~5
+needed from cosmology: dark/baryon density = 0.1200/0.0224 = 5.36 (Planck 2018; recalled), i.e. any unseen drain must bill 5.4x what all ordinary matter does,
+   sit in halos ~10x larger than the stars (r200 = 231 kpc here), and be present and pressureless before recombination.
+a0 coincidence: c H0 / 2 pi = 1.04e-10 m/s^2 against a0 = 1.2e-10 m/s^2 (cell-creation rate x c is the only such scale the model has)
+
+verdicts (rotation curve from the numbers above; the other three tests by what the extra pull is tied to):
+   candidate                               flat curves   Bullet Cluster            CMB peaks                 lensing
+   uniform unseen drain (vacuum activity)  no (no gradient, or v ~ r)   no         no                        no          RULED OUT
+   unseen drain ~ baryons                  no (same shape)   no: pull stays on the gas   no (moves with baryons)   follows gas RULED OUT
+   unseen drain ~ |current|                no (runs away)    no                    no                        no          RULED OUT
+   T-current / gradient energy             no (1e-6 short)   no                    no                        no          RULED OUT
+   free T waves                            no (leave at c)   no                    counts as radiation       no          RULED OUT
+   frozen-in circulation of the current    no (fixed to substrate, galaxies move through it)                              RULED OUT
+   screened pull                           no (falls faster) no                    no                        no          RULED OUT
+   nonlinear flow law (MOND-like)          yes (built in)    no: lensing peaks would sit on the gas (8 sigma offset seen, Clowe et al. 2006)
+                                                                                   no third-peak height without cold matter   partly   RULED OUT as the whole answer
+   cold dark packets / small frozen clumps yes (halo)        yes (collisionless)   yes if made before recombination   yes   ALLOWED, but it is ordinary cold dark matter: nothing new is predicted
+
+plot: p5_rotation_curves.png

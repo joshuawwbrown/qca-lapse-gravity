@@ -1,0 +1,36 @@
+F1, correction 1 (after the first run of f1_pair.py; first outputs kept as results/f1_rows_*_firstrun.json, f1_pair_*_firstrun.log):
+  the k-stencils for E'' used a step of 0.02 th for every tick.  For the free walker of sim_composite's tick (E0 = th, c = 1) that is
+  c h / E0 = 0.02 and the 5-point stencil error (0.5 x^4 = 8e-8 of E'') showed up as a floor of ~5e-5 in (I - 1)/beta at beta = 0.002,
+  th <= 3e-4 (control rows), and ~4e-6 in the gadget rows.  Steps are now set in units of E0/c (2.5e-3 free, 4e-3 pair).  Nothing else changed.
+F1, correction 2 (after the second run; second outputs kept as results/f1_rows_*_secondrun.json, f1_pair_*_secondrun.log, f1_pair_secondrun.txt):
+  correction 1 was the wrong cure.  The energy near the gap is only known to 1e-16/E0 (2.5e-13 relative at th = 1e-4), so second
+  differences of E with steps of 4e-3 E0/c lose 1e-7 of the curvature to roundoff; (I - 1)/beta then carries a noise of ~5e-5 at
+  beta = 0.002, th = 1e-4, and the 6000- and 9000-node runs differed by 1e-6.  The curvature is now taken from E^2 (which is quadratic in K
+  up to lattice terms) with a 5-point stencil of step 0.1 E0/c, for the free walker and for the pair.  Quadrature nodes 6000 -> 4000 (checked
+  against 8000 in every worker).  The weight part (W/w1 - 1)/beta was never affected (identical in runs 1 and 2).
+F3, addition registered 2026-12-21T09:37:13Z, after the 1D ring results (f3_ring.txt) and before any 2D code was run:
+  f3_mesh2d.py will also try the fractional cell on the 2D gapped mesh of item D, where the registered ramp and the post-hoc 'flip' rule both failed.
+  Construction (general form of the 1D reflection): for each mesh-dependent factor, with W = O_A^+ O_B on its local block, v1 = the rest
+  state at that stage of the tick, u / e = its part outside / inside the new slot, T_g = the rotation in the plane (u, e) that turns v1 to
+  u + g e,  F0 = 1 - 2 e e^+/|e|^2,  W0 = T_0^+ F0 T_0,  Q(g) = T_g W0 (W0^+ W)^g T_g^+,  factor(g) = O_A Q(g).  Then Q(0) = F0, Q(1) = W and
+  Q(g)(u + g e) = u + g e.  In 1D this is exactly Q_frac.
+  Expectations (mine): (a) the construction closes: uniform state with amplitude g in the slot is at rest to 1e-9 for g = 0.3, 0.7, endpoints exact;
+  (b) empty slot, matter at rest: high-energy share per density <= 1e-3 at T = 256 (registered rule: 0.85; 'flip': grows) and h falls with T
+  (log-slope <= -1 between T = 64 and 1024); (c) closed cycle leaves <= 1e-3 per density in the slot at T >= 64;
+  (d) moving matter (row phase q = 0.098): h at T = 256 not larger than at T = 16.
+  If (a) fails the construction is reported as not built.
+F3-2D, correction 1 (after the first run of f3_mesh2d.py, kept as results/f3_mesh2d_firstrun.txt/.json): the 2D fractional cell closed (rest state exact at every g) but
+  moving matter (q = 0.098) was hot and erratic (h = 0.80, 0.08, 2.3, 0.39 at T = 16, 64, 256, 1024).  The per-factor table showed eigen-angle pi in W0^+ W for the
+  two Sx factors: with a start that flips one direction of the slot, the two transpositions of Sx (one per mover) leave an eigenvalue -1.  The start may now flip the
+  whole slot (as the 1D kernel does, one reflection per mover).  Expectations (a)-(d) unchanged.
+F3-2D, correction 2 (after the third run, kept as results/f3_mesh2d_thirdrun.txt/.json; the second, corrected run is f3_mesh2d_secondrun.*):
+  with real link rotations in every factor the 2D fractional cell is cold at rest (0.83 T^-1.18) but still hot for matter moving across the rows
+  (q = 0.098: h = 0.04, 0.83, 0.95, 4.4 at T = 64 .. 4096).  Added diagnostic: the unlinked slot's levels are -1.4 and +0.2, i.e. one sits at the rest energy,
+  where the moving wave is; in the 1D kernel they are +-1.4.  The start of each factor is now chosen jointly so that both levels leave the low band, if an
+  admissible combination exists.  Expectation (mine): if both levels can be moved beyond |E| = 0.55, (d) holds (heat at q = 0.098 not growing with T);
+  if no admissible combination does it, the 2D rule stays open.
+F3 ring report, text fix after the final run_all (no number recomputed; `f3_ring.py report` re-tabulates the stored rows): the line 'small q: q-part = 167 q^2 / T'
+  assumed 1/T; the rows show T^-0.5 at small q (x 2 per x 4 in T) and T^-1 at q = 0.098.  The line now fits the exponent: 5.9 q^2 T^-0.52 (wilson), 5.0 q^2 T^-0.50 (twisted).
+F2: f2_band.py was extended once after its first run (3D direction map of light's alpha); first output kept as f2_band_firstrun.*.
+Compute used in this folder (wall x cores, from the logged runtimes): F1 pair workers 3 development runs + 1 final = 26 core-min; F3 ring 4; F3 2D mesh 4 development
+  runs + 1 final = 14; everything else about 2.  Total about 46 core-minutes.  One complete run_all.sh pass: 7 min wall on 2 cores (about 11 core-min).

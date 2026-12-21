@@ -1,0 +1,33 @@
+unit test, C = +0.5: max |finite-difference dL/dx, dL/dv - coded F, p| = 1.2e-11
+unit test, C = -3.5: max |finite-difference dL/dx, dL/dv - coded F, p| = 1.1e-11
+
+T1. periastron advance per orbit / (6 pi M / p), system at rest in the substrate   (a = 2000, e = 0.4)
+     mass ratio      model (C=+1/2)   GR (C=-7/2)    PPN formula with alpha1 = -8:  1 - (8/3) m1 m2/M^2
+      1.0e-07         0.9946          0.9946          1.0000
+      2.5e-01         0.5704          0.9941          0.5733
+      1.0e+00         0.3312          0.9913          0.3333
+
+T2. Sun + Mercury-like pair (m2/m1 = 1e-7, a = 2000, e = 0.4) moving at w through the substrate: periastron advance per orbit / GR value
+     w (direction)                    model      GR control   model - control   predicted from alpha1 = -8 (a_PF = 4[(w.v)grad U - w(v.grad U)])
+     0                                 0.9946      0.9946       -0.0000           0.0000
+     0.003 along periastron (x)        0.9860      0.9945       -0.0085           0.0000
+     0.003 across (y)                  1.1878      0.9941        0.1937           0.1960
+     0.006 across (y)                  1.3804      0.9936        0.3869           0.3920
+     0.003 out of plane (z)            0.9946      0.9945        0.0000           0.0000
+
+     Mercury, substrate frame = CMB frame (Sun moves at 370 km/s; in-plane components -32, 352, normal -108 km/s):
+        GR advance 42.98 arcsec/century;  extra advance from alpha1 = -8: +992.7 arcsec/century (+23.1 x GR);  de/dt = -8.80e-05 per century
+        (bound used in the report: |alpha1| < 4e-5, binary pulsar PSR J1738+0333, Shao & Wex 2012)
+
+T3. Nordtvedt test: equal-mass circular binary (self-gravity |Omega|/M c^2 = m/2d) released at rest 1000 units from a unit mass
+     m/2d        plane of binary     accel(model)/accel(GR) - 1     eta = -(that)/(m/2d)     GR: binary / single body - 1
+     2.0e-03     containing g         -1.53643e-02                 7.682               -2.77e-05
+     2.0e-03     normal to g          -1.53571e-02                 7.679               -5.65e-05
+     1.0e-03     containing g         -7.78778e-03                 7.788               -9.87e-06
+     5.0e-04     containing g         -3.92688e-03                 7.854               -3.32e-06
+     PPN formula: eta = 4 beta - gamma - 3 - alpha1 + (2/3) alpha2 = 8 for the model (0 for GR)
+     Earth-Moon: difference of free-fall accelerations toward the Sun = eta x (4.64e-10 - 1.9e-11) = 3.6e-09;  lunar-orbit polarisation ~ 13.1 m x eta = 105 m  (self-energies and 13.1 m from memory)
+
+T4. frame dragging: test body on a polar orbit (a = 30) round a ring (mass 0.01, radius 1, rim speed 0.05c, 16 masses)
+     model (scalar T layer, C=+1/2)      : node advance per orbit -3.425e-17 rad;  Lense-Thirring formula 2J/(a^3 (1-e^2)^1.5) x period = +3.753e-04;  ratio -0.0000
+     GR / model + vector tally (C=-7/2)  : node advance per orbit +3.766e-04 rad;  Lense-Thirring formula 2J/(a^3 (1-e^2)^1.5) x period = +3.753e-04;  ratio +1.0036

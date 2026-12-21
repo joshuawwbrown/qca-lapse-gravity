@@ -1,0 +1,80 @@
+{
+ "identity": 3.052021964452742e-08,
+ "signed": {
+  "U5": 0.20000333248339963,
+  "U50": 0.020000002363961725,
+  "ratio": 0.8352674298663365,
+  "round_trip": 1.734723475976807e-17
+ },
+ "rectified": {
+  "round_trip": 0.17901335188159775,
+  "ratchet": 0.0019999560622189208,
+  "drift_per_time": 0.019999560622189206
+ },
+ "current_read": {
+  "ratio_to_potential": 0.009999780311094603,
+  "exponent": -1.9999999272594413,
+  "redshift_shown": 0.001977997654864061,
+  "redshift_gr": 0.164729788588728
+ },
+ "no_level": {
+  "parked_with_level": 0.8360947428860429,
+  "target": 0.8360933828793262,
+  "parked_without": 0.0,
+  "carried": 0.17901335188159773,
+  "level_deficit": 4.482681741357908e-07
+ },
+ "checks": [
+  {
+   "label": "K2 current = tally difference",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K2 signed redshift",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K2 signed round trip",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K2 rectified round trip keeps the dip",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K2 rectified ratchet",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K2 current-read size",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K2 current-read exponent",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K2 parked clocks with level term",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K2 no level term: parked clocks show 0",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K2 no level term: same-cell disagreement",
+   "as_registered": true,
+   "registered_by": "mine"
+  }
+ ],
+ "runtime_s": 0.09627985954284668
+}

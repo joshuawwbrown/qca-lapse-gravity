@@ -1,0 +1,56 @@
+== E0 the two-component 3D walk has no rest gap (critique, sim_dec20_critique/e1_check.py) ==
+   th 0.05, k_x = k_y = 0: smallest |E| = 0.0e+00 at k_z = -0.0500 (the mass rotation commutes with the z shift; zero at k_z = -th): as registered
+
+== E1 four components without gadgets ==
+   T0: rest energy = 6 th to 5.6e-17
+   T1: rest energy = 3 th to 6.9e-18
+   rest gap at k = 0 exists for a four-component local unitary rule: as registered
+   T0 at the 64 points k_d in {0, +-pi/2, pi}, th = 0.05: eigenphases = (-1)^n exp(-+ 2 i (3 - n) th) to 4.4e-16: as registered
+      n = 0 components at +-pi/2: 8 points, smallest |eigenphase| 0.3000   <- the particle and its 7 copies (k_d = pi)
+      n = 1 components at +-pi/2: 24 points, smallest |eigenphase| 2.9416   (near quasi-energy pi)
+      n = 2 components at +-pi/2: 24 points, smallest |eigenphase| 0.1000   <- LIGHTER than the particle (2 th)
+      n = 3 components at +-pi/2: 8 points, smallest |eigenphase| 3.1416   (near quasi-energy pi)
+   smallest |E| outside the box |k_d| < pi/4 on a 48^3 grid: 0.000022 (2 th = 0.1): NOT as registered
+   grid points outside the box with |E| <= 6 th: 623
+   largest splitting of the two positive branches on the grid: 3.133e+00: NOT as registered
+
+== E2 cone speed c_eff = sqrt(E0 E'') in 13 lattice and 50 random directions; gamma = (c_eff/2 - 1)/th;  gaps with gadgets (rho = 0.3) ==
+   T0       th 0        : E(0) - 6 th 0e+00;  c_eff/2 - 1 from -2.566e-05 to +2.566e-05 (spread 5.1e-05; between the two branches 1.0e-04);  smallest |E| outside the box 0.0000 at k/pi = (-0.50, -0.50, +0.00);  branch splitting inside the box 2.2e+00
+   T0       th 0.003125 : E(0) - 6 th 0e+00;  c_eff/2 - 1 from -3.649e-03 to +3.568e-03 (spread 7.2e-03; between the two branches 1.4e-02); gamma = -0.0123;  smallest |E| outside the box 0.0000 at k/pi = (+0.25, +0.25, +0.25);  branch splitting inside the box 2.2e+00
+   T0       th 0.0125   : E(0) - 6 th 3e-17;  c_eff/2 - 1 from -1.510e-02 to +1.380e-02 (spread 2.9e-02; between the two branches 5.8e-02); gamma = -0.0491;  smallest |E| outside the box 0.0000 at k/pi = (+0.25, +0.25, +0.25);  branch splitting inside the box 2.2e+00
+   T0       th 0.05     : E(0) - 6 th 6e-17;  c_eff/2 - 1 from -6.960e-02 to +4.838e-02 (spread 1.3e-01; between the two branches 2.4e-01); gamma = -0.1996;  smallest |E| outside the box 0.0000 at k/pi = (+0.25, +0.25, +0.25);  branch splitting inside the box 2.3e+00
+   wilson   th 0        : E(0) - 6 th 0e+00;  c_eff/2 - 1 from -2.566e-05 to +2.566e-05 (spread 5.1e-05; between the two branches 1.0e-04);  smallest |E| outside the box 0.0550 at k/pi = (-0.25, +0.71, +0.25);  branch splitting inside the box 2.3e+00
+   wilson   th 0.003125 : E(0) - 6 th 0e+00;  c_eff/2 - 1 from -4.979e-03 to +2.249e-03 (spread 7.3e-03; between the two branches 1.4e-02); gamma = -0.4361;  smallest |E| outside the box 0.0561 at k/pi = (+0.25, -0.25, +0.71);  branch splitting inside the box 2.3e+00
+   wilson   th 0.0125   : E(0) - 6 th 3e-17;  c_eff/2 - 1 from -2.049e-02 to +8.566e-03 (spread 3.0e-02; between the two branches 5.8e-02); gamma = -0.4741;  smallest |E| outside the box 0.0534 at k/pi = (+0.25, +0.25, +0.25);  branch splitting inside the box 2.3e+00
+   wilson   th 0.05     : E(0) - 6 th 6e-17;  c_eff/2 - 1 from -9.265e-02 to +2.799e-02 (spread 1.3e-01; between the two branches 2.4e-01); gamma = -0.6331;  smallest |E| outside the box 0.0404 at k/pi = (+0.25, +0.25, +0.25);  branch splitting inside the box 2.3e+00
+   twisted  th 0        : E(0) - 6 th 0e+00;  c_eff/2 - 1 from -2.566e-05 to +2.566e-05 (spread 5.1e-05; between the two branches 1.0e-04);  smallest |E| outside the box 0.0550 at k/pi = (+0.25, +0.71, +0.25);  branch splitting inside the box 2.3e+00
+   twisted  th 0.003125 : E(0) - 6 th 3e-18;  c_eff/2 - 1 from -3.649e-03 to +3.568e-03 (spread 7.2e-03; between the two branches 1.4e-02); gamma = -0.0123;  smallest |E| outside the box 0.0518 at k/pi = (+0.71, +0.25, -0.25);  branch splitting inside the box 2.3e+00
+   twisted  th 0.0125   : E(0) - 6 th 4e-17;  c_eff/2 - 1 from -1.511e-02 to +1.380e-02 (spread 2.9e-02; between the two branches 5.8e-02); gamma = -0.0491;  smallest |E| outside the box 0.0423 at k/pi = (+0.25, +0.71, +0.25);  branch splitting inside the box 2.3e+00
+   twisted  th 0.05     : E(0) - 6 th 1e-16;  c_eff/2 - 1 from -6.961e-02 to +4.839e-02 (spread 1.3e-01; between the two branches 2.4e-01); gamma = -0.1996;  smallest |E| outside the box 0.0049 at k/pi = (+0.71, +0.25, +0.25);  branch splitting inside the box 2.4e+00
+   rest energy 6 th with either gadget: as registered;   c = 2 at th = 0: as registered
+   T0: cone isotropic to 1e-06: NOT as registered
+   wilson: cone isotropic to 1e-06: NOT as registered
+   twisted: cone isotropic to 1e-06: NOT as registered
+   wilson: smallest |E| outside the box over th <= 0.05: 0.0404 (>= 0.4): NOT as registered
+   twisted: smallest |E| outside the box over th <= 0.05: 0.0049 (>= 0.4): NOT as registered
+   gamma (th = 0.003125): wilson -0.4361 (in (0.2, 0.6)): NOT as registered;   twisted -0.01227 (|.| <= 0.02): as registered
+   free-fall shift = 2 gamma th: wilson -0.872 th (2D: +0.565 th), twisted -0.0245 th
+
+== E3 where the doublers go: eigenphases at the corner families with the gadgets (th = 0.05, rho = 0.3); smallest |E| and smallest distance from pi ==
+   wilson: (half 0, pi 1): |E| >= 0.900, pi - |E| >= 2.242;  (half 0, pi 2): |E| >= 2.100, pi - |E| >= 1.042;  (half 0, pi 3): |E| >= 2.983, pi - |E| >= 0.158;  (half 1, pi 0): |E| >= 2.755, pi - |E| >= 0.387;  (half 1, pi 1): |E| >= 1.591, pi - |E| >= 1.550;  (half 1, pi 2): |E| >= 0.424, pi - |E| >= 2.717;  (half 2, pi 0): |E| >= 1.014, pi - |E| >= 2.121;  (half 2, pi 1): |E| >= 2.150, pi - |E| >= 0.931;  (half 3, pi 0): |E| >= 1.470, pi - |E| >= 1.621
+   twisted: (half 0, pi 1): |E| >= 1.217, pi - |E| >= 1.924;  (half 0, pi 2): |E| >= 2.402, pi - |E| >= 0.739;  (half 0, pi 3): |E| >= 2.677, pi - |E| >= 0.464;  (half 1, pi 0): |E| >= 2.522, pi - |E| >= 0.585;  (half 1, pi 1): |E| >= 1.371, pi - |E| >= 1.718;  (half 1, pi 2): |E| >= 0.219, pi - |E| >= 2.848;  (half 2, pi 0): |E| >= 1.102, pi - |E| >= 2.010;  (half 2, pi 1): |E| >= 2.231, pi - |E| >= 0.829;  (half 3, pi 0): |E| >= 1.470, pi - |E| >= 1.621
+   (states near quasi-energy pi are not reachable from a low-energy particle on a static mesh; a mesh that changes at the tick rate could reach them)
+
+== E4 scan of the swap angle rho (th = 0.0125): smallest |E| outside the box, gamma ==
+   wilson: rho 0.1: gap 0.006, gamma -0.1985;  rho 0.2: gap 0.025, gamma -0.3421;  rho 0.3: gap 0.053, gamma -0.4742;  rho 0.4: gap 0.087, gamma -0.5895;  rho 0.5: gap 0.119, gamma -0.6833;  rho 0.6: gap 0.072, gamma -0.7519;  rho 0.785: gap 0.078, gamma -0.8034   (24^3 grid)
+   twisted: rho 0.1: gap 0.005, gamma -0.0492;  rho 0.2: gap 0.023, gamma -0.0492;  rho 0.3: gap 0.052, gamma -0.0492;  rho 0.4: gap 0.077, gamma -0.0492;  rho 0.5: gap 0.120, gamma -0.0492;  rho 0.6: gap 0.070, gamma -0.0492;  rho 0.785: gap 0.075, gamma -0.0492   (24^3 grid)
+
+== E5 light (th = 0): group speed / 2 - 1 = alpha k^2 at k = 0.05 along (1,0,0), (1,1,0), (1,1,1); both branches ==
+   T0      : alpha = -0.0000/-0.0000,  -0.5007/-0.5007,  -16.3078/+14.5298
+   wilson  : alpha = +0.1491/+0.1491,  -0.4114/-0.4114,  -16.2404/+14.6013
+   twisted : alpha = +0.1491/+0.1491,  -0.4114/-0.4114,  -16.2404/+14.6013
+
+   Cost of the twisted gadget, stated: X is odd under parity (it is beta gamma_5 up to a phase), so the k^2 term is a parity-odd 'twisted mass';
+   whether it survives seams, composites and interactions is untested.  In the two-component 2D walk no fifth matrix exists, so the 2D shift cannot be removed this way.
+
+e_census: 6 of 14 registered comparisons as registered; not: E1 lightest doubler at 2 th [plan]; E1 no birefringence (T0) [plan]; E2 isotropy T0 [plan]; E2 isotropy wilson [plan]; E2 isotropy twisted [plan]; E2 doublers gapped, wilson [plan]; E2 doublers gapped, twisted [plan]; E2 wilson gadget keeps the th-linear speed shift [plan]   (runtime 30 s)

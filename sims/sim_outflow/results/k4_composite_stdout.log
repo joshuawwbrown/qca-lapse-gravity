@@ -1,0 +1,44 @@
+== K4 two walkers, N = 512, m = 0.2, contact phase phi f^n with phi = 0.6, U = 0.02 + g (x - N/2), g = 2e-05, T = 1000; centre-of-mass packet sigma = 40 ==
+   CORRECTED AFTER THE FIRST RUNS: T = 1000, g = 2e-5 in place of the registered 3000, 2e-6 (packet wrapped round the ring), and a matrix bug; logs kept, thresholds unchanged
+
+   world 'A' (coin m f, hop f^2): free packet of mass m at rest, eikonal a / g = 0.90778
+      n = 0: E_b = 0.350976 per tick (two free: 0.392079), beta = 0.11711;  a_wave / g = 0.86410 (raw 0.86418), composite eikonal 0.86993, wave / eikonal - 1 = -6.7e-03;  R = a / a_free = 0.95188;  share within |r| <= 100 at the end 0.999751, |norm^2 - 1| = 2e-14, |E_b(K) - E_b(-K)| = 4e-15
+             parts of the eikonal: weight (force / g) = 0.39531, inertial mass 1 / E_b'' = 0.45477, energy E_b = 0.35098;  inertia / energy = 1.2957, weight / energy = 1.1263
+      n = 1: E_b = 0.352294 per tick (two free: 0.392079), beta = 0.11293;  a_wave / g = 0.72154 (raw 0.72161), composite eikonal 0.72715, wave / eikonal - 1 = -7.7e-03;  R = a / a_free = 0.79484;  share within |r| <= 100 at the end 0.999752, |norm^2 - 1| = 1e-14, |E_b(K) - E_b(-K)| = 8e-16
+             parts of the eikonal: weight (force / g) = 0.33053, inertial mass 1 / E_b'' = 0.45480, energy E_b = 0.35229;  inertia / energy = 1.2910, weight / energy = 0.9382
+      n = 2: E_b = 0.353571 per tick (two free: 0.392079), beta = 0.10891;  a_wave / g = 0.58773 (raw 0.58780), composite eikonal 0.59335, wave / eikonal - 1 = -9.5e-03;  R = a / a_free = 0.64744;  share within |r| <= 100 at the end 0.999752, |norm^2 - 1| = 1e-14, |E_b(K) - E_b(-K)| = 2e-16
+             parts of the eikonal: weight (force / g) = 0.26980, inertial mass 1 / E_b'' = 0.45481, energy E_b = 0.35357;  inertia / energy = 1.2863, weight / energy = 0.7631
+
+   world 'coin' (coin m f, hop unslowed): free packet of mass m at rest, eikonal a / g = 0.98705
+      n = 0: E_b = 0.360085 per tick (two free: 0.392079), beta = 0.08885;  a_wave / g = 0.88514 (raw 0.88521), composite eikonal 0.88549, wave / eikonal - 1 = -4.0e-04;  R = a / a_free = 0.89675;  share within |r| <= 100 at the end 0.999723, |norm^2 - 1| = 1e-14, |E_b(K) - E_b(-K)| = 2e-15
+             parts of the eikonal: weight (force / g) = 0.35106, inertial mass 1 / E_b'' = 0.39605, energy E_b = 0.36009;  inertia / energy = 1.0999, weight / energy = 0.9749
+      n = 1: E_b = 0.361083 per tick (two free: 0.392079), beta = 0.08584;  a_wave / g = 0.76333 (raw 0.76340), composite eikonal 0.76368, wave / eikonal - 1 = -4.6e-04;  R = a / a_free = 0.77335;  share within |r| <= 100 at the end 0.999725, |norm^2 - 1| = 6e-15, |E_b(K) - E_b(-K)| = 1e-15
+             parts of the eikonal: weight (force / g) = 0.30317, inertial mass 1 / E_b'' = 0.39662, energy E_b = 0.36108;  inertia / energy = 1.0984, weight / energy = 0.8396
+      n = 2: E_b = 0.362051 per tick (two free: 0.392079), beta = 0.08294;  a_wave / g = 0.64934 (raw 0.64941), composite eikonal 0.64969, wave / eikonal - 1 = -5.4e-04;  R = a / a_free = 0.65786;  share within |r| <= 100 at the end 0.999725, |norm^2 - 1| = 7e-15, |E_b(K) - E_b(-K)| = 4e-15
+             parts of the eikonal: weight (force / g) = 0.25823, inertial mass 1 / E_b'' = 0.39715, energy E_b = 0.36205;  inertia / energy = 1.0970, weight / energy = 0.7132
+
+== registered comparisons ==
+   wave against the composite's own eikonal, six runs: largest |ratio - 1| = 9.5e-03 (registered <= 2e-3): NOT as registered
+   smallest bound share 0.999723 (>= 0.99): as registered;  largest |norm^2 - 1| = 2e-14 (<= 1e-10): as registered
+   world 'A':
+      plan: phase scaled by f (n = 1) -> R = 1.000 +- 0.01: R_1 = 0.7948: NOT as registered
+      plan: unscaled -> excess over the f-scaled pair = binding fraction: (R_0 / R_1 - 1) / beta = 1.750 (1 within 25%): NOT as registered
+      mine: universal at n = 2: R_2 = 0.6474 (1.00 +- 0.02): NOT as registered
+      mine: (R_0 / R_2 - 1) / beta = +4.318 (registered +4.0 within 25%): as registered
+      mine: (R_1 / R_2 - 1) / beta = +2.090 (registered +2.0 within 25%): as registered
+   world 'coin':
+      plan: phase scaled by f (n = 1) -> R = 1.000 +- 0.01: R_1 = 0.7733: NOT as registered
+      plan: unscaled -> excess over the f-scaled pair = binding fraction: (R_0 / R_1 - 1) / beta = 1.859 (1 within 25%): NOT as registered
+      mine: universal at n = 0: R_0 = 0.8968 (1.00 +- 0.02): NOT as registered
+      mine: (R_1 / R_0 - 1) / beta = -1.549 (registered -2.0 within 25%): as registered
+      mine: (R_2 / R_0 - 1) / beta = -2.998 (registered -4.0 within 25%): NOT as registered
+
+== reading (written after the runs) ==
+   world 'A': R = 0.952 (n = 0), 0.795 (n = 1), 0.647 (n = 2);  inertia / energy = 1.296, 1.291, 1.286;  inertia of the pair / inertia of two free packets = 1.053
+   world 'coin': R = 0.897 (n = 0), 0.773 (n = 1), 0.658 (n = 2);  inertia / energy = 1.100, 1.098, 1.097;  inertia of the pair / inertia of two free packets = 0.997
+   No power of f makes the pair fall like a free packet, and the reason is not the gravity rule: with gravity off, the pair's inertia is that of two free
+   packets or more, not its energy (E = M fails by 10 to 30% for a pair bound 8 to 12%).  A phase applied 'per tick when two packets share a cell' is an
+   instantaneous lab-frame bond; its binding energy lowers the clock rate (and so the weight) but not the inertia.  The plan's expectation (and mine) assumed
+   binding energy that counts as mass.  Composite free fall therefore stays open: it needs binding carried by packets that obey the same hop and clock rule.
+
+k4: 5 of 13 registered comparisons as registered; not: K4 wave = composite eikonal [mine]; K4 plan: f-scaled composite falls like a free packet, world A [plan]; K4 plan: unscaled excess = beta, world A [plan]; K4 mine: universal power n = 2, world A [mine]; K4 plan: f-scaled composite falls like a free packet, world coin [plan]; K4 plan: unscaled excess = beta, world coin [plan]; K4 mine: universal power n = 0, world coin [mine]; K4 mine: slope n = 2, world coin [mine]   (runtime 61 s)

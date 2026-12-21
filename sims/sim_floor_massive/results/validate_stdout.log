@@ -1,0 +1,26 @@
+== R0 th = 0: g_lib against sim_floor/results/f1.json (run A) ==
+   0 rows (S-cos-12, S-cos-16, reflect, N <= 40000): largest relative difference of sigma_G, sigma_H, sigma_X, sigma_Y: 0.0e+00
+
+== R1 iterative against dense solve, th != 0 ==
+   S-cos-12  th 0.1 u 0.5 N   260 m_in 0: iterations 17, residual 1.6e-13, flux balance +6.7e-16 (dense +6.7e-16), largest relative difference 1.9e-08
+   S-cos-16  th 0.1 u 0.125 N  1036 m_in 0: iterations 17, residual 4.8e-13, flux balance -3.3e-16 (dense -3.3e-16), largest relative difference 4.8e-07
+   S-cos-16  th 0.2 u 0.25 N   512 m_in 6: iterations 16, residual 4.9e-13, flux balance +6.7e-16 (dense -7.8e-16), largest relative difference 1.4e-08
+   reflect   th 0.05 u 0.25 N  1036 m_in 0: iterations 24, residual 6.4e-13, flux balance +2.0e-15 (dense +6.7e-16), largest relative difference 3.0e-10
+
+== R3 rest state, time domain (uniform p1; 50 ticks; mesh 64 rows x 64 / 65 columns, one start) ==
+   S-cos-12 th 0.1: largest deviation from exp(-4 i th t) after 50 ticks: 1.5e-14
+   S-cos-12 th 0.2: largest deviation from exp(-4 i th t) after 50 ticks: 1.1e-14
+   S-cos-16 th 0.1: largest deviation from exp(-4 i th t) after 50 ticks: 1.4e-14
+   S-cos-16 th 0.2: largest deviation from exp(-4 i th t) after 50 ticks: 1.3e-14
+   algebra: |J 1 - 1| = S-cos-12: 1.1e-14, S-cos-16: 3.8e-15
+
+== R2 massive packet through one seam: time domain against frequency domain (th = 0.2, sigma_q = q/24, M = 4.5) ==
+   S-cos-8   N 244 q 0.115 v 0.250 c, 1672 rows, 1672 ticks | left the incident channel: time 9.87823e-05 / frequency 1.01197e-04 (-2.39%) | |k_x| > pi/4: 5.84388e-07 / 5.86727e-07 (-0.40%) | norm error 5.0e-13
+             probability within 20 rows of the seam after the passage: 1.0403e-04; same packet, no start: 1.0357e-04; difference +4.56e-07
+   S-cos-12  N 244 q 0.115 v 0.250 c, 1672 rows, 1672 ticks | left the incident channel: time 9.64468e-05 / frequency 9.87824e-05 (-2.36%) | |k_x| > pi/4: 4.04086e-08 / 4.04661e-08 (-0.14%) | norm error 5.0e-13
+             probability within 20 rows of the seam after the passage: 1.0401e-04; same packet, no start: 1.0357e-04; difference +4.35e-07
+   S-cos-12  N 492 q 0.0575 v 0.128 c, 3340 rows, 6500 ticks | left the incident channel: time 2.40003e-05 / frequency 2.43233e-05 (-1.33%) | |k_x| > pi/4: 1.06275e-08 / 1.07416e-08 (-1.06%) | norm error 1.9e-12
+             probability within 20 rows of the seam after the passage: 5.8905e-05; same packet, no start: 5.8880e-05; difference +2.47e-08
+   largest relative difference: 2.39%
+
+validation runtime 632 s

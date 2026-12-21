@@ -1,0 +1,32 @@
+== V0 copied time-domain code against a stored sim_splice core scan ==
+   core_scan S-cos-8 q 0.1: sigma_tot 2.286634e-02, sigma_inter_x 4.041823e-05, sigma_gamma 2.012823e-02   (sim_splice s1.txt prints sigma_inter 4.04e-05, sigma_gamma 2.01e-02)
+   same as stored to the printed digits: True
+
+== V1 iterative against dense solve ==
+   S-cos-8   N    64 q 0.4050 m_in 0: iterations [15, 15], residual 3.1e-13, flux balance +6.7e-16 (dense -3.3e-16), largest relative difference of the readings 2.7e-12
+   S-cos-16  N   260 q 0.0997 m_in 0: iterations [16, 16], residual 7.1e-13, flux balance +1.8e-15 (dense +8.9e-16), largest relative difference of the readings 2.0e-08
+   reflect   N   260 q 0.0997 m_in 0: iterations [10, 10], residual 1.0e-13, flux balance -1.1e-15 (dense +6.7e-16), largest relative difference of the readings 6.0e-12
+   S-lin-8   N   512 q 0.0997 m_in 6: iterations [16, 16], residual 8.2e-13, flux balance +1.8e-14 (dense +8.9e-16), largest relative difference of the readings 2.0e-10
+   S-cos-16  N  1020 q 0.0500 m_in 7: iterations [18, 18], residual 1.8e-13, flux balance -7.8e-16 (dense -7.8e-16), largest relative difference of the readings 3.9e-08
+   largest relative difference: 3.9e-08
+
+== V2 frequency domain against the time-domain stepper (narrow-band packet, sigma_q = q/48 along the columns) ==
+   rule       N    m_in  q       NY     T   | left row channel m_in: time domain / frequency domain | at |k_x| > pi/4: time domain / frequency domain | norm error
+   S-cos-8    128    0  0.2025   1900   475 | 4.63816e-04 / 4.56644e-04  (+1.57%)          | 1.25071e-06 / 1.24768e-06  (+0.24%)      | 0.0e+00
+   reflect    128    0  0.2025   1900   475 | 7.75194e-03 / 7.75194e-03  (-0.00%)          | 6.82195e-03 / 6.83701e-03  (-0.22%)      | 0.0e+00
+   S-lin-8    128    0  0.2025   1900   475 | 4.33528e-04 / 4.27198e-04  (+1.48%)          | 1.12196e-05 / 1.12052e-05  (+0.13%)      | 2.2e-16
+   S-cos-8    260    0  0.0997   3856   964 | 1.18359e-04 / 1.11816e-04  (+5.85%)          | 1.65358e-07 / 1.65128e-07  (+0.14%)      | 0.0e+00
+   S-cos-8    256    5  0.1994   2420   776 | 1.40441e-03 / 1.42451e-03  (-1.41%)          | 2.50715e-06 / 2.46827e-06  (+1.58%)      | 2.2e-16
+   S-lin-8    256    7  0.1994   3720  1870 | 2.64760e-03 / 2.66135e-03  (-0.52%)          | 1.89281e-05 / 1.88819e-05  (+0.24%)      | 2.2e-16
+   S-cos-16   512    6  0.0997   5692  2118 | 4.92074e-04 / 4.92785e-04  (-0.14%)          | 2.41956e-09 / 2.41386e-09  (+0.24%)      | 0.0e+00
+   largest relative difference: 5.85%
+
+validation runtime 264 s
+
+== V2 addendum: the +5.9 % case again ==
+   S-cos-8   N  260 (M 4.125) q 0.0997,   61 frequencies | left the incident channel: time 1.18359e-04 / frequency 1.11816e-04 (+5.85%) | |k_x| > pi/4: 1.65358e-07 / 1.65128e-07 (+0.14%)
+   S-cos-8   N  260 (M 4.125) q 0.0997, 2001 frequencies | left the incident channel: time 1.18359e-04 / frequency 1.18047e-04 (+0.26%) | |k_x| > pi/4: 1.65358e-07 / 1.65217e-07 (+0.09%)
+   S-cos-8   N  284 (M 4.5) q 0.0996,   61 frequencies | left the incident channel: time 6.98858e-05 / frequency 6.99200e-05 (-0.05%) | |k_x| > pi/4: 1.33104e-07 / 1.33103e-07 (+0.00%)
+   S-cos-8   N  284 (M 4.5) q 0.0996, 2001 frequencies | left the incident channel: time 6.98858e-05 / frequency 6.99244e-05 (-0.06%) | |k_x| > pi/4: 1.33104e-07 / 1.33132e-07 (-0.02%)
+   reflect   N  284 (M 4.5) q 0.0996,   61 frequencies | left the incident channel: time 3.50877e-03 / frequency 3.50877e-03 (+0.00%) | |k_x| > pi/4: 3.37025e-03 / 3.37018e-03 (+0.00%)
+   largest relative difference without the under-resolved first line: 0.26%   (runtime 110 s)

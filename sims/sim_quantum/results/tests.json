@@ -1,0 +1,2255 @@
+{
+ "rows": [
+  {
+   "group": "T1",
+   "test": "beam splitter T=0.5 exact",
+   "engine": "P(T)=0.500000000000",
+   "reference": "0.500000000000",
+   "threshold": "maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "maxdiff=1.1e-16"
+  },
+  {
+   "group": "T1",
+   "test": "beam splitter T=0.5 sampled N=100000",
+   "engine": "f(T)=0.5002",
+   "reference": "0.5000",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": "worst z=0.13"
+  },
+  {
+   "group": "T1",
+   "test": "beam splitter T=0.9 exact",
+   "engine": "P(T)=0.900000000000",
+   "reference": "0.900000000000",
+   "threshold": "maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "maxdiff=1.1e-16"
+  },
+  {
+   "group": "T1",
+   "test": "beam splitter T=0.9 sampled N=100000",
+   "engine": "f(T)=0.9005",
+   "reference": "0.9000",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": "worst z=0.55"
+  },
+  {
+   "group": "T2",
+   "test": "MZ phase sweep (17 phases) exact P(DE)=cos^2(phi/2)",
+   "engine": "maxdiff=4.4e-16",
+   "reference": "cos^2",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "MZ phase sweep sampled N=20000/phase",
+   "engine": "worst z=2.52",
+   "reference": "-",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "MZ visibility, no marker (exact)",
+   "engine": "1.000000000000",
+   "reference": "1",
+   "threshold": "|dV|<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.000pi (none) V exact",
+   "engine": "V=1.0000000000",
+   "reference": "cos(chi)=1.0000000000 (ref 1.0000000000)",
+   "threshold": "|dV|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "fringe maxdiff=4.4e-16"
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.000pi V sampled",
+   "engine": "1.0000+-0.0000",
+   "reference": "1.0000",
+   "threshold": "|dV|<=4.0sigma",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.125pi (partial) V exact",
+   "engine": "V=0.9238795325",
+   "reference": "cos(chi)=0.9238795325 (ref 0.9238795325)",
+   "threshold": "|dV|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "fringe maxdiff=3.3e-16"
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.125pi V sampled",
+   "engine": "0.9231+-0.0019",
+   "reference": "0.9239",
+   "threshold": "|dV|<=4.0sigma",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.250pi (partial) V exact",
+   "engine": "V=0.7071067812",
+   "reference": "cos(chi)=0.7071067812 (ref 0.7071067812)",
+   "threshold": "|dV|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "fringe maxdiff=4.4e-16"
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.250pi V sampled",
+   "engine": "0.7024+-0.0036",
+   "reference": "0.7071",
+   "threshold": "|dV|<=4.0sigma",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.375pi (partial) V exact",
+   "engine": "V=0.3826834324",
+   "reference": "cos(chi)=0.3826834324 (ref 0.3826834324)",
+   "threshold": "|dV|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "fringe maxdiff=3.3e-16"
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.375pi V sampled",
+   "engine": "0.3780+-0.0046",
+   "reference": "0.3827",
+   "threshold": "|dV|<=4.0sigma",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.500pi (full) V exact",
+   "engine": "V=0.0000000000",
+   "reference": "cos(chi)=0.0000000000 (ref 0.0000000000)",
+   "threshold": "|dV|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "fringe maxdiff=2.2e-16"
+  },
+  {
+   "group": "T2",
+   "test": "which-path marker chi=0.500pi V sampled",
+   "engine": "-0.0032+-0.0050",
+   "reference": "0.0000",
+   "threshold": "|dV|<=4.0sigma",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "eraser diag readout, cond. on m+: V",
+   "engine": "exact 1.0000000000 / samp 1.0000+-0.0000",
+   "reference": "1.0000",
+   "threshold": "exact<=1e-09; samp<=4.0sig",
+   "result": "PASS",
+   "note": "joint maxdiff=2.2e-16"
+  },
+  {
+   "group": "T2",
+   "test": "eraser diag readout, cond. on m-: V",
+   "engine": "exact 1.0000000000 / samp 1.0000+-0.0000",
+   "reference": "1.0000",
+   "threshold": "exact<=1e-09; samp<=4.0sig",
+   "result": "PASS",
+   "note": "joint maxdiff=2.2e-16"
+  },
+  {
+   "group": "T2",
+   "test": "eraser diag-delayed readout, cond. on m+: V",
+   "engine": "exact 1.0000000000 / samp 1.0000+-0.0000",
+   "reference": "1.0000",
+   "threshold": "exact<=1e-09; samp<=4.0sig",
+   "result": "PASS",
+   "note": "joint maxdiff=2.2e-16"
+  },
+  {
+   "group": "T2",
+   "test": "eraser diag-delayed readout, cond. on m-: V",
+   "engine": "exact 1.0000000000 / samp 1.0000+-0.0000",
+   "reference": "1.0000",
+   "threshold": "exact<=1e-09; samp<=4.0sig",
+   "result": "PASS",
+   "note": "joint maxdiff=2.2e-16"
+  },
+  {
+   "group": "T2",
+   "test": "eraser Z readout, cond. on m+: V",
+   "engine": "exact 0.0000000000 / samp 0.0046+-0.0071",
+   "reference": "0.0000",
+   "threshold": "exact<=1e-09; samp<=4.0sig",
+   "result": "PASS",
+   "note": "joint maxdiff=1.1e-16"
+  },
+  {
+   "group": "T2",
+   "test": "eraser Z readout, cond. on m-: V",
+   "engine": "exact 0.0000000000 / samp 0.0072+-0.0070",
+   "reference": "0.0000",
+   "threshold": "exact<=1e-09; samp<=4.0sig",
+   "result": "PASS",
+   "note": "joint maxdiff=1.1e-16"
+  },
+  {
+   "group": "T2",
+   "test": "eraser Z-delayed readout, cond. on m+: V",
+   "engine": "exact 0.0000000000 / samp 0.0006+-0.0071",
+   "reference": "0.0000",
+   "threshold": "exact<=1e-09; samp<=4.0sig",
+   "result": "PASS",
+   "note": "joint maxdiff=1.1e-16"
+  },
+  {
+   "group": "T2",
+   "test": "eraser Z-delayed readout, cond. on m-: V",
+   "engine": "exact 0.0000000000 / samp 0.0002+-0.0071",
+   "reference": "0.0000",
+   "threshold": "exact<=1e-09; samp<=4.0sig",
+   "result": "PASS",
+   "note": "joint maxdiff=1.1e-16"
+  },
+  {
+   "group": "T2",
+   "test": "decoherence: 0 weak markers chi=pi/6, V",
+   "engine": "1.0000000000",
+   "reference": "cos^n=1.0000000000",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "decoherence: 1 weak markers chi=pi/6, V",
+   "engine": "0.8660254038",
+   "reference": "cos^n=0.8660254038",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "decoherence: 2 weak markers chi=pi/6, V",
+   "engine": "0.7500000000",
+   "reference": "cos^n=0.7500000000",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "decoherence: 3 weak markers chi=pi/6, V",
+   "engine": "0.6495190528",
+   "reference": "cos^n=0.6495190528",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T2",
+   "test": "decoherence: 4 weak markers chi=pi/6, V",
+   "engine": "0.5625000000",
+   "reference": "cos^n=0.5625000000",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T3",
+   "test": "CHSH A-first(2,6) exact",
+   "engine": "S=2.828427124746",
+   "reference": "2sqrt2=2.828427124746",
+   "threshold": "|dS|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T3",
+   "test": "CHSH A-first(2,6) sampled 4x100000",
+   "engine": "S=2.8263+-0.0045",
+   "reference": "2.8284",
+   "threshold": "|dS|<=4.0sig, S-4sig>2, z<=4.0",
+   "result": "PASS",
+   "note": "worst outcome z=2.19"
+  },
+  {
+   "group": "T3",
+   "test": "CHSH B-first(6,2) exact",
+   "engine": "S=2.828427124746",
+   "reference": "2sqrt2=2.828427124746",
+   "threshold": "|dS|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T3",
+   "test": "CHSH B-first(6,2) sampled 4x100000",
+   "engine": "S=2.8215+-0.0045",
+   "reference": "2.8284",
+   "threshold": "|dS|<=4.0sig, S-4sig>2, z<=4.0",
+   "result": "PASS",
+   "note": "worst outcome z=2.93"
+  },
+  {
+   "group": "T3",
+   "test": "CHSH equal(4,4) order AB exact",
+   "engine": "S=2.828427124746",
+   "reference": "2sqrt2=2.828427124746",
+   "threshold": "|dS|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T3",
+   "test": "CHSH equal(4,4) order AB sampled 4x100000",
+   "engine": "S=2.8292+-0.0045",
+   "reference": "2.8284",
+   "threshold": "|dS|<=4.0sig, S-4sig>2, z<=4.0",
+   "result": "PASS",
+   "note": "worst outcome z=2.12"
+  },
+  {
+   "group": "T3",
+   "test": "CHSH equal(4,4) order BA exact",
+   "engine": "S=2.828427124746",
+   "reference": "2sqrt2=2.828427124746",
+   "threshold": "|dS|,maxdiff<=1e-09",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T3",
+   "test": "CHSH equal(4,4) order BA sampled 4x100000",
+   "engine": "S=2.8338+-0.0045",
+   "reference": "2.8284",
+   "threshold": "|dS|<=4.0sig, S-4sig>2, z<=4.0",
+   "result": "PASS",
+   "note": "worst outcome z=1.58"
+  },
+  {
+   "group": "T3",
+   "test": "joint dist. independent of resolution order/timing (exact)",
+   "engine": "max diff=5.6e-17",
+   "reference": "0",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T3b",
+   "test": "no-signalling, Bob pol b=pi/8: exact over 7 Alice conds",
+   "engine": "max dP_Bob=0.0e+00",
+   "reference": "0 (Bob vs ref 1.7e-16)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T3b",
+   "test": "no-signalling, Bob pol b=pi/8: sampled 7x100000",
+   "engine": "chi2 p=0.132",
+   "reference": "-",
+   "threshold": "p>=0.0001",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T3b",
+   "test": "no-signalling, Bob pol b'=3pi/8: exact over 7 Alice conds",
+   "engine": "max dP_Bob=5.6e-17",
+   "reference": "0 (Bob vs ref 1.1e-16)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T3b",
+   "test": "no-signalling, Bob pol b'=3pi/8: sampled 7x100000",
+   "engine": "chi2 p=0.504",
+   "reference": "-",
+   "threshold": "p>=0.0001",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T3b",
+   "test": "no-signalling, Bob Bob MZ phi=1.0: exact over 7 Alice conds",
+   "engine": "max dP_Bob=1.1e-16",
+   "reference": "0 (Bob vs ref 3.3e-16)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T3b",
+   "test": "no-signalling, Bob Bob MZ phi=1.0: sampled 7x100000",
+   "engine": "chi2 p=0.549",
+   "reference": "-",
+   "threshold": "p>=0.0001",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T4",
+   "test": "GHZ Mermin, resolution order 1>2>3 (2, 5, 8)",
+   "engine": "exact 4.0000000000 / samp 4.0000+-0.0000",
+   "reference": "4",
+   "threshold": "exact<=1e-09; samp<=4sig, M-4sig>2",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T4",
+   "test": "GHZ Mermin, resolution order 1>3>2 (2, 8, 5)",
+   "engine": "exact 4.0000000000 / samp 4.0000+-0.0000",
+   "reference": "4",
+   "threshold": "exact<=1e-09; samp<=4sig, M-4sig>2",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T4",
+   "test": "GHZ Mermin, resolution order 2>1>3 (5, 2, 8)",
+   "engine": "exact 4.0000000000 / samp 4.0000+-0.0000",
+   "reference": "4",
+   "threshold": "exact<=1e-09; samp<=4sig, M-4sig>2",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T4",
+   "test": "GHZ Mermin, resolution order 3>1>2 (5, 8, 2)",
+   "engine": "exact 4.0000000000 / samp 4.0000+-0.0000",
+   "reference": "4",
+   "threshold": "exact<=1e-09; samp<=4sig, M-4sig>2",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T4",
+   "test": "GHZ Mermin, resolution order 2>3>1 (8, 2, 5)",
+   "engine": "exact 4.0000000000 / samp 4.0000+-0.0000",
+   "reference": "4",
+   "threshold": "exact<=1e-09; samp<=4sig, M-4sig>2",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T4",
+   "test": "GHZ Mermin, resolution order 3>2>1 (8, 5, 2)",
+   "engine": "exact 4.0000000000 / samp 4.0000+-0.0000",
+   "reference": "4",
+   "threshold": "exact<=1e-09; samp<=4sig, M-4sig>2",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T4",
+   "test": "GHZ Mermin, resolution order all equal (5, 5, 5)",
+   "engine": "exact 4.0000000000 / samp 4.0000+-0.0000",
+   "reference": "4",
+   "threshold": "exact<=1e-09; samp<=4sig, M-4sig>2",
+   "result": "PASS",
+   "note": "maxdiff=1.7e-16"
+  },
+  {
+   "group": "T5",
+   "test": "nested interferometer (theta=pi/2, 9 outer phases) exact",
+   "engine": "maxdiff=5.6e-16",
+   "reference": "-",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T5",
+   "test": "nested interferometer sampled N=20000 x2",
+   "engine": "worst z=1.80",
+   "reference": "-",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T6",
+   "test": "unequal arms (delta=4 ticks): V, exact",
+   "engine": "V=0.00e+00, maxdiff=2.8e-16",
+   "reference": "V=0 (time-bin modes)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T6",
+   "test": "unequal arms sampled N=20000 x2",
+   "engine": "worst z=3.14",
+   "reference": "-",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T7",
+   "test": "HOM same pol, same tick: distinguishable packets (design as specified)",
+   "engine": "P(coinc)=0.500000 (samp 0.4975)",
+   "reference": "0.000000",
+   "threshold": "expected fail if dev>=0.05",
+   "result": "FAIL (expected)",
+   "note": "maxdiff=0.500"
+  },
+  {
+   "group": "T7",
+   "test": "HOM same pol, same tick: bosonic extension",
+   "engine": "P(coinc)=0.000000 (samp 0.0000)",
+   "reference": "0.000000",
+   "threshold": "exact<=1e-09; z<=4.0",
+   "result": "PASS",
+   "note": "maxdiff=1.1e-16 z=0.59"
+  },
+  {
+   "group": "T7",
+   "test": "HOM orthogonal pol: distinguishable packets (design as specified)",
+   "engine": "P(coinc)=0.500000 (samp 0.5014)",
+   "reference": "0.500000",
+   "threshold": "exact<=1e-09; z<=4.0",
+   "result": "PASS",
+   "note": "maxdiff=1.1e-16 z=0.46"
+  },
+  {
+   "group": "T7",
+   "test": "HOM orthogonal pol: bosonic extension",
+   "engine": "P(coinc)=0.500000 (samp 0.4994)",
+   "reference": "0.500000",
+   "threshold": "exact<=1e-09; z<=4.0",
+   "result": "PASS",
+   "note": "maxdiff=1.1e-16 z=0.24"
+  },
+  {
+   "group": "T7",
+   "test": "HOM delayed 2 ticks: distinguishable packets (design as specified)",
+   "engine": "P(coinc)=0.500000 (samp 0.4987)",
+   "reference": "0.500000",
+   "threshold": "exact<=1e-09; z<=4.0",
+   "result": "PASS",
+   "note": "maxdiff=1.1e-16 z=1.09"
+  },
+  {
+   "group": "T7",
+   "test": "HOM delayed 2 ticks: bosonic extension",
+   "engine": "P(coinc)=0.500000 (samp 0.4997)",
+   "reference": "0.500000",
+   "threshold": "exact<=1e-09; z<=4.0",
+   "result": "PASS",
+   "note": "maxdiff=1.1e-16 z=0.78"
+  },
+  {
+   "group": "T8",
+   "test": "entanglement swapping (CNOT-cell BSM) exact, 4 settings",
+   "engine": "maxdiff=4.2e-17; S|class={'Phi+': 2.8284271247461903, 'Phi-': 2.8284271247461903, 'Psi+': 2.8284271247461903, 'Psi-': 2.8284271247461903}",
+   "reference": "2sqrt2 per class",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T8",
+   "test": "entanglement swapping (CNOT-cell) sampled 4x20000",
+   "engine": "worst z=2.43; S|class=Phi+:2.819,Phi-:2.823,Psi+:2.829,Psi-:2.818",
+   "reference": "-",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "T8",
+   "test": "entanglement swapping, linear-optics BSM, distinguishable packets",
+   "engine": "maxdiff=0.107; S|psi-=1.414214",
+   "reference": "2sqrt2",
+   "threshold": "expected fail if dev>=0.05",
+   "result": "FAIL (expected)",
+   "note": ""
+  },
+  {
+   "group": "T8",
+   "test": "entanglement swapping, linear-optics BSM, bosonic ext. exact",
+   "engine": "maxdiff=4.2e-17; S|psi-=2.828427",
+   "reference": "2sqrt2",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "no board: 50/50 splitter",
+   "engine": "P(double click)=0.250, P(none)=0.250",
+   "reference": "0, 0",
+   "threshold": "fail if dev>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": "maxdiff=0.250"
+  },
+  {
+   "group": "ABL",
+   "test": "no board: CHSH A-first",
+   "engine": "S=0.7071",
+   "reference": "2.8284",
+   "threshold": "fail if S<=2",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "no board: CHSH equal",
+   "engine": "S=0.7071",
+   "reference": "2.8284",
+   "threshold": "fail if S<=2",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "per-packet scalars: CHSH A-first",
+   "engine": "S=1.4142",
+   "reference": "2.8284",
+   "threshold": "fail if S<=2",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "per-packet scalars: CHSH equal",
+   "engine": "S=1.4142",
+   "reference": "2.8284",
+   "threshold": "fail if S<=2",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "per-packet scalars: GHZ Mermin",
+   "engine": "M=0.0000",
+   "reference": "4",
+   "threshold": "fail if M<=2",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "literal resolver: nested interferometer",
+   "engine": "maxdiff=0.354",
+   "reference": "0",
+   "threshold": "fail if dev>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "literal resolver: plain MZ (control; should still pass)",
+   "engine": "maxdiff=4.4e-16",
+   "reference": "0",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "literal resolver: Bob MZ stats vs Alice measures/not",
+   "engine": "P_B1: a=0.5000, none=0.7702",
+   "reference": "equal",
+   "threshold": "signals if dP>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": "dP=0.270"
+  },
+  {
+   "group": "ABL",
+   "test": "literal resolver: CHSH A-first",
+   "engine": "S=1.4142",
+   "reference": "2.8284",
+   "threshold": "fail if S<=2",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "loose merge: full which-path marker",
+   "engine": "V=1.0000",
+   "reference": "0",
+   "threshold": "fail if dev>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "loose merge: CHSH A-first",
+   "engine": "S=1.4142, maxdiff=0.780",
+   "reference": "2.8284",
+   "threshold": "fail if S<=2 or dev>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "same-tick resolver ignores board: 50/50 splitter",
+   "engine": "P(inconsistent)=0.500",
+   "reference": "0",
+   "threshold": "fail if dev>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "same-tick resolver ignores board: CHSH A-first",
+   "engine": "S=1.4142, P(inconsistent)=0.625",
+   "reference": "2.8284",
+   "threshold": "fail if dev>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": "A-first still has same-tick +/- detectors"
+  },
+  {
+   "group": "ABL",
+   "test": "same-tick resolver ignores board: CHSH equal",
+   "engine": "S=0.0000, P(inconsistent)=0.750",
+   "reference": "2.8284",
+   "threshold": "fail if dev>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": "Alice and Bob on the same tick"
+  },
+  {
+   "group": "ABL",
+   "test": "marker resolves (POVM): partial-marker visibility",
+   "engine": "max|V-cos chi|=1.1e-16",
+   "reference": "0",
+   "threshold": "fail if dev>=0.05",
+   "result": "does NOT fail",
+   "note": "visibility alone cannot detect it"
+  },
+  {
+   "group": "ABL",
+   "test": "marker resolves: delayed eraser, V given m+",
+   "engine": "V=0.0000",
+   "reference": "1",
+   "threshold": "fail if dev>=0.05",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  }
+ ],
+ "data": {
+  "t1": {
+   "0.5": {
+    "counts": {
+     "('T',)": 50021,
+     "('R',)": 49979
+    },
+    "ref": {
+     "('T',)": 0.5000000000000001,
+     "('R',)": 0.5000000000000001
+    },
+    "cost": {
+     "peak_amps": 2,
+     "peak_packets": 2,
+     "peak_board": 2,
+     "max_wipe": 1,
+     "copy_ticks": 11,
+     "merges": 0,
+     "leaves": 2
+    }
+   },
+   "0.9": {
+    "counts": {
+     "('T',)": 90052,
+     "('R',)": 9948
+    },
+    "ref": {
+     "('T',)": 0.8999999999999999,
+     "('R',)": 0.09999999999999996
+    },
+    "cost": {
+     "peak_amps": 2,
+     "peak_packets": 2,
+     "peak_board": 2,
+     "max_wipe": 1,
+     "copy_ticks": 11,
+     "merges": 0,
+     "leaves": 2
+    }
+   }
+  },
+  "t2_fringe": [
+   [
+    0.0,
+    1.0,
+    1.0,
+    1.0000000000000004
+   ],
+   [
+    0.39269908169872414,
+    0.9619397662556434,
+    0.9631,
+    0.9619397662556436
+   ],
+   [
+    0.7853981633974483,
+    0.8535533905932737,
+    0.8533,
+    0.8535533905932742
+   ],
+   [
+    1.1780972450961724,
+    0.6913417161825448,
+    0.69255,
+    0.6913417161825453
+   ],
+   [
+    1.5707963267948966,
+    0.5,
+    0.5089,
+    0.5000000000000002
+   ],
+   [
+    1.9634954084936207,
+    0.3086582838174551,
+    0.31305,
+    0.3086582838174552
+   ],
+   [
+    2.356194490192345,
+    0.14644660940672627,
+    0.1455,
+    0.14644660940672632
+   ],
+   [
+    2.748893571891069,
+    0.03806023374435666,
+    0.0385,
+    0.03806023374435666
+   ],
+   [
+    3.141592653589793,
+    0,
+    0.0,
+    0
+   ],
+   [
+    3.5342917352885173,
+    0.03806023374435661,
+    0.03795,
+    0.03806023374435662
+   ],
+   [
+    3.9269908169872414,
+    0.1464466094067262,
+    0.1422,
+    0.1464466094067263
+   ],
+   [
+    4.319689898685965,
+    0.30865828381745486,
+    0.3083,
+    0.3086582838174549
+   ],
+   [
+    4.71238898038469,
+    0.4999999999999999,
+    0.5073,
+    0.5000000000000001
+   ],
+   [
+    5.105088062083414,
+    0.6913417161825449,
+    0.6912,
+    0.691341716182545
+   ],
+   [
+    5.497787143782138,
+    0.8535533905932737,
+    0.85075,
+    0.853553390593274
+   ],
+   [
+    5.890486225480862,
+    0.9619397662556433,
+    0.962,
+    0.9619397662556436
+   ],
+   [
+    6.283185307179586,
+    1.0,
+    1.0,
+    1.0000000000000004
+   ]
+  ],
+  "t2_marker": {
+   "0": {
+    "curve": [
+     [
+      0.0,
+      1.0
+     ],
+     [
+      0.7853981633974483,
+      0.8535533905932737
+     ],
+     [
+      1.5707963267948966,
+      0.5
+     ],
+     [
+      2.356194490192345,
+      0.14644660940672627
+     ],
+     [
+      3.141592653589793,
+      0
+     ],
+     [
+      3.9269908169872414,
+      0.1464466094067262
+     ],
+     [
+      4.71238898038469,
+      0.4999999999999999
+     ],
+     [
+      5.497787143782138,
+      0.8535533905932737
+     ],
+     [
+      6.283185307179586,
+      1.0
+     ]
+    ],
+    "V_exact": 1.0,
+    "V_ref": 1.0,
+    "V_samp": 1.0,
+    "sV": 0.0
+   },
+   "0.39269908169872414": {
+    "curve": [
+     [
+      0.0,
+      0.9619397662556434
+     ],
+     [
+      0.7853981633974483,
+      0.8266407412190943
+     ],
+     [
+      1.5707963267948966,
+      0.5
+     ],
+     [
+      2.356194490192345,
+      0.17335925878090588
+     ],
+     [
+      3.141592653589793,
+      0.03806023374435664
+     ],
+     [
+      3.9269908169872414,
+      0.17335925878090583
+     ],
+     [
+      4.71238898038469,
+      0.4999999999999999
+     ],
+     [
+      5.497787143782138,
+      0.8266407412190941
+     ],
+     [
+      6.283185307179586,
+      0.9619397662556434
+     ]
+    ],
+    "V_exact": 0.9238795325112867,
+    "V_ref": 0.9238795325112867,
+    "V_samp": 0.9231499999999999,
+    "sV": 0.001922131076435736
+   },
+   "0.7853981633974483": {
+    "curve": [
+     [
+      0.0,
+      0.8535533905932737
+     ],
+     [
+      0.7853981633974483,
+      0.75
+     ],
+     [
+      1.5707963267948966,
+      0.5
+     ],
+     [
+      2.356194490192345,
+      0.25
+     ],
+     [
+      3.141592653589793,
+      0.1464466094067262
+     ],
+     [
+      3.9269908169872414,
+      0.25
+     ],
+     [
+      4.71238898038469,
+      0.4999999999999999
+     ],
+     [
+      5.497787143782138,
+      0.7499999999999999
+     ],
+     [
+      6.283185307179586,
+      0.8535533905932737
+     ]
+    ],
+    "V_exact": 0.7071067811865475,
+    "V_ref": 0.7071067811865475,
+    "V_samp": 0.7024,
+    "sV": 0.0035588208370189132
+   },
+   "1.1780972450961724": {
+    "curve": [
+     [
+      0.0,
+      0.6913417161825448
+     ],
+     [
+      0.7853981633974483,
+      0.6352990250365492
+     ],
+     [
+      1.5707963267948966,
+      0.5
+     ],
+     [
+      2.356194490192345,
+      0.3647009749634507
+     ],
+     [
+      3.141592653589793,
+      0.3086582838174551
+     ],
+     [
+      3.9269908169872414,
+      0.36470097496345066
+     ],
+     [
+      4.71238898038469,
+      0.5
+     ],
+     [
+      5.497787143782138,
+      0.6352990250365492
+     ],
+     [
+      6.283185307179586,
+      0.6913417161825448
+     ]
+    ],
+    "V_exact": 0.3826834323650898,
+    "V_ref": 0.3826834323650898,
+    "V_samp": 0.37800000000000006,
+    "sV": 0.004629027948716663
+   },
+   "1.5707963267948966": {
+    "curve": [
+     [
+      0.0,
+      0.5
+     ],
+     [
+      0.7853981633974483,
+      0.5
+     ],
+     [
+      1.5707963267948966,
+      0.5
+     ],
+     [
+      2.356194490192345,
+      0.5
+     ],
+     [
+      3.141592653589793,
+      0.5
+     ],
+     [
+      3.9269908169872414,
+      0.5
+     ],
+     [
+      4.71238898038469,
+      0.5
+     ],
+     [
+      5.497787143782138,
+      0.5
+     ],
+     [
+      6.283185307179586,
+      0.5
+     ]
+    ],
+    "V_exact": 0.0,
+    "V_ref": 0.0,
+    "V_samp": -0.003200000000000036,
+    "sV": 0.004999973774931225
+   }
+  },
+  "t2_eraser": {
+   "diag": {
+    "m+": {
+     "curve": [
+      [
+       0.0,
+       1.0
+      ],
+      [
+       0.7853981633974483,
+       0.8535533905932738
+      ],
+      [
+       1.5707963267948966,
+       0.5
+      ],
+      [
+       2.356194490192345,
+       0.14644660940672627
+      ],
+      [
+       3.141592653589793,
+       0.0
+      ],
+      [
+       3.9269908169872414,
+       0.1464466094067262
+      ],
+      [
+       4.71238898038469,
+       0.4999999999999999
+      ],
+      [
+       5.497787143782138,
+       0.8535533905932737
+      ],
+      [
+       6.283185307179586,
+       1.0
+      ]
+     ],
+     "V": 1.0,
+     "Vr": 1.0,
+     "Vs": 1.0,
+     "sVs": 0.0
+    },
+    "m-": {
+     "curve": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.7853981633974483,
+       0.1464466094067262
+      ],
+      [
+       1.5707963267948966,
+       0.5
+      ],
+      [
+       2.356194490192345,
+       0.8535533905932737
+      ],
+      [
+       3.141592653589793,
+       1.0
+      ],
+      [
+       3.9269908169872414,
+       0.8535533905932737
+      ],
+      [
+       4.71238898038469,
+       0.5000000000000001
+      ],
+      [
+       5.497787143782138,
+       0.1464466094067263
+      ],
+      [
+       6.283185307179586,
+       0.0
+      ]
+     ],
+     "V": 1.0,
+     "Vr": 1.0,
+     "Vs": 1.0,
+     "sVs": 0.0
+    }
+   },
+   "diag-delayed": {
+    "m+": {
+     "curve": [
+      [
+       0.0,
+       1.0
+      ],
+      [
+       0.7853981633974483,
+       0.8535533905932738
+      ],
+      [
+       1.5707963267948966,
+       0.5
+      ],
+      [
+       2.356194490192345,
+       0.14644660940672627
+      ],
+      [
+       3.141592653589793,
+       0.0
+      ],
+      [
+       3.9269908169872414,
+       0.1464466094067262
+      ],
+      [
+       4.71238898038469,
+       0.4999999999999999
+      ],
+      [
+       5.497787143782138,
+       0.8535533905932737
+      ],
+      [
+       6.283185307179586,
+       1.0
+      ]
+     ],
+     "V": 1.0,
+     "Vr": 1.0,
+     "Vs": 1.0,
+     "sVs": 0.0
+    },
+    "m-": {
+     "curve": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.7853981633974483,
+       0.14644660940672619
+      ],
+      [
+       1.5707963267948966,
+       0.49999999999999994
+      ],
+      [
+       2.356194490192345,
+       0.8535533905932737
+      ],
+      [
+       3.141592653589793,
+       1.0
+      ],
+      [
+       3.9269908169872414,
+       0.8535533905932738
+      ],
+      [
+       4.71238898038469,
+       0.5000000000000001
+      ],
+      [
+       5.497787143782138,
+       0.1464466094067263
+      ],
+      [
+       6.283185307179586,
+       0.0
+      ]
+     ],
+     "V": 1.0,
+     "Vr": 1.0,
+     "Vs": 1.0,
+     "sVs": 0.0
+    }
+   },
+   "Z": {
+    "m+": {
+     "curve": [
+      [
+       0.0,
+       0.5
+      ],
+      [
+       0.7853981633974483,
+       0.5
+      ],
+      [
+       1.5707963267948966,
+       0.5
+      ],
+      [
+       2.356194490192345,
+       0.5
+      ],
+      [
+       3.141592653589793,
+       0.5
+      ],
+      [
+       3.9269908169872414,
+       0.5
+      ],
+      [
+       4.71238898038469,
+       0.5
+      ],
+      [
+       5.497787143782138,
+       0.5
+      ],
+      [
+       6.283185307179586,
+       0.5
+      ]
+     ],
+     "V": 0.0,
+     "Vr": 0.0,
+     "Vs": 0.004558133919697616,
+     "sVs": 0.007091405676633894
+    },
+    "m-": {
+     "curve": [
+      [
+       0.0,
+       0.5
+      ],
+      [
+       0.7853981633974483,
+       0.5
+      ],
+      [
+       1.5707963267948966,
+       0.5
+      ],
+      [
+       2.356194490192345,
+       0.5
+      ],
+      [
+       3.141592653589793,
+       0.5
+      ],
+      [
+       3.9269908169872414,
+       0.5
+      ],
+      [
+       4.71238898038469,
+       0.5
+      ],
+      [
+       5.497787143782138,
+       0.5
+      ],
+      [
+       6.283185307179586,
+       0.5
+      ]
+     ],
+     "V": 0.0,
+     "Vr": 0.0,
+     "Vs": 0.00722214170106561,
+     "sVs": 0.0070495907088828184
+    }
+   },
+   "Z-delayed": {
+    "m+": {
+     "curve": [
+      [
+       0.0,
+       0.5
+      ],
+      [
+       0.7853981633974483,
+       0.5
+      ],
+      [
+       1.5707963267948966,
+       0.5
+      ],
+      [
+       2.356194490192345,
+       0.5
+      ],
+      [
+       3.141592653589793,
+       0.5
+      ],
+      [
+       3.9269908169872414,
+       0.5
+      ],
+      [
+       4.71238898038469,
+       0.5
+      ],
+      [
+       5.497787143782138,
+       0.5
+      ],
+      [
+       6.283185307179586,
+       0.5
+      ]
+     ],
+     "V": 0.0,
+     "Vr": 0.0,
+     "Vs": 0.0005669412928592243,
+     "sVs": 0.007061080481050659
+    },
+    "m-": {
+     "curve": [
+      [
+       0.0,
+       0.5
+      ],
+      [
+       0.7853981633974483,
+       0.5
+      ],
+      [
+       1.5707963267948966,
+       0.5
+      ],
+      [
+       2.356194490192345,
+       0.5
+      ],
+      [
+       3.141592653589793,
+       0.5
+      ],
+      [
+       3.9269908169872414,
+       0.5
+      ],
+      [
+       4.71238898038469,
+       0.5
+      ],
+      [
+       5.497787143782138,
+       0.5
+      ],
+      [
+       6.283185307179586,
+       0.5
+      ]
+     ],
+     "V": 0.0,
+     "Vr": 0.0,
+     "Vs": 0.00021695154426337737,
+     "sVs": 0.0070811449562974485
+    }
+   }
+  },
+  "t2_decoh": [
+   [
+    0,
+    1.0,
+    1.0
+   ],
+   [
+    1,
+    0.8660254037844386,
+    0.8660254037844387
+   ],
+   [
+    2,
+    0.75,
+    0.7500000000000001
+   ],
+   [
+    3,
+    0.649519052838329,
+    0.6495190528383291
+   ],
+   [
+    4,
+    0.5625000000000002,
+    0.5625000000000001
+   ]
+  ],
+  "t3": {
+   "A-first(2,6)": {
+    "E_exact": [
+     0.7071067811865475,
+     -0.7071067811865475,
+     0.7071067811865477,
+     0.7071067811865475
+    ],
+    "E_samp": [
+     0.7033,
+     -0.70526,
+     0.70812,
+     0.7096
+    ],
+    "E_ref": [
+     0.7071067811865474,
+     -0.7071067811865472,
+     0.7071067811865475,
+     0.7071067811865472
+    ],
+    "S_exact": 2.8284271247461903,
+    "S_samp": 2.82628,
+    "sS": 0.004475501478046901,
+    "cost": {
+     "peak_amps": 2,
+     "peak_packets": 4,
+     "peak_board": 2,
+     "max_wipe": 1,
+     "copy_ticks": 28,
+     "merges": 0,
+     "leaves": 4
+    }
+   },
+   "B-first(6,2)": {
+    "E_exact": [
+     0.7071067811865475,
+     -0.7071067811865475,
+     0.7071067811865477,
+     0.7071067811865475
+    ],
+    "E_samp": [
+     0.70152,
+     -0.70348,
+     0.70886,
+     0.7076
+    ],
+    "E_ref": [
+     0.7071067811865474,
+     -0.7071067811865472,
+     0.7071067811865475,
+     0.7071067811865472
+    ],
+    "S_exact": 2.8284271247461903,
+    "S_samp": 2.82146,
+    "sS": 0.004483085231846479,
+    "cost": {
+     "peak_amps": 4,
+     "peak_packets": 4,
+     "peak_board": 2,
+     "max_wipe": 1,
+     "copy_ticks": 28,
+     "merges": 0,
+     "leaves": 4
+    }
+   },
+   "equal(4,4) order AB": {
+    "E_exact": [
+     0.7071067811865476,
+     -0.7071067811865475,
+     0.7071067811865477,
+     0.7071067811865475
+    ],
+    "E_samp": [
+     0.70672,
+     -0.707,
+     0.70994,
+     0.70558
+    ],
+    "E_ref": [
+     0.7071067811865474,
+     -0.7071067811865472,
+     0.7071067811865475,
+     0.7071067811865472
+    ],
+    "S_exact": 2.8284271247461903,
+    "S_samp": 2.82924,
+    "sS": 0.0044708387374182935,
+    "cost": {
+     "peak_amps": 4,
+     "peak_packets": 4,
+     "peak_board": 4,
+     "max_wipe": 1,
+     "copy_ticks": 28,
+     "merges": 0,
+     "leaves": 4
+    }
+   },
+   "equal(4,4) order BA": {
+    "E_exact": [
+     0.7071067811865476,
+     -0.7071067811865475,
+     0.7071067811865477,
+     0.7071067811865475
+    ],
+    "E_samp": [
+     0.70478,
+     -0.71074,
+     0.7094,
+     0.70886
+    ],
+    "E_ref": [
+     0.7071067811865474,
+     -0.7071067811865472,
+     0.7071067811865475,
+     0.7071067811865472
+    ],
+    "S_exact": 2.8284271247461903,
+    "S_samp": 2.83378,
+    "sS": 0.004463634107316593,
+    "cost": {
+     "peak_amps": 4,
+     "peak_packets": 4,
+     "peak_board": 4,
+     "max_wipe": 1,
+     "copy_ticks": 28,
+     "merges": 0,
+     "leaves": 4
+    }
+   }
+  },
+  "t3_nosig": {
+   "pol b=pi/8": {
+    "exact": {
+     "a A-first": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a' A-first": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a B-first": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a' B-first": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a equal": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a' equal": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "none": {
+      "-": 0.5,
+      "+": 0.5
+     }
+    },
+    "sampled": {
+     "a A-first": {
+      "-": 49826,
+      "+": 50174
+     },
+     "a' A-first": {
+      "+": 49785,
+      "-": 50215
+     },
+     "a B-first": {
+      "-": 49966,
+      "+": 50034
+     },
+     "a' B-first": {
+      "+": 50013,
+      "-": 49987
+     },
+     "a equal": {
+      "+": 50179,
+      "-": 49821
+     },
+     "a' equal": {
+      "+": 49657,
+      "-": 50343
+     },
+     "none": {
+      "-": 49864,
+      "+": 50136
+     }
+    },
+    "p": 0.1316546908526765
+   },
+   "pol b'=3pi/8": {
+    "exact": {
+     "a A-first": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a' A-first": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a B-first": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a' B-first": {
+      "-": 0.5,
+      "+": 0.5
+     },
+     "a equal": {
+      "-": 0.49999999999999994,
+      "+": 0.49999999999999994
+     },
+     "a' equal": {
+      "-": 0.49999999999999994,
+      "+": 0.49999999999999994
+     },
+     "none": {
+      "-": 0.5,
+      "+": 0.5
+     }
+    },
+    "sampled": {
+     "a A-first": {
+      "-": 49993,
+      "+": 50007
+     },
+     "a' A-first": {
+      "+": 49819,
+      "-": 50181
+     },
+     "a B-first": {
+      "+": 49807,
+      "-": 50193
+     },
+     "a' B-first": {
+      "-": 49933,
+      "+": 50067
+     },
+     "a equal": {
+      "-": 49762,
+      "+": 50238
+     },
+     "a' equal": {
+      "-": 50014,
+      "+": 49986
+     },
+     "none": {
+      "-": 50066,
+      "+": 49934
+     }
+    },
+    "p": 0.50414935803426
+   },
+   "Bob MZ phi=1.0": {
+    "exact": {
+     "a A-first": {
+      "B2": 0.22984884706593012,
+      "B1": 0.7701511529340699
+     },
+     "a' A-first": {
+      "B2": 0.22984884706593015,
+      "B1": 0.7701511529340699
+     },
+     "a B-first": {
+      "B2": 0.22984884706593015,
+      "B1": 0.7701511529340699
+     },
+     "a' B-first": {
+      "B2": 0.22984884706593012,
+      "B1": 0.77015115293407
+     },
+     "a equal": {
+      "B2": 0.22984884706593015,
+      "B1": 0.7701511529340699
+     },
+     "a' equal": {
+      "B2": 0.22984884706593012,
+      "B1": 0.77015115293407
+     },
+     "none": {
+      "B2": 0.22984884706593015,
+      "B1": 0.7701511529340699
+     }
+    },
+    "sampled": {
+     "a A-first": {
+      "B1": 77017,
+      "B2": 22983
+     },
+     "a' A-first": {
+      "B1": 76981,
+      "B2": 23019
+     },
+     "a B-first": {
+      "B1": 76759,
+      "B2": 23241
+     },
+     "a' B-first": {
+      "B2": 23104,
+      "B1": 76896
+     },
+     "a equal": {
+      "B1": 76859,
+      "B2": 23141
+     },
+     "a' equal": {
+      "B1": 77135,
+      "B2": 22865
+     },
+     "none": {
+      "B1": 76977,
+      "B2": 23023
+     }
+    },
+    "p": 0.5489528423095427
+   }
+  },
+  "t4": {
+   "(2, 5, 8)": {
+    "M_exact": 4.0,
+    "M_samp": 4.0,
+    "sM": 0.0,
+    "order": "1>2>3"
+   },
+   "(2, 8, 5)": {
+    "M_exact": 4.0,
+    "M_samp": 4.0,
+    "sM": 0.0,
+    "order": "1>3>2"
+   },
+   "(5, 2, 8)": {
+    "M_exact": 4.0,
+    "M_samp": 4.0,
+    "sM": 0.0,
+    "order": "2>1>3"
+   },
+   "(5, 8, 2)": {
+    "M_exact": 4.0,
+    "M_samp": 4.0,
+    "sM": 0.0,
+    "order": "3>1>2"
+   },
+   "(8, 2, 5)": {
+    "M_exact": 4.0,
+    "M_samp": 4.0,
+    "sM": 0.0,
+    "order": "2>3>1"
+   },
+   "(8, 5, 2)": {
+    "M_exact": 4.0,
+    "M_samp": 4.0,
+    "sM": 0.0,
+    "order": "3>2>1"
+   },
+   "(5, 5, 5)": {
+    "M_exact": 4.0,
+    "M_samp": 4.0,
+    "sM": 0.0,
+    "order": "all equal"
+   }
+  },
+  "t5": {
+   "proper": [
+    [
+     0.0,
+     {
+      "('DN',)": 0.6249999999999999,
+      "('DE',)": 0.12499999999999997,
+      "('Din',)": 0.25
+     }
+    ],
+    [
+     0.7853981633974483,
+     {
+      "('DN',)": 0.375,
+      "('DE',)": 0.37499999999999994,
+      "('Din',)": 0.25
+     }
+    ],
+    [
+     1.5707963267948966,
+     {
+      "('DN',)": 0.125,
+      "('DE',)": 0.6249999999999999,
+      "('Din',)": 0.25
+     }
+    ],
+    [
+     2.356194490192345,
+     {
+      "('DN',)": 0.021446609406726214,
+      "('DE',)": 0.7285533905932737,
+      "('Din',)": 0.25
+     }
+    ],
+    [
+     3.141592653589793,
+     {
+      "('DN',)": 0.12499999999999997,
+      "('DE',)": 0.6249999999999999,
+      "('Din',)": 0.25
+     }
+    ],
+    [
+     3.9269908169872414,
+     {
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.375,
+      "('Din',)": 0.25
+     }
+    ],
+    [
+     4.71238898038469,
+     {
+      "('DN',)": 0.6249999999999999,
+      "('DE',)": 0.12500000000000003,
+      "('Din',)": 0.25
+     }
+    ],
+    [
+     5.497787143782138,
+     {
+      "('DN',)": 0.7285533905932738,
+      "('DE',)": 0.021446609406726228,
+      "('Din',)": 0.25000000000000006
+     }
+    ],
+    [
+     6.283185307179586,
+     {
+      "('DN',)": 0.625,
+      "('DE',)": 0.12499999999999992,
+      "('Din',)": 0.25
+     }
+    ]
+   ],
+   "ref": [
+    [
+     0.0,
+     {
+      "('DN',)": 0.6250000000000004,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.12500000000000006
+     }
+    ],
+    [
+     0.7853981633974483,
+     {
+      "('DN',)": 0.3750000000000002,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.37500000000000006
+     }
+    ],
+    [
+     1.5707963267948966,
+     {
+      "('DN',)": 0.12500000000000008,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.6250000000000004
+     }
+    ],
+    [
+     2.356194490192345,
+     {
+      "('DN',)": 0.021446609406726238,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.7285533905932741
+     }
+    ],
+    [
+     3.141592653589793,
+     {
+      "('DN',)": 0.12500000000000003,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.6250000000000004
+     }
+    ],
+    [
+     3.9269908169872414,
+     {
+      "('DN',)": 0.37500000000000006,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.3750000000000002
+     }
+    ],
+    [
+     4.71238898038469,
+     {
+      "('DN',)": 0.6250000000000002,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.12500000000000008
+     }
+    ],
+    [
+     5.497787143782138,
+     {
+      "('DN',)": 0.7285533905932741,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.021446609406726224
+     }
+    ],
+    [
+     6.283185307179586,
+     {
+      "('DN',)": 0.6250000000000004,
+      "('Din',)": 0.2500000000000001,
+      "('DE',)": 0.12499999999999997
+     }
+    ]
+   ]
+  },
+  "t6": {
+   "V": 0.0
+  },
+  "t7": {
+   "same pol, same tick|packets": {
+    "coinc_exact": 0.5,
+    "coinc_samp": 0.49745,
+    "coinc_ref": 0
+   },
+   "same pol, same tick|boson": {
+    "coinc_exact": 0,
+    "coinc_samp": 0.0,
+    "coinc_ref": 0
+   },
+   "orthogonal pol|packets": {
+    "coinc_exact": 0.5,
+    "coinc_samp": 0.5014,
+    "coinc_ref": 0.5000000000000001
+   },
+   "orthogonal pol|boson": {
+    "coinc_exact": 0.5,
+    "coinc_samp": 0.4994,
+    "coinc_ref": 0.5000000000000001
+   },
+   "delayed 2 ticks|packets": {
+    "coinc_exact": 0.5,
+    "coinc_samp": 0.4987,
+    "coinc_ref": 0.5000000000000001
+   },
+   "delayed 2 ticks|boson": {
+    "coinc_exact": 0.5,
+    "coinc_samp": 0.4997,
+    "coinc_ref": 0.5000000000000001
+   }
+  },
+  "t8": {
+   "gate": {
+    "S_exact": {
+     "Phi+": 2.8284271247461903,
+     "Phi-": 2.8284271247461903,
+     "Psi+": 2.8284271247461903,
+     "Psi-": 2.8284271247461903
+    },
+    "S_samp": {
+     "Phi+": 2.8188289942805307,
+     "Phi-": 2.822754740320799,
+     "Psi+": 2.8293213408937077,
+     "Psi-": 2.8181713533910897
+    }
+   },
+   "linear_packets": {
+    "maxdiff": 0.10669417382415923,
+    "S_psi_minus": 1.4142135623730951
+   },
+   "linear_boson": {
+    "maxdiff": 4.163336342344337e-17,
+    "S_psi_minus": 2.8284271247461903
+   }
+  },
+  "ablations": {
+   "noboard_bs": {
+    "('multi',)": 0.2500000000000001,
+    "('T',)": 0.25,
+    "('R',)": 0.25,
+    "('none',)": 0.2499999999999999
+   },
+   "noboard_chsh_A-first": 0.7071067811865476,
+   "noboard_chsh_equal": 0.7071067811865476,
+   "scalars_chsh_A-first": 1.414213562373095,
+   "scalars_chsh_equal": 1.414213562373095,
+   "scalars_ghz": 0.0,
+   "literal_nested": [
+    [
+     0.0,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ],
+    [
+     0.7853981633974483,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ],
+    [
+     1.5707963267948966,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ],
+    [
+     2.356194490192345,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ],
+    [
+     3.141592653589793,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ],
+    [
+     3.9269908169872414,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ],
+    [
+     4.71238898038469,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ],
+    [
+     5.497787143782138,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ],
+    [
+     6.283185307179586,
+     {
+      "('Din',)": 0.25,
+      "('DN',)": 0.37499999999999994,
+      "('DE',)": 0.37499999999999994
+     }
+    ]
+   ],
+   "literal_nosig": {
+    "a": {
+     "B2": 0.5,
+     "B1": 0.5
+    },
+    "a'": {
+     "B2": 0.5,
+     "B1": 0.5
+    },
+    "none": {
+     "B2": 0.22984884706593017,
+     "B1": 0.7701511529340699
+    }
+   },
+   "literal_chsh": 1.414213562373095,
+   "loose_marker_V": 1.0,
+   "loose_marker_curve": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.7853981633974483,
+     0.8535533905932737
+    ],
+    [
+     1.5707963267948966,
+     0.5
+    ],
+    [
+     2.356194490192345,
+     0.14644660940672627
+    ],
+    [
+     3.141592653589793,
+     0
+    ],
+    [
+     3.9269908169872414,
+     0.1464466094067262
+    ],
+    [
+     4.71238898038469,
+     0.4999999999999999
+    ],
+    [
+     5.497787143782138,
+     0.8535533905932737
+    ],
+    [
+     6.283185307179586,
+     1.0
+    ]
+   ],
+   "loose_chsh": 1.414213562373095,
+   "stale_bs": {
+    "('INCONSISTENT',)": 0.5,
+    "('R',)": 0.25,
+    "('T',)": 0.25
+   },
+   "stale_chsh_A-first": 1.4142135623730951,
+   "stale_chsh_equal": 0.0,
+   "markres_V": [
+    [
+     0,
+     1.0
+    ],
+    [
+     0.39269908169872414,
+     0.9238795325112867
+    ],
+    [
+     0.7853981633974483,
+     0.7071067811865475
+    ],
+    [
+     1.1780972450961724,
+     0.38268343236508995
+    ],
+    [
+     1.5707963267948966,
+     0.0
+    ]
+   ],
+   "markres_eraser_V": 0.0
+  }
+ },
+ "runtime_s": 1199.1717970371246
+}

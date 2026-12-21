@@ -1,0 +1,69 @@
+== 1a. one insertion on a 1D chain, uniform level T0 = 1, exact one-hop wave rule (moments about the newborn, in cells) ==
+   T split, share 0.25                     : monopole -1.000000 (pre-registered -1.0), dipole +0.250, second moment -0.250; site back at T0 after 3 ticks; summed dip after 2000 ticks -1.000000; inflow through +-100 cells +1.000000; largest dip left 0.375: as registered
+   T split, share 0.5                      : monopole -1.000000 (pre-registered -1.0), dipole +0.500, second moment -0.500; site back at T0 after 3 ticks; summed dip after 2000 ticks -1.000000; inflow through +-100 cells +1.000000; largest dip left 0.250: as registered
+   T split, share 0.75                     : monopole -1.000000 (pre-registered -1.0), dipole +0.750, second moment -0.750; site back at T0 after 3 ticks; summed dip after 2000 ticks -1.000000; inflow through +-100 cells +1.000000; largest dip left 0.375: as registered
+   newborn copies the level (rule 27)      : monopole +0.000000 (pre-registered +0.0), dipole +0.000, second moment +0.000; site back at T0 after 1 ticks; summed dip after 2000 ticks +0.000000; inflow through +-100 cells +0.000000; largest dip left 0.000: as registered
+   copy + takes 0.5/2 from each neighbour  : monopole +0.000000 (pre-registered +0.0), dipole +0.000, second moment -0.500; site back at T0 after 3 ticks; summed dip after 2000 ticks +0.000000; inflow through +-100 cells +0.000000; largest dip left 0.250: as registered
+   reading: a T split always leaves a dip of exactly one cell-fill whatever the share.  The neighbours do refill the site (3 ticks), but the wave rule only
+            moves the dip outward; it never heals.  Seen from outside it is a sink that burned one cell-fill: a monopole, not a breathing source.
+            The stored copy rule makes no dip at all in a uniform level.  A zero-monopole (breathing) blip needs the copy rule plus a local reshuffle.
+
+== 1b. spectrum of the record on a 48^3 lattice, 20000 blips at random sites ==
+   registered estimator (one realisation, 6 bin means with 8 to 134 modes each): monopole power ~ k^+0.515 (pre-registered 0 +- 0.15): NOT as registered; breathing ~ k^+4.537 (pre-registered 4 +- 0.25): NOT as registered
+   POST-HOC estimator (16 realisations averaged, all 436 modes below k = 0.6): monopole ~ k^-0.040: inside the registered band; breathing ~ k^+3.930: inside;  monopole power / blips = 1.014 (white shot noise = 1)
+   reading: the registered estimator was badly designed (its lowest bins hold a dozen modes of one realisation, each with 100% scatter), so its failure
+            says nothing about the spectra.  With enough modes the monopole record is white and the breathing record rises as k^4.
+   -> blurred over R0, a monopole record keeps noise S whatever R0 (line R0^3 lambda = const, slope -3); a breathing record of the same blips has
+      noise S (l/R0)^4 at k ~ 1/R0 (lambda proportional to R0^+1 at fixed blip).
+
+== 1c. random against scheduled insertion: number of insertions in 1024 neighbouring cells during a tenth of the insertion period ==
+   random (memoryless) insertion: variance / mean = 0.992 (pre-registered 1 +- 0.1): as registered
+   scheduled, clock rule D phases: variance / mean = 0.00276 (pre-registered < 0.02): as registered  [mean 102.4, counts seen 101..104]
+   -> the adopted clock rule D spaces insertions evenly, so at long wavelengths its record noise is 2.8e-03 of shot noise in this 1D lineage order
+      (stored 3D figure: cell-count unevenness per lineage <= 0.0093, sim_edge4/results/item5b.txt).  Scheduled insertion gives no floor; a floor needs random insertion.
+
+== 1d. SI mapping (insertion rate 3 H0 per cell, independent of local energy) ==
+   3 H0 = 6.553e-18 /s per cell (one insertion per 4.84 Gyr);  Planck length 1.616e-35 m, time 5.391e-44 s, mass 2.177e-08 kg
+   check of the energy formula against sim_c1: best corner (4.22e-5 m, 1.78e-14 /s) gives u/critical = 7.49e+16 (stored 7.33e+16 with its box factor 0.9866; ratio 1.022)
+   blip size Q is a mass-equivalent times a duration [kg s].  ASSUMED natural size: Planck mass x Planck time = 1.173e-51 kg s (nothing in the rules fixes it)
+   -- monopole (T-split) blips: record noise S = Q^2 3H0 / l^3;  R0^3 lambda = m0^2 l^3 / (4 (4 pi)^1.5 Q^2 3H0)  (slope -3, parallel to the LISA Pathfinder edge)
+      Planck cells: LISA Pathfinder allows Q <= 2.49e-50 kg s;  natural Q gives R0^3 lambda = 7.347e-42 m^3/s (457 x the lower edge 1.606e-44)
+      largest cells LHAASO allows, 8.0e-28 m: LISA Pathfinder allows Q <= 8.68e-39 kg s;  natural Q gives R0^3 lambda = 8.911e-19 m^3/s (5.55e+25 x the lower edge 1.606e-44)
+      pre-registered 7.3e-42 within 20%: as registered
+      where that line sits in the stored window, and what sim_c1's energy criterion says (u/critical after 13.8 Gyr; allowed < 1e-6):
+         R0 = 1.0e-08 m: lambda = 7.35e-18 /s, window 1.8e-20 .. 1.3e-18: outside;  u/critical = 1.03e+42 if only modes longer than R0 count, 2.43e+122 for point blips
+         R0 = 1.0e-07 m: lambda = 7.35e-21 /s, window 1.8e-23 .. 1.3e-16: inside;  u/critical = 1.03e+39 if only modes longer than R0 count, 2.43e+122 for point blips
+         R0 = 1.0e-06 m: lambda = 7.35e-24 /s, window 1.8e-26 .. 1.3e-14: inside;  u/critical = 1.03e+36 if only modes longer than R0 count, 2.43e+122 for point blips
+         R0 = 1.0e-05 m: lambda = 7.35e-27 /s, window 1.8e-29 .. 3.2e-13: inside;  u/critical = 1.03e+33 if only modes longer than R0 count, 2.43e+122 for point blips
+         R0 = 4.2e-05 m: lambda = 9.92e-29 /s, window 2.4e-31 .. 1.8e-14: inside;  u/critical = 1.38e+31 if only modes longer than R0 count, 2.43e+122 for point blips
+      smallest u/critical on these rows 1.38e+31 (pre-registered >= 7e16; stored minimum over the whole window 7.33e+16): as registered -> monopole blips EXCLUDED by the energy criterion
+   -- breathing blips (second moment Q l^2; record noise S R0^4 at k ~ 1/R0 as in sim_c1):  lambda = m0^2 l^3 R0 / (4 (4 pi)^1.5 Q^2 l^4 3H0)  (slope +1)
+      to supply the window's noise at best corner (4.2e-05 m, 1.8e-14 /s) each Planck-cell blip must move Q = 588 kg s over one cell (53.7 decades above the natural size)
+      to supply the window's noise at R0 = 1e-7 m, upper edge (1.0e-07 m, 1.3e-16 /s) each Planck-cell blip must move Q = 338 kg s over one cell (53.5 decades above the natural size)
+      to supply the window's noise at R0 = 1e-7 m, lower edge (1.0e-07 m, 1.8e-23 /s) each Planck-cell blip must move Q = 9.08e+05 kg s over one cell (56.9 decades above the natural size)
+      pre-registered ~590 kg s at the best corner (plan: '~600 kg'; the unit is kg s) and a shortfall of 53.7 decades: as registered
+      -> breathing blips of natural size are harmless (no tensor waves, GR-like energy 0 in sim_c1) but ~107 decades too quiet in S to be the window's noise.
+   -- the informative part.  Regime G needs lambda = s1^2 / (4 b): b = floor events per blur volume, s1 = energy-dependent events per nucleon.
+      Planck cells, R0 = 1e-7 m: insertions supply b = 6.91e+67 /s per blur volume; the window then needs s1 = 7.06e+22 .. 1.90e+26 /s per nucleon (nucleon Compton rate 2.27e+23 /s)
+      8.0e-28 m cells, R0 = 1e-7 m: insertions supply b = 5.70e+44 /s per blur volume; the window then needs s1 = 2.03e+11 .. 5.44e+14 /s per nucleon (nucleon Compton rate 2.27e+23 /s)
+
+== 1e. information and back-action of one draw with probability p_n = b + s n (n = 0 or 1 nucleon in the branch) ==
+   b = 0.05, s = 0.0: information about n 0.000e+00 bit, coherence lost per draw 0.000e+00, shift of the record between branches 0
+   b = 0.05, s = 0.0005: information about n 9.447e-07 bit, coherence lost per draw 6.548e-07, shift of the record between branches 0.0005
+   b = 0.05, s = 0.05: information about n 6.615e-03 bit, coherence lost per draw 4.627e-03, shift of the record between branches 0.05
+   occupancy-blind draws (s = 0): information 0 and no coherence lost (pre-registered): as registered
+   -> insertion at a rate independent of local energy needs no board entry and cannot signal, but it also tells gravity nothing about where matter is.
+      It can only be the floor b.  The energy-dependent draws (s) must be a separate rule, and they are the ones that need the board back-action
+      (stored: without the amplitude update Bob's distribution moves by 0.08 to 0.24, sim_burns/results/run_burn_tests.log).
+
+== 1f. evenness: a patch that starts as N0 cells, every cell inserting at random (memoryless), mean growth 1024 ==
+   N0 =     1: relative scatter of the final cell count 0.9848 (sqrt((1 - 1/G)/N0) = 0.9995): as registered
+   N0 =    16: relative scatter of the final cell count 0.2479 (sqrt((1 - 1/G)/N0) = 0.2499): as registered
+   N0 =   256: relative scatter of the final cell count 0.0625 (sqrt((1 - 1/G)/N0) = 0.0625): as registered
+   N0 =  4096: relative scatter of the final cell count 0.0157 (sqrt((1 - 1/G)/N0) = 0.0156): as registered
+   a patch with dN/N more cells has expanded by dN/(3N) more e-folds; the CMB shows 4.58e-05 per logarithmic scale (sqrt of A_s = 2.1e-9, recalled, Planck 2018).
+   -> random insertion is only allowed once a patch holds N0 >= 5.3e+07 cells; before that (about 26 doublings from one cell) it must be scheduled.
+      Today's insertions add 1/sqrt(N) with N ~ 1e180 cells per CMB patch: random insertion now does not disturb the CMB, and neither do its T dips.
+      Under a T split the mean level also thins as 1/a^3 (a factor ~1.3e9 since recombination) unless T is supplied from outside; the copy rule supplies it.
+
+(runtime 0.3 s)

@@ -1,0 +1,155 @@
+{
+ "a": {
+  "split_0.25": {
+   "moments": [
+    -1.0,
+    0.25,
+    -0.25
+   ],
+   "deficit_late": -1.0,
+   "heal_ticks": 3,
+   "inflow": 1.0,
+   "largest_dip_late": 0.375
+  },
+  "split_0.5": {
+   "moments": [
+    -1.0,
+    0.5,
+    -0.5
+   ],
+   "deficit_late": -1.0,
+   "heal_ticks": 3,
+   "inflow": 1.0,
+   "largest_dip_late": 0.25
+  },
+  "split_0.75": {
+   "moments": [
+    -1.0,
+    0.75,
+    -0.75
+   ],
+   "deficit_late": -1.0,
+   "heal_ticks": 3,
+   "inflow": 1.0,
+   "largest_dip_late": 0.375
+  },
+  "copy_0.0": {
+   "moments": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "deficit_late": 0.0,
+   "heal_ticks": 1,
+   "inflow": 0.0,
+   "largest_dip_late": 0.0
+  },
+  "breathing_0.5": {
+   "moments": [
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "deficit_late": 0.0,
+   "heal_ticks": 3,
+   "inflow": 0.0,
+   "largest_dip_late": 0.25
+  },
+  "as_registered": true
+ },
+ "b": {
+  "registered": {
+   "slope_mono": 0.515189767203276,
+   "slope_breath": 4.5367772197411655,
+   "as_registered": false
+  },
+  "posthoc": {
+   "slope_mono": -0.03959094668384913,
+   "slope_breath": 3.929985807908077,
+   "inside_band": true
+  },
+  "as_registered": false
+ },
+ "c": {
+  "fano_random": 0.9924823181330354,
+  "fano_scheduled": 0.002758874894390098,
+  "as_registered": true
+ },
+ "d": {
+  "c1_formula_check": 7.494162641984851e+16,
+  "monopole": {
+   "rows": {
+    "Planck cells": {
+     "l": 1.6161793069233017e-35,
+     "q_lpf": 2.4914171345666483e-50,
+     "r3l_natural": 7.346856420468363e-42
+    },
+    "largest cells LHAASO allows, 8.0e-28 m": {
+     "l": 8e-28,
+     "q_lpf": 8.676550815012812e-39,
+     "r3l_natural": 8.910516686410367e-19
+    }
+   },
+   "natural_r3l": 7.346856420468363e-42,
+   "u_over_crit_min": 1.3841029634593015e+31,
+   "as_registered": true
+  },
+  "breathing": {
+   "q_needed": {
+    "best corner": 588.1452516158544,
+    "R0 = 1e-7 m, upper edge": 337.69491904836264,
+    "R0 = 1e-7 m, lower edge": 907527.8258862377
+   },
+   "shortfall_decades": 53.70006008512745,
+   "as_registered": true
+  },
+  "s1_Planck cells": [
+   7.055910424918194e+22,
+   1.8962189498199074e+26
+  ],
+  "s1_8.0e-28 m cells": [
+   202606041356.8,
+   544487375593652.4
+  ],
+  "as_registered": true
+ },
+ "e": {
+  "b=0.05,s=0.0": {
+   "info_bits": 0.0,
+   "dephasing": 0.0,
+   "record_shift": 0.0
+  },
+  "b=0.05,s=0.0005": {
+   "info_bits": 9.446716759953233e-07,
+   "dephasing": 6.547977917659153e-07,
+   "record_shift": 0.0005000000000000004
+  },
+  "b=0.05,s=0.05": {
+   "info_bits": 0.006615268773878358,
+   "dephasing": 0.004627221435998807,
+   "record_shift": 0.05
+  },
+  "as_registered": true
+ },
+ "f": {
+  "1": {
+   "rel_scatter": 0.9848386575279208,
+   "predicted": 0.9995115994824673
+  },
+  "16": {
+   "rel_scatter": 0.2479391419052976,
+   "predicted": 0.24987789987061682
+  },
+  "256": {
+   "rel_scatter": 0.06253395035071697,
+   "predicted": 0.062469474967654204
+  },
+  "4096": {
+   "rel_scatter": 0.015732344762867796,
+   "predicted": 0.015617368741913551
+  },
+  "n0_needed": 52910052.91005291,
+  "as_registered": true
+ },
+ "runtime_s": 0.29269933700561523
+}

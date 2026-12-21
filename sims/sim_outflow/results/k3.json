@@ -1,0 +1,136 @@
+{
+ "rays": {
+  "unslowed, weight E": [
+   {
+    "b": 150.0,
+    "bend": 2.021212331660837,
+    "shapiro": 1.2256795823348483e-11,
+    "carried_error": 7.030386601809287e-13
+   },
+   {
+    "b": 1000.0,
+    "bend": 2.003144599320067,
+    "shapiro": 1.5315986811643454e-11,
+    "carried_error": 4.2196454854327855e-13
+   },
+   {
+    "b": 10000.0,
+    "bend": 2.000212227332785,
+    "shapiro": 0.0,
+    "carried_error": 1.43875173065164e-13
+   }
+  ],
+  "unslowed, weight 2E": [
+   {
+    "b": 150.0,
+    "bend": 4.085962129229353,
+    "shapiro": 2.4513591646696966e-11,
+    "carried_error": 3.929531135991724e-13
+   },
+   {
+    "b": 1000.0,
+    "bend": 4.012604522473601,
+    "shapiro": 0.0,
+    "carried_error": 3.405927932180773e-13
+   },
+   {
+    "b": 10000.0,
+    "bend": 4.001049132082175,
+    "shapiro": 2.1972130730021145e-11,
+    "carried_error": 6.966120528623121e-14
+   }
+  ],
+  "rule A (hop f^2)": [
+   {
+    "b": 150.0,
+    "bend": 4.085962129194502,
+    "shapiro": 2.006774802534118,
+    "carried_error": 6.875883853526898e-13
+   },
+   {
+    "b": 1000.0,
+    "bend": 4.012604522473601,
+    "shapiro": 2.001243165271726,
+    "carried_error": 4.4363917277485693e-13
+   },
+   {
+    "b": 10000.0,
+    "bend": 4.001049126532515,
+    "shapiro": 2.000185535119346,
+    "carried_error": 2.0913585076096303e-13
+   }
+  ],
+  "clock on rotation only (hop f)": [
+   {
+    "b": 150.0,
+    "bend": 2.0212123316435338,
+    "shapiro": 1.001673372728561,
+    "carried_error": 8.550693250190643e-13
+   },
+   {
+    "b": 1000.0,
+    "bend": 2.003144599264643,
+    "shapiro": 1.000310283212838,
+    "carried_error": 6.134154931659847e-13
+   },
+   {
+    "b": 10000.0,
+    "bend": 2.0002122328833107,
+    "shapiro": 1.000048753932196,
+    "carried_error": 3.1168101932351215e-13
+   }
+  ]
+ },
+ "perihelion": [
+  1.0009692898457465,
+  1.0009692892633053
+ ],
+ "checks": [
+  {
+   "label": "K3 bending, unslowed, weight E",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K3 delay, unslowed, weight E",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K3 bending, unslowed, weight 2E",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K3 delay, unslowed, weight 2E",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K3 bending, rule A (hop f^2)",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K3 delay, rule A (hop f^2)",
+   "as_registered": true,
+   "registered_by": "plan"
+  },
+  {
+   "label": "K3 bending, clock on rotation only (hop f)",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K3 delay, clock on rotation only (hop f)",
+   "as_registered": true,
+   "registered_by": "mine"
+  },
+  {
+   "label": "K3 perihelion",
+   "as_registered": true,
+   "registered_by": "plan"
+  }
+ ],
+ "runtime_s": 0.1646709442138672
+}

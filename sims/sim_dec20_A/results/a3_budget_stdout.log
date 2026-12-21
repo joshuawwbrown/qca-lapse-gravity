@@ -1,0 +1,56 @@
+== A-budget: angles per tick ==
+   Planck tick 5.3912e-44 s; longest tick allowed by the cell bound 8e-28 m: 2.669e-36 s = 4.950e+07 Planck ticks (25.6 bits)
+   electron              : 4.1855e-23 rad per Planck tick, 2.0717e-15 rad per longest tick
+   proton                : 7.6851e-20 rad per Planck tick, 3.8039e-12 rad per longest tick
+   Sr optical transition : 1.4540e-28 rad per Planck tick, 7.1968e-21 rad per longest tick
+   rounded: clock redshift, atom-level angle (plan V2): b > 159.3 (Planck tick), 133.7 (longest tick); falls by 1 bit per doubling of the tick
+   rounded: clock redshift, electron angle (model: angles live on constituents): b > 141.2 (Planck tick), 115.6 (longest tick); falls by 1 bit per doubling of the tick
+   rounded: no cliff across a 1 cm body at 710 km (MICROSCOPE mass), nucleon angle: b > 123.5 (Planck tick), 97.9 (longest tick); falls by 1 bit per doubling of the tick
+   rounded: electron angle at least one quantum (else it rounds to massless): b > 74.3 (Planck tick), 48.8 (longest tick); falls by 1 bit per doubling of the tick
+   carry: overlap loss 0.163 eps^2 per tick below 1 in a 70 s interferometer hold: b > 73.6 (Planck tick), 60.8 (longest tick); falls by 0.5 bit per doubling of the tick
+   carry: heating 0.349 eps^2 hbar/tick per tick per nucleon below 47 TW for the Earth: b > 149.5 (Planck tick), 123.9 (longest tick); falls by 1 bit per doubling of the tick
+
+== A-budget: bits of a radian against tick length ==
+   constraint                                                              | tick 1.00e+00 t_P | tick 1.00e+02 t_P | tick 1.00e+04 t_P | tick 1.00e+06 t_P | tick 4.95e+07 t_P
+   (cell = c x tick, m)                                                    |          1.62e-35 |          1.62e-33 |          1.62e-31 |          1.62e-29 |          8.00e-28
+   rounded: clock redshift, atom-level angle (plan V2)                     |             159.3 |             152.7 |             146.0 |             139.4 |             133.7
+   rounded: clock redshift, electron angle (model: angles live on constitue|             141.2 |             134.5 |             127.9 |             121.2 |             115.6
+   rounded: no cliff across a 1 cm body at 710 km (MICROSCOPE mass), nucleo|             123.5 |             116.8 |             110.2 |             103.5 |              97.9
+   rounded: electron angle at least one quantum (else it rounds to massless|              74.3 |              67.7 |              61.1 |              54.4 |              48.8
+   carry: overlap loss 0.163 eps^2 per tick below 1 in a 70 s interferomete|              73.6 |              70.3 |              67.0 |              63.7 |              60.8
+   carry: heating 0.349 eps^2 hbar/tick per tick per nucleon below 47 TW fo|             149.5 |             142.8 |             136.2 |             129.5 |             123.9
+
+   U register (tally read as f = exp(-U); no tick dependence): resolution 7.6e-21 of range 1 -> 66.8 bits (a coarser U gives every clock the same staircase);
+   one nucleon at the Earth's radius adds U = 1.95e-61: 201.7 bits if contributions are rounded one by one without carry (links to rule R6 of test B)
+
+== registered comparisons ==
+   JILA, atom-level: 159.3 / 133.7 (registered 159.3 / 133.7 +- 0.2): as registered
+   MICROSCOPE staircase: 123.5 (registered 123.5 +- 0.5): as registered
+   carry, 70 s coherence with the measured coefficient 0.1634: 73.6 (registered 74.0 +- 1.0): as registered
+   carry, Earth heat with the measured heating coefficient 0.3489: 149.5 (registered 149.0 +- 1.5): as registered
+   U register: 66.8 (registered 66.8 +- 0.2): as registered;   one nucleon: 201.7 (registered 202.0 +- 1.0): as registered
+
+== what the jaggedness would look like (analysis from the runs; not registered) ==
+   at the electron-angle clock bound (b = 141.2, Planck tick): height of one tread for the electron angle 6.96e-05 m, for a nucleon 3.79e-08 m (Planck cell 1.62e-35 m)
+   at the atom-level clock bound (b = 159.3, Planck tick): height of one tread for the electron angle 2.42e-10 m, for a nucleon 1.32e-13 m (Planck cell 1.62e-35 m)
+   at the Earth-heat bound (b = 149.5, Planck tick): height of one tread for the electron angle 2.23e-07 m, for a nucleon 1.22e-10 m (Planck cell 1.62e-35 m)
+   rounded rule, step shorter than a cell: frozen angle error of rms eps/sqrt(12) per cell.  Measured (a1_round section 3): fall error of a packet
+      = K (eps/sqrt12) sqrt(sum rho'^2)/(theta g) with K = 1.29, 0.79, 0.24 at sigma = 20.0, 40.0, 80.0 cells for the rounding rule (falling with sigma) and K = 0.83, 1.09, 1.04 for an explicit white error.
+      If K = 1 held for one nucleon localised to 1e-15 m, eta < 2.7e-15 would need b > 179.0 at the Planck tick (166.2 at the longest tick).
+      NOT a bound: K falls with packet size in the runs, a test mass averages over ~1e26 nucleons, and the error is a static potential (it cannot
+      build up over an orbit).  The clock rows above are the usable bounds for the rounded rule.
+   carry rule: the loss needs neighbouring cells out of step (a2_carry section 5).  Accumulators started together in the Earth's field stay in step
+      for about 2.2e+29 x 2^-b s (electron angle, Planck tick): 1.5e+07 s at b = 73.6, 2.2e-16 s at b = 149.5.
+      So the 70 s coherence row assumes dephased accumulators (cells that have ticked since long before, or matter that moves through cells);
+      it does not apply to accumulators created in step when a packet at rest arrives.  The Earth-heat row is not affected (b = 150 dephases at once).
+   carry rule, free fall: eta = 0.14 to 0.22 x 2^-b with random start phases in the toy (a2_carry section 7), 0.003 to 0.09 x 2^-b from a zero start.
+
+   signature table
+   - rounded, tread taller than the body: objects weigh nothing between treads and are kicked at each one; fall erratic (fall/exact - 1 from -1.0 to +3.5 in the runs).  Where / bound: any balance; needs b > 123.5 - log2(tick/t_P).
+   - rounded, tread taller than an atom: clock rate against height is a staircase: zero redshift between two clocks on one tread, sawtooth eps/(2 theta).  Where / bound: mm-scale optical clocks: b > 141.2 (electron angle) to 159.3 (atom-level) - log2(tick/t_P).
+   - rounded, tread below a cell: frozen random potential, rms eps/sqrt(12) per cell and tick; composition-dependent fall of order 10 eps in the toy.  Where / bound: no clean bound (see above).
+   - carry, cells out of step: every particle loses overlap at 0.16 eps^2 per tick into |k| > pi/4 (97%): contrast loss and heat 0.35 eps^2 hbar/tick per tick.  Where / bound: Earth heat: b > 149.5 - log2(tick/t_P); 70 s hold: b > 73.6 - 0.5 log2(tick/t_P).
+   - carry, cells in step: nothing: loss below 0.04 eps^2 in total.  Where / bound: none.
+   - U register too coarse: the same redshift staircase for every clock and particle (universal, no composition dependence).  Where / bound: 66.8 bits from clocks; 201.7 bits if single nucleons must register without carry.
+
+a3_budget: 6 of 6 registered comparisons as registered; not: none   (runtime 0 s)

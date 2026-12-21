@@ -1,0 +1,78 @@
+== 1. the registered run, and the same run on a ring that kicked amplitude cannot cross ==
+   registered ring, 1024 cells (sim_edge4 item 8): burns move the fringe by -1.3454e-02 rad at g, +6.2378e-03 at g = 0, gravity phase by -1.9692e-02; exponent measured/predicted 1.0120
+   2048 cells                                    : burns move the fringe by +3.5705e-03 rad at g, +1.4478e-02 at g = 0, gravity phase by -1.0908e-02; exponent measured/predicted 1.0084
+   2560 cells                                    : burns move the fringe by +3.5705e-03 rad at g, +1.4478e-02 at g = 0, gravity phase by -1.0908e-02; exponent measured/predicted 1.0084
+   |2048 - 2560| = 2.9e-16 rad: converged.  The 1024-cell ring was too small: burn kicks q ~ 1/R0 ~ m send amplitude out at up to c (800 cells in 800 ticks), across the seam where exp(i kappa x) and theta(x) jump.  That added -8.8e-03 rad to the gravity-phase shift and -1.7e-02 rad to the raw shift.
+   g = 0 on the big ring: density matrix +1.447804e-02, exact momentum-slice solver +1.447804e-02 rad (difference 6.2e-15)
+   half kick, half gradient (sim_edge4 post hoc: -5.2e-03 at g, +4.2e-03 at g = 0, gravity phase -9.4e-03 on 1024 cells) on 2048 cells: +4.1333e-03, +8.9901e-03, -4.8568e-03
+
+== 2. which ingredient moves the phase (same burn factor, same pulses; gravity as a linear potential, exact slice solver) ==
+   Galilean, w = m + k^2/2m (quadratic H)      : shift at g = 0 -4.148e-15, gravity-phase shift -3.664e-16 rad; exponent 1.2515
+   one band, w = sqrt(m^2 + k^2)               : shift at g = 0 +9.358e-03, gravity-phase shift -9.290e-03 rad; exponent 1.2611
+   one band, lattice w = arccos(cos th cos k)  : shift at g = 0 +9.989e-03, gravity-phase shift -9.325e-03 rad; exponent 1.2589
+   two-band walk, potential gravity            : shift at g = 0 +1.448e-02, gravity-phase shift -1.219e-02 rad; exponent 1.2621
+   two-band walk, gravity through theta(x) (DM): shift at g = 0 +1.448e-02, gravity-phase shift -1.091e-02 rad; exponent 1.2587
+   Galilean control: largest |shift| 8.8e-15 rad for the registered kernel in both tick orders; with other kernel shapes (exponential, Lorentzian, wide Gaussian) 5.3e-06 rad (the exponential kernel's F has a cusp, so its kicks reach the edge of the momentum grid where k^2/2m is not smooth)
+
+== 3. tick order and burn interval (DM, gravity through theta(x), 2048 cells) ==
+   burn after the hop (registered): gravity-phase shift -1.0908e-02; burn before the mix: -1.0371e-02 (-4.9%); burn every 2nd tick with F^2: -1.0639e-02 (-2.5%; exponent 1.2586 against 1.2587)
+   the order changes the shift by a few per cent (one tick out of an opening time R0/v = 15 ticks); no order removes it, and none is needed in the Galilean case
+
+== 4. scans at fixed lattice (DM, gravity through theta(x)) ==
+   gradient g: 5.0e-05: -5.500e-03, 1.0e-04: -1.091e-02, 2.0e-04: -1.821e-02  -> power-law exponent 0.86
+   kick kappa (v/c; largest separation in cells): 0.12 (0.388; 145): gravity -8.047e-03, g = 0 +1.281e-02; 0.06 (0.194; 76): gravity -1.091e-02, g = 0 +1.448e-02; 0.03 (0.097; 39): gravity -9.587e-03, g = 0 +8.990e-03; 0.015 (0.048; 19): gravity -5.811e-02, g = 0 +3.083e-02
+      -> no fall-off with v at fixed lattice (first-order law: g = 0 part independent of kappa, gravity part ~ g T / v_recoil); kappa = 0.015 opens only 6.5 R0
+   burn strength (F^p): p = 0.25: gravity -1.817e-03 (-4.32 eps), g = 0 +3.185e-03 (+7.58 eps), p = 0.5: gravity -4.112e-03 (-4.89 eps), g = 0 +6.632e-03 (+7.89 eps), p = 1.0: gravity -1.091e-02 (-6.49 eps), g = 0 +1.448e-02 (+8.62 eps)  -> gravity shift = (-3.53 -2.93 p) x eps: linear in the burn rate plus a second-order part
+   kernel width R0 (1 - Fsat): 1.5 (3.18e-03): gravity -5.453e-02 = -17.1 (1 - Fsat), g = 0 +2.701e-02 = +8.5 (1 - Fsat); 3.0 (1.68e-03): gravity -1.091e-02 = -6.5 (1 - Fsat), g = 0 +1.448e-02 = +8.6 (1 - Fsat); 6.0 (8.64e-04): gravity -3.945e-03 = -4.6 (1 - Fsat), g = 0 +6.719e-03 = +7.8 (1 - Fsat); 12.0 (4.39e-04): gravity -1.939e-03 = -4.4 (1 - Fsat), g = 0 +3.170e-03 = +7.2 (1 - Fsat)
+      -> for R0 >= 6 the shift follows the saturated rate 1 - Fsat alone; other kernel shapes with the same Fsat (slice solver, walk): exp_R3: -9.58e-03, lorentz_R3: -1.13e-02, gauss_same_sat_R3: -1.22e-02, gauss_same_sat_R12: -8.06e-03
+
+== 5. continuum / low-velocity limit: cell -> cell/s, tick -> tick/s^2 (kappa g T^2, exponent and hbar/m fixed; v/c, q/mc, gT/c ~ 1/s) ==
+   s      | DM, gravity through theta(x)   | walk, potential gravity        | one band, lattice              | one band, Dirac
+          | gravity shift   g = 0 shift    | gravity shift   g = 0 shift    | gravity shift   g = 0 shift    | gravity shift   g = 0 shift
+   0.5    | -3.2162e-02   +7.8179e-02   | -3.9578e-02   +7.8179e-02   | -2.4497e-02   +5.6291e-02   | -2.6129e-02   +5.9889e-02   |
+   0.75   | -1.7914e-02   +2.0309e-02   | -2.0690e-02   +2.0309e-02   | -1.5449e-02   +1.1922e-02   | -1.5423e-02   +1.3167e-02   |
+   1      | -1.0908e-02   +1.4478e-02   | -1.2193e-02   +1.4478e-02   | -9.3254e-03   +9.9886e-03   | -9.2895e-03   +9.3578e-03   |
+   1.5    | -3.2609e-03   +5.7303e-03   | -3.7329e-03   +5.7309e-03   | -2.9669e-03   +4.0603e-03   | -2.9843e-03   +4.0703e-03   |
+   2      |                               | -2.0322e-03   +2.7813e-03   | -1.4884e-03   +2.2916e-03   | -1.4961e-03   +2.2820e-03   |
+   3      |                               | -8.5576e-04   +1.2157e-03   | -6.0389e-04   +1.0180e-03   | -6.0532e-04   +1.0141e-03   |
+   4      |                               | -5.0941e-04   +8.2439e-04   | -3.2694e-04   +5.7310e-04   | -3.2714e-04   +5.7104e-04   |
+   6      |                               |                               | -1.4071e-04   +2.5497e-04   | -1.4054e-04   +2.5409e-04   |
+   8      |                               |                               |                               | -7.7994e-05   +1.4300e-04   |
+   power law in s, dirac1    s = 2..8: gravity shift ~ s^-2.13, g = 0 shift ~ s^-2.00
+   power law in s, lattice1  s = 2..6: gravity shift ~ s^-2.15, g = 0 shift ~ s^-2.00
+   power law in s, walk      s = 1.5..4: gravity shift ~ s^-2.05, g = 0 shift ~ s^-1.99
+   power law in s, dm_theta  s = 0.5..1.5: gravity shift ~ s^-2.06, g = 0 shift ~ s^-2.30
+   DM (gravity through theta) / walk with potential gravity, gravity shift: s = 0.5: 0.81, s = 0.75: 0.87, s = 1: 0.89, s = 1.5: 0.87
+   one-band Dirac at s = 8: s^2 x (g = 0 shift) = +9.1520e-03 (first-order formula (3/2) eps/m = +8.4023e-03); s^2 x (gravity shift) = -4.9916e-03 (first-order -3 eps f T/(m kappa) = -3.3609e-03, plus a second-order part)
+   weak burns on the fine lattice (first-order regime):
+      dirac1_s4.0_p0.05     : g = 0 shift +2.6146e-05 (formula +2.6257e-05, ratio 0.996); gravity shift -1.1427e-05 (formula -1.0503e-05, ratio 1.088)
+      walk_s4.0_p0.05       : g = 0 shift +3.8204e-05 (formula +2.5465e-05, ratio 1.500); gravity shift -2.0320e-05 (formula -1.0186e-05, ratio 1.995)
+      dirac1_s4.0_p0.2      : g = 0 shift +1.0610e-04 (formula +1.0503e-04, ratio 1.010); gravity shift -4.8779e-05 (formula -4.2011e-05, ratio 1.161)
+      walk_s4.0_p0.2        : g = 0 shift +1.5470e-04 (formula +1.0186e-04, ratio 1.519); gravity shift -8.4461e-05 (formula -4.0743e-05, ratio 2.073)
+      dirac1_s8.0_p0.05     : g = 0 shift +6.5785e-06 (formula +6.5643e-06, ratio 1.002); gravity shift -2.7369e-06 (formula -2.6257e-06, ratio 1.042)
+
+== 6. g = 0, kick size at fixed burn rule and fixed largest separation (T ~ 1/kappa; exact slice) ==
+   dirac1_kappa0.12000    v = 0.3879 c, T =   200: shift +9.1238e-03 rad, exponent 0.624
+   walk_kappa0.12000      v = 0.3879 c, T =   200: shift +1.1424e-02 rad, exponent 0.619
+   dirac1_kappa0.06000    v = 0.1940 c, T =   400: shift +9.3578e-03 rad, exponent 1.259
+   walk_kappa0.06000      v = 0.1940 c, T =   400: shift +1.4478e-02 rad, exponent 1.256
+   dirac1_kappa0.03000    v = 0.0970 c, T =   800: shift +7.8551e-03 rad, exponent 2.545
+   walk_kappa0.03000      v = 0.0970 c, T =   800: shift +1.3639e-02 rad, exponent 2.542
+   dirac1_kappa0.01500    v = 0.0485 c, T =  1600: shift +1.1307e-02 rad, exponent 6.291
+   walk_kappa0.01500      v = 0.0485 c, T =  1600: shift +3.6454e-02 rad, exponent 6.322
+   dirac1_kappa0.00750    v = 0.0242 c, T =  3200: shift +3.1281e+00 rad, exponent 4.678   <- fringe below 1%: what is left is kicked amplitude, sign flipped
+   walk_kappa0.00750      v = 0.0242 c, T =  3200: shift +3.1286e+00 rad, exponent 4.720   <- fringe below 1%: what is left is kicked amplitude, sign flipped
+   dirac1_kappa0.00375    v = 0.0121 c, T =  6400: shift +3.1293e+00 rad, exponent 3.989   <- fringe below 1%: what is left is kicked amplitude, sign flipped
+   walk_kappa0.00375      v = 0.0121 c, T =  6400: shift +3.1264e+00 rad, exponent 4.188   <- fringe below 1%: what is left is kicked amplitude, sign flipped
+   -> where a fringe survives (exponent < 3) the g = 0 shift does not fall with v: it is set by eps/m = (burn rate) x (Compton time), not by v/c
+
+== 7. extrapolation to atom gravimeters with the surviving regime-G window ==
+   surviving window (sim_edge item1_map.npz, G_left): R0 = 4.22e-09 .. 4.22e-05 m; largest allowed lambda 5.62e-13 /s (at R0 = 7.50e-06 m)
+   saturated burn rate of an atom: Gamma_sat = lambda (m/m0)^2 (sim_edge3 audit: Gamma_back = lambda (m/m0)^2 (1 - exp(-dx^2/4R0^2)); arm separation ~ mm >> R0)
+   formula: offset (3/2) Gamma_sat hbar/mc^2; gravity part 3 Gamma_sat (hbar/mc^2)(g T/v_rec); walk/theta(x) coefficients measured up to 2.1 x these -> factor applied
+   Cs-133 (Peters et al. 1999: T = 160 ms; constants recalled): k_eff = 1.474e+07 /m, v_rec = 7.05 mm/s, kappa g T^2 = 3.699e+06 rad, 7 ppb of it = 2.59e-02 rad; hbar/mc^2 = 5.32e-27 s; Gamma_sat <= 9.9e-09 /s (exponent over 2T: 3.2e-09)
+        burn-induced shift: offset 1.6e-34 rad, gravity-dependent part 7.3e-32 rad (second-order part 2.8e-41) = 2.0e-38 of the phase: 30 orders of magnitude below 7 ppb
+   Rb-87 (T = 160 ms assumed; constants recalled): k_eff = 1.611e+07 /m, v_rec = 11.77 mm/s, kappa g T^2 = 4.041e+06 rad, 7 ppb of it = 2.83e-02 rad; hbar/mc^2 = 8.13e-27 s; Gamma_sat <= 4.2e-09 /s (exponent over 2T: 1.4e-09)
+        burn-induced shift: offset 1.1e-34 rad, gravity-dependent part 2.9e-32 rad (second-order part 4.7e-42) = 7.1e-39 of the phase: 30 orders of magnitude below 7 ppb
+   neutron (COW, 1% agreement): Gamma_sat <= 5.6e-13 /s, hbar/mc^2 = 7.01e-25 s -> Gamma_sat x Compton time = 3.9e-37 rad (crystal geometry not simulated; same suppression)
+   the toy run for comparison: eps/m = 5.6e-03 (burn rate 1.7e-3 per tick, Compton time 3.3 ticks), g T / v_rec = 0.20: shifts of 1e-2 rad are what the formula gives

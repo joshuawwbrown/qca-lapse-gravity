@@ -1,0 +1,528 @@
+{
+ "rows": [
+  {
+   "group": "R",
+   "test": "13 existing sim_quantum / sim_burns worlds: PhotonBurnEngine vs Engine / BurnEngine (exact)",
+   "value": "maxdiff=0.0e+00, same leaf counts: True",
+   "threshold": "<=1e-12",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "L",
+   "test": "deterministic T cost: E per hop in every branch and every run (straight path; two-arm superposition)",
+   "value": "1024 runs -> 1 ledger; superposed photon: 1 ledger",
+   "threshold": "one ledger, = E x hops",
+   "result": "PASS",
+   "note": "the cost carries no which-branch information"
+  },
+  {
+   "group": "G",
+   "test": "photon passing a static body: pull from the burn record / pull of dust of mass E on the same cells (exact mean, 64 runs)",
+   "value": "2.000000000",
+   "threshold": "2 (4GEm/bc^3), rel 1e-9",
+   "result": "PASS",
+   "note": "single-run sd / mean = 0.82"
+  },
+  {
+   "group": "G",
+   "test": "pull on a test photon: parallel / across / antiparallel, in units of the pull of dust of the same energy on light",
+   "value": "0.000000000 / 1.000000000 / 4.000000000",
+   "threshold": "0 / 1 / 4, 1e-9",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "G",
+   "test": "same with the blur kernel (5 sites per tick, 1024 runs): mean pull vs reference",
+   "value": "rel diff=1.8e-11",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "G",
+   "test": "matter at rest read by the same meters (dust normalisation): mean pull / (m x ticks x weight)",
+   "value": "1.000000000, on a photon 1.000000000",
+   "threshold": "1, 1",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "variant \"no photon burns\" (rule so far): pull of light on a static body",
+   "value": "0.000 x dust",
+   "threshold": "fails if not 2",
+   "result": "FAILS (as predicted)",
+   "note": "light does not gravitate"
+  },
+  {
+   "group": "G",
+   "test": "variant \"mean-share sourcing\": pull of light on a static body (no record, no noise)",
+   "value": "2.000000000 x dust in 1 run(s)",
+   "threshold": "2",
+   "result": "PASS",
+   "note": "right mean; see N for its signalling"
+  },
+  {
+   "group": "G",
+   "test": "floor-dominated burns (floor 0.05 per site and direction): mean pull after subtracting the floor, 20000 runs (sampled)",
+   "value": "1.000 +- 0.017 of 2 x dust",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": "single-run sd / mean = 2.4"
+  },
+  {
+   "group": "G",
+   "test": "lattice sum for a long straight beam at impact parameter b = 5 cells: pull x b / (energy per cell)",
+   "value": "3.999997",
+   "threshold": "4",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "N",
+   "test": "photon in two far arms, one-cell kernel, kick 0.5: Bob's burn record vs reference, 3 Alice conditions (exact)",
+   "value": "maxdiff=6.9e-18",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "256 records"
+  },
+  {
+   "group": "N",
+   "test": "photon in two far arms, one-cell kernel, kick 0.5: Bob's record, Alice detects early / late / never (exact)",
+   "value": "max TV=1.6e-17",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "N",
+   "test": "photon in two far arms, blur kernel, no kick: Bob's burn record vs reference, 3 Alice conditions (exact)",
+   "value": "maxdiff=1.3e-15",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "32768 records"
+  },
+  {
+   "group": "N",
+   "test": "photon in two far arms, blur kernel, no kick: Bob's record, Alice detects early / late / never (exact)",
+   "value": "max TV=6.8e-16",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "N",
+   "test": "floor-dominated burns (floor 0.2, sE 0.1): Bob's one-cell record vs reference, 3 Alice conditions (exact)",
+   "value": "maxdiff=1.4e-17",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "4096 records"
+  },
+  {
+   "group": "N",
+   "test": "floor-dominated burns: Bob's record, Alice detects early / late / never (exact)",
+   "value": "max TV=1.0e-16",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "burns without the amplitude update: Bob's record, Alice detects at tick 1 vs never (exact)",
+   "value": "TV=0.105",
+   "threshold": "fail if >=0.05",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "mean-share sourcing (gravity reads the shared average): Bob's reading, Alice detects vs never (exact)",
+   "value": "TV=1.000",
+   "threshold": "fail if >=0.05",
+   "result": "FAILS (as predicted)",
+   "note": "signals faster than light"
+  },
+  {
+   "group": "N",
+   "test": "two far arms, blur kernel + kicks, 12 ticks: Bob's burn count, 3 Alice conditions x 50000 (sampled)",
+   "value": "chi2 p=0.227",
+   "threshold": "p>=0.0001",
+   "result": "PASS",
+   "note": "7 pooled bins"
+  },
+  {
+   "group": "N",
+   "test": "two far arms: Bob's burn count vs reference, each condition (sampled)",
+   "value": "worst z=1.81",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "no amplitude update: Bob's burn count, Alice detects at tick 1 vs never, 2 x 50000 (sampled)",
+   "value": "chi2 p=0.0e+00",
+   "threshold": "fail if p<0.0001",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "I",
+   "test": "arms told apart by direction, 3 ticks, s=0.3, E=1.0 (sE=0.3): joint (record, detector) vs reference, 5 phases (exact)",
+   "value": "maxdiff=2.2e-16",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "I",
+   "test": "s=0.3, E=1.0 (sE=0.3): fringe visibility vs predicted back-action (product of per-draw overlaps)",
+   "value": "V=0.343000000, predicted 0.343000000",
+   "threshold": "|dV|<=1e-09",
+   "result": "PASS",
+   "note": "record overlap 0.343000000; D=0.6570, D^2+V^2=0.5493"
+  },
+  {
+   "group": "I",
+   "test": "arms told apart by direction, 3 ticks, s=0.15, E=2.0 (sE=0.3): joint (record, detector) vs reference, 5 phases (exact)",
+   "value": "maxdiff=2.2e-16",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "I",
+   "test": "s=0.15, E=2.0 (sE=0.3): fringe visibility vs predicted back-action (product of per-draw overlaps)",
+   "value": "V=0.343000000, predicted 0.343000000",
+   "threshold": "|dV|<=1e-09",
+   "result": "PASS",
+   "note": "record overlap 0.343000000; D=0.6570, D^2+V^2=0.5493"
+  },
+  {
+   "group": "I",
+   "test": "arms told apart by direction, 3 ticks, s=0.5, E=0.5 (sE=0.25): joint (record, detector) vs reference, 5 phases (exact)",
+   "value": "maxdiff=2.2e-16",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "I",
+   "test": "s=0.5, E=0.5 (sE=0.25): fringe visibility vs predicted back-action (product of per-draw overlaps)",
+   "value": "V=0.421875000, predicted 0.421875000",
+   "threshold": "|dV|<=1e-09",
+   "result": "PASS",
+   "note": "record overlap 0.421875000; D=0.5781, D^2+V^2=0.5122"
+  },
+  {
+   "group": "I",
+   "test": "floor-dominated burns (floor 0.2, s=0.1, E=1.0), arms told apart by direction, 3 ticks: joint vs reference (exact)",
+   "value": "maxdiff=8.3e-17; V=0.960354 (predicted 0.960354)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "I",
+   "test": "floor-dominated burns (floor 0.2, s=0.1, E=2.0), arms told apart by direction, 3 ticks: joint vs reference (exact)",
+   "value": "maxdiff=2.8e-17; V=0.862579 (predicted 0.862579)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "I",
+   "test": "floor-dominated burns: fringe loss grows as energy squared (ln V at 2E / ln V at E)",
+   "value": "3.654",
+   "threshold": "near 4 (exactly 4 only for sE << floor)",
+   "result": "PASS",
+   "note": "with no floor the same ratio is 2 (loss linear in E)"
+  },
+  {
+   "group": "I",
+   "test": "parallel arms, blur kernel, arms 1 row apart, one tick of burns (sE=0.9): joint vs reference, 5 phases (exact)",
+   "value": "maxdiff=8.3e-17; V=0.380926 (predicted 0.380926)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "8 sites"
+  },
+  {
+   "group": "I",
+   "test": "parallel arms, blur kernel, arms 3 rows apart, one tick of burns (sE=0.9): joint vs reference, 5 phases (exact)",
+   "value": "maxdiff=1.7e-16; V=0.315445 (predicted 0.315445)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "10 sites"
+  },
+  {
+   "group": "I",
+   "test": "parallel arms, one-cell kernel, arms 1 row apart, one tick of burns (sE=0.9): joint vs reference, 5 phases (exact)",
+   "value": "maxdiff=8.3e-17; V=0.100000 (predicted 0.100000)",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "2 sites"
+  },
+  {
+   "group": "I",
+   "test": "blurred update: arms inside the blur keep more fringe than arms outside it",
+   "value": "V(1 row)=0.380926 > V(3 rows)=0.315445",
+   "threshold": "V(near) > V(far), both = reference",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "group": "ABL",
+   "test": "no amplitude update, arms told apart by direction: fringes untouched while the record tells the arms apart",
+   "value": "V=1.0000, D=0.6570, D^2+V^2-1=0.432",
+   "threshold": "fail if >=0.05",
+   "result": "FAILS (as predicted)",
+   "note": ""
+  },
+  {
+   "group": "I",
+   "test": "parallel arms 1 row(s) apart, blur kernel, 16 ticks, sE=0.12: P(DE) at 2 phases x 20000 (sampled)",
+   "value": "worst z=1.04",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": "V=0.204+-0.005 (predicted 0.206)"
+  },
+  {
+   "group": "I",
+   "test": "parallel arms 4 row(s) apart, blur kernel, 16 ticks, sE=0.12: P(DE) at 2 phases x 20000 (sampled)",
+   "value": "worst z=2.90",
+   "threshold": "z<=4.0",
+   "result": "PASS",
+   "note": "V=0.143+-0.005 (predicted 0.140)"
+  },
+  {
+   "group": "K",
+   "test": "kicks deflect, one-cell kernel, 4 ticks, kick 0.5: joint (record, final cell and direction) vs Markov reference (exact)",
+   "value": "maxdiff=0.0e+00",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "256 runs, 256 outcomes; still on the straight line: 0.5220"
+  },
+  {
+   "group": "K",
+   "test": "kicks deflect, blur kernel, 2 ticks, kick 1: joint (record, final cell and direction) vs Markov reference (exact)",
+   "value": "maxdiff=5.2e-26",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "59049 runs, 59049 outcomes; still on the straight line: 0.4434"
+  },
+  {
+   "group": "B",
+   "test": "two bosonic photons, two arms, burns in the arms, s=0.2, E=1.0: joint (record, counts) vs Fock reference, 7 phases (exact)",
+   "value": "maxdiff=3.9e-16",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "coincidence fringe (period pi) visibility 0.3600"
+  },
+  {
+   "group": "B",
+   "test": "two bosonic photons, two arms, burns in the arms, s=0.1, E=3.0: joint (record, counts) vs Fock reference, 7 phases (exact)",
+   "value": "maxdiff=1.1e-16",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "coincidence fringe (period pi) visibility 0.1600"
+  },
+  {
+   "group": "B",
+   "test": "same interferometer without burns (bosonic engine as it was): counts vs Fock reference, 6 phases (exact)",
+   "value": "maxdiff=7.8e-16",
+   "threshold": "<=1e-09",
+   "result": "PASS",
+   "note": "coincidence fringe visibility 1.0000"
+  }
+ ],
+ "data": {
+  "regression": {
+   "maxdiff": 0.0,
+   "cases": 13,
+   "leaves_same": true
+  },
+  "ledger": {
+   "ok": true
+  },
+  "gravity_floor": {
+   "mean_over_pred": 0.9996849253154282,
+   "se": 0.016711441921441934
+  },
+  "gravity": {
+   "ratio_static": 2.0000000000284834,
+   "par": 0.0,
+   "perp": 0.9999999999707988,
+   "anti": 3.9999999999700813,
+   "sd_over_mean": 0.8247568611769949,
+   "none": 0.0,
+   "meanshare": 2.0000000000478417,
+   "beam_sum_times_b": 3.9999968757861044
+  },
+  "nosig_exact": {
+   "one-cell kernel, kick 0.5": {
+    "maxdiff": 6.938893903907228e-18,
+    "tv": 1.6479873021779667e-17
+   },
+   "blur kernel, no kick": {
+    "maxdiff": 1.3322676295501878e-15,
+    "tv": 6.830607991646984e-16
+   },
+   "floor": {
+    "maxdiff": 1.3877787807814457e-17,
+    "tv": 1.0097419586828951e-16
+   }
+  },
+  "nosig_ablations": {
+   "noupdate_tv": 0.104625,
+   "meanshare_tv": 1.0
+  },
+  "nosig_sampled": {
+   "chi2_p": 0.22719470471910566,
+   "z": [
+    1.334443713182777,
+    1.307337766718083,
+    1.8065927013698848
+   ],
+   "chi2_p_ablation": 0.0,
+   "counts": {
+    "('nodet', 2, True)": {
+     "0": 32439,
+     "1": 9101,
+     "4": 634,
+     "2": 5504,
+     "3": 2146,
+     "5": 147,
+     "6": 27,
+     "7": 2
+    },
+    "('det', 2, True)": {
+     "3": 2175,
+     "0": 32320,
+     "1": 9265,
+     "2": 5506,
+     "4": 575,
+     "5": 139,
+     "6": 18,
+     "8": 1,
+     "7": 1
+    },
+    "('det', 9, True)": {
+     "0": 32492,
+     "1": 9092,
+     "2": 5493,
+     "3": 2160,
+     "4": 617,
+     "5": 111,
+     "6": 29,
+     "7": 5,
+     "9": 1
+    },
+    "('nodet', 2, False)": {
+     "0": 27241,
+     "1": 16832,
+     "2": 4840,
+     "3": 954,
+     "4": 117,
+     "5": 16
+    },
+    "('det', 2, False)": {
+     "1": 11455,
+     "2": 5144,
+     "0": 31003,
+     "3": 1816,
+     "4": 482,
+     "5": 87,
+     "6": 10,
+     "8": 1,
+     "7": 2
+    }
+   }
+  },
+  "interference": {
+   "s=0.3, E=1.0 (sE=0.3)": {
+    "maxdiff": 2.220446049250313e-16,
+    "V": 0.34299999999999997,
+    "V_ref": 0.3430000000000001,
+    "D": 0.6569999999999999,
+    "duality_ok": true
+   },
+   "s=0.15, E=2.0 (sE=0.3)": {
+    "maxdiff": 2.220446049250313e-16,
+    "V": 0.34299999999999997,
+    "V_ref": 0.3430000000000001,
+    "D": 0.6569999999999999,
+    "duality_ok": true
+   },
+   "s=0.5, E=0.5 (sE=0.25)": {
+    "maxdiff": 2.220446049250313e-16,
+    "V": 0.421875,
+    "V_ref": 0.4218749999999999,
+    "D": 0.578125,
+    "duality_ok": true
+   },
+   "floor": {
+    "V_E": 0.9603539571860112,
+    "V_2E": 0.8625794519203057,
+    "lnV_ratio": 3.654283027313003
+   },
+   "blur": {
+    "blur kernel, arms 1 row apart": {
+     "V": 0.380926,
+     "V_ref": 0.38092600000000004
+    },
+    "blur kernel, arms 3 rows apart": {
+     "V": 0.31544482059999995,
+     "V_ref": 0.31544482060000006
+    },
+    "one-cell kernel, arms 1 row apart": {
+     "V": 0.10000000000000003,
+     "V_ref": 0.09999999999999996
+    }
+   },
+   "ablation": {
+    "V": 1.0,
+    "D": 0.6569999999999999
+   },
+   "sampled": {
+    "1": {
+     "V": 0.20354999999999995,
+     "sV": 0.004895255036767747,
+     "V_ref": 0.20558425303487832,
+     "z": 1.0381829984586832
+    },
+    "4": {
+     "V": 0.14319999999999994,
+     "sV": 0.004947755854930597,
+     "V_ref": 0.13970503971126574,
+     "z": 2.8985665760858783
+    }
+   }
+  },
+  "kicks": {
+   "one-cell kernel, 4 ticks, kick 0.5": {
+    "maxdiff": 0.0,
+    "straight": 0.5220062499999999
+   },
+   "blur kernel, 2 ticks, kick 1": {
+    "maxdiff": 5.169878828456423e-26,
+    "straight": 0.443399873504291
+   }
+  },
+  "bosons": {
+   "s=0.2, E=1.0": {
+    "maxdiff": 3.885780586188048e-16,
+    "V2": 0.3600000000000001
+   },
+   "s=0.1, E=3.0": {
+    "maxdiff": 1.1102230246251565e-16,
+    "V2": 0.15999999999999992
+   },
+   "no burns": {
+    "maxdiff": 7.771561172376096e-16
+   }
+  }
+ },
+ "runtime_s": 262.09600019454956
+}

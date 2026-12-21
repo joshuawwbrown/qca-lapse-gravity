@@ -1,0 +1,65 @@
+== 3a. weak field: f = 1 - U + a2 U^2 + ..., beta = 1/2 + a2 (gamma = 1 by the form of the metric) ==
+   p = 2: a1 = -1, beta = 1 - 1/Us**2, U^3 coefficient differs from the exponential's by Us**(-2)
+   p = 3: a1 = -1, beta = 1, U^3 coefficient differs from the exponential's by -1/Us**3
+   p = 4: a1 = -1, beta = 1, U^3 coefficient differs from the exponential's by 0
+   p = 6: a1 = -1, beta = 1, U^3 coefficient differs from the exponential's by 0
+   p >= 3 keeps beta = 1 exactly (pre-registered): as registered; p = 2 does not, p = 3 changes the U^3 term (the stored c3 of item C is -1/U*^3)
+
+== 3b. strong-field numbers against Schwarzschild; clock stops at r* = 1/U* (isotropic-type radius, GM/c^2) ==
+   exponential reading (no zero): shadow +4.63%, ring frequency -4.42%, damping -4.42%, innermost-orbit frequency -6.92%; light ring r = 2.0000  (stored +4.63, -4.42, -4.42, -6.92)
+   EHT Sgr A* shadow, VLTI prior: -8% +9 -9 (copied from sim_edge2), so the 2-sigma upper edge is +10%
+    U*   r*     p | shadow   ring freq  damping   innermost orbit | light ring r | EHT (VLTI) sigma | inside 2 sigma
+    1.0  1.000  3 |  +20.83%   -17.24%    +5.10%   -27.92%        |  2.8011      |  +3.2            | NO
+    1.0  1.000  4 |  +12.77%   -11.33%   +13.41%   -16.41%        |  2.5155      |  +2.3            | NO
+    1.0  1.000  6 |   +6.96%    -6.51%   +14.75%    -7.99%        |  2.2229      |  +1.7            | yes
+    1.5  0.667  3 |  +10.93%    -9.85%    +2.65%   -15.71%        |  2.3341      |  +2.1            | NO
+    1.5  0.667  4 |   +6.86%    -6.42%    +3.49%    -9.31%        |  2.1586      |  +1.7            | yes
+    1.5  0.667  6 |   +4.90%    -4.67%    -1.15%    -7.02%        |  2.0306      |  +1.4            | yes
+    2.0  0.500  3 |   +7.58%    -7.05%    -0.19%   -11.10%        |  2.1624      |  +1.7            | yes
+    2.0  0.500  4 |   +5.40%    -5.13%    -1.20%    -7.72%        |  2.0576      |  +1.5            | yes
+    2.0  0.500  6 |   +4.68%    -4.47%    -3.78%    -6.94%        |  2.0058      |  +1.4            | yes
+    3.0  0.333  3 |   +5.56%    -5.27%    -2.84%    -8.25%        |  2.0530      |  +1.5            | yes
+    3.0  0.333  4 |   +4.79%    -4.57%    -3.71%    -7.08%        |  2.0121      |  +1.4            | yes
+    3.0  0.333  6 |   +4.63%    -4.43%    -4.36%    -6.92%        |  2.0005      |  +1.4            | yes
+    4.0  0.250  3 |   +5.03%    -4.79%    -3.71%    -7.49%        |  2.0230      |  +1.4            | yes
+    4.0  0.250  4 |   +4.68%    -4.47%    -4.19%    -6.97%        |  2.0039      |  +1.4            | yes
+    4.0  0.250  6 |   +4.63%    -4.42%    -4.41%    -6.92%        |  2.0001      |  +1.4            | yes
+    8.0  0.125  3 |   +4.68%    -4.47%    -4.33%    -6.99%        |  2.0029      |  +1.4            | yes
+    8.0  0.125  4 |   +4.63%    -4.43%    -4.41%    -6.92%        |  2.0002      |  +1.4            | yes
+    8.0  0.125  6 |   +4.63%    -4.42%    -4.42%    -6.92%        |  2.0000      |  +1.4            | yes
+   pre-registered shadow +5.0 +- 0.4% at (U* = 4, p = 3) and +8.5 +- 1.5% at (2, 3): as registered;  (1, 3) outside the EHT 2-sigma edge: as registered
+   smallest U* the EHT 2-sigma edge allows: p = 3: U* >= 1.60 (r* <= 0.626), p = 4: U* >= 1.15 (r* <= 0.869), p = 6: all scanned U* allowed
+
+== 3c. l = 2 ringdown of the model's wave operator A, V = F^2 (6/r^2 - u'^2 - u''), time evolution + matrix pencil (sim_edge2 code) ==
+   exponential       : omega = 0.46422 -0.09212i (+-3.2e-04);  |shift| / |omega| from the stored 0.46422 - 0.09212i: 1.04e-05  (frequency +0.00%, damping +0.00%)
+   U* = 4.0, p = 3   : omega = 0.46280 -0.09270i (+-3.1e-04);  |shift| / |omega| from the stored 0.46422 - 0.09212i: 3.25e-03  (frequency -0.31%, damping +0.62%)
+   U* = 2.0, p = 3   : omega = 0.45342 -0.09561i (+-2.3e-04);  |shift| / |omega| from the stored 0.46422 - 0.09212i: 2.40e-02  (frequency -2.33%, damping +3.79%)
+   U* = 2.0, p = 6   : omega = 0.46391 -0.09162i (+-2.9e-04);  |shift| / |omega| from the stored 0.46422 - 0.09212i: 1.25e-03  (frequency -0.07%, damping -0.54%)
+   pre-registered: U* = 4, p = 3 within 1% of the stored mode (and the exponential rerun reproduces it): as registered
+   the stored +24% against the measured gravitational mode (conflict C6) is therefore unchanged by a zero at U* >= 4.
+
+== 3d. echoes ==
+   (i) a mirror at r* = 1/U* in the unmodified exponential metric (stopped cells that reflect, abrupt stop): round trip from the light ring, 2 Int exp(2/r) dr
+       U* = 1:    8.33 GM/c^3 (plan 8.3) =   2.46 ms for 60 solar masses: as registered
+       U* = 2:   27.22 GM/c^3 (plan 27.0) =   8.05 ms for 60 solar masses: as registered
+       U* = 4:  274.33 GM/c^3 (plan 274.0) =  81.09 ms for 60 solar masses: as registered
+   (ii) the smooth family: hop rate f^2 ~ (r - r*)^2, so light needs a coordinate time ~ A/eps to come within eps of the zero
+       U* = 2, p = 3: one-way time to r* + eps grows as eps^-1.000 (pre-registered -1 +- 0.05): as registered;  A = 1.517 (1/kappa^2 = 1.517, kappa = |df/dr| at r*)
+       with Planck cells and 60 solar masses the last cell is eps = 1.82e-40: eikonal round trip 8.1e+36 s against the age of the universe 4.35e17 s (pre-registered > 1e30 s): as registered
+   (iii) time-domain run, operator A, mirror at r* = 0.5 (tortoise x = -13.61; grid reaches r = 0.5000): largest echo arrives 40.5 GM/c^3 after the largest prompt ringdown (2 |x_wall| = 27.2; pre-registered within 15%): NOT as registered;  echo / prompt ringdown amplitude = 0.25
+       POST-HOC statistic (first peak of the echo minus first peak of the prompt ringdown): 26.7 GM/c^3, inside the registered 15% band.  The registered statistic
+       compared the LARGEST peaks; the echo train builds up for three cycles before it peaks (the space between mirror and light ring rings as a cavity), so it read 13 too long.
+   O3 echo searches [looked up, arXiv:2309.01894, Uchikata et al. 2023]: no significant echoes in the O3 binary-black-hole events (p-values consistent with noise);
+       the abstract gives no amplitude limit, so this is a qualitative comparison: a perfect mirror with an echo this large, 8 to 80 ms after merger for 60 solar masses, is disfavoured, not excluded by a number here.
+
+== 3e. what a stopped cell does to a wave under the staggered coin (rule A, 1D, massless; dispersion sin(omega) = f^2 sin(k)) ==
+   one cell with f = 0 in vacuum: share turned back 1.000000000 -> under rule A a stopped cell is a mirror; it cannot hold a packet
+   ramp f = (x* - x)/200, k0 = 0.1: returned 0.999466; round trip from the top of the ramp 1253 ticks (eikonal with turning point at f^2 = sin k0: 1253, ratio 0.9999); 1% of the packet got as deep as f = 0.300 (turning point f = 0.316); |norm^2 - 1| = 9.5e-15: as registered
+   ramp f = (x* - x)/200, k0 = 0.05: returned 0.999628; round trip from the top of the ramp 1944 ticks (eikonal with turning point at f^2 = sin k0: 1943, ratio 1.0003); 1% of the packet got as deep as f = 0.210 (turning point f = 0.224); |norm^2 - 1| = 2.6e-14: as registered
+   ramp f = (x* - x)/200, k0 = 0.025: returned 0.999915; round trip from the top of the ramp 2923 ticks (eikonal with turning point at f^2 = sin k0: 2916, ratio 1.0024); 1% of the packet got as deep as f = 0.150 (turning point f = 0.158); |norm^2 - 1| = 6.9e-14: as registered
+   pre-registered (returned >= 0.99, delay within 3% of the eikonal, norm to 1e-9): as registered
+   delay against k0: exponent -0.611 (asymptotic law 1.311 x 2 / (kappa sqrt(k0)) gives -0.5): the wave turns back before the stopped cells, sooner for higher frequency
+   ESTIMATE, not simulated (1D law carried to a 60 solar mass core, U* = 2, p = 3, Planck cells, 250 Hz wave): echo after 1.0e+17 s = 3.3 Gyr;
+       it scales as mass / sqrt(frequency).  An echo that late is outside every echo search.  The staggered coin needs a two-colouring, which a tetrahedral mesh lacks (test 5).
+
+(runtime 12 s)

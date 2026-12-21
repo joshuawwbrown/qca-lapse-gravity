@@ -1,0 +1,17 @@
+== C1-P two walkers with the gadget (rho 0.3), unslowed contact phase Phi for opposite movers: R = a_pair / a_free ==
+   th      Phi   ring    E_b/2E0      beta        tail      weight/E   inertia E E_KK/4   free c_eff^2/4   R = a_pair/a_free   kappa = (inertia - 1)/(free - 1)
+   0.05    0.6   3072    0.998375     0.00163     2.7e-09   0.99914    1.02166            1.02238          0.99844             0.9679   (4 s)
+   0.05    0.9   3072    0.996973     0.00303     6.7e-12   0.99780    1.02070            1.02238          0.99616             0.9248   (3 s)
+   0.05    1.2   3072    0.995384     0.00462     3.3e-14   0.99585    1.01935            1.02238          0.99290             0.8646   (4 s)
+   0.025   0.6   6144    0.998956     0.00104     3.2e-08   0.99919    1.01215            1.01266          0.99870             0.9602   (6 s)
+   0.025   0.9   6144    0.998313     0.00169     9.2e-10   0.99834    1.01165            1.01266          0.99735             0.9205   (6 s)
+   code check, (0.05, 0.6): R = 0.99844 against the stored 0.99885 (reg1d.txt) within 0.0002: NOT as registered
+   |R - 1| <= 0.02 at every point (largest 0.00710): as registered
+   kappa in (0.8, 1.1) at every point (0.968, 0.925, 0.865, 0.960, 0.920): as registered
+   th = 0.05: kappa = 1.0260 -34.612 beta;  R = 1.00157 -1.858 beta   (least squares over the three Phi; beta = binding fraction)
+   reading: the pair inherits its constituents' speed shift (kappa near 1) and R - 1 follows the binding fraction with a slope of -1.86.
+   Tails above 1e-4 mean the ring is short for that state (weak binding at small th); those rows are less reliable.
+   arithmetic (toy slope applied to nuclei; d(beta) = 8.6e-4 is the critique's estimate): R - 1 differs by 1.6e-03 between Ti and Pt IF the slope did not shrink with the
+   coin angle.  sim_composite found the ungapped residual shrinking as m^0.9; here the two th values give R - 1 = -0.00156 (th 0.05, Phi 0.6), -0.00384 (th 0.05, Phi 0.9), -0.00710 (th 0.05, Phi 1.2), -0.00130 (th 0.025, Phi 0.6), -0.00265 (th 0.025, Phi 0.9).
+
+c1_pair: 2 of 3 registered comparisons as registered; not: P code check [plan]   (runtime 22 s)

@@ -1,0 +1,104 @@
+== (a) limiting speed.  k = 0: c_eff^2 = E0 E''(0) against c^2 = 4 ==
+   twisted : c_eff^2/c^2 - 1 = -2.361e-02, -5.850e-03, -1.459e-03, -3.646e-04, -9.115e-05, -2.279e-05, -2.333e-06   (th = 0.1, 0.05, 0.025, 0.0125, 0.00625, 0.003125, 0.001)
+   wilson  : c_eff^2/c^2 - 1 = +3.286e-02, +2.238e-02, +1.266e-02, +6.693e-03, +3.438e-03, +1.742e-03, +5.623e-04   (th = 0.1, 0.05, 0.025, 0.0125, 0.00625, 0.003125, 0.001)
+   none    : c_eff^2/c^2 - 1 = -2.361e-02, -5.850e-03, -1.459e-03, -3.646e-04, -9.115e-05, -2.279e-05, -2.333e-06   (th = 0.1, 0.05, 0.025, 0.0125, 0.00625, 0.003125, 0.001)
+   twisted minus no gadget: largest difference 3.2e-08 (<= 1e-06): as registered
+   twisted: |c_eff/c - 1| / th^2 at most 1.187 (<= 2.0): as registered
+   wilson: (c_eff/c - 1)/th = 0.1630, 0.2226, 0.2523, 0.2673, 0.2748, 0.2786, 0.2811 (0.282 +- 0.005 at th <= 0.0125): NOT as registered
+
+   k >> th: group speed against light of the same |k|:  dev(k) = v(k)/v_light(|k|) - sqrt(1 - (E0/E)^2);  even = (dev(k) + dev(-k))/2, odd = (dev(k) - dev(-k))/2
+   twisted  th 0.003125  k 0.03 : even/th -0.0036   odd/(th k) -0.3244   [E(k) - E(-k)]/(th k|k|) -0.6492   light v/2 - 1 = +1.344e-04
+   twisted  th 0.003125  k 0.1  : even/th -0.0036   odd/(th k) -0.3284   [E(k) - E(-k)]/(th k|k|) -0.6599   light v/2 - 1 = +1.481e-03
+   twisted  th 0.003125  k 0.3  : even/th -0.0037   odd/(th k) -0.3096   [E(k) - E(-k)]/(th k|k|) -0.6447   light v/2 - 1 = +1.240e-02
+   twisted  th 0.0125    k 0.03 : even/th -0.0112   odd/(th k) -0.2547   [E(k) - E(-k)]/(th k|k|) -0.5096   light v/2 - 1 = +1.344e-04
+   twisted  th 0.0125    k 0.1  : even/th -0.0142   odd/(th k) -0.3194   [E(k) - E(-k)]/(th k|k|) -0.6417   light v/2 - 1 = +1.481e-03
+   twisted  th 0.0125    k 0.3  : even/th -0.0149   odd/(th k) -0.3088   [E(k) - E(-k)]/(th k|k|) -0.6429   light v/2 - 1 = +1.240e-02
+   wilson   th 0.003125  k 0.03 : even/th +0.2719   odd/(th k) +0.0000   [E(k) - E(-k)]/(th k|k|) +0.0000   light v/2 - 1 = +1.344e-04
+   wilson   th 0.003125  k 0.1  : even/th +0.2687   odd/(th k) +0.0000   [E(k) - E(-k)]/(th k|k|) +0.0000   light v/2 - 1 = +1.481e-03
+   wilson   th 0.003125  k 0.3  : even/th +0.1964   odd/(th k) +0.0000   [E(k) - E(-k)]/(th k|k|) +0.0000   light v/2 - 1 = +1.240e-02
+   wilson   th 0.0125    k 0.03 : even/th +0.2050   odd/(th k) +0.0000   [E(k) - E(-k)]/(th k|k|) +0.0000   light v/2 - 1 = +1.344e-04
+   wilson   th 0.0125    k 0.1  : even/th +0.2503   odd/(th k) +0.0000   [E(k) - E(-k)]/(th k|k|) +0.0000   light v/2 - 1 = +1.481e-03
+   wilson   th 0.0125    k 0.3  : even/th +0.1846   odd/(th k) +0.0000   [E(k) - E(-k)]/(th k|k|) +0.0000   light v/2 - 1 = +1.240e-02
+   twisted: [E(k) - E(-k)]/(th k|k|) for k = 0.03, 0.1: -0.649, -0.660, -0.510, -0.642 (registered (-0.72, -0.6)): NOT as registered
+   twisted: even part / th at most 0.0142 (<= 0.02): as registered;   odd part = -a th |k|, a = 0.324, 0.328, 0.255, 0.319 (registered (0.25, 0.42)): as registered
+   wilson for comparison: even part / th = +0.272, +0.269, +0.196, +0.205, +0.250, +0.185 (the known +0.28 th shift persists at k >> th), odd part 0.
+   light (th = 0): (v/2 - 1)/k^2 at k = 0.02, 0.05: twisted 0.1494, 0.1491;  wilson 0.1494, 0.1491;  no gadget -6.8e-10, 1.7e-10
+   alpha = 0.149 +- 0.004 with either gadget: as registered
+
+== (b) free-fall factor at rest, F = (dlnE0/dln th) c_eff^2/c^2 ==
+   twisted : F - 1 = -2.361e-02, -5.850e-03, -1.459e-03, -3.647e-04, -9.116e-05, -2.279e-05, -2.339e-06
+   wilson  : F - 1 = +3.286e-02, +2.238e-02, +1.266e-02, +6.693e-03, +3.438e-03, +1.742e-03, +5.623e-04
+   none    : F - 1 = -2.361e-02, -5.850e-03, -1.459e-03, -3.647e-04, -9.116e-05, -2.279e-05, -2.339e-06
+   twisted: |F - 1|/th^2 at most 2.361 (<= 3.0): as registered;   wilson (F - 1)/th at th <= 0.0125: 0.5355, 0.5501, 0.5573, 0.5623 (0.5646 to 2 %): NOT as registered
+   moving packets: g(k) = (dE/dth)(k) E(k) / (16 th)  (1 for E^2 = E_light^2 + 16 th^2);  even and odd parts in +-k
+   twisted th 0.003125  k 0.03 : even - 1 = -5.251e-04,  odd = -3.581e-04 = -0.012 |k|
+   twisted th 0.003125  k 0.1  : even - 1 = -5.843e-03,  odd = -1.323e-02 = -0.132 |k|
+   twisted th 0.0125    k 0.03 : even - 1 = -5.253e-04,  odd = -8.959e-05 = -0.003 |k|
+   twisted th 0.0125    k 0.1  : even - 1 = -5.845e-03,  odd = -3.310e-03 = -0.033 |k|
+   odd part / |k| within [-1, 1]: as registered
+   reading: a packet moving along +x and one along -x are pulled differently by a relative amount of order |k| at equal energy in the 1D sigma_y version
+   (the odd term is 'th k|k|', so its th-derivative is of the same relative order as the mass term's); this is a property of the 1D stand-in.
+
+== (c) doubler gaps: local minima of E(k) other than k = 0, and the smallest E outside |k| < pi/4 ==
+   twisted  rho 0.1: smallest E outside the box at th = 0, 0.0125, 0.05: 0.4000, 0.4029, 0.4443;  other local minima at th = 0.0125 (k/pi: E): -1.00: 0.403;  band top 2.945
+   twisted  rho 0.2: smallest E outside the box at th = 0, 0.0125, 0.05: 0.8000, 0.8011, 0.8176;  other local minima at th = 0.0125 (k/pi: E): -1.00: 0.801;  band top 2.779
+   twisted  rho 0.3: smallest E outside the box at th = 0, 0.0125, 0.05: 1.1867, 1.1809, 1.1677;  other local minima at th = 0.0125 (k/pi: E): -0.89: 1.181, +0.90: 1.193;  band top 2.658
+   twisted  rho 0.4: smallest E outside the box at th = 0, 0.0125, 0.05: 1.2427, 1.2331, 1.2063;  other local minima at th = 0.0125 (k/pi: E): -0.77: 1.233, +0.77: 1.253;  band top 2.583
+   wilson   rho 0.1: smallest E outside the box at th = 0, 0.0125, 0.05: 0.4000, 0.4500, 0.6000;  other local minima at th = 0.0125 (k/pi: E): none;  band top 2.922
+   wilson   rho 0.2: smallest E outside the box at th = 0, 0.0125, 0.05: 0.8000, 0.8500, 1.0000;  other local minima at th = 0.0125 (k/pi: E): none;  band top 2.755
+   wilson   rho 0.3: smallest E outside the box at th = 0, 0.0125, 0.05: 1.1867, 1.2271, 1.3348;  other local minima at th = 0.0125 (k/pi: E): -0.88: 1.227, +0.88: 1.227;  band top 2.635
+   wilson   rho 0.4: smallest E outside the box at th = 0, 0.0125, 0.05: 1.2427, 1.2614, 1.3112;  other local minima at th = 0.0125 (k/pi: E): -0.77: 1.261, +0.77: 1.261;  band top 2.560
+   rho 0.3: twisted against wilson differ by at most 12.52% (<= 2 %) and the lowest doubler energy is 1.168 (>= 0.4): NOT as registered
+
+== 3D four-component palindromic tick + twisted gadget (k-space only; vendor/e_tick3d.py) ==
+   (100): spin-branch split / (th k^2) = 0.1413, 0.1478, 0.0925, 0.1391 (th 0.003125, 0.0125 x k 0.03, 0.1);  E(k) - E(-k) per branch at most 0.0e+00;  light alpha +0.1494, +0.1491;  light's own branch split at most 2.2e-16
+   (110): spin-branch split / (th k^2) = 0.0706, 0.0739, 0.0462, 0.0695 (th 0.003125, 0.0125 x k 0.03, 0.1);  E(k) - E(-k) per branch at most 0.0e+00;  light alpha -0.4105, -0.4113;  light's own branch split at most 3.6e-06
+   (111): spin-branch split / (th k^2) = 0.0471, 0.0491, 0.0308, 0.0462 (th 0.003125, 0.0125 x k 0.03, 0.1);  E(k) - E(-k) per branch at most 3.0e-10;  light alpha -0.5970, -0.5976;  light's own branch split at most 2.4e-06
+   splits 0.15 / 0.075 / 0.049 th k^2 within 10 %: NOT as registered
+   reading: in 3D the twisted term does not make E(k) odd; it splits the two spin states of a massive walker by s th k^2 (helicity-like), light stays unsplit.
+   ADDED after the first run (results/f2_band_firstrun.txt), because light's alpha came out NEGATIVE on (110) and (111): alpha over all directions, th = 0
+   pal         : alpha(100) +0.0000, (110) -0.5001, (111) -0.6668;  over 4000 directions: max -0.0004, min -0.6667, mean -0.4001, share of the sky with alpha > 0: 0.000
+   pal+twisted : alpha(100) +0.1494, (110) -0.4105, (111) -0.5970;  over 4000 directions: max +0.1495, min -0.5968, mean -0.2917, share of the sky with alpha > 0: 0.116
+   pal+wilson  : alpha(100) +0.1494, (110) -0.4105, (111) -0.5970;  over 4000 directions: max +0.1495, min -0.5968, mean -0.2917, share of the sky with alpha > 0: 0.116
+   reading: the palindromic tick alone already makes light slower than c off axis (alpha -0.50 on (110), -0.67 on (111)); the gadget adds +0.149 on the axes.
+   A charged walker can outrun soft light only where alpha > 0 (cones around the six axes); elsewhere high-energy light is SLOWER, which time-of-flight bounds (LHAASO) see.
+
+== cosmic-ray momenta (arithmetic on the measured band; constants typed from memory in common.py) ==
+   t_Planck 5.3912e-44 s, E_Planck 1.2209e+28 eV, proton 9.38272e+08 eV.  Units: k = E tick / (2 hbar), th_N = m c^2 tick / (4 hbar).
+   Observed (checked on the web during this run): Telescope Array 'Amaterasu' 2.44e20 eV (arXiv:2311.14231); Fly's Eye 1991 (3.2 +- 0.9)e20 eV.
+   Composition of these events is not known; a proton is the most constraining case and iron (A = 56) the least.
+   code check, 60-digit tick against bandlib at two points: 5.6e-17
+   Planck tick: th_N = 1.921e-20;  a 1e+20 eV proton has k = 4.095e-09 per cell.
+      speed over soft light at that k (direct 60-digit band): twisted +2.506e-18, wilson +2.512e-18;  light of the same k: +2.507e-18
+      twisted, v(+k) against v(-k): half-difference / c = -2.61e-29  (the odd term; 0.33 th_N k = 2.60e-29)
+      proton group speed reaches soft light's at E = 6.473e+18 eV (twisted, direct), 5.697e+18 eV (wilson, direct);  formula (2/alpha)^(1/4) sqrt(m c^2 hbar/tick) = 6.474e+18 eV
+   cell 8e-28 m: th_N = 1.902e-12;  a 1e+20 eV proton has k = 4.054e-01 per cell.
+      speed over soft light at that k (direct 60-digit band): twisted +2.110e-02, wilson +2.110e-02;  light of the same k: +2.110e-02
+      twisted, v(+k) against v(-k): half-difference / c = -2.31e-13  (the odd term; 0.33 th_N k = 2.54e-13)
+      proton group speed reaches soft light's at E = 6.506e+14 eV (twisted, direct), 5.726e+14 eV (wilson, direct);  formula (2/alpha)^(1/4) sqrt(m c^2 hbar/tick) = 6.507e+14 eV
+   Planck tick: threshold 6.47e+18 eV in [6.0e+18, 7.0e+18]: as registered;   direct against formula -0.01% (<= 2 %): as registered
+   the plan's 7-9e18 eV: NOT as registered  (its script multiplies (2/alpha)^(1/4) by sqrt(m 2 E_Planck); with k = E tick/2 hbar the factor is sqrt(m E_Planck))
+   twisted gadget's own terms at 1e20 eV, Planck tick: 1D odd term |dv/c| = 2.6e-29;  3D spin split dv/c = s th k = 1.2e-29   (< 1e-26): as registered
+   What fails is common to both gadgets: light's alpha k^2.  Above the threshold a charged walker would be faster than soft light and radiate
+   (vacuum Cherenkov); cosmic rays of energy E_obs exist, so the threshold must lie above E_obs:  tick <= t_Planck (E_th(Planck tick) / E_obs)^2 x (m / m_p).
+      E_obs = 1e20 eV (plan): proton: tick <= 4.19e-03 t_Planck (cell <= 3.4e-38 m);  iron: tick <= 2.35e-01 t_Planck;  or, at a Planck tick, alpha <= 2.6e-06 (proton), 8.2e-03 (iron)
+      E_obs = 2.44e20 eV (Amaterasu): proton: tick <= 7.04e-04 t_Planck (cell <= 5.7e-39 m);  iron: tick <= 3.94e-02 t_Planck;  or, at a Planck tick, alpha <= 7.4e-08 (proton), 2.3e-04 (iron)
+      E_obs = 3.2e20 eV (Fly's Eye): proton: tick <= 4.09e-04 t_Planck (cell <= 3.3e-39 m);  iron: tick <= 2.29e-02 t_Planck;  or, at a Planck tick, alpha <= 2.5e-08 (proton), 7.8e-05 (iron)
+   1e20 eV protons: tick <= 4.19e-03 t_Planck in [0.0035, 0.005]: as registered;   alpha <= 2.62e-06 in (2e-06, 3.5e-06): as registered
+   For scale: the LHAASO cell bound is 8e-28 m = a tick of 9.90e+07 t_Planck; there the threshold is 6.51e+14 eV.
+   Finding 13's 128-bit window needs a tick >= 2^21.5 t_Planck; this bound asks for a tick below t_Planck.  Both cannot hold with alpha = 0.149.
+   In 3D (palindromic + twisted) alpha > 0 on 11.6% of directions (largest +0.149, on the axes), so the bound above applies to cosmic rays arriving within
+   those cones; it is evaded only if every observed event above the threshold came from the other 88.4% of the lattice's sky.  The largest |alpha| is 0.60
+   (subluminal, on (111)): a time-of-flight bound derived with 0.149 tightens by sqrt(0.60/0.149) = 2.0 in cell size.
+   Caveats: the toy has no charge or photon emission; this is the kinematic condition only, with the standard coupling assumed.  The 1e-23 Coleman-Glashow
+   scale in OBSERVATIONS.md is recalled, not checked.  alpha is the on-axis value; 3D values per direction are in the table above.
+
+== kinematic check in the band (no expansion): smallest k with E(k) - E(k - q) = E_light(q) for some q > 0, against the k where v = 2 ==
+   twisted  th 0.001: emission opens at k = 0.06118;  v = 2 at k = 0.06112;  (2/alpha)^(1/4) sqrt(th) = 0.06049
+   twisted  th 0.01: emission opens at k = 0.19989;  v = 2 at k = 0.19969;  (2/alpha)^(1/4) sqrt(th) = 0.19128
+   wilson   th 0.001: emission opens at k = 0.05338;  v = 2 at k = 0.05333;  (2/alpha)^(1/4) sqrt(th) = 0.06049
+   wilson   th 0.01: emission opens at k = 0.17166;  v = 2 at k = 0.17149;  (2/alpha)^(1/4) sqrt(th) = 0.19128
+   emission threshold = speed threshold within 2 %: as registered
+   (wilson's threshold is lower than the formula because its +0.28 th speed shift adds to alpha k^2.)
+
+f2_band: 13 of 19 registered comparisons as registered; not: M1 wilson first-order shift 0.282 th [mine]; P2 odd term -0.66 th k|k| [plan]; M3 wilson free-fall shift 0.5646 th [mine]; M4 twisted gaps the doublers like wilson [mine]; P3 3D spin-branch splitting [plan]; P5 critique arithmetic 7-9e18 eV [plan]   (runtime 1 s)

@@ -1,0 +1,40 @@
+{
+ "poisson": {
+  "points": 300,
+  "delaunay_tets": 2001,
+  "start_tets": 48024,
+  "start_vertices": 8604,
+  "original_edge_valence_hist": [
+   0,
+   0,
+   0,
+   275,
+   522,
+   608,
+   476,
+   249,
+   107,
+   49,
+   10,
+   3,
+   2
+  ],
+  "original_edge_valence_mean": 5.217731421121251
+ },
+ "kuhn3": {
+  "cubes": 27,
+  "start_tets": 162
+ },
+ "kuhn6": {
+  "cubes": 216,
+  "start_tets": 1296
+ },
+ "kuhn6_ph": {
+  "cubes": 216,
+  "start_tets": 1296
+ },
+ "rawdel": {
+  "points": 3000,
+  "start_tets": 20243
+ }
+}

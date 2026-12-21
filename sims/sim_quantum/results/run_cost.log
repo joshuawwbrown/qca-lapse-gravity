@@ -1,0 +1,122 @@
+C1 done 0.060643911361694336
+C2 done 0.19417524337768555
+C3 done 115.56179738044739
+C4 done 115.89437532424927
+C1 T1 beam splitter             {'peak_amps': 2, 'peak_packets': 2, 'peak_board': 2, 'max_wipe': 1, 'copy_ticks': 11, 'merges': 0, 'leaves': 2}
+C1 T2 MZ                        {'peak_amps': 2, 'peak_packets': 2, 'peak_board': 1, 'max_wipe': 1, 'copy_ticks': 30, 'merges': 0, 'leaves': 1}
+C1 T2 MZ + full marker          {'peak_amps': 4, 'peak_packets': 4, 'peak_board': 2, 'max_wipe': 1, 'copy_ticks': 150, 'merges': 1, 'leaves': 2}
+C1 T2 eraser (delayed)          {'peak_amps': 4, 'peak_packets': 4, 'peak_board': 2, 'max_wipe': 1, 'copy_ticks': 72, 'merges': 1, 'leaves': 2}
+C1 T2 4 weak markers            {'peak_amps': 32, 'peak_packets': 10, 'peak_board': 2, 'max_wipe': 1, 'copy_ticks': 492, 'merges': 4, 'leaves': 2}
+C1 T3 Bell A-first              {'peak_amps': 2, 'peak_packets': 4, 'peak_board': 2, 'max_wipe': 1, 'copy_ticks': 28, 'merges': 0, 'leaves': 4}
+C1 T3 Bell equal                {'peak_amps': 4, 'peak_packets': 4, 'peak_board': 4, 'max_wipe': 1, 'copy_ticks': 28, 'merges': 0, 'leaves': 4}
+C1 T3b Bell, Bob MZ             {'peak_amps': 4, 'peak_packets': 6, 'peak_board': 2, 'max_wipe': 1, 'copy_ticks': 48, 'merges': 0, 'leaves': 4}
+C1 T4 GHZ (2,5,8)               {'peak_amps': 8, 'peak_packets': 6, 'peak_board': 2, 'max_wipe': 1, 'copy_ticks': 45, 'merges': 0, 'leaves': 4}
+C1 T5 nested                    {'peak_amps': 3, 'peak_packets': 3, 'peak_board': 2, 'max_wipe': 1, 'copy_ticks': 48, 'merges': 0, 'leaves': 3}
+C1 T8 swap (CNOT)               {'peak_amps': 4, 'peak_packets': 4, 'peak_board': 4, 'max_wipe': 1, 'copy_ticks': 57, 'merges': 1, 'leaves': 16}
+C1 T8 swap (linear, bosonic)    {'peak_amps': 6, 'peak_packets': 7, 'peak_board': 4, 'max_wipe': 1, 'copy_ticks': 73, 'merges': 1, 'leaves': 24}
+C2 gc=True env=0 photons=300 detections=149 open_end=0 closed_resolved=149 dormant_closed=151 peak_open=14 max_amps=2 reads/tick=21.1 peak_board=1 wipe=[1] life_det mean=14.0 life_dorm mean=14.0 runtime=0.03s
+C2 gc=False env=0 photons=300 detections=149 open_end=151 closed_resolved=149 dormant_closed=0 peak_open=160 max_amps=2 reads/tick=19.7 peak_board=1 wipe=[1] life_det mean=14.0 life_dorm mean=na runtime=0.07s
+C2 gc=True env=2 photons=100 detections=53 open_end=1 closed_resolved=0 dormant_closed=0 peak_open=3 max_amps=58 reads/tick=10.5 peak_board=1 wipe=[1] life_det mean=na life_dorm mean=na runtime=0.13s
+C3 n= 0 sup=False both=False fac=False peak_amps=     1 peak_packets=  1 t=0.000s
+C3 n= 0 sup=False both=False fac=True  peak_amps=     1 peak_packets=  1 t=0.000s
+C3 n= 0 sup=True  both=False fac=False peak_amps=     2 peak_packets=  2 t=0.000s
+C3 n= 0 sup=True  both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.000s
+C3 n= 0 sup=True  both=True  fac=False peak_amps=     2 peak_packets=  2 t=0.000s
+C3 n= 0 sup=True  both=True  fac=True  peak_amps=     2 peak_packets=  2 t=0.000s
+C3 n= 1 sup=False both=False fac=False peak_amps=     2 peak_packets=  3 t=0.001s
+C3 n= 1 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.001s
+C3 n= 1 sup=True  both=False fac=False peak_amps=     3 peak_packets=  4 t=0.001s
+C3 n= 1 sup=True  both=False fac=True  peak_amps=     3 peak_packets=  4 t=0.003s
+C3 n= 1 sup=True  both=True  fac=False peak_amps=     4 peak_packets=  6 t=0.001s
+C3 n= 1 sup=True  both=True  fac=True  peak_amps=     4 peak_packets=  6 t=0.001s
+C3 n= 2 sup=False both=False fac=False peak_amps=     4 peak_packets=  5 t=0.001s
+C3 n= 2 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.002s
+C3 n= 2 sup=True  both=False fac=False peak_amps=     5 peak_packets=  6 t=0.001s
+C3 n= 2 sup=True  both=False fac=True  peak_amps=     5 peak_packets=  6 t=0.001s
+C3 n= 2 sup=True  both=True  fac=False peak_amps=     8 peak_packets= 10 t=0.003s
+C3 n= 2 sup=True  both=True  fac=True  peak_amps=     8 peak_packets= 10 t=0.003s
+C3 n= 3 sup=False both=False fac=False peak_amps=     8 peak_packets=  7 t=0.004s
+C3 n= 3 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.002s
+C3 n= 3 sup=True  both=False fac=False peak_amps=     9 peak_packets=  8 t=0.001s
+C3 n= 3 sup=True  both=False fac=True  peak_amps=     9 peak_packets=  8 t=0.002s
+C3 n= 3 sup=True  both=True  fac=False peak_amps=    16 peak_packets= 14 t=0.007s
+C3 n= 3 sup=True  both=True  fac=True  peak_amps=    16 peak_packets= 14 t=0.005s
+C3 n= 4 sup=False both=False fac=False peak_amps=    16 peak_packets=  9 t=0.009s
+C3 n= 4 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.003s
+C3 n= 4 sup=True  both=False fac=False peak_amps=    17 peak_packets= 10 t=0.002s
+C3 n= 4 sup=True  both=False fac=True  peak_amps=    17 peak_packets= 10 t=0.004s
+C3 n= 4 sup=True  both=True  fac=False peak_amps=    32 peak_packets= 18 t=0.020s
+C3 n= 4 sup=True  both=True  fac=True  peak_amps=    32 peak_packets= 18 t=0.013s
+C3 n= 5 sup=False both=False fac=False peak_amps=    32 peak_packets= 11 t=0.022s
+C3 n= 5 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.004s
+C3 n= 5 sup=True  both=False fac=False peak_amps=    33 peak_packets= 12 t=0.005s
+C3 n= 5 sup=True  both=False fac=True  peak_amps=    33 peak_packets= 12 t=0.008s
+C3 n= 5 sup=True  both=True  fac=False peak_amps=    64 peak_packets= 22 t=0.049s
+C3 n= 5 sup=True  both=True  fac=True  peak_amps=    64 peak_packets= 22 t=0.022s
+C3 n= 6 sup=False both=False fac=False peak_amps=    64 peak_packets= 13 t=0.064s
+C3 n= 6 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.004s
+C3 n= 6 sup=True  both=False fac=False peak_amps=    65 peak_packets= 14 t=0.009s
+C3 n= 6 sup=True  both=False fac=True  peak_amps=    65 peak_packets= 14 t=0.014s
+C3 n= 6 sup=True  both=True  fac=False peak_amps=   128 peak_packets= 26 t=0.124s
+C3 n= 6 sup=True  both=True  fac=True  peak_amps=   128 peak_packets= 26 t=0.046s
+C3 n= 7 sup=False both=False fac=False peak_amps=   128 peak_packets= 15 t=0.154s
+C3 n= 7 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.005s
+C3 n= 7 sup=True  both=False fac=False peak_amps=   129 peak_packets= 16 t=0.018s
+C3 n= 7 sup=True  both=False fac=True  peak_amps=   129 peak_packets= 16 t=0.025s
+C3 n= 7 sup=True  both=True  fac=False peak_amps=   256 peak_packets= 30 t=0.318s
+C3 n= 7 sup=True  both=True  fac=True  peak_amps=   256 peak_packets= 30 t=0.102s
+C3 n= 8 sup=False both=False fac=False peak_amps=   256 peak_packets= 17 t=0.393s
+C3 n= 8 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.007s
+C3 n= 8 sup=True  both=False fac=False peak_amps=   257 peak_packets= 18 t=0.046s
+C3 n= 8 sup=True  both=False fac=True  peak_amps=   257 peak_packets= 18 t=0.063s
+C3 n= 8 sup=True  both=True  fac=False peak_amps=   512 peak_packets= 34 t=0.957s
+C3 n= 8 sup=True  both=True  fac=True  peak_amps=   512 peak_packets= 34 t=0.270s
+C3 n= 9 sup=False both=False fac=False peak_amps=   512 peak_packets= 19 t=0.919s
+C3 n= 9 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.008s
+C3 n= 9 sup=True  both=False fac=False peak_amps=   513 peak_packets= 20 t=0.102s
+C3 n= 9 sup=True  both=False fac=True  peak_amps=   513 peak_packets= 20 t=0.139s
+C3 n= 9 sup=True  both=True  fac=False peak_amps=  1024 peak_packets= 38 t=2.042s
+C3 n= 9 sup=True  both=True  fac=True  peak_amps=  1024 peak_packets= 38 t=0.510s
+C3 n=10 sup=False both=False fac=False peak_amps=  1024 peak_packets= 21 t=2.163s
+C3 n=10 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.007s
+C3 n=10 sup=True  both=False fac=False peak_amps=  1025 peak_packets= 22 t=0.198s
+C3 n=10 sup=True  both=False fac=True  peak_amps=  1025 peak_packets= 22 t=0.254s
+C3 n=10 sup=True  both=True  fac=False peak_amps=  2048 peak_packets= 42 t=5.655s
+C3 n=10 sup=True  both=True  fac=True  peak_amps=  2048 peak_packets= 42 t=1.390s
+C3 n=11 sup=False both=False fac=False peak_amps=  2048 peak_packets= 23 t=5.007s
+C3 n=11 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.010s
+C3 n=11 sup=True  both=False fac=False peak_amps=  2049 peak_packets= 24 t=0.524s
+C3 n=11 sup=True  both=False fac=True  peak_amps=  2049 peak_packets= 24 t=0.729s
+C3 n=11 sup=True  both=True  fac=False peak_amps=  4096 peak_packets= 46 t=12.619s
+C3 n=11 sup=True  both=True  fac=True  peak_amps=  4096 peak_packets= 46 t=3.138s
+C3 n=12 sup=False both=False fac=False peak_amps=  4096 peak_packets= 25 t=9.857s
+C3 n=12 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.009s
+C3 n=12 sup=True  both=False fac=False peak_amps=  4097 peak_packets= 26 t=1.088s
+C3 n=12 sup=True  both=False fac=True  peak_amps=  4097 peak_packets= 26 t=1.399s
+C3 n=12 sup=True  both=True  fac=False peak_amps=  8192 peak_packets= 50 t=28.897s
+C3 n=12 sup=True  both=True  fac=True  peak_amps=  8192 peak_packets= 50 t=6.482s
+C3 n=13 sup=False both=False fac=False peak_amps=  8192 peak_packets= 27 t=26.173s
+C3 n=13 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.013s
+C3 n=13 sup=True  both=False fac=False peak_amps=  8193 peak_packets= 28 t=2.458s
+C3 n=13 sup=True  both=False fac=True  peak_amps=  8193 peak_packets= 28 t=3.549s
+C3 n=14 sup=False both=False fac=False peak_amps= 16384 peak_packets= 29 t=56.968s
+C3 n=14 sup=False both=False fac=True  peak_amps=     2 peak_packets=  2 t=0.014s
+C3 n=14 sup=True  both=False fac=False peak_amps= 16385 peak_packets= 30 t=5.196s
+C3 n=14 sup=True  both=False fac=True  peak_amps= 16385 peak_packets= 30 t=7.490s
+C4 n_env=0 fac=False peak_amps=2 peak_packets=2 open_end=0 end_amps=0 merges=0 t=0.00s dets={'P:DE': 40}
+C4 n_env=0 fac=True  peak_amps=2 peak_packets=2 open_end=0 end_amps=0 merges=0 t=0.00s dets={'P:DE': 40}
+C4 n_env=1 fac=False peak_amps=32 peak_packets=10 open_end=1 end_amps=1 merges=40 t=0.02s dets={'P:DE': 35, 'P:DN': 5}
+C4 n_env=1 fac=True  peak_amps=32 peak_packets=10 open_end=1 end_amps=1 merges=40 t=0.03s dets={'P:DE': 35, 'P:DN': 5}
+C4 n_env=2 fac=False peak_amps=60 peak_packets=12 open_end=1 end_amps=2 merges=41 t=0.06s dets={'P:DE': 34, 'P:DN': 6}
+C4 n_env=2 fac=True  peak_amps=60 peak_packets=12 open_end=1 end_amps=2 merges=41 t=0.08s dets={'P:DE': 34, 'P:DN': 6}
+C4 n_env=3 fac=False peak_amps=128 peak_packets=14 open_end=1 end_amps=4 merges=42 t=0.20s dets={'P:DE': 35, 'P:DN': 5}
+C4 n_env=3 fac=True  peak_amps=128 peak_packets=14 open_end=1 end_amps=4 merges=42 t=0.23s dets={'P:DE': 35, 'P:DN': 5}
+C4 n_env=4 fac=False peak_amps=256 peak_packets=16 open_end=1 end_amps=8 merges=43 t=0.43s dets={'P:DN': 16, 'P:DE': 24}
+C4 n_env=4 fac=True  peak_amps=256 peak_packets=16 open_end=1 end_amps=8 merges=43 t=0.54s dets={'P:DN': 16, 'P:DE': 24}
+C4 n_env=5 fac=False peak_amps=512 peak_packets=18 open_end=1 end_amps=16 merges=44 t=1.13s dets={'P:DN': 14, 'P:DE': 26}
+C4 n_env=5 fac=True  peak_amps=512 peak_packets=18 open_end=1 end_amps=16 merges=44 t=1.44s dets={'P:DN': 14, 'P:DE': 26}
+C4 n_env=6 fac=False peak_amps=1024 peak_packets=20 open_end=1 end_amps=32 merges=45 t=2.81s dets={'P:DN': 16, 'P:DE': 24}
+C4 n_env=6 fac=True  peak_amps=1024 peak_packets=20 open_end=1 end_amps=32 merges=45 t=3.32s dets={'P:DN': 16, 'P:DE': 24}
+C4 n_env=8 fac=False peak_amps=4096 peak_packets=24 open_end=1 end_amps=128 merges=47 t=15.64s dets={'P:DN': 21, 'P:DE': 19}
+C4 n_env=8 fac=True  peak_amps=4096 peak_packets=24 open_end=1 end_amps=128 merges=47 t=17.32s dets={'P:DN': 21, 'P:DE': 19}
+runtime 115.90011596679688

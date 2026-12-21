@@ -1,0 +1,13 @@
+reflect  q 0.025: mesh 1024 x 1920, sigma_tot 0.9990, sigma_tr 0.9777, out of the Gamma valley 0.989, below the start row 4.74e-04, |norm-1| 0.0e+00, 36 s
+T24      q 0.025: mesh 1024 x 1920, sigma_tot 0.4476, sigma_tr 0.4392, out of the Gamma valley 0.985, below the start row 2.10e-04, |norm-1| 0.0e+00, 34 s
+W16r     q 0.025: mesh 1024 x 1920, sigma_tot 0.0057, sigma_tr 0.0057, out of the Gamma valley 0.012, below the start row 3.02e-06, |norm-1| 2.2e-16, 32 s
+Y        q 0.050: mesh 512 x 960, sigma_tot 0.0471, sigma_tr 0.0409, out of the Gamma valley 0.868, below the start row 3.80e-05, |norm-1| 0.0e+00, 3 s
+W16      q 0.050: mesh 512 x 960, sigma_tot 0.0057, sigma_tr 0.0030, out of the Gamma valley 0.011, below the start row 2.13e-06, |norm-1| 2.2e-16, 5 s
+reflect  q 0.100: mesh 256 x 480, sigma_tot 0.9961, sigma_tr 0.9223, out of the Gamma valley 0.955, below the start row 1.75e-03, |norm-1| 0.0e+00, 1 s
+T24      q 0.100: mesh 256 x 480, sigma_tot 0.3824, sigma_tr 0.3235, out of the Gamma valley 0.941, below the start row 5.38e-04, |norm-1| 0.0e+00, 1 s
+W16r     q 0.100: mesh 256 x 480, sigma_tot 0.0211, sigma_tr 0.0207, out of the Gamma valley 0.014, below the start row 4.37e-05, |norm-1| 2.2e-16, 1 s
+Y        q 0.200: mesh 128 x 240, sigma_tot 0.0993, sigma_tr 0.0738, out of the Gamma valley 0.729, below the start row 2.57e-04, |norm-1| 1.1e-16, 0 s
+W16      q 0.200: mesh 128 x 240, sigma_tot 0.0189, sigma_tr 0.0090, out of the Gamma valley 0.016, below the start row 2.48e-05, |norm-1| 0.0e+00, 0 s
+reflect  q 0.400: mesh 128 x 120, sigma_tot 0.9922, sigma_tr 0.7803, out of the Gamma valley 0.817, below the start row 2.79e-03, |norm-1| 2.2e-16, 0 s
+T24      q 0.400: mesh 128 x 120, sigma_tot 0.4701, sigma_tr 0.1214, out of the Gamma valley 0.864, below the start row 1.17e-05, |norm-1| 3.3e-16, 0 s
+W16r     q 0.400: mesh 128 x 120, sigma_tot 0.0352, sigma_tr 0.0336, out of the Gamma valley 0.019, below the start row 1.45e-04, |norm-1| 1.1e-16, 0 s
