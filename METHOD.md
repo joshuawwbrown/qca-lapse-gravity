@@ -14,7 +14,7 @@ in a simulation ("theater"), and the interesting rules are the ones that also pr
    what changed in `results/run_notes.txt`. Every folder has `run_all.sh` that reproduces every number.
 6. **Review.** Report plainly what failed. A failed guess gets the smallest rescue that passes, and the rescue is
    itself tested.
-7. **Record.** Update `RULES.md`, `HISTORY.md` and the open problems.
+7. **Record.** Update `RULES.md`, `docs/findings_log.md` and the open problems.
 
 ## House rules for simulations
 - Only norm-preserving local maps for amplitudes (an ablation that breaks this always fails something).

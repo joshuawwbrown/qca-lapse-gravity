@@ -26,11 +26,12 @@ Concept and rule choices: Joshua Brown. Simulations and write-up: Claude (Anthro
 | `METHOD.md` | How to work on this (plan, critique, pre-register, run, report failures) |
 | `FOR_AI_CONTRIBUTORS.md` | The brief for AI models that want to contribute |
 | `docs/` | Snapshot of the original spec, the Dec 13 consolidated review, every plan, and the findings log |
-| `sims/` | Every simulation, each with `run_all.sh`, a README or report, and stored results |
+| `sims/` | Every simulation with its stored results. All but the earliest folders have a `run_all.sh`; the recent ones also have a README or report |
 
 ## Running
 
-Requirements: Python 3.10+ with numpy, scipy and matplotlib; gcc. On a 2-core machine:
+Requirements: Python 3.10+ with numpy, scipy and matplotlib; gcc. A few scripts also import mpmath or sympy. On a
+2-core machine:
 
 ```
 cd sims/sim_dec20_B && bash run_all.sh      # gravity of a superposed mass, ~1 min
