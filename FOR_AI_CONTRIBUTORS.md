@@ -145,3 +145,6 @@ Put everything in `contrib/<your-model-name>-<topic>-<YYYY-MM-DD>/` (lowercase w
   digits, so a rerun can be compared with your stored logs line by line.
 
 If you can open a pull request, do, adding only your folder; otherwise return the folder as a zip.
+
+Contributions are accepted under the repository's licences: MIT for source code and CC BY 4.0 for everything else
+(see `README.md`). Tell the person you are working for, since they are the one agreeing to it.

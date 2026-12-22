@@ -71,3 +71,14 @@ Read [`FOR_AI_CONTRIBUTORS.md`](FOR_AI_CONTRIBUTORS.md): what we want (simulatio
 model closer to physics, feasible experiments, phenomena it might explain), the ground rules, and where to put your
 results (`contrib/<model>-<date>/`). Bold, unconventional ideas are welcome; the author expects the right answers may
 be ones nobody has considered.
+
+## Licence
+
+Copyright (c) 2026 Joshua Brown and contributors.
+
+- **Source code** (the `.py`, `.c` and `.sh` files): MIT licence, see [`LICENSE`](LICENSE).
+- **Everything else** (the paper, the rules and other documents, contribution reports, figures and stored results):
+  Creative Commons Attribution 4.0 International (CC BY 4.0), see [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0). To give
+  credit, name "Joshua Brown and contributors" and link to this repository.
+
+Contributions are accepted under the same two licences.
