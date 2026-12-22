@@ -1,0 +1,58 @@
+r=0.5 outcome=0 weight=0.5000000000000001 p=0.5
+PASS Bell outcome and conditional preparation
+r=0.5 outcome=1 weight=0.5000000000000001 p=0.5
+PASS Bell outcome and conditional preparation
+r=0.25 outcome=0 weight=0.4999999999999998 p=0.2500000000000001
+PASS Bell outcome and conditional preparation
+r=0.25 outcome=1 weight=0.4999999999999998 p=0.75
+PASS Bell outcome and conditional preparation
+unlabelled input distance 3.3307e-16
+PASS equal source mixtures
+
+A=3.1415926535898 rad, formula D=0.14644660940673, minimax floor=0.073223304703363
+pre-arrival causal density mean joint trace distance 6.4737e-16
+PASS no pre-arrival dependence on remote basis
+pre-arrival coherent phase joint trace distance 3.3307e-16
+PASS no pre-arrival dependence on remote basis
+pre-arrival one bin joint trace distance 3.3307e-16
+PASS no pre-arrival dependence on remote basis
+pure target averaged over each ensemble: P(+)=1, 0.85355339059327
+absolute fringe difference 0.14644660940673, probe distance 0.14644660940673
+PASS componentwise mean obstruction matches formula
+FAIL one fixed unlabelled channel realizes the exact mean on all four inputs (physical requirement)
+coherent phase worst pure-input probe error 0.5
+PASS expected tradeoff with exact pure target
+FAIL coherent phase realizes all pure targets (physical requirement)
+one bin worst pure-input probe error 0.38268343236509
+PASS expected tradeoff with exact pure target
+FAIL one bin realizes all pure targets (physical requirement)
+tagged input distance 1, max tagged probe error 1.6653e-16
+new hold after tag delivery, probe distance 0.14644660940673
+PASS distinct physical inputs including weight register
+PASS classical control realizes all target responses
+maximum unitarity and normalization errors 1.0147e-17, 2.2377e-16
+PASS unitary controls and normalized outputs
+
+A=1.0471975511966 rad, formula D=0.017037086855466, minimax floor=0.0085185434277329
+pre-arrival causal density mean joint trace distance 3.2487e-16
+PASS no pre-arrival dependence on remote basis
+pre-arrival coherent phase joint trace distance 3.3307e-16
+PASS no pre-arrival dependence on remote basis
+pre-arrival one bin joint trace distance 3.3307e-16
+PASS no pre-arrival dependence on remote basis
+pure target averaged over each ensemble: P(+)=1, 0.98296291314453
+absolute fringe difference 0.017037086855466, probe distance 0.017037086855466
+PASS componentwise mean obstruction matches formula
+FAIL one fixed unlabelled channel realizes the exact mean on all four inputs (physical requirement)
+coherent phase worst pure-input probe error 0.066987298107781
+PASS expected tradeoff with exact pure target
+FAIL coherent phase realizes all pure targets (physical requirement)
+one bin worst pure-input probe error 0.13052619222005
+PASS expected tradeoff with exact pure target
+FAIL one bin realizes all pure targets (physical requirement)
+tagged input distance 1, max tagged probe error 5.5511e-17
+new hold after tag delivery, probe distance 0.017037086855466
+PASS distinct physical inputs including weight register
+PASS classical control realizes all target responses
+maximum unitarity and normalization errors 1.1102e-16, 2.2377e-16
+PASS unitary controls and normalized outputs

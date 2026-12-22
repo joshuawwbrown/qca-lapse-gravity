@@ -1,0 +1,12 @@
+D,s [um], dt [s], eps 33.0 (0, 4, 8, 10, 8, 4, 0) 0.1 5.877471754111438e-39 kg (1e-14, 7.071067811865475e-15, 5e-15) hops 112
+ordinary fixed masses balanced {'phi': 0.021826682341260506, 'neg': 0.005456562270125476} heavy/light {'phi': 0.021826682341260506, 'neg': 0.005456562270125476}
+  all-label site negativities including mean / connected only 0.0636670229917331 0.006371753354276644 frames {'off': 9, 'on': 27}
+both fixed masses balanced {'phi': 0.008242093310055543, 'neg': 0.002060517495198644} heavy/light {'phi': 0.0, 'neg': -2.220446049250313e-16}
+  all-label site negativities including mean / connected only 0.06070939337686698 0.0038709016429346876 frames {'off': 31, 'on': 5}
+midpoint fixed masses balanced {'phi': 0.008242093310055543, 'neg': 0.002060517495198644} heavy/light {'phi': 0.009519786393787921, 'neg': 0.0023799376115474224}
+  all-label site negativities including mean / connected only 0.061284860274557595 0.004398510797361643 frames {'off': 23, 'on': 13}
+continuous fixed masses balanced {'phi': 0.0011582198693678158, 'neg': 0.0002895549511570117} heavy/light {'phi': 0.0, 'neg': -2.220446049250313e-16}
+  all-label site negativities including mean / connected only 0.05743977405796474 0.0007657364800752742 frames {'off': 31, 'on': 5}
+shortcut 0.02182494932918705 rotation test nonempty probability {'during': 0.4999999999999999, 'after': 0.0}
+maxima {'exchange': 2.220446049250313e-16, 'norm': 1.3322676295501878e-15, 'leftover': 0.0, 'map': 6.938893903907228e-16, 'path_negativity': 3.929148673087468e-16, 'full_exchange': 6.938893903907228e-17, 'connected_map': 5.556237309256649e-17, 'traffic': 1.1102230246251565e-16, 'ungated': 2.220446049250313e-16, 'prearrival_A': 0.0, 'prearrival_B': 0.0}
+Implementation tests passed

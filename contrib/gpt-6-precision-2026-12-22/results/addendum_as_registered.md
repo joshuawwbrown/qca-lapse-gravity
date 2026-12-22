@@ -1,0 +1,5 @@
+# Additional controls and design arithmetic
+
+After reviewing the first outputs, the mass-and-path roll in exchange.py could vary both labels at once. Before running extra_controls.py, retain the same 1e−14 threshold. Test a path-only XOR on a definite path against a local plus state and on an entangled state with all mass labels. In both directions, compare the other endpoint and its terminal over all pre-arrival ticks, all four unique splits and all four responses. Use the same deadlines as EXCHANGE_PLAN.md.
+
+Separately compute shot noise for the scan from the analytic witness, assuming perfectly calibrated local axes and independent accepted trials. Report the ideal count for an excess of five model standard deviations over the witness bound, the single-site contrast required to exceed it, and an illustrative rate of 0.1 per second over 0.54 s. These are design estimates only. Also compute the 90° source span and bit equivalents of the surface proxy and selected probe contrasts. No experimental data, fitting, statistical trial or optimization.

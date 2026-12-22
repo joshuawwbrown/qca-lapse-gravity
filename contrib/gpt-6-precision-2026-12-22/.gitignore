@@ -1,0 +1,6 @@
+# A rerun regenerates the tabular data and repeat logs locally.
+results/*.json
+results/*.txt
+!results/*_firstrun.txt
+!results/*_as_registered.txt
+!results/run_notes.txt

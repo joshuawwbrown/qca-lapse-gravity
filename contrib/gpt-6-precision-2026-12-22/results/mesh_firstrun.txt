@@ -1,0 +1,47 @@
+Boundaries in eighths A (0, 1, 2, 4, 8) B (0, 4, 6, 7, 8) C (0, 4, 8) F (0, 1, 2, 4, 6, 7, 8)
+Tree (0, 1, 2, 4, 8) coarse modes 4 detail modes 2
+Tree (0, 4, 6, 7, 8) coarse modes 4 detail modes 2
+Tree (0, 4, 8) coarse modes 2 detail modes 4
+Uniform input overlap   aligned 1   by index 0.853553390593274
+(0, 1, 2, 4, 8) none uniform detail probabilities   own 3.08148791101958e-33   C 3.08148791101958e-33
+(0, 1, 2, 4, 8) none complex detail probabilities   own 3.08148791101958e-33   C 0.307138347648318
+(0, 1, 2, 4, 8) constant uniform detail probabilities   own 3.85185988877447e-33   C 4.81482486096809e-33
+(0, 1, 2, 4, 8) constant complex detail probabilities   own 3.08148791101958e-33   C 0.307138347648318
+(0, 1, 2, 4, 8) stress uniform detail probabilities   own 0.375   C 0.375
+(0, 1, 2, 4, 8) stress complex detail probabilities   own 0.46875   C 0.775888347648318
+(0, 4, 6, 7, 8) none uniform detail probabilities   own 3.08148791101958e-33   C 3.08148791101958e-33
+(0, 4, 6, 7, 8) none complex detail probabilities   own 4.81482486096809e-35   C 0.919194173824159
+(0, 4, 6, 7, 8) constant uniform detail probabilities   own 2.50370892770341e-33   C 2.50370892770341e-33
+(0, 4, 6, 7, 8) constant complex detail probabilities   own 2.04630056591144e-34   C 0.919194173824159
+(0, 4, 6, 7, 8) stress uniform detail probabilities   own 0.375   C 0.375
+(0, 4, 6, 7, 8) stress complex detail probabilities   own 0.046875   C 0.966069173824159
+Lossless coarse-only hypothesis FAIL
+Columns: bright, dark, bright conditional on retained norm, visibility
+Full 0.75 0.25 0.75 0.5
+Projected 0.5625 0.0625 0.9 0.8
+Reversed 0.999999999999999 5.33650452274782e-33 1 1
+Projected then reversed 0.4375 0.1875 0.7 0.4
+Fixed encoding, remote basis Z unconditional trace distance 0.000e+00
+Fixed encoding, remote basis X unconditional trace distance 8.081e-17
+Fixed encoding, remote basis Y unconditional trace distance 8.081e-17
+Fixed encoding, remote basis tilted unconditional trace distance 3.508e-17
+Selected Z branches, trace distance 1
+PASS depth max error 0.000e+00
+PASS support max error 0.000e+00
+PASS unitary max error 2.220e-16
+PASS embedding max error 1.110e-16
+PASS cross-basis overlap max error 5.551e-17
+PASS uniform alignment max error 0.000e+00
+PASS index control max error 1.110e-16
+PASS full inverse including empty slots max error 4.578e-16
+PASS full norm max error 4.441e-16
+PASS projection vs details max error 4.441e-16
+PASS constant phase branch leakage max error 3.852e-33
+PASS uniform control on C max error 4.815e-33
+PASS stress loss formula max error 2.220e-16
+PASS stress overlap max error 8.092e-17
+PASS full interference max error 2.220e-16
+PASS coarse interference max error 1.110e-16
+PASS reverse interference max error 5.551e-16
+PASS unconditional trace distance max error 8.081e-17
+PASS conditional control max error 4.441e-16
