@@ -1,0 +1,3 @@
+old stress 0.4999999999999999
+injected dirty wire test 0.9999999999999996
+checked full output boundaries 259 max norm error, full ket error, residual probability [4.21884749e-15 1.57987506e-15 0.00000000e+00]

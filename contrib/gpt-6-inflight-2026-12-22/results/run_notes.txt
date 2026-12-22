@@ -1,0 +1,11 @@
+The original isolated and serial runs predate packaging. Their first outputs
+are preserved verbatim, as are the relevant isolated registration paragraph
+and the serial registration. The older serial check used an adapter to pass
+the complete state to the single-frame code. The new frame accepts the
+encoded input directly. No thresholds were relaxed.
+
+The packaging run adds two arrival controls and compares the complete
+sparse vector with the analytic target at every boundary. Its output uses
+fixed bounds to avoid machine-specific last digits. All three registrations
+were local. The first two were made before their respective earlier runs.
+Reproduction uses the combined implementation in inflight.py.
