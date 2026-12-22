@@ -1,0 +1,125 @@
+Reversible two-path bus. Rotation in radians. Distances are trace distances.
+Inputs per circuit 24 including I/X/H triples on each side for three input classes.
+Pre-existing parameters shared at both ends. One link per tick.
+
+links=(2, 4), wire qubits=8, total dimension=1024, link swaps=12, phase tick=4, clear tick=8
+Phi | contrast/eps | p0 | first B port | max B port before L | D_B at L | D_A at 2L | S(no clear) | N(no clear) | S(end) | N(end) | D_B from actual mean p=.23 if merged
+0.04 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.00539997376
+0.04 0.5 0.23 None 1.1129266e-16 0 0 2.8032616e-15 4.9727474e-17 2.8032616e-15 4.9727474e-17 0
+0.04 1.0 0.50 2 1 0.0199986667 0.0199986667 1 -0 1.9382862e-15 0.00999933335 n/a
+0.04 2.0 0.50 2 1 0.0199986667 0.0199986667 1 -0 1.9382862e-15 0.00999933335 n/a
+  I/X product trace by tick. Each column is a separate intervention direction.
+  tick B+ports B A+ports A
+  0 0 0 0 0
+  1 0 0 0 0
+  2 1 0 0 0
+  3 1 0 0 0
+  4 1 0.019998667 0 0
+  5 1 0.019998667 0 0
+  6 1 0.019998667 0 0
+  7 0.019998667 0.019998667 0 0
+  8 0.019998667 0.019998667 0.019998667 0.019998667
+1.5707963 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.21047176
+1.5707963 0.5 0.23 None 1.1129266e-16 0 0 6.5236934e-15 8.8529785e-17 6.5236934e-15 8.85297846e-17 6.20633538e-17
+1.5707963 1.0 0.50 2 1 0.707106781 0.707106781 1 1.3877788e-16 1.2246954e-14 0.353553391 n/a
+1.5707963 2.0 0.50 2 1 0.707106781 0.707106781 1 1.3877788e-16 1.2246954e-14 0.353553391 n/a
+3.1415927 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.411514359
+3.1415927 0.5 0.23 None 1.1129266e-16 0 0 2.9854686e-15 8.2383451e-17 2.9854686e-15 8.23834511e-17 5.55111512e-17
+3.1415927 1.0 0.50 2 1 1 1 1 5.5511151e-17 1.2421696e-14 0.5 n/a
+3.1415927 2.0 0.50 2 1 1 1 1 5.5511151e-17 1.2421696e-14 0.5 n/a
+
+links=(3, 3), wire qubits=8, total dimension=1024, link swaps=12, phase tick=3, clear tick=6
+Phi | contrast/eps | p0 | first B port | max B port before L | D_B at L | D_A at 2L | S(no clear) | N(no clear) | S(end) | N(end) | D_B from actual mean p=.23 if merged
+0.04 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.00539997376
+0.04 0.5 0.23 None 1.1129266e-16 0 0 2.8032616e-15 4.9727474e-17 2.8032616e-15 4.9727474e-17 0
+0.04 1.0 0.50 3 1.1129266e-16 0.0199986667 0.0199986667 1 -0 1.9382862e-15 0.00999933335 n/a
+0.04 2.0 0.50 3 1.1129266e-16 0.0199986667 0.0199986667 1 -0 1.9382862e-15 0.00999933335 n/a
+  I/X product trace by tick. Each column is a separate intervention direction.
+  tick B+ports B A+ports A
+  0 0 0 0 0
+  1 0 0 0 0
+  2 0 0 0 0
+  3 1 0.019998667 0 0
+  4 0.019998667 0.019998667 0 0
+  5 0.019998667 0.019998667 0 0
+  6 0.019998667 0.019998667 0.019998667 0.019998667
+1.5707963 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.21047176
+1.5707963 0.5 0.23 None 1.1129266e-16 0 0 6.5236934e-15 8.8529785e-17 6.5236934e-15 8.85297846e-17 6.20633538e-17
+1.5707963 1.0 0.50 3 1.1129266e-16 0.707106781 0.707106781 1 1.3877788e-16 1.2246954e-14 0.353553391 n/a
+1.5707963 2.0 0.50 3 1.1129266e-16 0.707106781 0.707106781 1 1.3877788e-16 1.2246954e-14 0.353553391 n/a
+3.1415927 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.411514359
+3.1415927 0.5 0.23 None 1.1129266e-16 0 0 2.9854686e-15 8.2383451e-17 2.9854686e-15 8.23834511e-17 5.55111512e-17
+3.1415927 1.0 0.50 3 1.1129266e-16 1 1 1 5.5511151e-17 1.2421696e-14 0.5 n/a
+3.1415927 2.0 0.50 3 1.1129266e-16 1 1 1 5.5511151e-17 1.2421696e-14 0.5 n/a
+
+links=(5, 3), wire qubits=10, total dimension=4096, link swaps=16, phase tick=5, clear tick=10
+Phi | contrast/eps | p0 | first B port | max B port before L | D_B at L | D_A at 2L | S(no clear) | N(no clear) | S(end) | N(end) | D_B from actual mean p=.23 if merged
+0.04 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.00539997376
+0.04 0.5 0.23 None 1.1129266e-16 0 0 2.8032616e-15 4.9727474e-17 2.8032616e-15 4.9727474e-17 0
+0.04 1.0 0.50 3 1 0.0199986667 0.0199986667 1 -0 1.9382862e-15 0.00999933335 n/a
+0.04 2.0 0.50 3 1 0.0199986667 0.0199986667 1 -0 1.9382862e-15 0.00999933335 n/a
+  I/X product trace by tick. Each column is a separate intervention direction.
+  tick B+ports B A+ports A
+  0 0 0 0 0
+  1 0 0 0 0
+  2 0 0 0 0
+  3 1 0 0 0
+  4 1 0 0 0
+  5 1 0.019998667 0 0
+  6 1 0.019998667 0 0
+  7 1 0.019998667 0 0
+  8 0.019998667 0.019998667 0 0
+  9 0.019998667 0.019998667 0 0
+  10 0.019998667 0.019998667 0.019998667 0.019998667
+1.5707963 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.21047176
+1.5707963 0.5 0.23 None 1.1129266e-16 0 0 6.5236934e-15 8.8529785e-17 6.5236934e-15 8.85297846e-17 6.20633538e-17
+1.5707963 1.0 0.50 3 1 0.707106781 0.707106781 1 1.3877788e-16 1.2246954e-14 0.353553391 n/a
+1.5707963 2.0 0.50 3 1 0.707106781 0.707106781 1 1.3877788e-16 1.2246954e-14 0.353553391 n/a
+3.1415927 0.5 0.50 None 1.1129266e-16 0 0 3.9656482e-15 6.2379233e-18 3.9656482e-15 6.23792327e-18 0.411514359
+3.1415927 0.5 0.23 None 1.1129266e-16 0 0 2.9854686e-15 8.2383451e-17 2.9854686e-15 8.23834511e-17 5.55111512e-17
+3.1415927 1.0 0.50 3 1 1 1 1 5.5511151e-17 1.2421696e-14 0.5 n/a
+3.1415927 2.0 0.50 3 1 1 1 1 5.5511151e-17 1.2421696e-14 0.5 n/a
+
+Counterfactual instantaneous pair gate, B distances at t=0 for product I/X
+Phi=0.04 D_B=0.01999866669
+Phi=1.5707963 D_B=0.7071067812
+Phi=3.1415927 D_B=1
+
+Maximum prearrival distance by receiving subsystem and input class
+A_Bell 2.22044605e-16
+A_product 2.22044605e-16
+A_unequal 2.22044605e-16
+Aport_Bell 1.11022302e-16
+Aport_product 1.11022302e-16
+Aport_unequal 1.11292657e-16
+B_Bell 1.11022302e-16
+B_product 1.11022302e-16
+B_unequal 1.11292657e-16
+Bport_Bell 1.11022302e-16
+Bport_product 1.11022302e-16
+Bport_unequal 1.11292657e-16
+
+Scientific hypotheses
+FAIL longer length is minimum terminal time, 12 violations in 12 unequal resolved circuits
+FAIL fixed p0=.5 implements actual mean p=.23, 9 violations in 9 circuits, minimum distance 0.005399973756
+
+Implementation checks across 36 circuits
+PASS A prearrival max 2.22044605e-16
+PASS Aport prearrival max 1.11292657e-16
+PASS B prearrival max 1.11292657e-16
+PASS Bport prearrival max 1.11292657e-16
+PASS final_entropy max error 1.24216957e-14
+PASS final_negativity max error 2.77555756e-16
+PASS forward_response max error 2.22044605e-16
+PASS nonempty_probability max error 0
+PASS norm max error 6.66133815e-16
+PASS omitted_clear_entropy max error 3.10862447e-15
+PASS omitted_clear_negativity max error 1.38777878e-16
+PASS preset_correct_prior max error 6.20633538e-17
+PASS reverse_response max error 2.22044605e-16
+PASS vacuum_amplitudes max error 0
+PASS weighted_mean_error_formula max error 1.11022302e-16
+PASS first product I/X distinction at shortest route iff resolved
+PASS acausal direct gate at tick zero detected
+PASS unmatched prior mismatch detected
+Implementation checks passed 18 of 18

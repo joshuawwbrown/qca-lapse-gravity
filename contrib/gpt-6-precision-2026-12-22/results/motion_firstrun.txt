@@ -1,0 +1,18 @@
+dimensionless e, e/2 0.017105567316495374 0.008552783658247687
+derivative integral Newton {'integral': 0.04532202953637505, 'delta': 0.04532202953637504, 'error': -6.938893903907228e-18, 'passed': True}
+          Newton -1 decreasing-step errors ['3.45211e-06', '8.63043e-07', '2.15762e-07', '5.39405e-08'] crossing and momentum True PASS
+          Newton +1 decreasing-step errors ['1.42701e-06', '3.56755e-07', '8.91889e-08', '2.22972e-08'] crossing and momentum True PASS
+derivative integral hard {'integral': 0.035680837183546754, 'delta': 0.05278640450004207, 'error': 0.017105567316495318, 'passed': False}
+            hard -1 decreasing-step errors ['0.00854541', '0.00856568', '0.00855586', '0.00855092'] crossing and momentum True FAIL
+            hard +1 decreasing-step errors ['0.00854739', '0.00856617', '0.00855598', '0.00855096'] crossing and momentum True FAIL
+derivative integral soft_gated {'integral': 0.0356808371835467, 'delta': 0.05278640450004207, 'error': 0.017105567316495374, 'passed': False}
+      soft_gated -1 decreasing-step errors ['0.00855168', '0.00855251', '0.00855271', '0.00855277'] crossing and momentum True FAIL
+      soft_gated +1 decreasing-step errors ['0.00855424', '0.00855315', '0.00855287', '0.00855281'] crossing and momentum True FAIL
+derivative integral soft_full {'integral': 0.05278640450004207, 'delta': 0.05278640450004207, 'error': 0.0, 'passed': True}
+       soft_full -1 decreasing-step errors ['1.85554e-06', '5.35632e-07', '1.69845e-07', '5.67056e-08'] crossing and momentum True PASS
+       soft_full +1 decreasing-step errors ['2.28372e-06', '6.05226e-07', '1.51041e-07', '3.80842e-08'] crossing and momentum True PASS
+derivative integral positive {'integral': 0.035680837183546754, 'delta': 0.0356808371835467, 'error': -5.551115123125783e-17, 'passed': True}
+        positive -1 decreasing-step errors ['1.01817e-05', '1.28953e-05', '3.07243e-06', '1.90323e-06'] crossing and momentum True FAIL
+        positive +1 decreasing-step errors ['6.53783e-06', '1.33897e-05', '3.19586e-06', '1.84633e-06'] crossing and momentum True FAIL
+  positive_event -1 decreasing-step errors ['3.21764e-06', '8.05528e-07', '2.01409e-07', '5.03649e-08'] crossing and momentum True PASS
+  positive_event +1 decreasing-step errors ['1.551e-06', '3.88642e-07', '9.71778e-08', '2.43034e-08'] crossing and momentum True PASS

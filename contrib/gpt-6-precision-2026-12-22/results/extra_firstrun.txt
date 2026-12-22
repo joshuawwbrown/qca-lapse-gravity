@@ -1,0 +1,19 @@
+path-only prearrival site+port comparisons 384 max 0.0
+surface proxy 7.426160269118665e-36 116.69679496461347 bits, right-angle span (um) 353.5533905932738
+parallel33 half -log2 contrasts [126.28152764067693, 127.28152764067693]
+rates times 0.5 s 0.04121046655027727 0.0
+parallel33 balanced -log2 contrasts [126.78152764067693, 126.78152764067693]
+rates times 0.5 s 0.04121046655027716 0.04121046655027716
+perpendicular15 half -log2 contrasts [128.22278187824193, 129.22278187824193]
+rates times 0.5 s 0.0 0.0
+Witness q at 0.1/s 0.9474321065017983
+balanced ordinary W 1.042335362105606 min q (strict) 0.979056329217473 N per setting 27885 W at 0.1/s 0.9377374777296654
+balanced both W 1.0414442996302842 min q (strict) 0.9794925308874364 N per setting 29098 W at 0.1/s 0.9368932565316467
+balanced either W 1.0414442996302842 min q (strict) 0.9794925308874364 N per setting 29098 W at 0.1/s 0.9368932565316467
+balanced midpoint W 1.0414442996302842 min q (strict) 0.9794925308874364 N per setting 29098 W at 0.1/s 0.9368932565316467
+balanced continuous W 1.0058088168447457 min q (strict) 0.9970998093628742 N per setting 1481805 W at 0.1/s 0.9031310560099354
+half ordinary W 1.042335362105606 min q (strict) 0.979056329217473 N per setting 27885 W at 0.1/s 0.9377374777296654
+half both W 1.0 min q (strict) 1.0 N per setting None W at 0.1/s 0.8976275964304349
+half either W 1.0418134470363138 min q (strict) 0.9793117981501157 N per setting 28586 W at 0.1/s 0.9372429986361512
+half midpoint W 1.020907866004463 min q (strict) 0.9896007078625639 N per setting 114368 W at 0.1/s 0.9174363799615005
+half continuous W 1.0 min q (strict) 1.0 N per setting None W at 0.1/s 0.8976275964304349
