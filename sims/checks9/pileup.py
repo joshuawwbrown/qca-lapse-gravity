@@ -1,4 +1,5 @@
 # tiny check: two time-bins of Alice's photon (entangled with Bob's polarisation) pile up in a non-ticking cell
+import os
 import sys, math
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sim_edge2/itemE')); sys.path.insert(0,'../sim_quantum')
 from frozen_engine import FrozenEngine

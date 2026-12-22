@@ -3,6 +3,7 @@
  (b) 1D mesh waves: Shapiro delay of light, lag of a massive packet against the ray of H = sqrt(m^2 f^2 + f^4 k^2), redshift;
  (c) rays of the mesh world around a point mass: light bending, perihelion advance; the same without the extra cells."""
 import math
+import os
 import sys
 
 import numpy as np

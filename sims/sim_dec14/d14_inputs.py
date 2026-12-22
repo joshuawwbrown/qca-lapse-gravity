@@ -1,5 +1,6 @@
 """Measured or stored numbers used in this round.  status: 'looked up' = fetched this round; 'recalled' = from
 memory, not checked this round; 'copied' = taken from a stored result file of an earlier round (path given)."""
+import os
 INPUTS = [
     ('LPF_S', 9.635e-13, 'kg^2 s/m^3: largest record noise LISA Pathfinder allows', 'copied', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sim_edge3/results/audit.txt')),
     ('LPF_EDGE', 1.606e-44, 'm^3/s: lower edge R0^3 lambda of the regime-G window', 'copied', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sim_edge3/results/audit.txt')),

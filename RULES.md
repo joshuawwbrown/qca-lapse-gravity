@@ -65,7 +65,8 @@ which is its mass in cell units (theta = m c^2 t_tick / hbar).
     contact). A bond slowed by the clock violates the equivalence principle by ~1e12 times MICROSCOPE. With doubler
     gadgets the bare contact puts ~20% of a bound pair on negative-energy partners and the pair falls wrong by ~its
     binding fraction, growing as theta falls. The contact projected on the exact null space ("Z_2", range 2) fixes it:
-    |(R-1)/beta| = 0.40 theta^1.04 (twisted gadget), 1.69 theta (Wilson), ~1e-20 at nucleon theta. 1D only.
+    At beta = 0.002, |(R-1)/beta| ~ 0.582 theta^1.0395 (twisted gadget) or 1.623 theta^0.9959 (Wilson),
+    anchored at theta = 1e-4. The extrapolation is of order 1e-20 at nucleon theta. 1D only.
     Evidence: `sims/sim_composite/`, `sims/sim_dec20_C/`, `sims/sim_dec21/` (f1).
 
 ## 4. Gravity on matter and light
