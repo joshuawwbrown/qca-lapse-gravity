@@ -1,6 +1,6 @@
 # sim_c1: conflict C1, regime-G burn noise through the undamped ten-tally wave layer
 
-Plan: `/home/claude/plans/c1_noise_plan.md` (version 2). Nothing outside this folder is modified.
+Plan: `docs/plans/c1_noise_plan.md` (version 2). Nothing outside this folder is modified.
 
 | File | What it does |
 |---|---|

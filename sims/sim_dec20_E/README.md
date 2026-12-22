@@ -1,6 +1,6 @@
 # Item E: k-space census of four-component 3D walks
 
-Plan: `/home/claude/plans/round_dec20_plan.md`, "Version 2 after Fable critique" (E2 and E3 were cut; no packet dynamics here).
+Plan: `docs/plans/round_dec20_plan.md`, "Version 2 after Fable critique" (E2 and E3 were cut; no packet dynamics here).
 Run `./run_all.sh` (about 1 minute; numpy, matplotlib).
 
 | File | Purpose |

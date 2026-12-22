@@ -1,6 +1,6 @@
 # Test A: clock precision ("is it integers at some base level, and would we see jagged edges?")
 
-Plan: `/home/claude/plans/round_dec20_plan.md`, section "Version 2 after Fable critique" (A1, A4 and the static mass-precision
+Plan: `docs/plans/round_dec20_plan.md`, section "Version 2 after Fable critique" (A1, A4 and the static mass-precision
 bounds were dropped there). Run `./run_all.sh` (about 1 minute, 2 cores; needs gcc, numpy, matplotlib).
 
 ## What is tested

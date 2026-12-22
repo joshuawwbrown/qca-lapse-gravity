@@ -1,6 +1,6 @@
 # Items C1 and D: regressions with both doubler gadgets, and a moving column start
 
-Plan: `/home/claude/plans/round_dec20_plan.md`, section "Version 2 after Fable critique". Run `./run_all.sh` (about 9 minutes on
+Plan: `docs/plans/round_dec20_plan.md`, section "Version 2 after Fable critique". Run `./run_all.sh` (about 9 minutes on
 2 cores; gcc, numpy, scipy, matplotlib). Tick under test: `Sy C Sy C G2y Sx C Sx C G2x`, rho = 0.3 for both bond-swap gadgets.
 
 ## Files
