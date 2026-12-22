@@ -112,6 +112,8 @@
    (twisted), like the ungapped control (theta^0.99). At nucleon theta: 1.9e-21..5.6e-20 at a Planck tick (need
    < 3.1e-12); at the 8e-28 m cell twisted passes by 4-8x, wilson misses by up to 1.3x. RULE CANDIDATE: bonds act on
    the gapped null-space contact (Z_2), not the bare contact.
+   **Dec 22 correction.** The coefficients above were endpoint ratios to theta. At beta = 0.002 the anchored
+   power laws are 1.623 theta^0.9959 (Wilson) and 0.582 theta^1.0395 (twisted). Extrapolations are unchanged.
 18. (F2) Twisted gadget: no speed/free-fall shift at k = 0 (= ungapped to 9e-11); odd terms at k >> theta negligible
    at 1e20 eV (dv/c ~ 1e-29). BUT light's own lattice dispersion alpha k^2 (0.149 on axis) makes light slower than
    ultra-high-energy protons above 6.47e18 eV at a Planck tick -> vacuum-Cherenkov-type kinematics; observed 1e20 eV

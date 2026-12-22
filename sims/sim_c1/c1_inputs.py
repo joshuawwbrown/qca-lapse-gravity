@@ -1,4 +1,5 @@
 """Measured inputs used by c1_extrapolate.py.  status: 'looked up' = fetched this round; 'recalled' = from memory."""
+import os
 INPUTS = [
     ('LVK_O3_FLAT', 5.8e-9, 'Omega_gw <= 5.8e-9 (95%), flat spectrum, 99% of sensitivity in 20-76.6 Hz; LIGO-Virgo-KAGRA O3 '
      'isotropic search, Abbott et al., Phys. Rev. D 104, 022004 (2021)', 'looked up', 'https://arxiv.org/abs/2101.12130'),

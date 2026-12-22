@@ -100,9 +100,11 @@ for kind in ('wilson', 'twisted'):
     for b in ('Z_2', 'Z_4', 'Z_2@10'):
         for beta in PR.BETAS:
             t = tab[f'{kind}|{b}|{beta}']
-            best[f'{kind}|{b}|{beta}'] = dict(exp=t['exp_R'], coef=abs(t['dR'][-1])/TH[-1], planck=extrap(kind, b, beta, THN['planck']), cell=extrap(kind, b, beta, THN['cell']),
+            # Anchor the fitted power law at the last point, as in extrap().
+            coef = abs(t['dR'][-1]) / TH[-1]**t['exp_R']
+            best[f'{kind}|{b}|{beta}'] = dict(exp=t['exp_R'], coef=coef, planck=extrap(kind, b, beta, THN['planck']), cell=extrap(kind, b, beta, THN['cell']),
                                               cell_reg=extrap(kind, b, beta, PR.TH_N['cell']))
-            say(f"       {kind:8s} {b:7s} beta {beta:<5g}: |(R-1)/beta| = {best[f'{kind}|{b}|{beta}']['coef']:.2f} th^{t['exp_R']:.2f} at th = 1e-4;  extrapolated to th_N: "
+            say(f"       {kind:8s} {b:7s} beta {beta:<5g}: |(R-1)/beta| ~ {coef:.4g} th^{t['exp_R']:.5f} anchored at th = {TH[-1]:g};  extrapolated to th_N: "
                 f"{best[f'{kind}|{b}|{beta}']['planck']:.1e} (Planck tick, th_N {THN['planck']:.2e}),  {best[f'{kind}|{b}|{beta}']['cell']:.1e} (cell 8e-28 m, th_N {THN['cell']:.2e})")
 R.data['extrapolation'] = best
 z = [v for k, v in best.items() if '|Z_2|' in k]
@@ -135,8 +137,11 @@ say(f"       twisted, plain contact beta 0.002: {', '.join(f'{x:+.1e}' for x in 
     f"= {vt[len(TH) - 1]/TH[-1]:.2f} th at th = 1e-4: {R.check('M7 twisted K-odd term small with Z_2', max(vt) <= PR.M7_TWISTED, 'mine')}")
 ec = [tab[f'control|contact|{beta}']['exp_R'] for beta in PR.BETAS]
 say(f"   M8  control tick: log-slopes {ec[0]:+.2f}, {ec[1]:+.2f} (registered {PR.M8_EXP}; sim_composite m^0.9): {R.check('M8 ungapped control falls as th^0.9', all(PR.M8_EXP[0] <= e <= PR.M8_EXP[1] for e in ec), 'mine')}")
-cc_ = [abs(tab[f'control|contact|{beta}']['dR'][-1])/TH[-1] for beta in PR.BETAS]
-say(f"       control: |(R-1)/beta| = {cc_[0]:.2f} th, {cc_[1]:.2f} th at th = 1e-4: the gapped walk with Z_2 ({best['wilson|Z_2|0.002']['coef']:.2f} th wilson, {best['twisted|Z_2|0.002']['coef']:.2f} th twisted) is within a factor ~3 of the ungapped walk.")
+for beta in PR.BETAS:
+    control = abs(tab[f'control|contact|{beta}']['dR'][-1])
+    ratios = [abs(tab[f'{k}|Z_2|{beta}']['dR'][-1]) / control for k in ('wilson', 'twisted')]
+    say(f"       At th = {TH[-1]:g}, beta {beta:g}: control |(R-1)/beta| = {control:.4g}, "
+        f"Z_2 / control = {ratios[0]:.2f} (wilson), {ratios[1]:.2f} (twisted).")
 say("\n   Scope: 1D, two walkers, one bond family, binding fractions 0.2 % and 1 %.  The extrapolation over 8 (cell bound) to 16 (Planck tick) decades in th assumes")
 say("   the th^1 law continues; it is exact arithmetic on the band only down to th = 1e-4.  'If nuclei behaved like the 1D toy' applies to every eta number here.")
 R.close()

@@ -163,8 +163,8 @@ negligible (dv/c ~ 10⁻²⁹ at 10²⁰ eV). (`sim_dec20_E`, `sim_dec21`)
 about 20% of the pair on partners with negative energy, against 9 × 10⁻⁶ ungapped, and no bond placement fixes this.
 Projecting the contact onto the exact null space (a two-walker bond of range 2, "Z₂") fixes it in a 1D two-walker
 test, extrapolated over 8–16 decades in θ:
-- |(R−1)/β| = 0.40 θ^1.04 with the twisted gadget and 1.69 θ with the Wilson gadget, the same scaling as the ungapped
-  control.
+- At β = 0.002 the power laws for |(R−1)/β|, anchored at θ = 10⁻⁴, are approximately 0.582 θ^1.0395
+  with the twisted gadget and 1.623 θ^0.9959 with the Wilson gadget. Both are close to linear, as is the ungapped control.
 - At a nucleon's θ this is ~10⁻²⁰ at a Planck tick, against 3.1 × 10⁻¹² required.
 
 **Light's dispersion and cosmic rays.** The gadget adds +0.149k² to light's dispersion along the crystal axes. That
