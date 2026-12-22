@@ -1,0 +1,7 @@
+PR2 with H during transit, wire nonempty 0.4999999999999999
+same input, corrected writing basis 0.0
+A+empty port distance from unmarked source, tick 6 0.5
+splits (0, 4, 8, 10, 8, 4, 0) inputs per split 39
+extra on-site gates 2, link hops 16 (other on-site operations as in PR2)
+max absolute ket error 1.2412670766236366e-16 norm error 7.771561172376096e-16 wire nonempty 0.0
+max prearrival site+port distance 0.0

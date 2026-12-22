@@ -1,0 +1,10 @@
+Split 10 micrometres, balanced labels, both-resolve, A mixes at hop 8
+P(nonempty) original 0.5, corrected < 1e-12, injected word at split 0 survives with P=1
+A plus terminal at hop 6 vs unmarked input, trace distance 0.5
+16 hops, 2 additional on-site H gates at hop 12
+A plus terminal, prearrival < 1e-14, positive control 1 at hop 4
+B plus terminal, prearrival < 1e-14, positive control 1 at hop 8
+Splits in micrometres (0, 4, 8, 10, 8, 4, 0)
+Isolated inputs per split 39 total 273
+Serial inputs 37 boundaries 259
+All squared norm errors, full state errors and wire probabilities < 1e-12
