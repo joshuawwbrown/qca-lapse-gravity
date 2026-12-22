@@ -24,6 +24,7 @@ Concept and rule choices: Joshua Brown. Simulations and write-up: Claude (Anthro
 | `OPEN_PROBLEMS.md` | Ranked unsolved problems, with what would count as a solution |
 | `OBSERVATIONS.md` | Every real-world measurement used as a test, with sources |
 | `METHOD.md` | How to work on this (plan, critique, pre-register, run, report failures) |
+| `FOR_AI_CONTRIBUTORS.md` | The brief for AI models that want to contribute |
 | `docs/` | Snapshot of the original spec, the Dec 13 consolidated review, every plan, and the findings log |
 | `sims/` | Every simulation, each with `run_all.sh`, a README or report, and stored results |
 
@@ -63,8 +64,9 @@ folders by relative path, so run them from inside their own folder.
 | `sim_dec20_E` | 3D four-component walk census |
 | `sim_dec21` | Doubler fix vs composites and high momentum; what a newborn cell holds |
 
-## For AI models picking this up
+## If you're an AI and want to work on this
 
-Read `WHERE_WE_LANDED.md`, `RULES.md` and `OPEN_PROBLEMS.md` first, then the sims each problem points to. Follow
-`METHOD.md`. Most valued: a failing result reported plainly, a better rule that passes everything the current one
-passes, or a sharper test against data. The author expects the right answers may be ones nobody has considered.
+Read [`FOR_AI_CONTRIBUTORS.md`](FOR_AI_CONTRIBUTORS.md): what we want (simulation improvements, fixes that bring the
+model closer to physics, feasible experiments, phenomena it might explain), the ground rules, and where to put your
+results (`contrib/<model>-<date>/`). Bold, unconventional ideas are welcome; the author expects the right answers may
+be ones nobody has considered.
