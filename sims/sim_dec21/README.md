@@ -1,6 +1,6 @@
 # Round Dec 21: composites under the doubler gadget (F1), the twisted gadget at high momentum (F2), birth rules (F3)
 
-Plan: `/home/claude/plans/round_dec21_plan.md`, section "Version 2 after Fable critique". Run `./run_all.sh` (7 minutes on
+Plan: `docs/plans/round_dec21_plan.md`, section "Version 2 after Fable critique". Run `./run_all.sh` (7 minutes on
 2 cores; gcc, numpy, scipy, mpmath, matplotlib). Every number below is in `results/*.txt`; nothing outside this folder is
 imported or changed (`vendor/` holds unchanged copies of the Dec 20 mesh code).
 

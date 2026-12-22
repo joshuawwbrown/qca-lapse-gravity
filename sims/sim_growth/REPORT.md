@@ -1,6 +1,6 @@
 # Growing-substrate simulations: report
 
-Plan: `/home/claude/plans/growth_plan.md`, "Version 2 after Fable critique". Every number below is copied
+Plan: `docs/plans/growth_plan.md`, "Version 2 after Fable critique". Every number below is copied
 from a log in `out/` (named in each section). Thresholds were written to `thresholds.json` at 22:38 UTC,
 before any run; the first growth run started at 22:49. One estimator fix was added at 22:43, before any
 growth run was measured; it is recorded in the file (see "T5 estimator fix").

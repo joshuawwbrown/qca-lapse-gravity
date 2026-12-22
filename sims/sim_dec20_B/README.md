@@ -1,6 +1,6 @@
 # Test B: where does the gravity of a mass in superposition go?
 
-Plan: `/home/claude/plans/round_dec20_plan.md`, section "Version 2 after Fable critique", plus the author's additions of
+Plan: `docs/plans/round_dec20_plan.md`, section "Version 2 after Fable critique", plus the author's additions of
 21 Dec (90-degree and three-way splits; superpositions of mass rather than place). Run `./run_all.sh` (about 1.5 minutes,
 2 cores; needs gcc with OpenMP, numpy, scipy, matplotlib). The deliverable is `results/b5_table.txt`.
 
